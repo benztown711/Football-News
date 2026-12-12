@@ -1,5 +1,5 @@
 // Netzwerk zuerst, bei Funkloch die zuletzt geladene Ausgabe aus dem Cache.
-const C = 'md-v2';
+const C = 'md-v3';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {

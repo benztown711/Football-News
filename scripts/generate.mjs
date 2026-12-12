@@ -1,6 +1,7 @@
 // Erzeugt die Tagesausgabe: node scripts/generate.mjs [ausgabe.json]
 // Braucht GEMINI_API_KEY. Optional BLOCKED_NAMES (kommagetrennt, als GitHub-Secret).
 import { readFile, writeFile, mkdir, access } from 'node:fs/promises';
+import { pickDrill } from './lib/drill.mjs';
 import { googleNews, feed } from './lib/rss.mjs';
 import { generate } from './lib/gemini.mjs';
 import { findImage, extract } from './lib/wiki.mjs';
@@ -206,11 +207,14 @@ try {
   }
 } catch (e) { if (e.code !== 'ENOENT') log(`Satire übersprungen: ${e.message}`); }
 
+/* ---------- 4b. Home Drill aus geprüfter Liste ---------- */
+sections.drill = pickDrill(date);
+
 /* ---------- 5. Prüfen und speichern ---------- */
 const edition = { date, generatedAt: new Date().toISOString(), name: 'Matchday', glossary, sections };
 const { fatal, problems } = checkEdition(edition);
 problems.forEach(p => log('Hinweis:', p));
 await mkdir(OUT.replace(/\/[^/]+$/, ''), { recursive: true });
 await writeFile(OUT, JSON.stringify(edition, null, 1));
-log(`Ausgabe ${date}: Top ${sections.top ? 1 : 0}, News ${sections.news.length}, Transfers ${sections.transfers.length}, Rekorde ${sections.rekorde.length}, Wissen ${sections.wissen.length}, Stuttgart ${sections.stuttgart.length}, Games ${sections.games.length}${sections.satire ? `, Satire ${sections.satire.length}` : ''}`);
+log(`Ausgabe ${date}: Top ${sections.top ? 1 : 0}, News ${sections.news.length}, Transfers ${sections.transfers.length}, Rekorde ${sections.rekorde.length}, Wissen ${sections.wissen.length}, Stuttgart ${sections.stuttgart.length}, Games ${sections.games.length}, Drill ${sections.drill.id}${sections.satire ? `, Satire ${sections.satire.length}` : ''}`);
 if (fatal) { log('ABBRUCH: Ausgabe zu dünn, wird nicht veröffentlicht.'); process.exit(2); }

@@ -44,3 +44,14 @@ Die Games-Rubrik SHALL nur Spiele mit USK-Freigabe bis 12 behandeln (z. B. EA SP
 
 ### Requirement: Stuttgart & BW
 Die Rubrik SHALL kindgerechte, positive oder spannende Meldungen aus Stuttgart und Baden-Württemberg bringen (Sport, Tiere/Wilhelma, Wissenschaft, Events) und MUST NOT Kriminalität oder Unglücke thematisieren.
+
+### Requirement: Home Drill (Training für daheim)
+Die Rubrik „Home Drill“ SHALL jeden Tag genau eine Übung zeigen, die Kinder daheim fast ohne Ausstattung machen können. Die Übungen MUST aus einer festen, redaktionell geprüften Liste stammen (`config/drills.json`, nicht KI-generiert) und täglich rotieren. Jede Übung SHALL Dauer, Material, 3 bis 5 Schritte, einen Coach-Tipp, einen Sicherheitstipp und einen Profi-Bezug nennen sowie den englischen Begriff mit Sprachausgabe (en-US) anbieten.
+
+#### Scenario: Nichts geht kaputt
+- WHEN eine Übung einen Ball braucht
+- THEN verlangt sie nur einen Sockenball oder weichen Ball und keine Schüsse in der Wohnung
+
+#### Scenario: Geschafft
+- WHEN das Kind „Geschafft!“ antippt
+- THEN bekommt es einmal pro Tag einen Stern, der Tag zählt für die Serie, und der Knopf bleibt nach dem Neuladen als erledigt markiert
