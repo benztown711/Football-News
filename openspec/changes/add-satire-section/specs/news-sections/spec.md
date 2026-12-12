@@ -32,5 +32,24 @@ Satire SHALL frech und bissig sein und darf Vereine, Verbände, Ligen und Instit
 - WHEN derselbe Verein in den letzten 7 Ausgaben schon zweimal Ziel der Satire war
 - THEN wählt der Schreibschritt einen anderen Verein oder ein vereinsneutrales Thema
 
-### Requirement: Eigene Pointen
-Satire-Texte SHALL vollständig selbst geschrieben sein. Der Postillon und andere Satire-Seiten MUST NOT als Quelle abgerufen und MUST NOT im Prompt zitiert werden; Schlagzeilen und Pointen fremder Satire MUST NOT übernommen werden.
+### Requirement: Eigene Satire ohne fremde Pointen
+Selbst geschriebene Satire-Texte SHALL vollständig eigene Pointen haben; Schlagzeilen und Pointen fremder Satire MUST NOT in eigene Texte einfließen. Satire-Seiten außer „Der Postillon“ MUST NOT abgerufen werden.
+
+### Requirement: Postillon-Originale mit Quelle (Mix)
+Wenn es einen neuen Sport-Artikel von „Der Postillon“ gibt (höchstens 10 Tage alt, noch nicht gezeigt), der für 10- bis 14-Jährige geeignet ist, SHALL die Rubrik diesen Artikel im Original zeigen statt einer eigenen Satire. Titel und Text MUST unverändert bleiben. Unter dem Text SHALL stehen: Quelle „Der Postillon“, Originaltitel, Adresse des Artikels, Autorenkürzel, Datum und die Lizenz „CC BY-NC-SA 3.0 DE“. Bilder des Postillon MUST NOT übernommen werden (nicht mit lizenziert). Die Seite MUST nicht-kommerziell bleiben, solange Originale gezeigt werden. Statt „Was ist wirklich dran?“ mit echtem Kern erklärt der Kasten, dass der Text vom Satire-Magazin stammt und alles erfunden ist. Die Regel „keine realen Personen“ gilt für Originale abgeschwächt: Profis dürfen harmlos in ihrer öffentlichen Rolle veräppelt werden, nie wegen Aussehen, Gesundheit, Herkunft oder Privatleben.
+
+#### Scenario: Geeignetes Original
+- WHEN ein neuer Postillon-Sportartikel die Wortsperre besteht und die KI-Prüfung ihn als kindgerecht einstuft
+- THEN erscheint er unverändert mit Stempel „SATIRE“, Erklär-Kasten und Quellenangabe samt Lizenz
+
+#### Scenario: Kein geeignetes Original
+- WHEN kein neuer Artikel da ist oder keiner die Prüfung besteht
+- THEN erscheint die eigene Satire des Tages
+
+#### Scenario: Schon gezeigt
+- WHEN ein Original bereits in einer früheren Ausgabe stand
+- THEN wird es nicht noch einmal gezeigt
+
+#### Scenario: Artikel lebt vom Bild oder von Listen
+- WHEN ein Postillon-Artikel weitere Bilder, Listen, Tabellen oder Einbettungen enthält
+- THEN wird er nicht übernommen

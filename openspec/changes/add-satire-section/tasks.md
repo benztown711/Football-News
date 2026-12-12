@@ -11,6 +11,8 @@
 - [ ] 1.4 Section `#satire` im Seitengenerator, Artikelansicht mit Stempel
 - [ ] 1.5 Rotation: Ziel-Verein der letzten 7 Tage speichern
 
+- [x] 1.6 Mix: Postillon-Originale abrufen, filtern, mit Quelle und Lizenz zeigen
+
 ## 2. Qualität
 - [ ] 2.1 Tests: Gate erkennt Namen, Sperrbegriffe, fehlende Kennzeichnung
 - [ ] 2.2 Abnahme durch Atti

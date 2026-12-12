@@ -7,3 +7,10 @@ Vor Veröffentlichung SHALL jede Satire-Meldung automatisch geprüft werden: Ste
 - WHEN eine der Prüfungen fehlschlägt
 - THEN wird die Satire für diesen Tag ausgeblendet (kein zweiter KI-Aufruf, Free-Tier-Kontingent)
 - AND die übrige Ausgabe wird trotzdem veröffentlicht
+
+### Requirement: Gate für Postillon-Originale
+Ein Postillon-Original SHALL nur erscheinen, wenn Adresse (www.der-postillon.com), Lizenzangabe, Quellenzeile und Erklär-Kasten vorhanden sind, der Text 60 bis 450 Wörter hat, kein Begriff der Sperrliste vorkommt und die KI-Prüfung im selben (einzigen) Aufruf ihn ausdrücklich als kindgerecht auswählt. Der Abruf SHALL höchstens 1 Feed und 2 Artikelseiten pro Tag laden.
+
+#### Scenario: Postillon nicht erreichbar
+- WHEN Feed oder Artikelseite nicht geladen werden können
+- THEN läuft die eigene Satire wie gewohnt
