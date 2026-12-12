@@ -20,11 +20,11 @@ const TONES = {
  */
 export const POSTILLON = {
   name: 'Der Postillon',
-  feed: 'https://www.der-postillon.com/feeds/posts/default/-/Sport?alt=json&max-results=6',
+  feed: 'https://www.der-postillon.com/feeds/posts/default/-/Sport?alt=json&max-results=12',
   host: 'www.der-postillon.com',
   license: 'CC BY-NC-SA 3.0 DE',
   licenseUrl: 'https://creativecommons.org/licenses/by-nc-sa/3.0/de/',
-  maxAgeDays: 10,
+  maxAgeDays: 30,
   maxCandidates: 2,
 };
 export const ORIGINAL_NOTE = 'Nichts, zum Glück. Dieser Text stammt vom Satire-Magazin „Der Postillon“. Dort sind alle Meldungen frei erfunden und so geschrieben, dass sie wie echte Nachrichten klingen. Auch das Kürzel „dpo“ am Anfang ist ein Scherz: Es macht sich über Nachrichtenagenturen wie die dpa lustig.';
@@ -34,14 +34,19 @@ export const TRUTH_HEADING = 'Was ist wirklich dran?';
 const WPM = 170;
 
 // Wörter, die in Satire für 10- bis 14-Jährige nichts verloren haben (Wortanfänge, ohne Groß/Klein).
-const BLOCK = [
+// HARD gilt immer, auch für Postillon-Originale.
+const HARD = [
   /\btot(e[nrs]?)?\b/i, /\bt[öo]te[nt]\b/i, /\bsterb/i, /\bstirbt/i, /\bgestorben/i, /\bleiche/i, /\bmord/i, /\bumbring/i,
-  /\bselbstmord/i, /\bsuizid/i, /\bblut/i, /\bverletz/i, /\bkrankenhaus/i, /\bnotarzt/i, /\bkrank(heit)?\b/i, /\bkrebs\b/i,
+  /\bselbstmord/i, /\bsuizid/i, /\bblut/i, /\bkrebs\b/i,
   /\bpr[üu]gel/i, /\bschl[äa]gerei/i, /\bwaffe/i, /\bpistole/i, /\bmesser\b/i, /\bbombe/i, /\bkrieg/i, /\bterror/i,
   /\balkohol/i, /\bbier\b/i, /\bbetrunken/i, /\bschnaps/i, /\bwett(e|en|anbieter|quoten?|b[üu]ro)\b/i, /\bcasino/i,
   /\bdroge/i, /\bkoks/i, /\bkokain/i, /\bkiff/i, /\bbesoffen/i, /\bnackt/i, /\bporno/i, /\bpuff\b/i, /\bbordell/i, /\bhure/i, /\bzigarette/i,
   /\bdick(e[nrs]?)?\b/i, /\bfett(e[nrs]?)?\b/i, /\bbehindert/i, /\brassis/i, /\bschwul/i, /\bnazi/i, /\bhitler/i, /\bsex/i,
 ];
+// SOFT gilt nur für eigene Satire. Bei Postillon-Originalen entscheidet die KI-Prüfung,
+// ob ein Verletzungs- oder Krankheitswitz harmlos ist (Atti, 12.12.2026).
+const SOFT = [/\bverletz/i, /\bkrankenhaus/i, /\bnotarzt/i, /\bkrank(heit)?\b/i];
+const BLOCK = [...HARD, ...SOFT];
 
 const words = (s) => (s.match(/\S+/g) || []).length;
 
@@ -85,7 +90,7 @@ Antworte NUR mit JSON:
 
 VORAB-PRÜFUNG, zuerst erledigen: Unter KANDIDATEN stehen Original-Satiren des Magazins "Der Postillon". Sie dürfen unverändert abgedruckt werden (freie Lizenz, Quelle wird genannt). Prüfe streng, ob einer davon für Kinder von 10 bis 14 passt:
 - ohne Erwachsenenwissen verständlich und für Kinder wirklich lustig
-- keines der Tabu-Themen oben, keine Kraftausdrücke, nichts Beängstigendes
+- keines der Tabu-Themen oben, keine Kraftausdrücke, nichts Beängstigendes. Einzige Ausnahme: harmlose, alberne Witze über Sportverletzungen oder einen Schnupfen sind in Ordnung (z. B. "zerrt sich das Mundwerk"), aber nichts über schwere Krankheiten und keine Schadenfreude über echtes Leid
 - echte Profis (Spieler, Trainer, Funktionäre) werden höchstens harmlos in ihrer öffentlichen Rolle veräppelt, nie wegen Aussehen, Gesundheit, Herkunft oder Privatleben
 Wenn ein Kandidat passt, antworte NUR mit
 {"pick":Index des Kandidaten,"pickReason":"kurz warum geeignet","teaser":"1 Satz, der neugierig macht, ohne die Pointe zu verraten","quiz":[{"q":"Woran erkennst du, dass das Satire ist?","o":["richtig","falsch","falsch"],"a":0},{"q":"Frage zum Textverständnis","o":["...","...","..."],"a":Index}]}
@@ -181,7 +186,7 @@ export function parsePostillonArticle(html) {
   return { paras, authors };
 }
 
-const blocked = (str) => { for (const re of BLOCK) { const m = str.match(re); if (m) return m[0]; } return null; };
+const blocked = (str) => { for (const re of HARD) { const m = str.match(re); if (m) return m[0]; } return null; };
 
 /** Neue, noch nicht gezeigte Sport-Artikel vom Postillon, die schon mal die Wortsperre bestehen. */
 export async function fetchPostillonCandidates({ fetchImpl = fetchText, date, usedUrls = [], log = () => {} } = {}) {
@@ -261,7 +266,7 @@ export async function readUsedOrigins(dir = 'data/archive', before) {
   if (before) files = files.filter((f) => f.slice(0, 10) < before);
   const out = [];
   for (const f of files.slice(-60)) {
-    try { for (const a of JSON.parse(await readFile(`${dir}/${f}`, 'utf8')).sections?.satire || []) if (a.origin?.url) out.push(a.origin.url); } catch { /* ignorieren */ }
+    try { for (const a of JSON.parse(await readFile(`${dir}/${f}`, 'utf8')).sections?.satire || []) { if (a.origin?.url) out.push(a.origin.url); out.push(...(a.rejectedOrigins || [])); } } catch { /* ignorieren */ }
   }
   return out;
 }
@@ -308,5 +313,7 @@ export async function satire({ generate, headlines = [], date, people = [], rece
   const errs = checkSatire(art, { people, recentTargets });
   if (errs.length) { log(`Satire-Gate: ${errs.join('; ')}`); return []; }
   delete art.selfCheck;
+  // Von der KI abgelehnte Originale merken, damit am nächsten Tag ältere Artikel an die Reihe kommen.
+  if (candidates.length) art.rejectedOrigins = candidates.map((c) => c.url);
   return [art];
 }

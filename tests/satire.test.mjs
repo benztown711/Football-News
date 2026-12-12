@@ -164,11 +164,12 @@ test('Mix: KI lehnt Original ab, dann eigene Satire', async () => {
   assert.match(out[0].title, /Rekordtransfer/);
 });
 
-test('Originale mit Tabu-Wörtern, zu alt, schon gezeigt oder fremder Adresse sind keine Kandidaten', async () => {
+test('Originale mit Tabu-Wörtern, älter als 30 Tage, schon gezeigt oder fremder Adresse sind keine Kandidaten', async () => {
   const pages = { [URL1]: page([P1, P2 + ' Danach gab es Bier für alle.', P3]), [URL2]: page([P1, P2, P3]) };
   const list = (entries, usedUrls = []) => fetchPostillonCandidates({ fetchImpl: net(entries, pages), date, usedUrls });
   assert.deepEqual(await list([entry('A', URL1, '2026-12-12')]), []);
-  assert.deepEqual(await list([entry('B', URL2, '2026-11-20')]), []);
+  assert.deepEqual(await list([entry('B', URL2, '2026-11-01')]), []);
+  assert.equal((await list([entry('B2', URL2, '2026-11-20')])).length, 1);
   assert.deepEqual(await list([entry('C', URL2, '2026-12-12')], [URL2]), []);
   assert.deepEqual(await list([entry('D', 'https://example.com/2026/12/zweiter.html', '2026-12-12')]), []);
   assert.deepEqual(await list([entry('Trainer ist tot', URL2, '2026-12-12')]), []);
@@ -198,4 +199,28 @@ test('Archiv: schon gezeigte Originale', async () => {
   await writeFile(`${dir}/2026-12-11.json`, JSON.stringify({ sections: { satire: [{ origin: { url: URL1 } }] } }));
   await writeFile(`${dir}/2026-12-12.json`, JSON.stringify({ sections: { satire: [{ target: 'neutral' }] } }));
   assert.deepEqual(await readUsedOrigins(dir, '2026-12-13'), [URL1]);
+});
+
+
+test('Originale: Verletzungs- und Krankheitswitze gehen an die KI-Prüfung, eigene Satire bleibt streng', async () => {
+  const pages = { [URL1]: page([P1, P2 + ' Der Stürmer fällt mit einer Verletzung am Mundwerk aus, er ist leicht krank.', P3]) };
+  const cands = await fetchPostillonCandidates({ fetchImpl: net([entry('Nächster Verletzungs-Rückschlag', URL1, '2026-12-10')], pages), date });
+  assert.equal(cands.length, 1);
+  const g = async () => ({ data: structuredClone(pickAnswer) });
+  const out = await satireRaw({ generate: g, headlines, date, recentTargets: [], archiveDir: '/nix', fetchImpl: net([entry('Nächster Verletzungs-Rückschlag', URL1, '2026-12-10')], pages), log: () => {} });
+  assert.equal(out.length, 1);
+  const own = art(); own.body[0].p += ' Verletzung.';
+  assert.match(checkSatire(own).join(), /Sperrbegriff/);
+});
+
+test('Von der KI abgelehnte Originale werden gemerkt und nicht wieder angeboten', async () => {
+  const { mkdtemp, writeFile } = await import('node:fs/promises');
+  const { tmpdir } = await import('node:os');
+  const dir = await mkdtemp(`${tmpdir()}/arch-`);
+  const fetchImpl = net([entry('Neu', URL1, '2026-12-12'), entry('Älter', URL2, '2026-12-01')], { [URL1]: page([P1, P2, P3]), [URL2]: page([P1, P2, P3]) });
+  const g = async () => ({ data: { pick: -1, ...structuredClone(fixture) } });
+  const [a] = await satireRaw({ generate: g, headlines, date, recentTargets: [], archiveDir: dir, fetchImpl, log: () => {} });
+  assert.deepEqual(a.rejectedOrigins, [URL1, URL2]);
+  await writeFile(`${dir}/${date}.json`, JSON.stringify({ sections: { satire: [a] } }));
+  assert.deepEqual(await fetchPostillonCandidates({ fetchImpl, date: '2026-12-14', usedUrls: await readUsedOrigins(dir, '2026-12-14') }), []);
 });

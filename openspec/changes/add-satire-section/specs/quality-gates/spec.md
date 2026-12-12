@@ -9,7 +9,7 @@ Vor Veröffentlichung SHALL jede Satire-Meldung automatisch geprüft werden: Ste
 - AND die übrige Ausgabe wird trotzdem veröffentlicht
 
 ### Requirement: Gate für Postillon-Originale
-Ein Postillon-Original SHALL nur erscheinen, wenn Adresse (www.der-postillon.com), Lizenzangabe, Quellenzeile und Erklär-Kasten vorhanden sind, der Text 60 bis 450 Wörter hat, kein Begriff der Sperrliste vorkommt und die KI-Prüfung im selben (einzigen) Aufruf ihn ausdrücklich als kindgerecht auswählt. Der Abruf SHALL höchstens 1 Feed und 2 Artikelseiten pro Tag laden.
+Ein Postillon-Original SHALL nur erscheinen, wenn Adresse (www.der-postillon.com), Lizenzangabe, Quellenzeile und Erklär-Kasten vorhanden sind, der Text 60 bis 450 Wörter hat, kein Begriff der harten Sperrliste vorkommt (Verletzung und Krankheit prüft bei Originalen die KI) und die KI-Prüfung im selben (einzigen) Aufruf ihn ausdrücklich als kindgerecht auswählt. Der Abruf SHALL höchstens 1 Feed und 2 Artikelseiten pro Tag laden.
 
 #### Scenario: Postillon nicht erreichbar
 - WHEN Feed oder Artikelseite nicht geladen werden können
