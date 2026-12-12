@@ -148,22 +148,6 @@ article .bd>*{opacity:0;transform:translateY(16px);animation:up .7s var(--ease) 
 .note{font-size:14px;color:var(--mute);margin-top:8px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .satlbl{display:inline-block;margin-top:10px;background:#3b0a5c;color:#ffd60a;border:1px solid #ffd60a66;font-weight:800;font-size:14px;padding:6px 12px;border-radius:99px}
-.drill{position:relative;overflow:hidden;background:linear-gradient(145deg,#12261f,#121319 60%);border:1px solid #22d38a55;border-radius:var(--r);padding:22px;display:grid;gap:18px}
-.drill::before{content:"";position:absolute;inset:-40% -20% auto auto;width:320px;height:320px;background:radial-gradient(closest-side,#22d38a33,transparent);pointer-events:none}
-.drill .hd{display:flex;gap:16px;align-items:center}.drill .emo{flex:none;width:72px;height:72px;border-radius:20px;background:#22d38a22;border:1px solid #22d38a66;display:grid;place-items:center;font-size:38px;animation:bob 2.6s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-6px) rotate(-6deg)}}
-.drill h3{font:400 30px/1.05 Anton,Impact,sans-serif;letter-spacing:.3px;margin:0 0 6px;text-transform:uppercase}
-.drill .tags{display:flex;flex-wrap:wrap;gap:8px}.drill .tags span{font-size:13px;font-weight:700;padding:5px 11px;border-radius:99px;background:#ffffff12;border:1px solid #ffffff1c}
-.drill .tags .say{min-height:44px;min-width:44px;font-size:13px;font-weight:700;padding:0 12px;border-radius:99px;background:#ffd60a22;border:1px solid #ffd60a88;color:var(--yel);cursor:pointer}
-.drill ol{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:10px}
-.drill ol li{counter-increment:s;position:relative;padding:12px 14px 12px 56px;background:#ffffff0a;border-radius:14px;min-height:48px}
-.drill ol li::before{content:counter(s);position:absolute;left:12px;top:10px;width:30px;height:30px;border-radius:50%;background:var(--grn);color:#06120d;font-weight:900;display:grid;place-items:center}
-.drill .info{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
-.drill .info div{padding:12px 14px;border-radius:14px;background:#ffffff08;border:1px solid #ffffff12;font-size:15px}.drill .info b{display:block;font-size:12px;letter-spacing:.8px;text-transform:uppercase;color:var(--grn);margin-bottom:2px}
-.drill .info .warn b{color:var(--yel)}
-.drillok{justify-self:start;min-height:52px;padding:0 24px;border-radius:99px;border:0;background:var(--grn);color:#06120d;font-weight:900;font-size:17px;cursor:pointer;transition:transform .3s var(--ease),box-shadow .3s}
-.drillok:hover{transform:translateY(-2px);box-shadow:0 10px 30px #22d38a55}.drillok[disabled]{background:#ffffff14;color:var(--ink);cursor:default;transform:none;box-shadow:none}
-@media (prefers-reduced-motion:reduce){.drill .emo{animation:none}}
 .truth{margin-top:24px;padding:16px 18px;border-radius:var(--r);background:#22d38a14;border:1px solid #22d38a66}.truth h2{font-size:24px;color:var(--grn);margin-bottom:4px}
 #fx{position:fixed;inset:0;pointer-events:none;z-index:30}
 @media(max-height:500px){header{position:static}}
@@ -210,7 +194,7 @@ try{st=Object.assign(st,JSON.parse(localStorage.getItem(KEY))||{})}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 const dkey=id=>E.date+':'+id;
 function streak(){const s=new Set(st.days);let n=0;const d=new Date(E.date+'T12:00:00');for(;;){const k=d.toISOString().slice(0,10);if(s.has(k)){n++;d.setDate(d.getDate()-1)}else break}return n}
-function paint(){const db=$('drillok');if(db&&D){const dn=!!st.done[dkey('drill:'+D.id)];db.disabled=dn;db.textContent=dn?'✓ Heute erledigt':'Geschafft! +1 Stern'}$('stars').textContent='⭐ '+Object.keys(st.done).length;$('streak').textContent='🔥 '+streak()+(streak()===1?' Tag':' Tage');document.querySelectorAll('[data-id]').forEach(el=>el.classList.toggle('done',!!st.done[dkey(el.dataset.id)]))}
+function paint(){$('stars').textContent='⭐ '+Object.keys(st.done).length;$('streak').textContent='🔥 '+streak()+(streak()===1?' Tag':' Tage');document.querySelectorAll('[data-id]').forEach(el=>el.classList.toggle('done',!!st.done[dkey(el.dataset.id)]))}
 
 /* Bilder */
 function jersey(team){const [a,b,bg,band]=TEAMS[team]||TEAMS.default;const num=(team||'').match(/VfB/)?'VfB':'';
@@ -221,14 +205,9 @@ function pic(a,cap=true){const i=a.image;return `<div class="pic">${fallback(a)}
 const credit=a=>{const i=a.image;return i?`Foto: ${esc(i.author)}, ${esc(i.license)}, <a href="${esc(i.descUrl)}" rel="noopener">Wikimedia Commons</a>`:'Grafik: eigene Darstellung'};
 
 /* Startseite */
-const SEC=[['top-story','Top-Story'],['transfers','Transfers'],['news','News'],['rekorde','Rekorde'],['wissen','Wusstest du?'],['drill','Home Drill'],['stuttgart','Stuttgart & BW'],['games','Games'],['satire','Satire']];
+const SEC=[['top-story','Top-Story'],['transfers','Transfers'],['news','News'],['rekorde','Rekorde'],['wissen','Wusstest du?'],['stuttgart','Stuttgart & BW'],['games','Games'],['satire','Satire']];
 const card=a=>`<button class="card rv" data-id="${esc(a.id)}">${pic(a)}<div class="txt"><span class="kick">${esc(a.kicker)}</span><h3>${esc(a.title)}</h3><p>${esc(a.teaser)}</p><div class="meta">⏱ ${a.minutes} Min.</div></div></button>`;
 const rc=(a,w)=>`<button class="rc rv ${w?'wk':''}" data-id="${esc(a.id)}"><div class="n">${esc(a.big)}</div><h3>${esc(a.title)}</h3><p>${esc(a.teaser)}</p></button>`;
-const D=S.drill;
-const drill=()=>D?`<div class="drill rv"><div class="hd"><div class="emo" aria-hidden="true">${esc(D.emoji)}</div><div><h3>${esc(D.title)}</h3><div class="tags"><span>⏱ ${D.min} Min.</span><span>${esc(D.focus)}</span><button class="say" data-say="${esc(D.en)}">EN ${esc(D.en)} <span aria-hidden="true">🔊</span><span class="vh"> auf Englisch vorlesen</span></button></div></div></div>
-<ol>${D.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
-<div class="info"><div><b>Du brauchst</b>${esc(D.material)}</div><div><b>Coach-Tipp</b>${esc(D.goal)}</div><div class="warn"><b>Safety first</b>${esc(D.safety)}</div><div><b>Wie die Profis</b>${esc(D.pro)}</div></div>
-<button class="drillok" id="drillok">Geschafft! +1 Stern</button></div>`:'';
 const sec=(id,h,sub,inner)=>inner?`<section id="${id}"><div class="sec"><h2>${h}</h2>${sub?`<p>${sub}</p>`:''}</div>${inner}</section>`:'';
 const T=S.top;
 const STATUS={FIX:'#16a34a',HEISS:'#ff8a00','GERÜCHT':'#6b7280'};
@@ -238,7 +217,6 @@ $('home').innerHTML=
  sec('news','Fußball-News','VfB, Bayern, DFB und Europas Größte',(S.news||[]).length?`<div class="grid">${S.news.map(card).join('')}</div>`:'')+
  sec('rekorde','Rekorde','',(S.rekorde||[]).length?`<div class="rec">${S.rekorde.map(a=>rc(a)).join('')}</div>`:'')+
  sec('wissen','Wusstest du schon?','1 Minute, 1 Aha',(S.wissen||[]).length?`<div class="rec">${S.wissen.map(a=>rc(a,1)).join('')}</div>`:'')+
- sec('drill','Home Drill','Profi-Training im Kinderzimmer',drill())+
  sec('stuttgart','Stuttgart & BW','',(S.stuttgart||[]).length?`<div class="grid">${S.stuttgart.map(card).join('')}</div>`:'')+
  sec('games','Games','Nur Spiele bis USK 12',(S.games||[]).length?`<div class="grid">${S.games.map(card).join('')}</div>`:'')+
  sec('satire','Satire','Achtung: alles erfunden, nur zum Lachen!',(S.satire||[]).length?`<div class="grid">${S.satire.map(card).join('')}</div>`:'');
@@ -278,7 +256,6 @@ function say(t){try{const ss=speechSynthesis;ss.cancel();const u=new SpeechSynth
 if(!('speechSynthesis' in window))document.documentElement.classList.add('nosay');
 document.addEventListener('click',e=>{
  const c=e.target.closest('[data-id]');if(c&&!e.target.closest('#art')){openArt(c.dataset.id);return}
- if(e.target.closest('#drillok')&&D){const k=dkey('drill:'+D.id);if(!st.done[k]){st.done[k]=1;if(!st.days.includes(E.date))st.days.push(E.date);st.days=st.days.slice(-60);save();confetti();pulse('stars');pulse('streak')}paint();return}
  const sb=e.target.closest('.say');if(sb){say(sb.dataset.say);return}
  const pop=$('pop');const g=e.target.closest('.g');
  if(g){const k=G[g.dataset.k];pop.innerHTML=`<div class="en"><span>EN</span> ${esc(k.en)} <button class="say" data-say="${esc(k.en)}" aria-label="Vorlesen: ${esc(k.en)}">🔊</button></div>${(k.ex||[]).map(x=>`<div class="ex"><button class="say" data-say="${esc(x.replace(/\.\.\./g,''))}" aria-label="Satz vorlesen">🔊</button><i>${esc(x)}</i></div>`).join('')}`;pop.hidden=false;const r=g.getBoundingClientRect();const w=Math.min(340,innerWidth-24);pop.style.width=w+'px';pop.style.left=Math.max(12,Math.min(r.left,innerWidth-w-12))+'px';const below=r.bottom+8+pop.offsetHeight<innerHeight;pop.style.top=Math.max(8,below?r.bottom+8:r.top-pop.offsetHeight-8)+'px';return}
