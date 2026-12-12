@@ -20,7 +20,7 @@ Die Artikelansicht SHALL Titel, Bild mit Bildnachweis, Lesezeit, Text, Glossar-E
 Jeder Fußball-Artikel SHALL mindestens 6 markierte Fachbegriffe mit englischer Übersetzung enthalten (bevorzugt Nomen wie Strafraum: penalty area, Stürmer: striker, Konter: counter-attack).
 
 ### Requirement: Englische Sprachausgabe
-Begriff und Reporter-Sätze in der Sprechblase SHALL per Lautsprecher-Knopf auf Englisch vorgelesen werden (Sprachausgabe des Geräts, britische Stimme bevorzugt, kostenlos, ohne externen Dienst). Ohne Sprachausgabe im Browser SHALL der Knopf ausgeblendet sein.
+Begriff und Reporter-Sätze in der Sprechblase SHALL per Lautsprecher-Knopf auf Englisch vorgelesen werden (Sprachausgabe des Geräts, amerikanisches Englisch (en-US), auch bei Schreibweise und Begriffen, kostenlos, ohne externen Dienst). Ohne Sprachausgabe im Browser SHALL der Knopf ausgeblendet sein.
 
 #### Scenario: Vorlesen auf dem iPhone
 - WHEN ein Kind auf den Lautsprecher neben „stoppage time“ tippt
