@@ -12,7 +12,15 @@ Die Artikelansicht SHALL Titel, Bild mit Bildnachweis, Lesezeit, Text, Glossar-E
 
 #### Scenario: Fachbegriff antippen
 - WHEN ein Kind auf einen markierten Fachbegriff tippt
-- THEN erscheint eine kurze Erklärung, ohne die Seite zu verlassen
+- THEN erscheint eine Sprechblase direkt am Wort mit dem englischen Begriff (z. B. „Nachspielzeit: stoppage time“) und einer kurzen deutschen Erklärung
+- AND die Seite wechselt nicht und verschiebt den Text nicht
+- AND ein Tippen daneben oder Scrollen schließt die Sprechblase
+
+### Requirement: Englisch nebenbei lernen
+Jeder Fußball-Artikel SHALL mindestens 6 markierte Fachbegriffe mit englischer Übersetzung enthalten (bevorzugt Nomen wie Strafraum: penalty area, Stürmer: striker, Konter: counter-attack).
+
+### Requirement: Bildnachweis dezent
+Der Bildnachweis SHALL auf Karten klein und hochkant am rechten Bildrand stehen und in der Artikelansicht vollständig mit Link unter dem Bild.
 
 ### Requirement: Externe Links
 Die Seite SHALL Quellen namentlich nennen und MUST NOT auf externe Nachrichtenseiten verlinken (dortige Werbung und Inhalte sind nicht kindgerecht), sofern Atti nichts anderes entscheidet.

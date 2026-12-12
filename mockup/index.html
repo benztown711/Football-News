@@ -44,7 +44,7 @@ section{margin-top:28px}
 .card .txt{padding:12px 14px 16px}
 .card h3{font-size:25px}
 .card p{margin:6px 0 0;font-size:16px;color:var(--mute)}
-.pic{position:relative;overflow:hidden}.pic svg{width:100%;height:100%;display:block}.cap{position:absolute;right:0;bottom:0;background:rgba(0,0,0,.6);color:#fff;font-size:11px;padding:2px 6px}.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic{position:relative;overflow:hidden}.pic svg{width:100%;height:100%;display:block}.cap{position:absolute;right:2px;bottom:6px;writing-mode:vertical-rl;transform:rotate(180deg);color:rgba(255,255,255,.85);font-size:9px;line-height:1.2;text-shadow:0 0 3px rgba(0,0,0,.9);pointer-events:none}.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ticker{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
 .tk{flex:0 0 min(82%,300px);scroll-snap-align:start;background:var(--card);padding:14px;border-left:6px solid var(--c)}
 .tk b{display:inline-block;background:var(--c);color:#fff;font-size:12px;padding:2px 8px;font-weight:800}
@@ -71,9 +71,11 @@ article .pic{aspect-ratio:16/9;margin:0 -16px}
 article h1{font-size:clamp(34px,8vw,48px);margin-top:16px}
 article .lead{font-weight:600;font-size:1.1em}
 article p{font-size:var(--fs,17px)}
-.credit{font-size:13px;color:var(--mute);margin-top:4px}
+.credit{font-size:11px;color:var(--mute);margin-top:4px}
 .g{border:0;background:none;padding:0;color:inherit;border-bottom:2px dotted var(--red);font:inherit}
-.tip{background:#141414;color:#fff;padding:12px 14px;font-size:15px;margin:8px 0;border-left:4px solid var(--yel)}
+#pop{position:fixed;z-index:20;background:#141414;color:#fff;padding:12px 14px;font-size:15px;line-height:1.45;border-left:4px solid var(--yel);box-shadow:0 8px 24px rgba(0,0,0,.35)}#pop .en{font-weight:800;font-size:17px;margin-bottom:4px}#pop .en span{background:var(--yel);color:#141414;font-size:11px;padding:1px 5px;margin-right:4px;vertical-align:2px}
+.sub{font-size:26px;margin:22px 0 4px}
+.qt{display:inline-block;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:1px 6px;margin-right:6px;vertical-align:2px}
 .box{background:var(--card);padding:16px;margin-top:22px;border-top:4px solid var(--red)}
 .box h2{font-size:26px;margin-bottom:8px}
 .q{margin:14px 0}
@@ -115,6 +117,7 @@ article p{font-size:var(--fs,17px)}
   <div class="abar"><button id="back" aria-label="Zurück zur Übersicht">← Zurück</button><span class="sp"></span><button id="fsm" aria-label="Schrift kleiner">A−</button><button id="fsp" aria-label="Schrift größer">A+</button></div>
   <div class="prog" id="prog"></div>
   <article id="artbody"></article>
+  <div id="pop" role="tooltip" hidden></div>
 </div>
 
 <script>
@@ -134,8 +137,32 @@ function jersey(a,b,num,bg,stripe){
 function bigword(word,bg,fg){return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="180" fill="${bg}"/><circle cx="270" cy="150" r="90" fill="rgba(255,255,255,.08)"/><text x="24" y="120" font-family="Anton,Impact,sans-serif" font-size="88" fill="${fg}">${word}</text></svg>`}
 
 const PH={"vfb-comeback": {"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Stuttgart_stadium.jpg/960px-Stuttgart_stadium.jpg", "a": "Arne Müseler", "l": "CC BY-SA 3.0 de", "f": "Stuttgart_stadium.jpg", "pos": "center"}, "bayern-pressing": {"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_%28cropped%29.jpg/960px-Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_%28cropped%29.jpg", "a": "Bryan Berlin", "l": "CC BY-SA 4.0", "f": "Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_(cropped).jpg", "pos": "22%"}, "dfb-kader": {"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-047_%283x4_close-up_cropped%29.jpg/960px-Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-047_%283x4_close-up_cropped%29.jpg", "a": "Bryan Berlin", "l": "CC BY-SA 4.0", "f": "Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-047_(3x4_close-up_cropped).jpg", "pos": "22%"}, "real-clasico": {"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Lamine_Yamal_France_v_Spain_7.24.26-162.jpg/960px-Lamine_Yamal_France_v_Spain_7.24.26-162.jpg", "a": "Bryan Berlin", "l": "CC BY-SA 4.0", "f": "Lamine_Yamal_France_v_Spain_7.24.26-162.jpg", "pos": "22%"}, "arsenal-standards": {"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bukayo_Saka_England_v_Ghana_23_June_2026-057_%28cropped%29.jpg/960px-Bukayo_Saka_England_v_Ghana_23_June_2026-057_%28cropped%29.jpg", "a": "Bryan Berlin", "l": "CC BY-SA 4.0", "f": "Bukayo_Saka_England_v_Ghana_23_June_2026-057_(cropped).jpg", "pos": "22%"}, "city-liverpool": {"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg/960px-Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg", "a": "Bryan Berlin", "l": "CC BY-SA 4.0", "f": "Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg", "pos": "22%"}, "wilhelma": {"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Wilhelma_Bauten-pjt1.jpg/960px-Wilhelma_Bauten-pjt1.jpg", "a": "Pjt56", "l": "CC BY-SA 4.0", "f": "Wilhelma_Bauten-pjt1.jpg", "pos": "center"}};
+const G={"Ballbesitz": {"en": "ball possession", "de": "Wie lange eine Mannschaft den Ball hat, in Prozent der Spielzeit."}, "Ecke": {"en": "corner (kick)", "de": "Freistoß von der Eckfahne, wenn der Verteidiger den Ball zuletzt über die eigene Torlinie gespielt hat."}, "Innenverteidiger": {"en": "centre-back", "de": "Verteidiger in der Mitte vor dem Torwart. Meist groß und kopfballstark."}, "Flügelspieler": {"en": "winger", "de": "Offensivspieler, der an der Seitenlinie spielt, schnell ist und flankt oder nach innen zieht."}, "Flanke": {"en": "cross", "de": "Pass von der Seite in den Strafraum, meist hoch."}, "Stürmer": {"en": "striker / forward", "de": "Der vorderste Angreifer, dessen Hauptaufgabe Tore sind."}, "Konter": {"en": "counter-attack", "de": "Schneller Gegenangriff direkt nach Ballgewinn, bevor sich der Gegner ordnen kann."}, "Dreierkette": {"en": "back three", "de": "Drei Verteidiger nebeneinander statt vier. Dafür ist vorne oder im Mittelfeld ein Spieler mehr."}, "Überzahl": {"en": "overload", "de": "Mehr eigene Spieler als Gegner in einem Bereich des Spielfelds, z. B. zwei gegen einen."}, "Einwechslung": {"en": "substitution", "de": "Ein Spieler kommt vom Platz, ein anderer von der Bank kommt rein."}, "Fünfmeterraum": {"en": "six-yard box", "de": "Der kleine Kasten direkt vor dem Tor."}, "Joker": {"en": "super-sub", "de": "Ein Einwechselspieler, der kurz nach seiner Einwechslung das Spiel entscheidet."}, "Nachspielzeit": {"en": "stoppage time / added time", "de": "Zeit, die der Schiedsrichter am Ende draufpackt, weil das Spiel unterbrochen war."}, "Strafraum": {"en": "penalty area / the box", "de": "Der große Kasten vor dem Tor. Foul hier = Elfmeter (penalty)."}};
+const STORY=`   <p>Minute 80, und in der Cannstatter Kurve wird es still. Der VfB liegt gegen den Tabellennachbarn 0:1 zurück, obwohl er seit einer Stunde das Spiel macht: 64 Prozent <button class="g" data-k="Ballbesitz">Ballbesitz</button>, 14 <button class="g" data-k="Ecke">Ecken</button>, aber kaum eine echte Chance. Der Ball läuft, nur nie dorthin, wo es wehtut. Der Gegner steht tief, verteidigt mit zwei engen Reihen und lauert auf Fehler.</p>
+   <h2 class="sub">Das Problem: Ballbesitz ohne Durchschlagskraft</h2>
+   <p>Wer viel Ballbesitz hat, gewinnt nicht automatisch. Entscheidend ist, ob man die Abwehr des Gegners auseinanderzieht. Genau das gelang dem VfB lange nicht. Die beiden <button class="g" data-k="Innenverteidiger">Innenverteidiger</button> des Gegners standen so eng beieinander, dass zwischen ihnen kein Pass durchpasste. Die Stuttgarter <button class="g" data-k="Flügelspieler">Flügelspieler</button> bekamen den Ball zwar außen, mussten dann aber gegen zwei Gegenspieler gleichzeitig ins Dribbling. Meistens endete das mit einem Rückpass oder einer harmlosen <button class="g" data-k="Flanke">Flanke</button>, die der gegnerische Torwart sicher pflückte.</p>
+   <p>Dazu kam ein zweites Problem: Nach Ballverlusten war der VfB anfällig. Das 0:1 in der 52. Minute fiel genau so. Ein Fehlpass im Mittelfeld, zwei schnelle Pässe in die Tiefe, und der gegnerische <button class="g" data-k="Stürmer">Stürmer</button> lief allein auf das Tor zu. Ein Lehrbuch-<button class="g" data-k="Konter">Konter</button>.</p>
+   <h2 class="sub">Die Wende: zwei Wechsel, eine neue Grundordnung</h2>
+   <p>In der 78. Minute reagierte der Trainer. Er nahm einen defensiven Mittelfeldspieler vom Platz, brachte einen zweiten Stürmer und stellte von einer Viererkette auf eine <button class="g" data-k="Dreierkette">Dreierkette</button> um. Das klingt nach einer Kleinigkeit, verändert aber das ganze Spiel. Mit zwei Stürmern im Zentrum müssen die gegnerischen Innenverteidiger sich entscheiden: Wer übernimmt wen? Bleiben beide eng, wird es außen frei. Gehen sie mit, entstehen Lücken in der Mitte.</p>
+   <p>Gleichzeitig rückten die Außenverteidiger höher auf und wurden praktisch zu zusätzlichen Flügelspielern. Plötzlich hatte der VfB auf jeder Seite zwei Spieler gegen einen. Genau diese <button class="g" data-k="Überzahl">Überzahl</button> auf dem Flügel hatte vorher gefehlt.</p>
+   <h2 class="sub">84. Minute: der Joker sticht</h2>
+   <p>Der Plan ging schneller auf, als irgendwer im Stadion zu hoffen wagte. Sechs Minuten nach seiner <button class="g" data-k="Einwechslung">Einwechslung</button> stand der neue Stürmer genau zwischen den beiden Innenverteidigern, als von links die Flanke kam. Diesmal nicht hoch und harmlos, sondern scharf und flach an den <button class="g" data-k="Fünfmeterraum">Fünfmeterraum</button>. Ein Kontakt, 1:1. Der klassische <button class="g" data-k="Joker">Joker</button>-Moment.</p>
+   <p>Danach kippte die Stimmung. Der Gegner, der 80 Minuten lang ruhig verteidigt hatte, wurde hektisch. Seine Spieler schossen Bälle einfach weg, statt sie zu kontrollieren, und lieferten dem VfB damit immer neue Angriffe.</p>
+   <h2 class="sub">Nachspielzeit: Konter mit eigener Medizin</h2>
+   <p>Die Entscheidung fiel in der dritten Minute der <button class="g" data-k="Nachspielzeit">Nachspielzeit</button>, und zwar ausgerechnet mit der Waffe, mit der der Gegner zuvor getroffen hatte. Nach einer gegnerischen Ecke eroberte der VfB den Ball im eigenen <button class="g" data-k="Strafraum">Strafraum</button>. Drei Pässe, keine zehn Sekunden, und der Ball lag im Netz. Der Torschütze war vorher 60 Meter gesprintet, um rechtzeitig vorne anzukommen. Solche Läufe in der Schlussphase zeigen, wie wichtig Fitness ist: Wer in der 93. Minute noch sprinten kann, gewinnt solche Spiele.</p>
+   <h2 class="sub">Was man daraus lernen kann</h2>
+   <p>Für Trainer ist dieses Spiel ein schönes Beispiel dafür, dass man nicht stur an einem Plan festhalten sollte. Die erste Idee war gut, aber sie funktionierte gegen diesen Gegner nicht. Der Mut zur Umstellung hat das Spiel gedreht. Und für Spieler gilt: Auch wer nicht in der Startelf steht, kann der wichtigste Mann des Tages werden. Ein Joker muss vom ersten Moment an voll da sein, ohne Aufwärmphase im Spiel.</p>
+   <p>Probier es beim nächsten Spiel deiner Mannschaft selbst aus: Achte darauf, was nach einer Einwechslung passiert. Verändert sich die Ordnung? Wer läuft jetzt wohin? Oft erkennt man schon nach zwei, drei Minuten, ob ein Wechsel funktioniert.</p>
+`;
+const WPM=170;const words=STORY.replace(/<[^>]+>/g," ").trim().split(/\s+/).length;const READ=Math.max(1,Math.round(words/WPM));
+const quiz=[
+ {q:'Wie stand es nach 80 Minuten?',o:['1:0 für den VfB','0:1','2:2'],a:1},
+ {q:'Warum half die Umstellung auf zwei Stürmer?',o:['Der Gegner musste seine Innenverteidiger auseinanderziehen','Der Torwart war müde','Es gab mehr Ecken'],a:0},
+ {q:'How many goals did VfB score after minute 80?',o:['one','two','three'],a:1,tag:'English'},
+ {q:'Der VfB hatte 64 Prozent Ballbesitz. Wie viel Prozent hatte der Gegner?',o:['46 %','36 %','26 %'],a:1,tag:'Rechnen'}
+];
 const A={
- top:{id:'vfb-comeback',kick:'VfB · STORY DES TAGES',t:'Wahnsinn in der Nachspielzeit: Wie der VfB das Spiel noch drehte',teaser:'0:1 nach 80 Minuten, dann zwei Tore in sechs Minuten. Was der Trainer in der Kabine geändert hat und warum ein Wechsel alles entschied.',min:4,pic:jersey('#fff','#e32219','VfB','#e32219',true),credit:'Grafik: eigene Darstellung'},
+ top:{id:'vfb-comeback',kick:'VfB · STORY DES TAGES',t:'Wahnsinn in der Nachspielzeit: Wie der VfB das Spiel noch drehte',teaser:'0:1 nach 80 Minuten, dann zwei Tore in der Schlussphase. Was der Trainer an der Seitenlinie geändert hat und warum ein Wechsel alles entschied.',min:0,pic:jersey('#fff','#e32219','VfB','#e32219',true),credit:'Grafik: eigene Darstellung'},
  news:[
   {id:'bayern-pressing',kick:'FC BAYERN',t:'Bayerns Pressing-Falle: So klauen sie den Ball in 4 Sekunden',teaser:'Warum die Münchner nach Ballverlust sofort zu dritt jagen.',min:3,pic:jersey('#dc052d','#0066b2','9','#0b2a5b')},
   {id:'dfb-kader',kick:'NATIONALMANNSCHAFT',t:'Neuer Kader: Diese zwei Überraschungen hat keiner erwartet',teaser:'Ein Teenager und ein Rückkehrer. Was der Bundestrainer vorhat.',min:3,pic:jersey('#ffffff','#141414','10','#3a3a3a')},
@@ -159,8 +186,8 @@ const pic=x=>{const p=PH[x.id];return `<div class="pic">${x.pic}${p?`<img src="$
 const credit=x=>{const p=PH[x.id];return p?`Foto: ${esc(p.a)}, ${esc(p.l)}, <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p.f)}">Wikimedia Commons</a> `:'Grafik: eigene Darstellung'};
 const card=x=>`<button class="card" data-id="${x.id}">${pic(x)}<div class="txt"><span class="kick">${esc(x.kick)}</span><h3>${esc(x.t)}</h3><p>${esc(x.teaser)}</p><div class="meta">⏱ ${x.min} Min.</div></div></button>`;
 const rc=(x,w)=>`<button class="rc ${w?'wk':''}" data-id="${x.id}"><div class="n">${esc(x.n)}</div><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p></button>`;
-const T=A.top;
-document.getElementById('top-story').innerHTML=`<button class="hero" data-id="${T.id}">${pic(T)}<div class="txt"><span class="kick">${esc(T.kick)}</span><h1>${esc(T.t)}</h1><p>${esc(T.teaser)}</p><div class="meta">⏱ ${T.min} Min. · Quiz mit 3 Fragen</div></div></button>`;
+A.top.min=READ;const T=A.top;
+document.getElementById('top-story').innerHTML=`<button class="hero" data-id="${T.id}">${pic(T)}<div class="txt"><span class="kick">${esc(T.kick)}</span><h1>${esc(T.t)}</h1><p>${esc(T.teaser)}</p><div class="meta">⏱ ${T.min} Min. · Quiz mit ${quiz.length} Fragen</div></div></button>`;
 document.getElementById('tick').innerHTML=A.tick.map(x=>`<div class="tk" style="--c:${x.c}"><b>${x.s}</b><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p></div>`).join('');
 document.getElementById('newsg').innerHTML=A.news.map(card).join('');
 document.getElementById('recg').innerHTML=A.rec.map(x=>rc(x)).join('');
@@ -173,11 +200,6 @@ let st={stars:0,done:{}};try{st=JSON.parse(localStorage.getItem('mk-demo'))||st}
 const save=()=>{try{localStorage.setItem('mk-demo',JSON.stringify(st))}catch(e){}};
 const paint=()=>{document.getElementById('stars').textContent='⭐ '+st.stars};paint();
 
-const quiz=[
- {q:'Wie stand es nach 80 Minuten?',o:['1:0 für den VfB','0:1','2:2'],a:1},
- {q:'Was bedeutet „Joker“ im Fußball?',o:['Ein Einwechselspieler, der sofort wirkt','Ein Schiedsrichter-Assistent','Ein Freistoß-Trick'],a:0},
- {q:'Wie viele Tore fielen in der Schlussphase?',o:['Eins','Zwei','Drei'],a:1}
-];
 function openArt(id){
   const all=[A.top,...A.news,...A.stg,...A.gag];
   const x=all.find(a=>a.id===id)||A.top;
@@ -189,11 +211,9 @@ function openArt(id){
    <div class="meta">⏱ ${x.min||1} Min. Lesezeit</div>
    <p class="lead">${esc(x.teaser||'')}</p>
    ${sample?`
-   <p>Es lief die 80. Minute, und im Stadion wurde es still. Der Gegner führte 1:0, der VfB hatte zwar mehr Ballbesitz, kam aber kaum in den Strafraum. Dann reagierte der Trainer: Er brachte einen zweiten Stürmer und stellte auf eine <button class="g" data-tip="Viererkette: vier Verteidiger nebeneinander. Bei einer Dreierkette sind es drei, dafür ist im Mittelfeld ein Spieler mehr.">Dreierkette</button> um.</p>
-   <p>Der Plan ging auf. Der eingewechselte <button class="g" data-tip="Joker: ein Einwechselspieler, der kurz nach seiner Einwechslung das Spiel entscheidet.">Joker</button> traf vier Minuten später per Kopf nach einer Flanke von links. Und in der Nachspielzeit war es ein schneller <button class="g" data-tip="Konter: ein schneller Gegenangriff direkt nach Ballgewinn, bevor sich der Gegner ordnen kann.">Konter</button>, der das 2:1 brachte.</p>
-   <p>Warum funktionierte das? Mit zwei Stürmern musste der Gegner seine Innenverteidiger enger stellen. Dadurch wurde außen Platz frei, und genau dort entstanden beide Tore.</p>
+${STORY}
    <div class="box"><h2>Frag deine Freunde</h2><p style="margin:0">Hättest du als Trainer auch so früh gewechselt, oder lieber gewartet?</p></div>
-   <div class="box" id="qz"><h2>Quiz: 3 Fragen</h2>${quiz.map((q,i)=>`<div class="q"><p>${i+1}. ${esc(q.q)}</p><div class="opts">${q.o.map((o,j)=>`<button data-q="${i}" data-o="${j}">${esc(o)}</button>`).join('')}</div></div>`).join('')}<div id="qres" class="note">2 von 3 richtig = Artikel geschafft, 1 Stern.</div></div>
+   <div class="box" id="qz"><h2>Quiz: ${quiz.length} Fragen</h2>${quiz.map((q,i)=>`<div class="q"><p>${q.tag?`<span class="qt">${q.tag}</span>`:""}${i+1}. ${esc(q.q)}</p><div class="opts">${q.o.map((o,j)=>`<button data-q="${i}" data-o="${j}">${esc(o)}</button>`).join('')}</div></div>`).join('')}<div id="qres" class="note">3 von 4 richtig = Artikel geschafft, 1 Stern.</div></div>
    `:`<p>Hier steht im fertigen Produkt der vollständige Artikel mit Erklär-Begriffen, Quellen und Quiz. Im Mockup ist nur die Story des Tages ausgeschrieben.</p>`}
    <p class="src">Quellen: Beispiel (im Echtbetrieb z. B. kicker, Sportschau, Vereinsmeldung)</p>`;
   const el=document.getElementById('art');el.classList.add('on');el.scrollTop=0;document.body.style.overflow='hidden';
@@ -202,14 +222,16 @@ function openArt(id){
 function closeArt(){document.getElementById('art').classList.remove('on');document.body.style.overflow='';history.replaceState(null,'',' ')}
 document.addEventListener('click',e=>{
   const c=e.target.closest('[data-id]');if(c&&!e.target.closest('#art')){openArt(c.dataset.id);return}
-  const g=e.target.closest('.g');if(g){const n=g.parentElement.nextElementSibling;if(n&&n.classList.contains('tip')){n.remove()}else{const t=document.createElement('div');t.className='tip';t.textContent=g.dataset.tip;g.parentElement.after(t)}return}
+  const g=e.target.closest('.g');const pop=document.getElementById('pop');
+  if(g){const k=G[g.dataset.k];pop.innerHTML=`<div class="en"><span>EN</span> ${esc(k.en)}</div><div>${esc(g.dataset.k)}: ${esc(k.de)}</div>`;pop.hidden=false;const r=g.getBoundingClientRect();const w=Math.min(320,innerWidth-24);pop.style.width=w+'px';pop.style.left=Math.max(12,Math.min(r.left,innerWidth-w-12))+'px';const below=r.bottom+8+pop.offsetHeight<innerHeight;pop.style.top=(below?r.bottom+8:r.top-pop.offsetHeight-8)+'px';return}
+  if(!e.target.closest('#pop'))pop.hidden=true;
   const b=e.target.closest('.opts button');if(b){const q=+b.dataset.q,o=+b.dataset.o,box=b.parentElement;if(box.dataset.done)return;box.dataset.done=1;b.classList.add(o===quiz[q].a?'ok':'no');box.children[quiz[q].a].classList.add('ok');box.dataset.right=o===quiz[q].a?1:0;
-    const done=[...document.querySelectorAll('#qz .opts')].filter(x=>x.dataset.done);if(done.length===3){const r=done.filter(x=>x.dataset.right==='1').length;const ok=r>=2;document.getElementById('qres').textContent=ok?`${r} von 3 richtig. Geschafft, +1 Stern!`:`${r} von 3 richtig. Lies nochmal nach und versuch es morgen wieder.`;if(ok&&!st.done['vfb-comeback']){st.done['vfb-comeback']=1;st.stars++;save();paint()}}}
+    const done=[...document.querySelectorAll('#qz .opts')].filter(x=>x.dataset.done);if(done.length===quiz.length){const r=done.filter(x=>x.dataset.right==='1').length;const ok=r>=quiz.length-1;document.getElementById('qres').textContent=ok?`${r} von ${quiz.length} richtig. Geschafft, +1 Stern!`:`${r} von ${quiz.length} richtig. Lies nochmal nach und versuch es morgen wieder.`;if(ok&&!st.done['vfb-comeback']){st.done['vfb-comeback']=1;st.stars++;save();paint()}}}
 });
 document.getElementById('back').onclick=closeArt;
 let fs=17;const setfs=v=>{fs=Math.max(15,Math.min(23,v));document.getElementById('artbody').style.setProperty('--fs',fs+'px')};
 document.getElementById('fsm').onclick=()=>setfs(fs-2);document.getElementById('fsp').onclick=()=>setfs(fs+2);
-document.getElementById('art').addEventListener('scroll',e=>{const t=e.target;document.getElementById('prog').style.width=(t.scrollTop/(t.scrollHeight-t.clientHeight)*100)+'%'});
+document.getElementById('art').addEventListener('scroll',e=>{document.getElementById('pop').hidden=true;const t=e.target;document.getElementById('prog').style.width=(t.scrollTop/(t.scrollHeight-t.clientHeight)*100)+'%'});
 addEventListener('keydown',e=>{if(e.key==='Escape')closeArt()});
 const h=location.hash.slice(1);if(h&&[A.top,...A.news,...A.stg,...A.gag].some(a=>a.id===h))openArt(h);
 }

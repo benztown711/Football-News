@@ -21,8 +21,12 @@ Transfer-Meldungen SHALL als „Fix“, „Heiß“ oder „Gerücht“ markiert
 - WHEN eine Meldung nur von einem Medium berichtet wird
 - THEN trägt sie das Label „Gerücht“ und den Namen des Mediums
 
-### Requirement: Artikellänge und Ton
-News SHALL 250 bis 400 Wörter haben (ca. 2 bis 3 Min.), die Story des Tages 500 bis 700 Wörter, Wissen/Rekorde 100 bis 180 Wörter. Titel SHALL catchy und neugierig machend sein, MUST aber zum Inhalt passen (kein Clickbait mit falschem Versprechen). Fachbegriffe sind erlaubt und werden per Glossar erklärt.
+### Requirement: Artikellänge, Lesezeit und Ton
+Texte SHALL für ambitionierte Fußballer geschrieben sein, sprachlich auf Erwachsenenniveau (Zielgruppe ab Klasse 5), Fachbegriffe ausdrücklich erwünscht und per Glossar erklärt. Längen: News 350 bis 550 Wörter, Story des Tages 600 bis 900 Wörter, Wissen/Rekorde 150 bis 250 Wörter. Die angezeigte Lesezeit SHALL automatisch aus der Wortzahl berechnet werden (170 Wörter pro Minute, gerundet, mindestens 1 Min.). Titel SHALL catchy und neugierig machend sein, MUST aber zum Inhalt passen (kein Clickbait mit falschem Versprechen). Längere Texte SHALL mit Zwischenüberschriften gegliedert sein.
+
+#### Scenario: Lesezeit
+- WHEN ein Artikel 560 Wörter hat
+- THEN zeigt die Seite „3 Min.“
 
 #### Scenario: Füllstoff
 - WHEN ein Absatz keine neue Information zum Thema enthält (generische Floskeln)

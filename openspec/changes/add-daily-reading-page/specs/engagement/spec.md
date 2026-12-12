@@ -1,10 +1,10 @@
 ## ADDED Requirements
 
 ### Requirement: Quiz pro Artikel
-Jeder Artikel SHALL ein Quiz mit 3 Fragen haben, deren Antworten im Text stehen.
+Jeder Artikel SHALL ein Quiz mit 4 Fragen haben: 2 Fragen zum Text, 1 einfache Frage auf Englisch (Niveau 1. bis 2. Lernjahr, Antwort steht im Text) und 1 Rechenfrage mit Zahlen aus dem Artikel (Niveau Klasse 4 bis 6, z. B. Prozent, Differenz, Durchschnitt).
 
 #### Scenario: Quiz geschafft
-- WHEN ein Kind mindestens 2 von 3 Fragen richtig beantwortet
+- WHEN ein Kind mindestens 3 von 4 Fragen richtig beantwortet
 - THEN gilt der Artikel als „gelesen“ und es gibt einen Stern
 
 ### Requirement: Lese-Serie und Abzeichen

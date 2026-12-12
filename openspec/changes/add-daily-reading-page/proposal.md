@@ -12,8 +12,11 @@ fühlt sich für 10- bis 12-Jährige zu lang an.
 - Rubriken: Top-Story, Fußball-News (Fokus VfB, FC Bayern, DFB-Team, deutsche Teams
   international, europäische Top-Klubs), Transfer-Gerüchte, Rekorde, „Wusstest du schon?“
   (Sachunterricht, Erdkunde, Bio/Tiere), Stuttgart & BW, Games.
-- Kurze, catchy Artikel mit Lesezeit 2 bis 3 Min. (News) bzw. ca. 1 Min. (Wissen),
-  plus eine längere „Story des Tages“ (4 bis 5 Min.).
+- Catchy Artikel auf Erwachsenenniveau (Zielgruppe ab Klasse 5): News 350 bis 550 Wörter,
+  Story des Tages 600 bis 900 Wörter, Wissen 150 bis 250 Wörter; Lesezeit wird automatisch
+  berechnet (170 Wörter/Min.).
+- Englisch nebenbei: Fachbegriffe antippen zeigt den englischen Begriff, eine Quizfrage
+  pro Artikel auf Englisch, dazu eine Rechenfrage.
 - Echte Fotos mit Bildnachweis (freie Lizenzen, v. a. Wikimedia Commons), eigene
   Grafik-Karten nur als Ersatz.
 - Leichte Gamification ohne Login: Quiz, Lese-Serie, Abzeichen, nur lokal im Gerät.
