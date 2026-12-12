@@ -1,7 +1,7 @@
 # Tasks
 
 ## 0. Klärung
-- [ ] 0.1 Ton mit Atti abstimmen (frech / bissig / schwarz) und Beispiel-Schlagzeilen abnehmen
+- [x] 0.1 Ton mit Atti abstimmen: „bissig wie Postillon“ (Atti, 12.12.2026)
 - [ ] 0.2 Name der Rubrik festlegen (Arbeitstitel „Abseits-Zeitung“)
 
 ## 1. Umsetzung

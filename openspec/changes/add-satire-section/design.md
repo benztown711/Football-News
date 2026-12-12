@@ -17,7 +17,7 @@ Template nichts extra können muss.
 
 ## Ton
 Einstellbar über `TONE` in `satire.mjs` (`frech` | `bissig` | `schwarz`).
-Standard `bissig` (Empfehlung, Auswahl durch Atti offen).
+`bissig`, von Atti am 12.12.2026 gewählt.
 
 ## Beispiel-Schlagzeilen (eigene, zur Abstimmung)
 - Rekordtransfer: Klub zahlt 200 Millionen für Stürmer, der noch gar nicht geboren ist
