@@ -6,6 +6,10 @@ on:
       timezone: 'Europe/Berlin'
     - cron: '0 7 * * *'        # zweiter Versuch, falls 6 Uhr fehlschlug
       timezone: 'Europe/Berlin'
+    - cron: '30 9 * * *'       # nach dem Tageswechsel des Gemini-Kontingents (9 Uhr Berlin)
+      timezone: 'Europe/Berlin'
+    - cron: '0 12 * * *'       # letzter Versuch
+      timezone: 'Europe/Berlin'
   workflow_dispatch:
   push:
     branches: [claude/project-thread-3iuekq]
