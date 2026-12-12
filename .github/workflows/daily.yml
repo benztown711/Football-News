@@ -71,7 +71,7 @@ jobs:
           DAY=$(node -e "console.log(require('./data/edition.json').date)")
           mkdir -p data/archive && cp data/edition.json "data/archive/$DAY.json"
           rm -rf docs && mv docs-new docs
-          git config user.name "Morgen-Kick Bot"
+          git config user.name "Matchday Bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs data/archive
           git commit -m "Ausgabe $DAY" || exit 0

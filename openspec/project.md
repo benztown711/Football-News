@@ -1,4 +1,4 @@
-# Projekt: Kinder-Sportzeitung (Arbeitstitel „Morgen-Kick“)
+# Projekt: Kinder-Sportzeitung („Matchday“)
 
 ## Zweck
 Eine täglich um 06:00 Uhr (Europe/Berlin) aktualisierte Leseseite für fußballbegeisterte

@@ -207,7 +207,7 @@ try {
 } catch (e) { if (e.code !== 'ENOENT') log(`Satire übersprungen: ${e.message}`); }
 
 /* ---------- 5. Prüfen und speichern ---------- */
-const edition = { date, generatedAt: new Date().toISOString(), name: 'Morgen-Kick', glossary, sections };
+const edition = { date, generatedAt: new Date().toISOString(), name: 'Matchday', glossary, sections };
 const { fatal, problems } = checkEdition(edition);
 problems.forEach(p => log('Hinweis:', p));
 await mkdir(OUT.replace(/\/[^/]+$/, ''), { recursive: true });
