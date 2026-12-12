@@ -147,6 +147,8 @@ article .bd>*{opacity:0;transform:translateY(16px);animation:up .7s var(--ease) 
 .src{font-size:14px;color:var(--mute);margin-top:20px}
 .note{font-size:14px;color:var(--mute);margin-top:8px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.satlbl{display:inline-block;margin-top:10px;background:#3b0a5c;color:#ffd60a;border:1px solid #ffd60a66;font-weight:800;font-size:14px;padding:6px 12px;border-radius:99px}
+.truth{margin-top:24px;padding:16px 18px;border-radius:var(--r);background:#22d38a14;border:1px solid #22d38a66}.truth h2{font-size:24px;color:var(--grn);margin-bottom:4px}
 #fx{position:fixed;inset:0;pointer-events:none;z-index:30}
 @media(max-height:500px){header{position:static}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,article .bd>*{opacity:1;transform:none}html{scroll-behavior:auto}}
@@ -231,14 +233,16 @@ $('foot').innerHTML=`<p>${esc(E.name)}: private, nicht-kommerzielle Leseseite f�
 
 /* Artikel */
 const mark=t=>esc(t).replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g,(m,k,l)=>G[k]?`<button class="g" data-k="${k}">${l||k}</button>`:(l||k));
+const TRUTH='Was ist wirklich dran?';
+function body(list){let h='',i=0;for(let k=0;k<list.length;k++){const b=list[k];if(b.h===TRUTH){const rest=[];while(list[k+1]&&list[k+1].p){rest.push(list[++k].p)}h+=`<div class="truth" style="--i:${Math.min(i++,12)}"><h2>${esc(b.h)}</h2>${rest.map(p=>`<p>${mark(p)}</p>`).join('')}</div>`;continue}h+=b.h?`<h2 class="sub" style="--i:${Math.min(i++,12)}">${esc(b.h)}</h2>`:`<p style="--i:${Math.min(i++,12)}">${mark(b.p)}</p>`}return h}
 function openArt(id){
  const a=byId[id];if(!a)return;
  const q=a.quiz||[];
  $('artbody').innerHTML=`${pic(a,false)}<div class="credit">${credit(a)}</div>
   <span class="kick" style="margin-top:14px">${esc(a.kicker)}</span><h1>${esc(a.title)}</h1>
-  <div class="meta">⏱ ${a.minutes} Min. Lesezeit</div>
+  ${a.kind==='satire'?`<div class="satlbl">${esc(a.label||'Satire: alles erfunden')}</div>`:''}<div class="meta">⏱ ${a.minutes} Min. Lesezeit</div>
   <p class="lead">${mark(a.teaser)}</p>
-  <div class="bd">${(a.body||[]).map((b,i)=>b.h?`<h2 class="sub" style="--i:${i}">${esc(b.h)}</h2>`:`<p style="--i:${Math.min(i,12)}">${mark(b.p)}</p>`).join('')}</div>
+  <div class="bd">${body(a.body||[])}</div>
   ${a.ask?`<div class="box"><h2>Frag deine Freunde</h2><p style="margin:0">${esc(a.ask)}</p></div>`:''}
   ${q.length?`<div class="box" id="qz"><h2>Quiz: ${q.length} Fragen</h2>${q.map((x,i)=>`<div class="q"><p>${x.tag?`<span class="qt">${esc(x.tag)}</span>`:''}${i+1}. ${esc(x.q)}</p><div class="opts" data-q="${i}">${x.o.map((o,j)=>`<button data-o="${j}">${esc(o)}</button>`).join('')}</div></div>`).join('')}<div id="qres" class="note">${need(q)} von ${q.length} richtig = Artikel geschafft, 1 Stern.</div></div>`:''}
   <p class="src">Quellen: ${esc((a.sources||[]).join(', ')||'Redaktion')}</p>`;

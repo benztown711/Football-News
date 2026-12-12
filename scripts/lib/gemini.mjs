@@ -3,6 +3,7 @@ import { sleep, log } from './util.mjs';
 const API = 'https://generativelanguage.googleapis.com/v1beta';
 let modelCache = null;
 let lastCall = 0;
+let groundingOff = false;
 
 function key() {
   const k = process.env.GEMINI_API_KEY;
@@ -56,7 +57,7 @@ export async function generate({ system, prompt, grounding = false, maxTokens = 
   const list = await models();
   let lastErr;
   modelLoop: for (const model of list) {
-    for (const g of grounding ? [true, false] : [false]) {
+    for (const g of grounding && !groundingOff ? [true, false] : [false]) {
       const body = {
         systemInstruction: { parts: [{ text: system }] },
         contents: [{ role: 'user', parts: [{ text: prompt }] }],
@@ -76,8 +77,8 @@ export async function generate({ system, prompt, grounding = false, maxTokens = 
         } catch (e) {
           lastErr = e;
           log(`Fehler ${model}${g ? ' +Suche' : ''} (Versuch ${attempt + 1}): ${e.message.slice(0, 200)}`);
+          if (g && (e.status === 429 || e.status === 400 || e.status === 403)) { groundingOff = true; log('Google-Suche nicht verfügbar, weiter ohne Suche'); break; } // Suche nicht im Kontingent: ohne Suche
           if (e.status === 429) continue modelLoop; // Kontingent: nächstes Modell
-          if (e.status === 400 && g) break;       // Suche nicht erlaubt: ohne Suche
           if (e.status === 404) break;
           await sleep(4000);
         }
