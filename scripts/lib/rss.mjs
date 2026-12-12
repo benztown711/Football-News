@@ -18,3 +18,7 @@ export async function googleNews(q) {
   const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=de&gl=DE&ceid=DE:de`;
   return parseRss(await fetchText(url));
 }
+
+export async function feed(url, source) {
+  return parseRss(await fetchText(url)).map(i => ({ ...i, source: i.source || source }));
+}

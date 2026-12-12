@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff1f3d"/><stop offset="1" stop-color="#b8002c"/></linearGradient>
+<clipPath id="ball"><circle cx="345" cy="196" r="84"/></clipPath>
+</defs>
+<rect width="512" height="512" rx="112" fill="url(#g)"/>
+<g stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".55">
+<path d="M420 104l20-24M452 166l30-8M318 96l-8-28"/>
+</g>
+<g transform="rotate(-18 345 196)">
+<circle cx="345" cy="196" r="84" fill="#fff"/>
+<g clip-path="url(#ball)" fill="#0c0d11">
+<path d="M346 166l29 21-11 34h-36l-11-34z"/>
+<path d="M346 112l22 8-4 18-18 10-18-10-4-18z"/>
+<path d="M418 160l12 24-6 18-24-2-8-26 12-14z"/>
+<path d="M398 268l-24 6-14-14 8-22 26-4 12 16z"/>
+<path d="M294 268l24 6 14-14-8-22-26-4-12 16z"/>
+<path d="M274 160l-12 24 6 18 24-2 8-26-12-14z"/>
+</g>
+<g stroke="#0c0d11" stroke-width="5" fill="none" clip-path="url(#ball)">
+<path d="M346 166v-18M375 187l25-9M364 221l14 21M328 221l-14 21M317 187l-25-9"/>
+</g>
+<circle cx="345" cy="196" r="84" fill="none" stroke="#0c0d11" stroke-width="6"/>
+</g>
+<g stroke="#fff" stroke-width="9" stroke-linecap="round">
+<path d="M262 262l-24-6M282 238l-12-20M270 296l-24 6"/>
+</g>
+<g transform="translate(46 344) rotate(-30) scale(.9)">
+<path d="M30 10 Q60 -6 112 4 L124 42 Q172 56 240 70 Q304 84 304 110 Q304 128 282 128 L30 128 Q8 128 8 106 L14 40 Q18 16 30 10 Z" fill="#0c0d11" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+<path d="M14 112 H300" stroke="#fff" stroke-width="8"/>
+<path d="M150 50l-10 22M178 58l-10 22M206 64l-10 22" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+<path d="M40 86 Q120 96 236 84" stroke="#ff1f3d" stroke-width="10" fill="none" stroke-linecap="round"/>
+<g fill="#fff"><rect x="34" y="126" width="18" height="22" rx="6"/><rect x="80" y="126" width="18" height="22" rx="6"/><rect x="178" y="126" width="18" height="22" rx="6"/><rect x="222" y="126" width="18" height="22" rx="6"/><rect x="264" y="126" width="18" height="22" rx="6"/></g>
+</g>
+</svg>

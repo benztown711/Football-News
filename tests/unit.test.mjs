@@ -56,3 +56,9 @@ test('Lizenzfilter für Fotos', () => {
   for (const l of ['CC BY-NC 2.0', 'CC BY-ND 4.0', 'Fair use', '', 'All rights reserved']) assert.ok(!licenseOk(l), l);
 });
 test('JSON aus KI-Antwort mit Codeblock', () => assert.deepEqual(parseJson('```json\n{"a":1}\n```'), { a: 1 }));
+test('Ausgabe mit Home Drill wird geprüft, ohne abzustürzen', () => {
+  const drill = { id: 'x', title: 'T', en: 'e', emoji: '⚽', min: 5, focus: 'f', material: 'm', steps: ['a', 'b', 'c'], goal: 'g', safety: 's', pro: 'p' };
+  const r = checkEdition({ sections: { news: [], drill } });
+  assert.equal(r.fatal, true);
+  assert.ok(!r.problems.some(p => p.startsWith('drill/')));
+});

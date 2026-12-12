@@ -3,6 +3,7 @@ import { sleep, log } from './util.mjs';
 const API = 'https://generativelanguage.googleapis.com/v1beta';
 let modelCache = null;
 let lastCall = 0;
+let groundingOff = false;
 
 function key() {
   const k = process.env.GEMINI_API_KEY;
@@ -44,7 +45,16 @@ async function call(model, body) {
     method: 'POST', headers: { 'x-goog-api-key': key(), 'content-type': 'application/json' }, body: JSON.stringify(body)
   });
   const txt = await r.text();
-  if (!r.ok) { const e = new Error(`HTTP ${r.status} ${model}: ${txt.slice(0, 300)}`); e.status = r.status; throw e; }
+  if (!r.ok) {
+    let why = txt.slice(0, 300);
+    try {
+      const d = JSON.parse(txt).error?.details || [];
+      const q = d.flatMap(x => x.violations || []).map(v => v.quotaId).filter(Boolean);
+      const retry = d.find(x => x.retryDelay)?.retryDelay;
+      if (q.length || retry) why = `Kontingent ${[...new Set(q)].join(', ') || '?'}${retry ? `, erneut in ${retry}` : ''}`;
+    } catch {}
+    const e = new Error(`HTTP ${r.status} ${model}: ${why}`); e.status = r.status; throw e;
+  }
   return JSON.parse(txt);
 }
 
@@ -56,7 +66,7 @@ export async function generate({ system, prompt, grounding = false, maxTokens = 
   const list = await models();
   let lastErr;
   modelLoop: for (const model of list) {
-    for (const g of grounding ? [true, false] : [false]) {
+    for (const g of grounding && !groundingOff ? [true, false] : [false]) {
       const body = {
         systemInstruction: { parts: [{ text: system }] },
         contents: [{ role: 'user', parts: [{ text: prompt }] }],
@@ -76,8 +86,8 @@ export async function generate({ system, prompt, grounding = false, maxTokens = 
         } catch (e) {
           lastErr = e;
           log(`Fehler ${model}${g ? ' +Suche' : ''} (Versuch ${attempt + 1}): ${e.message.slice(0, 200)}`);
+          if (g && (e.status === 429 || e.status === 400 || e.status === 403)) { groundingOff = true; log('Google-Suche nicht verfügbar, weiter ohne Suche'); break; } // Suche nicht im Kontingent: ohne Suche
           if (e.status === 429) continue modelLoop; // Kontingent: nächstes Modell
-          if (e.status === 400 && g) break;       // Suche nicht erlaubt: ohne Suche
           if (e.status === 404) break;
           await sleep(4000);
         }

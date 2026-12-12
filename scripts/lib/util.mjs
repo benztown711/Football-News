@@ -1,4 +1,4 @@
-export const UA = 'Mozilla/5.0 (compatible; MorgenKickBot/0.1; private non-commercial kids reading page)';
+export const UA = 'Mozilla/5.0 (compatible; MatchdayBot/0.1; private non-commercial kids reading page)';
 
 export async function fetchText(url, { timeout = 20000, headers = {} } = {}) {
   const ctl = new AbortController();

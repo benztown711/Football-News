@@ -1,3 +1,4 @@
+import { checkDrill } from './drill.mjs';
 // Content-Gate: prüft eine Ausgabe vor der Veröffentlichung.
 import { countWords, articleText } from './readtime.mjs';
 
@@ -67,9 +68,10 @@ export function checkEdition(ed) {
   if (!S.top) problems.push('Top-Story fehlt');
   else checkArticle(S.top, { isTop: true }).forEach(x => problems.push(`Top-Story: ${x}`));
   for (const [k, list] of Object.entries(S)) {
-    if (k === 'top' || k === 'transfers') continue;
-    (list || []).forEach(a => checkArticle(a).forEach(x => problems.push(`${k}/${a.id}: ${x}`)));
+    if (k === 'top' || k === 'transfers' || k === 'drill') continue;
+    [list || []].flat().forEach(a => checkArticle(a).forEach(x => problems.push(`${k}/${a.id}: ${x}`)));
   }
+  if (S.drill) checkDrill(S.drill).forEach(x => problems.push(`drill/${S.drill.id}: ${x}`));
   (S.transfers || []).forEach((t, i) => checkTransfer(t).forEach(x => problems.push(`transfers/${i}: ${x}`)));
   const fatal = !S.top || (S.news || []).length < 3;
   return { fatal, problems };

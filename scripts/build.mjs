@@ -1,6 +1,7 @@
 // Baut die statische Seite: node scripts/build.mjs [edition.json] [ausgabeordner]
 import { readFile, writeFile, mkdir, cp } from 'node:fs/promises';
 import { countWords, articleText, minutes } from './lib/readtime.mjs';
+import { pickDrill } from './lib/drill.mjs';
 
 const [editionPath = 'data/edition.json', out = 'docs'] = process.argv.slice(2);
 const edition = JSON.parse(await readFile(editionPath, 'utf8'));
@@ -14,8 +15,9 @@ for (const list of Object.values(edition.sections)) {
     a.minutes = minutes(a.words);
   }
 }
+edition.sections.drill ||= pickDrill(edition.date);
 const json = s => JSON.stringify(s).replace(/</g, '\\u003c');
-const name = edition.name || 'Morgen-Kick';
+const name = edition.name || 'Matchday';
 const html = tpl.replaceAll('__NAME__', name.replace(/[<>&"]/g, ''))
   .replace('__EDITION__', () => json(edition))
   .replace('__TEAMS__', () => json(teams));

@@ -1,6 +1,6 @@
 # Football-News
 
-Tägliche, kindgerechte Sport-Leseseite (Arbeitstitel „Morgen-Kick“), neu jeden Morgen um 6 Uhr.
+Tägliche, kindgerechte Sport-Leseseite („Matchday“), neu jeden Morgen um 6 Uhr.
 
 - Spezifikation (OpenSpec): [`openspec/`](openspec/)
 - Aktueller Change-Vorschlag: [`openspec/changes/add-daily-reading-page`](openspec/changes/add-daily-reading-page/)
