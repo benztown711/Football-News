@@ -1,0 +1,13 @@
+{
+  "VfB Stuttgart": ["#ffffff", "#e32219", "#e32219", true],
+  "FC Bayern München": ["#dc052d", "#0066b2", "#0b2a5b", false],
+  "Deutschland": ["#ffffff", "#141414", "#3a3a3a", false],
+  "Real Madrid": ["#ffffff", "#febe10", "#2b2b6b", false],
+  "FC Barcelona": ["#a50044", "#004d98", "#1a1a40", false],
+  "FC Arsenal": ["#ef0107", "#ffffff", "#023474", false],
+  "Manchester City": ["#6cabdd", "#ffffff", "#1c2c5b", false],
+  "FC Liverpool": ["#c8102e", "#f6eb61", "#2b0a10", false],
+  "Borussia Dortmund": ["#fde100", "#000000", "#222222", false],
+  "Bayer 04 Leverkusen": ["#e32221", "#000000", "#1a1a1a", false],
+  "default": ["#ffffff", "#d8101c", "#141414", false]
+}
