@@ -1,0 +1,875 @@
+{
+ "date": "2026-12-12",
+ "generatedAt": "2026-12-12T05:00:00Z",
+ "name": "Morgen-Kick",
+ "sample": true,
+ "glossary": {
+  "Ballbesitz": {
+   "en": "possession",
+   "ex": [
+    "They've dominated possession all afternoon...",
+    "...64 percent possession, but nothing to show for it."
+   ]
+  },
+  "Ecke": {
+   "en": "corner",
+   "ex": [
+    "...and it's another corner for Stuttgart!",
+    "...whipped in from the corner, headed clear."
+   ]
+  },
+  "Innenverteidiger": {
+   "en": "center back",
+   "ex": [
+    "...the center back steps out to win it.",
+    "...squeezed in between the two center backs."
+   ]
+  },
+  "Flügelspieler": {
+   "en": "winger",
+   "ex": [
+    "...the winger skips past his man...",
+    "...brilliant run down the left from the winger!"
+   ]
+  },
+  "Flanke": {
+   "en": "cross",
+   "ex": [
+    "...a dangerous cross into the box...",
+    "...and the cross is just too high."
+   ]
+  },
+  "Stürmer": {
+   "en": "striker",
+   "ex": [
+    "...the striker is completely unmarked!",
+    "...a proper striker's finish."
+   ]
+  },
+  "Konter": {
+   "en": "counter-attack",
+   "ex": [
+    "...they're breaking on the counter-attack!",
+    "...three passes and it's a goal on the counter!"
+   ]
+  },
+  "Dreierkette": {
+   "en": "back three",
+   "ex": [
+    "...they've switched to a back three...",
+    "...the back three pushes higher now."
+   ]
+  },
+  "Überzahl": {
+   "en": "overload",
+   "ex": [
+    "...creating an overload on the left...",
+    "...two against one out wide!"
+   ]
+  },
+  "Einwechslung": {
+   "en": "substitution",
+   "ex": [
+    "...a double substitution for Stuttgart...",
+    "...what a substitution that's turned out to be!"
+   ]
+  },
+  "Fünfmeterraum": {
+   "en": "six-yard box",
+   "ex": [
+    "...low cross into the six-yard box...",
+    "...bundled in from inside the six-yard box!"
+   ]
+  },
+  "Joker": {
+   "en": "super sub",
+   "ex": [
+    "...the super sub does it again!",
+    "...on for six minutes and he's scored!"
+   ]
+  },
+  "Nachspielzeit": {
+   "en": "stoppage time",
+   "ex": [
+    "...deep into stoppage time...",
+    "...four minutes of stoppage time to play."
+   ]
+  },
+  "Strafraum": {
+   "en": "the box",
+   "ex": [
+    "...he's in the box, he shoots...",
+    "...they just can't get into the box."
+   ]
+  }
+ },
+ "sections": {
+  "top": {
+   "id": "vfb-comeback",
+   "kind": "football",
+   "kicker": "VfB",
+   "title": "Wahnsinn in der Nachspielzeit: Wie der VfB das Spiel noch drehte",
+   "teaser": "0:1 nach 80 Minuten, dann zwei Tore in der Schlussphase. Was der Trainer an der Seitenlinie geändert hat und warum ein Wechsel alles entschied.",
+   "body": [
+    {
+     "p": "Minute 80, und in der Cannstatter Kurve wird es still. Der VfB liegt gegen den Tabellennachbarn 0:1 zurück, obwohl er seit einer Stunde das Spiel macht: 64 Prozent [[Ballbesitz]], 14 [[Ecke|Ecken]], aber kaum eine echte Chance. Der Ball läuft, nur nie dorthin, wo es wehtut. Der Gegner steht tief, verteidigt mit zwei engen Reihen und lauert auf Fehler."
+    },
+    {
+     "h": "Das Problem: Ballbesitz ohne Durchschlagskraft"
+    },
+    {
+     "p": "Wer viel Ballbesitz hat, gewinnt nicht automatisch. Entscheidend ist, ob man die Abwehr des Gegners auseinanderzieht. Genau das gelang dem VfB lange nicht. Die beiden [[Innenverteidiger]] des Gegners standen so eng beieinander, dass zwischen ihnen kein Pass durchpasste. Die Stuttgarter [[Flügelspieler]] bekamen den Ball zwar außen, mussten dann aber gegen zwei Gegenspieler gleichzeitig ins Dribbling. Meistens endete das mit einem Rückpass oder einer harmlosen [[Flanke]], die der gegnerische Torwart sicher pflückte."
+    },
+    {
+     "p": "Dazu kam ein zweites Problem: Nach Ballverlusten war der VfB anfällig. Das 0:1 in der 52. Minute fiel genau so. Ein Fehlpass im Mittelfeld, zwei schnelle Pässe in die Tiefe, und der gegnerische [[Stürmer]] lief allein auf das Tor zu. Ein Lehrbuch-[[Konter]]."
+    },
+    {
+     "h": "Die Wende: zwei Wechsel, eine neue Grundordnung"
+    },
+    {
+     "p": "In der 78. Minute reagierte der Trainer. Er nahm einen defensiven Mittelfeldspieler vom Platz, brachte einen zweiten Stürmer und stellte von einer Viererkette auf eine [[Dreierkette]] um. Das klingt nach einer Kleinigkeit, verändert aber das ganze Spiel. Mit zwei Stürmern im Zentrum müssen die gegnerischen Innenverteidiger sich entscheiden: Wer übernimmt wen? Bleiben beide eng, wird es außen frei. Gehen sie mit, entstehen Lücken in der Mitte."
+    },
+    {
+     "p": "Gleichzeitig rückten die Außenverteidiger höher auf und wurden praktisch zu zusätzlichen Flügelspielern. Plötzlich hatte der VfB auf jeder Seite zwei Spieler gegen einen. Genau diese [[Überzahl]] auf dem Flügel hatte vorher gefehlt."
+    },
+    {
+     "h": "84. Minute: der Joker sticht"
+    },
+    {
+     "p": "Der Plan ging schneller auf, als irgendwer im Stadion zu hoffen wagte. Sechs Minuten nach seiner [[Einwechslung]] stand der neue Stürmer genau zwischen den beiden Innenverteidigern, als von links die Flanke kam. Diesmal nicht hoch und harmlos, sondern scharf und flach an den [[Fünfmeterraum]]. Ein Kontakt, 1:1. Der klassische [[Joker]]-Moment."
+    },
+    {
+     "p": "Danach kippte die Stimmung. Der Gegner, der 80 Minuten lang ruhig verteidigt hatte, wurde hektisch. Seine Spieler schossen Bälle einfach weg, statt sie zu kontrollieren, und lieferten dem VfB damit immer neue Angriffe."
+    },
+    {
+     "h": "Nachspielzeit: Konter mit eigener Medizin"
+    },
+    {
+     "p": "Die Entscheidung fiel in der dritten Minute der [[Nachspielzeit]], und zwar ausgerechnet mit der Waffe, mit der der Gegner zuvor getroffen hatte. Nach einer gegnerischen Ecke eroberte der VfB den Ball im eigenen [[Strafraum]]. Drei Pässe, keine zehn Sekunden, und der Ball lag im Netz. Der Torschütze war vorher 60 Meter gesprintet, um rechtzeitig vorne anzukommen. Solche Läufe in der Schlussphase zeigen, wie wichtig Fitness ist: Wer in der 93. Minute noch sprinten kann, gewinnt solche Spiele."
+    },
+    {
+     "h": "Was man daraus lernen kann"
+    },
+    {
+     "p": "Für Trainer ist dieses Spiel ein schönes Beispiel dafür, dass man nicht stur an einem Plan festhalten sollte. Die erste Idee war gut, aber sie funktionierte gegen diesen Gegner nicht. Der Mut zur Umstellung hat das Spiel gedreht. Und für Spieler gilt: Auch wer nicht in der Startelf steht, kann der wichtigste Mann des Tages werden. Ein Joker muss vom ersten Moment an voll da sein, ohne Aufwärmphase im Spiel."
+    },
+    {
+     "p": "Probier es beim nächsten Spiel deiner Mannschaft selbst aus: Achte darauf, was nach einer Einwechslung passiert. Verändert sich die Ordnung? Wer läuft jetzt wohin? Oft erkennt man schon nach zwei, drei Minuten, ob ein Wechsel funktioniert."
+    }
+   ],
+   "sources": [
+    "Beispiel"
+   ],
+   "team": "VfB Stuttgart",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Stuttgart_stadium.jpg/960px-Stuttgart_stadium.jpg",
+    "author": "Arne Müseler",
+    "license": "CC BY-SA 3.0 de",
+    "file": "Stuttgart stadium.jpg",
+    "descUrl": "https://commons.wikimedia.org/wiki/File:Stuttgart_stadium.jpg",
+    "subject": "MHPArena",
+    "portrait": false
+   },
+   "ask": "Was meinst du dazu?",
+   "quiz": [
+    {
+     "q": "Wie stand es nach 80 Minuten?",
+     "o": [
+      "1:0 für den VfB",
+      "0:1",
+      "2:2"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Warum half die Umstellung auf zwei Stürmer?",
+     "o": [
+      "Der Gegner musste seine Innenverteidiger auseinanderziehen",
+      "Der Torwart war müde",
+      "Es gab mehr Ecken"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How many goals did VfB score after minute 80?",
+     "o": [
+      "one",
+      "two",
+      "three"
+     ],
+     "a": 1,
+     "tag": "English"
+    },
+    {
+     "q": "Der VfB hatte 64 Prozent Ballbesitz. Wie viel Prozent hatte der Gegner?",
+     "o": [
+      "46 %",
+      "36 %",
+      "26 %"
+     ],
+     "a": 1,
+     "tag": "Rechnen"
+    }
+   ]
+  },
+  "news": [
+   {
+    "id": "bayern-pressing",
+    "kind": "football",
+    "kicker": "FC Bayern",
+    "title": "Bayerns Pressing-Falle: So klauen sie den Ball in 4 Sekunden",
+    "teaser": "Warum die Münchner nach Ballverlust sofort zu dritt jagen.",
+    "body": [
+     {
+      "p": "Beispieltext für die Testausgabe. Im Echtbetrieb steht hier ein vollständiger Artikel mit 350 bis 550 Wörtern, Zwischenüberschriften, [[Konter|Kontern]] und Taktik-Einordnung."
+     }
+    ],
+    "sources": [
+     "Beispiel"
+    ],
+    "team": "FC Bayern München",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_%28cropped%29.jpg/960px-Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_%28cropped%29.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Jamal Musiala Ecuador v Germany 25 June 2026-174 (cropped).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_(cropped).jpg",
+     "subject": "Jamal Musiala",
+     "portrait": true
+    },
+    "ask": "Was meinst du dazu?",
+    "quiz": [
+     {
+      "q": "Worum geht es im Artikel?",
+      "o": [
+       "Fußball",
+       "Basketball",
+       "Tennis"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist ein Konter?",
+      "o": [
+       "Ein schneller Gegenangriff",
+       "Ein Eckball",
+       "Eine Auswechslung"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Is this a football article?",
+      "o": [
+       "yes",
+       "no",
+       "maybe"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wie viel ist 11 mal 2?",
+      "o": [
+       "20",
+       "22",
+       "24"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ]
+   },
+   {
+    "id": "dfb-kader",
+    "kind": "football",
+    "kicker": "Nationalmannschaft",
+    "title": "Neuer Kader: Diese zwei Überraschungen hat keiner erwartet",
+    "teaser": "Ein Teenager und ein Rückkehrer. Was der Bundestrainer vorhat.",
+    "body": [
+     {
+      "p": "Beispieltext für die Testausgabe. Im Echtbetrieb steht hier ein vollständiger Artikel mit 350 bis 550 Wörtern, Zwischenüberschriften, [[Konter|Kontern]] und Taktik-Einordnung."
+     }
+    ],
+    "sources": [
+     "Beispiel"
+    ],
+    "team": "Deutschland",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-047_%283x4_close-up_cropped%29.jpg/960px-Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-047_%283x4_close-up_cropped%29.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Julian Nagelsmann Ecuador v Germany 25 June 2026-047 (3x4 close-up cropped).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-047_(3x4_close-up_cropped).jpg",
+     "subject": "Julian Nagelsmann",
+     "portrait": true
+    },
+    "ask": "Was meinst du dazu?",
+    "quiz": [
+     {
+      "q": "Worum geht es im Artikel?",
+      "o": [
+       "Fußball",
+       "Basketball",
+       "Tennis"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist ein Konter?",
+      "o": [
+       "Ein schneller Gegenangriff",
+       "Ein Eckball",
+       "Eine Auswechslung"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Is this a football article?",
+      "o": [
+       "yes",
+       "no",
+       "maybe"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wie viel ist 11 mal 2?",
+      "o": [
+       "20",
+       "22",
+       "24"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ]
+   },
+   {
+    "id": "real-clasico",
+    "kind": "football",
+    "kicker": "La Liga",
+    "title": "Clásico-Countdown: Wer gewinnt das Duell der Superstars?",
+    "teaser": "Real gegen Barça: Die drei Duelle, auf die alle schauen.",
+    "body": [
+     {
+      "p": "Beispieltext für die Testausgabe. Im Echtbetrieb steht hier ein vollständiger Artikel mit 350 bis 550 Wörtern, Zwischenüberschriften, [[Konter|Kontern]] und Taktik-Einordnung."
+     }
+    ],
+    "sources": [
+     "Beispiel"
+    ],
+    "team": "FC Barcelona",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Lamine_Yamal_France_v_Spain_7.24.26-162.jpg/960px-Lamine_Yamal_France_v_Spain_7.24.26-162.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Lamine Yamal France v Spain 7.24.26-162.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-162.jpg",
+     "subject": "Lamine Yamal",
+     "portrait": true
+    },
+    "ask": "Was meinst du dazu?",
+    "quiz": [
+     {
+      "q": "Worum geht es im Artikel?",
+      "o": [
+       "Fußball",
+       "Basketball",
+       "Tennis"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist ein Konter?",
+      "o": [
+       "Ein schneller Gegenangriff",
+       "Ein Eckball",
+       "Eine Auswechslung"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Is this a football article?",
+      "o": [
+       "yes",
+       "no",
+       "maybe"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wie viel ist 11 mal 2?",
+      "o": [
+       "20",
+       "22",
+       "24"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ]
+   },
+   {
+    "id": "arsenal-standards",
+    "kind": "football",
+    "kicker": "Premier League",
+    "title": "Arsenals Geheimwaffe: Ecken, die wie Elfmeter sind",
+    "teaser": "Warum ein Standard-Trainer plötzlich so wichtig ist.",
+    "body": [
+     {
+      "p": "Beispieltext für die Testausgabe. Im Echtbetrieb steht hier ein vollständiger Artikel mit 350 bis 550 Wörtern, Zwischenüberschriften, [[Konter|Kontern]] und Taktik-Einordnung."
+     }
+    ],
+    "sources": [
+     "Beispiel"
+    ],
+    "team": "FC Arsenal",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bukayo_Saka_England_v_Ghana_23_June_2026-057_%28cropped%29.jpg/960px-Bukayo_Saka_England_v_Ghana_23_June_2026-057_%28cropped%29.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Bukayo Saka England v Ghana 23 June 2026-057 (cropped).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Ghana_23_June_2026-057_(cropped).jpg",
+     "subject": "Bukayo Saka",
+     "portrait": true
+    },
+    "ask": "Was meinst du dazu?",
+    "quiz": [
+     {
+      "q": "Worum geht es im Artikel?",
+      "o": [
+       "Fußball",
+       "Basketball",
+       "Tennis"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist ein Konter?",
+      "o": [
+       "Ein schneller Gegenangriff",
+       "Ein Eckball",
+       "Eine Auswechslung"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Is this a football article?",
+      "o": [
+       "yes",
+       "no",
+       "maybe"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wie viel ist 11 mal 2?",
+      "o": [
+       "20",
+       "22",
+       "24"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ]
+   },
+   {
+    "id": "city-liverpool",
+    "kind": "football",
+    "kicker": "Premier League",
+    "title": "City gegen Liverpool: Das Gipfeltreffen in Zahlen",
+    "teaser": "Ballbesitz gegen Tempo. Wer hat die besseren Werte?",
+    "body": [
+     {
+      "p": "Beispieltext für die Testausgabe. Im Echtbetrieb steht hier ein vollständiger Artikel mit 350 bis 550 Wörtern, Zwischenüberschriften, [[Konter|Kontern]] und Taktik-Einordnung."
+     }
+    ],
+    "sources": [
+     "Beispiel"
+    ],
+    "team": "Manchester City",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg/960px-Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Erling Haaland Morocco v Norway 7 June 2026-51.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg",
+     "subject": "Erling Haaland",
+     "portrait": true
+    },
+    "ask": "Was meinst du dazu?",
+    "quiz": [
+     {
+      "q": "Worum geht es im Artikel?",
+      "o": [
+       "Fußball",
+       "Basketball",
+       "Tennis"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist ein Konter?",
+      "o": [
+       "Ein schneller Gegenangriff",
+       "Ein Eckball",
+       "Eine Auswechslung"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Is this a football article?",
+      "o": [
+       "yes",
+       "no",
+       "maybe"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wie viel ist 11 mal 2?",
+      "o": [
+       "20",
+       "22",
+       "24"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ]
+   },
+   {
+    "id": "cl-abend",
+    "kind": "football",
+    "kicker": "Champions League",
+    "title": "Deutsche Teams in Europa: Zwei Siege, ein Drama",
+    "teaser": "Der Überblick über den Europacup-Abend.",
+    "body": [
+     {
+      "p": "Beispieltext für die Testausgabe. Im Echtbetrieb steht hier ein vollständiger Artikel mit 350 bis 550 Wörtern, Zwischenüberschriften, [[Konter|Kontern]] und Taktik-Einordnung."
+     }
+    ],
+    "sources": [
+     "Beispiel"
+    ],
+    "team": "default",
+    "image": null,
+    "ask": "Was meinst du dazu?",
+    "quiz": [
+     {
+      "q": "Worum geht es im Artikel?",
+      "o": [
+       "Fußball",
+       "Basketball",
+       "Tennis"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist ein Konter?",
+      "o": [
+       "Ein schneller Gegenangriff",
+       "Ein Eckball",
+       "Eine Auswechslung"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Is this a football article?",
+      "o": [
+       "yes",
+       "no",
+       "maybe"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wie viel ist 11 mal 2?",
+      "o": [
+       "20",
+       "22",
+       "24"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ]
+   }
+  ],
+  "transfers": [
+   {
+    "status": "FIX",
+    "title": "Talent wechselt zum VfB",
+    "text": "Unterschrift bis 2030.",
+    "source": "Vereinsmeldung"
+   },
+   {
+    "status": "HEISS",
+    "title": "Bayern baggert an Abwehrchef",
+    "text": "Gespräche laufen, Ablöse noch offen.",
+    "source": "kicker"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Real Madrid will Premier-League-Star",
+    "text": "Nur ein Medium berichtet.",
+    "source": "Marca"
+   }
+  ],
+  "rekorde": [
+   {
+    "id": "klose",
+    "kind": "rekord",
+    "kicker": "Rekord",
+    "title": "WM-Tore: Miroslav Klose ist Rekordtorschütze",
+    "teaser": "Kein Spieler hat bei Weltmeisterschaften öfter getroffen.",
+    "body": [
+     {
+      "p": "Beispieltext für die Testausgabe. Im Echtbetrieb steht hier ein vollständiger Artikel mit 350 bis 550 Wörtern, Zwischenüberschriften, [[Konter|Kontern]] und Taktik-Einordnung."
+     }
+    ],
+    "sources": [
+     "Beispiel"
+    ],
+    "team": "default",
+    "image": null,
+    "ask": "Was meinst du dazu?",
+    "quiz": [
+     {
+      "q": "Worum geht es im Artikel?",
+      "o": [
+       "Fußball",
+       "Basketball",
+       "Tennis"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist ein Konter?",
+      "o": [
+       "Ein schneller Gegenangriff",
+       "Ein Eckball",
+       "Eine Auswechslung"
+      ],
+      "a": 0
+     }
+    ],
+    "big": "16"
+   },
+   {
+    "id": "maracana",
+    "kind": "rekord",
+    "kicker": "Rekord",
+    "title": "Zuschauer im Maracanã 1950",
+    "teaser": "So viele Menschen sahen das entscheidende WM-Spiel in Rio.",
+    "body": [
+     {
+      "p": "Beispieltext für die Testausgabe. Im Echtbetrieb steht hier ein vollständiger Artikel mit 350 bis 550 Wörtern, Zwischenüberschriften, [[Konter|Kontern]] und Taktik-Einordnung."
+     }
+    ],
+    "sources": [
+     "Beispiel"
+    ],
+    "team": "default",
+    "image": null,
+    "ask": "Was meinst du dazu?",
+    "quiz": [
+     {
+      "q": "Worum geht es im Artikel?",
+      "o": [
+       "Fußball",
+       "Basketball",
+       "Tennis"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist ein Konter?",
+      "o": [
+       "Ein schneller Gegenangriff",
+       "Ein Eckball",
+       "Eine Auswechslung"
+      ],
+      "a": 0
+     }
+    ],
+    "big": "199.854"
+   }
+  ],
+  "wissen": [
+   {
+    "id": "oktopus",
+    "kind": "wissen",
+    "kicker": "Wusstest du?",
+    "title": "Herzen hat ein Oktopus",
+    "teaser": "Und sein Blut ist blau. Die Antwort steckt im Kupfer.",
+    "body": [
+     {
+      "p": "Beispieltext für die Testausgabe. Im Echtbetrieb steht hier ein vollständiger Artikel mit 350 bis 550 Wörtern, Zwischenüberschriften, [[Konter|Kontern]] und Taktik-Einordnung."
+     }
+    ],
+    "sources": [
+     "Beispiel"
+    ],
+    "team": "default",
+    "image": null,
+    "ask": "Was meinst du dazu?",
+    "quiz": [
+     {
+      "q": "Worum geht es im Artikel?",
+      "o": [
+       "Fußball",
+       "Basketball",
+       "Tennis"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist ein Konter?",
+      "o": [
+       "Ein schneller Gegenangriff",
+       "Ein Eckball",
+       "Eine Auswechslung"
+      ],
+      "a": 0
+     }
+    ],
+    "big": "3"
+   }
+  ],
+  "stuttgart": [
+   {
+    "id": "wilhelma",
+    "kind": "stuttgart",
+    "kicker": "Stuttgart",
+    "title": "Nachwuchs in der Wilhelma: Wer ist der Neue im Gehege?",
+    "teaser": "Und warum Tierpfleger ihn nachts im Blick behalten.",
+    "body": [
+     {
+      "p": "Beispieltext für die Testausgabe. Im Echtbetrieb steht hier ein vollständiger Artikel mit 350 bis 550 Wörtern, Zwischenüberschriften, [[Konter|Kontern]] und Taktik-Einordnung."
+     }
+    ],
+    "sources": [
+     "Beispiel"
+    ],
+    "team": "default",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Wilhelma_Bauten-pjt1.jpg/960px-Wilhelma_Bauten-pjt1.jpg",
+     "author": "Pjt56",
+     "license": "CC BY-SA 4.0",
+     "file": "Wilhelma Bauten-pjt1.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Wilhelma_Bauten-pjt1.jpg",
+     "subject": "Wilhelma",
+     "portrait": false
+    },
+    "ask": "Was meinst du dazu?",
+    "quiz": [
+     {
+      "q": "Worum geht es im Artikel?",
+      "o": [
+       "Fußball",
+       "Basketball",
+       "Tennis"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist ein Konter?",
+      "o": [
+       "Ein schneller Gegenangriff",
+       "Ein Eckball",
+       "Eine Auswechslung"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Is this a football article?",
+      "o": [
+       "yes",
+       "no",
+       "maybe"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wie viel ist 11 mal 2?",
+      "o": [
+       "20",
+       "22",
+       "24"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ]
+   }
+  ],
+  "games": [
+   {
+    "id": "fc-update",
+    "kind": "games",
+    "kicker": "EA Sports FC",
+    "title": "Neues Update: Diese Karten sind jetzt richtig stark",
+    "teaser": "Was sich bei Ultimate Team ändert. USK 0.",
+    "body": [
+     {
+      "p": "Beispieltext für die Testausgabe. Im Echtbetrieb steht hier ein vollständiger Artikel mit 350 bis 550 Wörtern, Zwischenüberschriften, [[Konter|Kontern]] und Taktik-Einordnung."
+     }
+    ],
+    "sources": [
+     "Beispiel"
+    ],
+    "team": "default",
+    "image": null,
+    "ask": "Was meinst du dazu?",
+    "quiz": [
+     {
+      "q": "Worum geht es im Artikel?",
+      "o": [
+       "Fußball",
+       "Basketball",
+       "Tennis"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist ein Konter?",
+      "o": [
+       "Ein schneller Gegenangriff",
+       "Ein Eckball",
+       "Eine Auswechslung"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Is this a football article?",
+      "o": [
+       "yes",
+       "no",
+       "maybe"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wie viel ist 11 mal 2?",
+      "o": [
+       "20",
+       "22",
+       "24"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ]
+   }
+  ]
+ }
+}

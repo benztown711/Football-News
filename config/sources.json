@@ -1,0 +1,25 @@
+{
+  "_doc": "Google-News-Suchen (RSS) je Rubrik. prio 1 = höchste Priorität. when:2d = letzte 2 Tage.",
+  "football": [
+    { "prio": 1, "label": "VfB Stuttgart", "q": "VfB Stuttgart when:2d" },
+    { "prio": 1, "label": "FC Bayern", "q": "\"FC Bayern\" when:2d" },
+    { "prio": 1, "label": "DFB-Team", "q": "Nationalmannschaft DFB Nagelsmann when:3d" },
+    { "prio": 2, "label": "Deutsche Teams in Europa", "q": "(Champions League OR Europa League OR Conference League) Bundesliga when:2d" },
+    { "prio": 2, "label": "Bundesliga", "q": "Bundesliga Spieltag when:2d" },
+    { "prio": 3, "label": "Real Madrid / Barcelona", "q": "(\"Real Madrid\" OR \"FC Barcelona\") when:2d" },
+    { "prio": 3, "label": "Premier League Topklubs", "q": "(Arsenal OR \"Manchester City\" OR Liverpool) Premier League when:2d" },
+    { "prio": 3, "label": "Frauenfußball", "q": "DFB-Frauen OR Frauen-Bundesliga when:3d" }
+  ],
+  "transfers": [
+    { "label": "Transfers", "q": "Transfer Gerücht (VfB OR Bayern OR Bundesliga) when:3d" },
+    { "label": "Transfers international", "q": "Transfer (\"Real Madrid\" OR Barcelona OR Arsenal OR \"Manchester City\" OR Liverpool) when:3d" }
+  ],
+  "stuttgart": [
+    { "label": "Stuttgart", "q": "(Wilhelma OR \"Stuttgart\" Kinder OR Planetarium Stuttgart OR Mercedes-Benz Museum) when:7d" },
+    { "label": "Baden-Württemberg", "q": "Baden-Württemberg (Forschung OR Rekord OR Tiere OR Erfindung) when:7d" }
+  ],
+  "games": [
+    { "label": "Games", "q": "(Minecraft OR Fortnite OR \"Brawl Stars\" OR \"EA Sports FC\" OR \"Rocket League\" OR \"Mario Kart\" OR Pokémon) Update when:7d" }
+  ],
+  "trustedSources": ["kicker", "SPORT1", "sportschau.de", "Sportschau", "BILD", "SPORT BILD", "Bild", "Sky Sport", "t-online", "SPIEGEL", "Süddeutsche Zeitung", "FAZ", "Stuttgarter Zeitung", "Stuttgarter Nachrichten", "SWR", "tz", "Abendzeitung", "ran.de", "transfermarkt.de", "Transfermarkt", "ZDFheute", "tagesschau.de", "GameStar", "GamePro", "PC Games", "Eurogamer.de", "DFB", "UEFA", "11Freunde", "11FREUNDE", "Goal.com", "GOAL", "ESPN", "BBC", "The Athletic", "Marca", "AS", "Mundo Deportivo", "Sport", "Stuttgarter-Zeitung.de", "stern.de", "WELT", "n-tv.de", "Wilhelma"]
+}

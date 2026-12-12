@@ -1,0 +1,78 @@
+name: Tagesausgabe
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+      timezone: 'Europe/Berlin'
+    - cron: '0 7 * * *'        # zweiter Versuch, falls 6 Uhr fehlschlug
+      timezone: 'Europe/Berlin'
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-3iuekq]
+    paths: ['scripts/**', 'site/**', 'config/**', 'tests/**', 'package.json', '.github/workflows/daily.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tagesausgabe
+  cancel-in-progress: false
+
+jobs:
+  ausgabe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Schon erledigt?
+        id: check
+        run: |
+          TODAY=$(TZ=Europe/Berlin date +%F)
+          CUR=$(node -e "try{console.log(require('./docs/edition.json').date)}catch(e){console.log('')}")
+          echo "heute=$TODAY, online=$CUR"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$CUR" = "$TODAY" ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/setup-node@v4
+        if: steps.check.outputs.skip != 'true'
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Abhängigkeiten
+        if: steps.check.outputs.skip != 'true'
+        run: npm ci && npx playwright install --with-deps chromium
+
+      - name: Tests (Logik und Beispielausgabe auf allen Geräten)
+        if: steps.check.outputs.skip != 'true'
+        run: npm test
+
+      - name: Ausgabe erzeugen
+        if: steps.check.outputs.skip != 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BLOCKED_NAMES: ${{ secrets.BLOCKED_NAMES }}
+        run: node scripts/generate.mjs data/edition.json
+
+      - name: Seite bauen
+        if: steps.check.outputs.skip != 'true'
+        run: node scripts/build.mjs data/edition.json docs-new
+
+      - name: Echte Ausgabe testen
+        if: steps.check.outputs.skip != 'true'
+        env:
+          SITE: docs-new
+          BLOCKED_NAMES: ${{ secrets.BLOCKED_NAMES }}
+        run: node --test tests/e2e.test.mjs
+
+      - name: Veröffentlichen
+        if: steps.check.outputs.skip != 'true'
+        run: |
+          DAY=$(node -e "console.log(require('./data/edition.json').date)")
+          mkdir -p data/archive && cp data/edition.json "data/archive/$DAY.json"
+          rm -rf docs && mv docs-new docs
+          git config user.name "Morgen-Kick Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs data/archive
+          git commit -m "Ausgabe $DAY" || exit 0
+          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break; sleep 5; done
