@@ -1,0 +1,15 @@
+{
+  "_doc": "Kuratierte Wikipedia-Artikel (de) für 'Wusstest du schon?' und 'Rekorde'. Täglich rotierend. Der Text wird nur aus dem Wikipedia-Auszug geschrieben.",
+  "wissen": [
+    "Gemeiner Krake", "Blauwal", "Bärtierchen", "Wanderfalke", "Gepard", "Axolotl", "Kolibris", "Fangschreckenkrebse", "Pistolenkrebse", "Elektrischer Aal",
+    "Blitz", "Polarlicht", "Vulkan", "Schwarzes Loch", "Mondlandung", "Internationale Raumstation", "Jupiter (Planet)", "Saturn (Planet)", "Mariannengraben", "Mount Everest",
+    "Großes Barriere-Riff", "Amazonas-Regenwald", "Sahara", "Antarktika", "Tsunami", "Erdbeben", "Geysir", "Tornado", "Bernstein", "Tyrannosaurus",
+    "Menschliches Herz", "Gänsehaut", "Schlaf", "Fingerabdruck", "Muskel", "Gehirn", "Schall", "Regenbogen", "Magnetismus", "Schwerkraft",
+    "Ameisen", "Honigbiene", "Elefanten", "Delfine", "Pinguine", "Eisbär", "Chamäleons", "Wanderameisen", "Glühwürmchen", "Riesenkalmar"
+  ],
+  "rekorde": [
+    "Miroslav Klose", "Cristiano Ronaldo", "Lionel Messi", "Robert Lewandowski", "Thomas Müller", "Gerd Müller", "Pelé", "Estádio do Maracanã", "Fußball-Weltmeisterschaft 2014", "Fußball-Weltmeisterschaft 1954",
+    "Usain Bolt", "Eliud Kipchoge", "Michael Phelps", "Burj Khalifa", "Shinkansen", "Concorde", "Stuttgarter Fernsehturm", "Gotthard-Basistunnel", "Mercedes-Benz Arena (Stuttgart)", "Deutscher Fußball-Meister",
+    "UEFA Champions League", "Real Madrid", "FC Bayern München", "VfB Stuttgart", "Manuel Neuer", "Erling Haaland", "Lamine Yamal", "Allianz Arena", "Signal Iduna Park", "Wembley-Stadion"
+  ]
+}
