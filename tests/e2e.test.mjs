@@ -76,6 +76,22 @@ test('Leseweg: Story öffnen, Englisch-Begriff antippen, Quiz schaffen, Stern be
   await ctx.close();
 });
 
+test('Home Drill: Übung sichtbar, Geschafft-Knopf gibt einen Stern und bleibt gemerkt', async () => {
+  const { ctx, page } = await open(PROFILES['iPhone hoch']);
+  await page.locator('#drill').scrollIntoViewIfNeeded();
+  assert.ok((await page.locator('#drill ol li').count()) >= 3, 'Schritte fehlen');
+  assert.match(await page.textContent('#drill .info'), /Safety first/i);
+  const box = await page.locator('#drillok').boundingBox();
+  assert.ok(box.height >= 44, 'Knopf zu klein');
+  await page.click('#drillok');
+  assert.match(await page.textContent('#stars'), /1/);
+  assert.equal(await page.isDisabled('#drillok'), true);
+  await page.reload(); await page.waitForSelector('#drillok');
+  assert.equal(await page.isDisabled('#drillok'), true);
+  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
+  await ctx.close();
+});
+
 test('Zurück-Taste schließt den Artikel', async () => {
   const { ctx, page } = await open(PROFILES['Android hoch']);
   await page.click('.hero'); await page.waitForSelector('#art.on');
