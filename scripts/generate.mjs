@@ -5,7 +5,7 @@ import { googleNews, feed } from './lib/rss.mjs';
 import { generate } from './lib/gemini.mjs';
 import { findImage, extract } from './lib/wiki.mjs';
 import { checkArticle, checkTransfer, checkGlossaryEntry, fixMarkers, checkEdition, LIMITS } from './lib/gate.mjs';
-import { berlinDate, slug, log } from './lib/util.mjs';
+import { berlinDate, slug, log, sleep } from './lib/util.mjs';
 
 const OUT = process.argv[2] || 'data/edition.json';
 const cfg = JSON.parse(await readFile('config/sources.json', 'utf8'));
@@ -18,6 +18,7 @@ async function collect(groups) {
   const out = [];
   for (const g of groups) {
     try {
+      await sleep(1500); // Google News drosselt schnelle Abfragen
       const items = await googleNews(g.q);
       const seen = new Set();
       const good = items.filter(i => {
