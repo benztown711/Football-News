@@ -221,7 +221,7 @@ $('home').innerHTML=
  sec('games','Games','Nur Spiele bis USK 12',(S.games||[]).length?`<div class="grid">${S.games.map(card).join('')}</div>`:'')+
  sec('satire','Satire','Achtung: alles erfunden, nur zum Lachen!',(S.satire||[]).length?`<div class="grid">${S.satire.map(card).join('')}</div>`:'');
 $('nav').innerHTML=SEC.filter(([id])=>document.getElementById(id)&&document.getElementById(id).innerHTML).map(([id,l])=>`<a href="#${id}">${esc(l)}</a>`).join('');
-const nm=(E.name||'Morgen-Kick').split('-');$('logo').innerHTML=`<b>${esc(nm[0].toUpperCase())}</b>`+(nm[1]?`<span>${esc(nm[1].toUpperCase())}</span>`:'');
+const nm=(E.name||'Matchday').replace(/^(Match)(day)$/i,'$1-$2').split('-');$('logo').innerHTML=`<b>${esc(nm[0].toUpperCase())}</b>`+(nm[1]?`<span>${esc(nm[1].toUpperCase())}</span>`:'');
 const gen=new Date(E.generatedAt);
 $('date').textContent=new Date(E.date+'T12:00:00').toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+' · aktualisiert um '+gen.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Berlin'})+' Uhr';
 const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Berlin'}).format(new Date());

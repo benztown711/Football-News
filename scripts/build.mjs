@@ -15,7 +15,7 @@ for (const list of Object.values(edition.sections)) {
   }
 }
 const json = s => JSON.stringify(s).replace(/</g, '\\u003c');
-const name = edition.name || 'Morgen-Kick';
+const name = edition.name || 'Matchday';
 const html = tpl.replaceAll('__NAME__', name.replace(/[<>&"]/g, ''))
   .replace('__EDITION__', () => json(edition))
   .replace('__TEAMS__', () => json(teams));

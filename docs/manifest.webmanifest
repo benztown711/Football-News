@@ -1,6 +1,6 @@
 {
-  "name": "Morgen-Kick",
-  "short_name": "Morgen-Kick",
+  "name": "Matchday",
+  "short_name": "Matchday",
   "description": "Jeden Morgen neu: Fußball-News, Transfers, Rekorde und Wissen für junge Fußballer.",
   "start_url": "./",
   "scope": "./",
