@@ -1,0 +1,19 @@
+{
+  "skip": false,
+  "title": "Rekordtransfer: Klub zahlt 200 Millionen für Stürmer, der noch gar nicht geboren ist",
+  "teaser": "Die Konkurrenz soll diesmal keine Chance haben. Der Vertrag läuft bis 2050.",
+  "body": [
+    "Ein europäischer Spitzenklub hat am Freitag den teuersten Transfer der Fußballgeschichte bekanntgegeben: 200 Millionen Euro fließen für einen Mittelstürmer, der nach Angaben des Vereins „voraussichtlich im Frühjahr“ auf die Welt kommt. Der Vertrag läuft bis 2050, eine Ausstiegsklausel greift frühestens nach dem Abitur.",
+    "„Auf dem Transfermarkt musst du heute früher dran sein als alle anderen“, erklärte ein Vereinssprecher bei der Vorstellung, zu der statt eines Trikots ein winziger Strampler mit Rückennummer 9 überreicht wurde. „Wer erst bei 16-Jährigen zuschlägt, kommt zu spät. Wir haben deshalb die Großeltern gescoutet. Beide beidfüßig, beide kopfballstark. Das war uns das Geld wert.“",
+    "Die Konkurrenz reagiert nervös. Mehrere Klubs lassen inzwischen prüfen, ob man auch für Spieler bieten darf, deren Eltern sich noch gar nicht kennengelernt haben. Ein Spielerberater kündigte an, ab sofort Kennenlernabende in Vereinsfarben zu veranstalten, „mit Elfmeterschießen statt Tanzfläche“.",
+    "Ganz ohne Risiko ist der Deal allerdings nicht. Sollte sich der Neuzugang später für Handball, Ballett oder Schach entscheiden, wird laut Vertrag eine Strafe fällig: drei Jahre lang jeden Samstag den Rasen im Trainingszentrum mähen."
+  ],
+  "truth": "Transfersummen sind in den letzten Jahren stark gestiegen. Der bisherige Rekord stammt aus dem Jahr 2017: Paris Saint-Germain zahlte damals 222 Millionen Euro an den FC Barcelona. Große Vereine sichten heute schon Kinder im Grundschulalter und holen Talente früh in ihre Nachwuchsleistungszentren. Einen Spieler, der noch nicht geboren ist, kauft aber wirklich niemand.",
+  "truthSource": 0,
+  "target": "neutral",
+  "quiz": [
+    {"q": "Woran erkennst du, dass das Satire ist?", "o": ["Niemand kann einen Spieler kaufen, der noch nicht geboren ist", "Weil die Summe so hoch ist", "Weil ein Vereinssprecher zitiert wird"], "a": 0},
+    {"q": "Wie viel kostete der teuerste echte Transfer bisher?", "o": ["222 Millionen Euro", "22 Millionen Euro", "2 Milliarden Euro"], "a": 0}
+  ],
+  "selfCheck": {"ok": true, "reason": "Absurd genug, kein Ziel außer dem Transfermarkt, keine echten Personen."}
+}
