@@ -1,0 +1,42 @@
+## ADDED Requirements
+
+### Requirement: Rubriken
+Die Seite SHALL folgende Rubriken anbieten: Story des Tages, Fußball-News, Transfer-Gerüchte, Rekorde, Wusstest du schon?, Stuttgart & BW, Games.
+
+#### Scenario: Rubrik ohne Inhalt
+- WHEN es für eine Rubrik an einem Tag nichts Passendes gibt
+- THEN wird die Rubrik ausgeblendet statt mit Füllstoff befüllt
+
+### Requirement: Fußball-Fokus und Gewichtung
+Fußball-News SHALL nach Priorität ausgewählt werden: 1) VfB Stuttgart, FC Bayern, DFB-Team (Herren, wichtige Frauen-Turniere), 2) deutsche Teams in UEFA-Wettbewerben, Supercups, Nations League, 3) Top-News der fünf großen Ligen, v. a. Real Madrid, FC Barcelona, Arsenal, Manchester City, Liverpool.
+
+#### Scenario: Spieltag
+- WHEN am Vortag VfB, Bayern oder ein deutsches Team international gespielt hat
+- THEN erscheint dazu mindestens ein Artikel mit Ergebnis und Einordnung
+
+### Requirement: Transfer-Gerüchte klar gekennzeichnet
+Transfer-Meldungen SHALL als „Fix“, „Heiß“ oder „Gerücht“ markiert sein und die Quelle nennen.
+
+#### Scenario: Unbestätigtes Gerücht
+- WHEN eine Meldung nur von einem Medium berichtet wird
+- THEN trägt sie das Label „Gerücht“ und den Namen des Mediums
+
+### Requirement: Artikellänge und Ton
+News SHALL 250 bis 400 Wörter haben (ca. 2 bis 3 Min.), die Story des Tages 500 bis 700 Wörter, Wissen/Rekorde 100 bis 180 Wörter. Titel SHALL catchy und neugierig machend sein, MUST aber zum Inhalt passen (kein Clickbait mit falschem Versprechen). Fachbegriffe sind erlaubt und werden per Glossar erklärt.
+
+#### Scenario: Füllstoff
+- WHEN ein Absatz keine neue Information zum Thema enthält (generische Floskeln)
+- THEN wird er im Content-Gate beanstandet
+
+### Requirement: Wissen und Rekorde altersgerecht
+„Wusstest du schon?“ und „Rekorde“ SHALL Themen wählen, die 10- bis 14-Jährige faszinieren (Tiere, Weltall, Körper, Erde, Technik, Sport-Rekorde) mit einem klaren Aha-Moment, belegt durch eine abgerufene Quelle.
+
+### Requirement: Games nur altersgerecht
+Die Games-Rubrik SHALL nur Spiele mit USK-Freigabe bis 12 behandeln (z. B. EA SPORTS FC, Minecraft, Brawl Stars, Rocket League, Fortnite, Mario Kart, Pokémon).
+
+#### Scenario: Spiel ab 16 oder 18
+- WHEN eine Meldung ein Spiel mit USK 16 oder 18 betrifft
+- THEN wird sie nicht veröffentlicht
+
+### Requirement: Stuttgart & BW
+Die Rubrik SHALL kindgerechte, positive oder spannende Meldungen aus Stuttgart und Baden-Württemberg bringen (Sport, Tiere/Wilhelma, Wissenschaft, Events) und MUST NOT Kriminalität oder Unglücke thematisieren.

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Morgen-Kick Mockup</title>
+<meta name="claude:search" content="Klickbares Mockup einer täglichen Sportzeitung für Kinder im Boulevard-Stil. Man scrollt durch Story des Tages, Transfer-Ticker, Fußball-News, Rekorde, Wissen, Stuttgart-Rubrik und Games, öffnet Artikel mit Erklär-Begriffen und löst ein Quiz. Rote Kopfzeile, kräftige Schlagzeilen, Trikot-Grafiken statt Fotos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ec,#121212);--card:light-dark(#fff,#1e1e1e);--ink:light-dark(#141414,#f2f2f2);--mute:light-dark(#5a5a5a,#b5b5b5);--red:#d8101c;--yel:#ffd60a;--line:light-dark(#e2ddd5,#2e2e2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.hl{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.05;margin:0}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.demo{background:#141414;color:#fff;font-size:13px;text-align:center;padding:6px 12px;padding-top:max(6px,env(safe-area-inset-top))}
+header{background:var(--red);color:#fff;position:sticky;top:0;z-index:5}
+.mast{max-width:1240px;margin:auto;display:flex;align-items:center;gap:12px;padding:10px max(16px,env(safe-area-inset-left))}
+.logo{font-family:Anton,Impact,sans-serif;font-size:30px;letter-spacing:.5px;line-height:1}
+.logo span{background:#fff;color:var(--red);padding:0 6px;margin-left:4px}
+.chips{margin-left:auto;display:flex;gap:8px}
+.chip{background:rgba(0,0,0,.25);border-radius:99px;padding:6px 10px;font-size:14px;font-weight:800;white-space:nowrap}
+.date{max-width:1240px;margin:auto;padding:0 16px 8px;font-size:13px;opacity:.9}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:8px 16px;background:#141414;scrollbar-width:none}
+nav.scroll a{flex:none;color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:8px 12px;border-radius:99px;background:#2a2a2a;min-height:40px;display:flex;align-items:center}
+main{max-width:1240px;margin:auto;padding:0 16px 40px}
+section{margin-top:28px}
+.sec{display:flex;align-items:baseline;gap:10px;border-bottom:4px solid var(--ink);padding-bottom:6px;margin-bottom:14px}
+.sec h2{font-size:30px;text-transform:uppercase}
+.sec p{margin:0;color:var(--mute);font-size:14px}
+.hero{display:grid;gap:0;background:var(--card);margin-top:16px;cursor:pointer;border:0;padding:0;text-align:left;width:100%;color:inherit}
+.hero .pic{aspect-ratio:16/9}
+.hero .txt{padding:16px}
+.hero h1{font-size:clamp(34px,7vw,52px)}
+.kick{display:inline-block;background:var(--yel);color:#141414;font-weight:800;font-size:13px;padding:2px 8px;margin-bottom:8px}
+.meta{color:var(--mute);font-size:14px;margin-top:8px}
+@media(min-width:860px){.hero{grid-template-columns:1.3fr 1fr}.hero .pic{aspect-ratio:auto;min-height:380px}.hero .txt{padding:28px;align-self:center}}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+.card{background:var(--card);border:0;padding:0;text-align:left;color:inherit;display:flex;flex-direction:column;cursor:pointer;width:100%}
+.card .pic{aspect-ratio:16/9}
+.card .txt{padding:12px 14px 16px}
+.card h3{font-size:25px}
+.card p{margin:6px 0 0;font-size:16px;color:var(--mute)}
+.pic svg{width:100%;height:100%;display:block}
+.ticker{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.tk{flex:0 0 min(82%,300px);scroll-snap-align:start;background:var(--card);padding:14px;border-left:6px solid var(--c)}
+.tk b{display:inline-block;background:var(--c);color:#fff;font-size:12px;padding:2px 8px;font-weight:800}
+.tk h3{font-size:22px;margin:8px 0 4px}
+.tk p{margin:0;font-size:14px;color:var(--mute)}
+.rec{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.rc{background:#141414;color:#fff;padding:18px;cursor:pointer;border:0;text-align:left}
+.rc .n{font-family:Anton,Impact,sans-serif;font-size:72px;color:var(--yel);line-height:1}
+.rc h3{font-size:24px;margin-top:6px}
+.rc p{margin:6px 0 0;color:#cfcfcf;font-size:15px}
+.wk{background:var(--yel);color:#141414}
+.wk .n{color:var(--red)}.wk p{color:#333}
+footer{background:#141414;color:#cfcfcf;font-size:14px;padding:24px 16px calc(24px + env(safe-area-inset-bottom))}
+footer div{max-width:1240px;margin:auto}
+/* Artikel */
+#art{position:fixed;inset:0;background:var(--bg);z-index:10;overflow-y:auto;display:none}
+#art.on{display:block}
+.abar{position:sticky;top:0;background:var(--red);color:#fff;display:flex;align-items:center;gap:8px;padding:8px 12px;padding-top:max(8px,env(safe-area-inset-top));z-index:2}
+.abar button{background:rgba(0,0,0,.25);color:#fff;border:0;border-radius:99px;min-height:44px;min-width:44px;padding:0 14px;font-weight:800}
+.abar .sp{margin-left:auto}
+.prog{position:sticky;top:60px;height:4px;background:var(--yel);width:0;z-index:2}
+article{max-width:720px;margin:auto;padding:0 16px 48px}
+article .pic{aspect-ratio:16/9;margin:0 -16px}
+article h1{font-size:clamp(34px,8vw,48px);margin-top:16px}
+article .lead{font-weight:600;font-size:1.1em}
+article p{font-size:var(--fs,17px)}
+.credit{font-size:13px;color:var(--mute);margin-top:4px}
+.g{border:0;background:none;padding:0;color:inherit;border-bottom:2px dotted var(--red);font:inherit}
+.tip{background:#141414;color:#fff;padding:12px 14px;font-size:15px;margin:8px 0;border-left:4px solid var(--yel)}
+.box{background:var(--card);padding:16px;margin-top:22px;border-top:4px solid var(--red)}
+.box h2{font-size:26px;margin-bottom:8px}
+.q{margin:14px 0}
+.q p{font-weight:600;margin:0 0 8px}
+.opts{display:grid;gap:8px}
+.opts button{min-height:48px;text-align:left;padding:10px 14px;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:10px}
+.opts button.ok{border-color:#1f9d55;background:#1f9d5522}
+.opts button.no{border-color:var(--red);background:#d8101c22}
+.src{font-size:14px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin-top:6px}
+@media(prefers-reduced-motion:no-preference){.card,.hero,.rc{transition:transform .15s}.card:active,.hero:active,.rc:active{transform:scale(.98)}}
+</style>
+</head>
+<body>
+<div class="demo">Mockup mit Beispieltexten, keine echten Meldungen. Name der Seite ist ein Platzhalter.</div>
+<header>
+  <div class="mast">
+    <div class="logo">MORGEN<span>KICK</span></div>
+    <div class="chips"><div class="chip" id="streak">🔥 1 Tag</div><div class="chip" id="stars">⭐ 0</div></div>
+  </div>
+  <div class="date" id="date"></div>
+  <nav class="scroll" aria-label="Rubriken">
+    <a href="#top-story">Top-Story</a><a href="#transfers">Transfers</a><a href="#news">News</a><a href="#rekorde">Rekorde</a><a href="#wissen">Wusstest du?</a><a href="#stuttgart">Stuttgart &amp; BW</a><a href="#games">Games</a>
+  </nav>
+</header>
+<main id="home">
+  <div id="top-story"></div>
+  <section id="transfers"><div class="sec"><h2>Transfer-Ticker</h2><p>Fix, heiß oder nur Gerücht?</p></div><div class="ticker" id="tick"></div></section>
+  <section id="news"><div class="sec"><h2>Fußball-News</h2><p>VfB, Bayern, DFB und Europas Größte</p></div><div class="grid" id="newsg"></div></section>
+  <section id="rekorde"><div class="sec"><h2>Rekord des Tages</h2></div><div class="rec" id="recg"></div></section>
+  <section id="wissen"><div class="sec"><h2>Wusstest du schon?</h2><p>1 Minute, 1 Aha</p></div><div class="rec" id="wisg"></div></section>
+  <section id="stuttgart"><div class="sec"><h2>Stuttgart &amp; BW</h2></div><div class="grid" id="stg"></div></section>
+  <section id="games"><div class="sec"><h2>Games</h2><p>Nur Spiele bis USK 12</p></div><div class="grid" id="gag"></div></section>
+</main>
+<footer><div>Private, nicht-kommerzielle Leseseite. Texte KI-unterstützt aus genannten Quellen, eigene Grafiken. Neue Ausgabe jeden Morgen um 6 Uhr.</div></footer>
+
+<div id="art" role="dialog" aria-modal="true" aria-label="Artikel">
+  <div class="abar"><button id="back" aria-label="Zurück zur Übersicht">← Zurück</button><span class="sp"></span><button id="fsm" aria-label="Schrift kleiner">A−</button><button id="fsp" aria-label="Schrift größer">A+</button></div>
+  <div class="prog" id="prog"></div>
+  <article id="artbody"></article>
+</div>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function jersey(a,b,num,bg,stripe){
+  return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <rect width="320" height="180" fill="${bg}"/>
+  <path d="M0 150 L320 120 L320 180 L0 180Z" fill="rgba(255,255,255,.08)"/>
+  <circle cx="250" cy="40" r="70" fill="rgba(255,255,255,.07)"/>
+  <g transform="translate(110 22)">
+   <path d="M30 0 L70 0 Q50 18 30 0Z M30 0 L0 18 L12 50 L25 44 L25 136 L75 136 L75 44 L88 50 L100 18 L70 0 Q50 18 30 0Z" fill="${a}" stroke="rgba(0,0,0,.25)" stroke-width="2"/>
+   ${stripe?`<path d="M25 52 L75 52 L75 70 L25 70Z" fill="${b}"/>`:`<path d="M44 20 L56 20 L56 136 L44 136Z" fill="${b}" opacity=".9"/>`}
+   <text x="50" y="112" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="40" fill="${stripe?b:'#fff'}" stroke="rgba(0,0,0,.2)">${num}</text>
+  </g></svg>`;
+}
+function bigword(word,bg,fg){return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="180" fill="${bg}"/><circle cx="270" cy="150" r="90" fill="rgba(255,255,255,.08)"/><text x="24" y="120" font-family="Anton,Impact,sans-serif" font-size="88" fill="${fg}">${word}</text></svg>`}
+
+const A={
+ top:{id:'vfb-comeback',kick:'VfB · STORY DES TAGES',t:'Wahnsinn in der Nachspielzeit: Wie der VfB das Spiel noch drehte',teaser:'0:1 nach 80 Minuten, dann zwei Tore in sechs Minuten. Was der Trainer in der Kabine geändert hat und warum ein Wechsel alles entschied.',min:4,pic:jersey('#fff','#e32219','VfB','#e32219',true),credit:'Grafik: eigene Darstellung'},
+ news:[
+  {id:'bayern-pressing',kick:'FC BAYERN',t:'Bayerns Pressing-Falle: So klauen sie den Ball in 4 Sekunden',teaser:'Warum die Münchner nach Ballverlust sofort zu dritt jagen.',min:3,pic:jersey('#dc052d','#0066b2','9','#0b2a5b')},
+  {id:'dfb-kader',kick:'NATIONALMANNSCHAFT',t:'Neuer Kader: Diese zwei Überraschungen hat keiner erwartet',teaser:'Ein Teenager und ein Rückkehrer. Was der Bundestrainer vorhat.',min:3,pic:jersey('#ffffff','#141414','10','#3a3a3a')},
+  {id:'cl-abend',kick:'CHAMPIONS LEAGUE',t:'Deutsche Teams in Europa: Zwei Siege, ein Drama',teaser:'Der Überblick über den Europacup-Abend in 2 Minuten.',min:2,pic:bigword('CL','#0b1f4b','#ffd60a')},
+  {id:'real-clasico',kick:'LA LIGA',t:'Clásico-Countdown: Wer gewinnt das Duell der Superstars?',teaser:'Real gegen Barça: Die drei Duelle, auf die alle schauen.',min:3,pic:jersey('#ffffff','#febe10','7','#2b2b6b')},
+  {id:'arsenal-standards',kick:'PREMIER LEAGUE',t:'Arsenals Geheimwaffe: Ecken, die wie Elfmeter sind',teaser:'Warum ein Standard-Trainer plötzlich so wichtig ist.',min:3,pic:jersey('#ef0107','#ffffff','4','#023474')},
+  {id:'city-liverpool',kick:'PREMIER LEAGUE',t:'City gegen Liverpool: Das Gipfeltreffen in Zahlen',teaser:'Ballbesitz gegen Tempo. Wer hat die besseren Werte?',min:2,pic:jersey('#6cabdd','#ffffff','17','#1c2c5b')}
+ ],
+ tick:[
+  {s:'FIX',c:'#1f9d55',t:'Talent wechselt zum VfB',d:'Unterschrift bis 2030. Quelle: Vereinsmeldung'},
+  {s:'HEISS',c:'#e07a00',t:'Bayern baggert an Abwehrchef',d:'Gespräche laufen, Ablöse noch offen. Quelle: kicker'},
+  {s:'GERÜCHT',c:'#7a7a7a',t:'Real Madrid will Premier-League-Star',d:'Nur ein Medium berichtet. Quelle: Marca'},
+  {s:'GERÜCHT',c:'#7a7a7a',t:'Leihe im Winter?',d:'Junger Stürmer soll Spielpraxis sammeln. Quelle: SPORT BILD'}
+ ],
+ rec:[{id:'klose',n:'16',t:'WM-Tore: Miroslav Klose ist Rekordtorschütze',d:'Kein Spieler hat bei Weltmeisterschaften öfter getroffen.'},{id:'rekord-zuschauer',n:'199.854',t:'Zuschauer im Maracanã 1950',d:'So viele Menschen sahen das WM-Finale in Rio, Weltrekord.'}],
+ wis:[{id:'oktopus',n:'3',t:'Herzen hat ein Oktopus',d:'Und sein Blut ist blau. Warum? Die Antwort steckt im Kupfer.'},{id:'blitz',n:'30.000 °C',t:'heiß wird ein Blitz',d:'Rund fünfmal heißer als die Oberfläche der Sonne.'}],
+ stg:[{id:'wilhelma',kick:'STUTTGART',t:'Nachwuchs in der Wilhelma: Wer ist der Neue im Gehege?',teaser:'Und warum Tierpfleger ihn nachts im Blick behalten.',min:2,pic:bigword('ZOO','#2f6b3a','#ffd60a')}],
+ gag:[{id:'fc-update',kick:'EA SPORTS FC',t:'Neues Update: Diese Karten sind jetzt richtig stark',teaser:'Was sich bei Ultimate Team ändert. USK 0.',min:2,pic:bigword('FC','#101820','#00e676')},{id:'minecraft',kick:'MINECRAFT',t:'Neuer Mob angekündigt: Was kann er?',teaser:'Alles, was bisher bekannt ist. USK 6.',min:1,pic:bigword('MC','#4f7a28','#ffffff')}]
+};
+const card=x=>`<button class="card" data-id="${x.id}"><div class="pic">${x.pic}</div><div class="txt"><span class="kick">${esc(x.kick)}</span><h3>${esc(x.t)}</h3><p>${esc(x.teaser)}</p><div class="meta">⏱ ${x.min} Min.</div></div></button>`;
+const rc=(x,w)=>`<button class="rc ${w?'wk':''}" data-id="${x.id}"><div class="n">${esc(x.n)}</div><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p></button>`;
+const T=A.top;
+document.getElementById('top-story').innerHTML=`<button class="hero" data-id="${T.id}"><div class="pic">${T.pic}</div><div class="txt"><span class="kick">${esc(T.kick)}</span><h1>${esc(T.t)}</h1><p>${esc(T.teaser)}</p><div class="meta">⏱ ${T.min} Min. · Quiz mit 3 Fragen</div></div></button>`;
+document.getElementById('tick').innerHTML=A.tick.map(x=>`<div class="tk" style="--c:${x.c}"><b>${x.s}</b><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p></div>`).join('');
+document.getElementById('newsg').innerHTML=A.news.map(card).join('');
+document.getElementById('recg').innerHTML=A.rec.map(x=>rc(x)).join('');
+document.getElementById('wisg').innerHTML=A.wis.map(x=>rc(x,1)).join('');
+document.getElementById('stg').innerHTML=A.stg.map(card).join('');
+document.getElementById('gag').innerHTML=A.gag.map(card).join('');
+const d=new Date();document.getElementById('date').textContent=d.toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+' · aktualisiert um 06:00 Uhr';
+
+let st={stars:0,done:{}};try{st=JSON.parse(localStorage.getItem('mk-demo'))||st}catch(e){}
+const save=()=>{try{localStorage.setItem('mk-demo',JSON.stringify(st))}catch(e){}};
+const paint=()=>{document.getElementById('stars').textContent='⭐ '+st.stars};paint();
+
+const quiz=[
+ {q:'Wie stand es nach 80 Minuten?',o:['1:0 für den VfB','0:1','2:2'],a:1},
+ {q:'Was bedeutet „Joker“ im Fußball?',o:['Ein Einwechselspieler, der sofort wirkt','Ein Schiedsrichter-Assistent','Ein Freistoß-Trick'],a:0},
+ {q:'Wie viele Tore fielen in der Schlussphase?',o:['Eins','Zwei','Drei'],a:1}
+];
+function openArt(id){
+  const all=[A.top,...A.news,...A.stg,...A.gag];
+  const x=all.find(a=>a.id===id)||A.top;
+  const sample=x.id==='vfb-comeback';
+  document.getElementById('artbody').innerHTML=`
+   <div class="pic">${x.pic||A.top.pic}</div><div class="credit">${esc(x.credit||'Grafik: eigene Darstellung')}</div>
+   <span class="kick" style="margin-top:14px">${esc(x.kick||'WISSEN')}</span>
+   <h1>${esc(x.t)}</h1>
+   <div class="meta">⏱ ${x.min||1} Min. Lesezeit</div>
+   <p class="lead">${esc(x.teaser||'')}</p>
+   ${sample?`
+   <p>Es lief die 80. Minute, und im Stadion wurde es still. Der Gegner führte 1:0, der VfB hatte zwar mehr Ballbesitz, kam aber kaum in den Strafraum. Dann reagierte der Trainer: Er brachte einen zweiten Stürmer und stellte auf eine <button class="g" data-tip="Viererkette: vier Verteidiger nebeneinander. Bei einer Dreierkette sind es drei, dafür ist im Mittelfeld ein Spieler mehr.">Dreierkette</button> um.</p>
+   <p>Der Plan ging auf. Der eingewechselte <button class="g" data-tip="Joker: ein Einwechselspieler, der kurz nach seiner Einwechslung das Spiel entscheidet.">Joker</button> traf vier Minuten später per Kopf nach einer Flanke von links. Und in der Nachspielzeit war es ein schneller <button class="g" data-tip="Konter: ein schneller Gegenangriff direkt nach Ballgewinn, bevor sich der Gegner ordnen kann.">Konter</button>, der das 2:1 brachte.</p>
+   <p>Warum funktionierte das? Mit zwei Stürmern musste der Gegner seine Innenverteidiger enger stellen. Dadurch wurde außen Platz frei, und genau dort entstanden beide Tore.</p>
+   <div class="box"><h2>Frag deine Freunde</h2><p style="margin:0">Hättest du als Trainer auch so früh gewechselt, oder lieber gewartet?</p></div>
+   <div class="box" id="qz"><h2>Quiz: 3 Fragen</h2>${quiz.map((q,i)=>`<div class="q"><p>${i+1}. ${esc(q.q)}</p><div class="opts">${q.o.map((o,j)=>`<button data-q="${i}" data-o="${j}">${esc(o)}</button>`).join('')}</div></div>`).join('')}<div id="qres" class="note">2 von 3 richtig = Artikel geschafft, 1 Stern.</div></div>
+   `:`<p>Hier steht im fertigen Produkt der vollständige Artikel mit Erklär-Begriffen, Quellen und Quiz. Im Mockup ist nur die Story des Tages ausgeschrieben.</p>`}
+   <p class="src">Quellen: Beispiel (im Echtbetrieb z. B. kicker, Sportschau, Vereinsmeldung)</p>`;
+  const el=document.getElementById('art');el.classList.add('on');el.scrollTop=0;document.body.style.overflow='hidden';
+  if(location.hash!=='#'+id)history.replaceState(null,'','#'+id);
+}
+function closeArt(){document.getElementById('art').classList.remove('on');document.body.style.overflow='';history.replaceState(null,'',' ')}
+document.addEventListener('click',e=>{
+  const c=e.target.closest('[data-id]');if(c&&!e.target.closest('#art')){openArt(c.dataset.id);return}
+  const g=e.target.closest('.g');if(g){const n=g.parentElement.nextElementSibling;if(n&&n.classList.contains('tip')){n.remove()}else{const t=document.createElement('div');t.className='tip';t.textContent=g.dataset.tip;g.parentElement.after(t)}return}
+  const b=e.target.closest('.opts button');if(b){const q=+b.dataset.q,o=+b.dataset.o,box=b.parentElement;if(box.dataset.done)return;box.dataset.done=1;b.classList.add(o===quiz[q].a?'ok':'no');box.children[quiz[q].a].classList.add('ok');box.dataset.right=o===quiz[q].a?1:0;
+    const done=[...document.querySelectorAll('#qz .opts')].filter(x=>x.dataset.done);if(done.length===3){const r=done.filter(x=>x.dataset.right==='1').length;const ok=r>=2;document.getElementById('qres').textContent=ok?`${r} von 3 richtig. Geschafft, +1 Stern!`:`${r} von 3 richtig. Lies nochmal nach und versuch es morgen wieder.`;if(ok&&!st.done['vfb-comeback']){st.done['vfb-comeback']=1;st.stars++;save();paint()}}}
+});
+document.getElementById('back').onclick=closeArt;
+let fs=17;const setfs=v=>{fs=Math.max(15,Math.min(23,v));document.getElementById('artbody').style.setProperty('--fs',fs+'px')};
+document.getElementById('fsm').onclick=()=>setfs(fs-2);document.getElementById('fsp').onclick=()=>setfs(fs+2);
+document.getElementById('art').addEventListener('scroll',e=>{const t=e.target;document.getElementById('prog').style.width=(t.scrollTop/(t.scrollHeight-t.clientHeight)*100)+'%'});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeArt()});
+const h=location.hash.slice(1);if(h&&[A.top,...A.news,...A.stg,...A.gag].some(a=>a.id===h))openArt(h);
+}
+</script>
+</body>
+</html>
