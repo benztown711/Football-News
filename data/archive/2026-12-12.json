@@ -1,457 +1,543 @@
 {
  "date": "2026-12-12",
- "generatedAt": "2026-12-12T19:27:38.129Z",
+ "generatedAt": "2026-12-12T19:38:40.405Z",
  "name": "Morgen-Kick",
  "glossary": {
-  "Pressing": {
-   "en": "pressing",
+  "Befreiungsschlag": {
+   "en": "relief win",
    "ex": [
-    "...intense high pressing by the front line...",
-    "...they break the pressing with quick passing..."
-   ]
-  },
-  "Rotation": {
-   "en": "squad rotation",
-   "ex": [
-    "...relying heavily on squad rotation this week...",
-    "...fresh legs after smart squad rotation..."
+    "...a massive relief win for the home side...",
+    "...needed this relief win to stop the bleeding..."
    ]
   },
   "Flügelspieler": {
    "en": "winger",
    "ex": [
-    "...the speedy winger takes on the defender...",
-    "...a dangerous cross whipped in by the winger..."
+    "...the dynamic winger takes on his defender...",
+    "...whips in a dangerous cross from the winger..."
    ]
   },
-  "Platzverweis": {
-   "en": "sending-off",
+  "Tiefenlauf": {
+   "en": "run in behind",
    "ex": [
-    "...a costly sending-off changes the match entirely...",
-    "...down to ten men after that dramatic sending-off..."
-   ]
-  },
-  "Restverteidigung": {
-   "en": "rest defense",
-   "ex": [
-    "...solid rest defense prevents the counter...",
-    "...caught out of position with poor rest defense..."
-   ]
-  },
-  "Kompaktheit": {
-   "en": "compactness",
-   "ex": [
-    "...superb defensive compactness in the middle...",
-    "...they lost their compactness late in the game..."
-   ]
-  },
-  "Umschaltspiel": {
-   "en": "transition play",
-   "ex": [
-    "...devastating in transition play tonight...",
-    "...caught unprepared during transition play..."
-   ]
-  },
-  "Strafraum": {
-   "en": "penalty area",
-   "ex": [
-    "...dangerous cross into the penalty area...",
-    "...cleared away from the penalty area..."
-   ]
-  },
-  "Auslosung": {
-   "en": "tournament draw",
-   "ex": [
-    "...a favorable tournament draw indeed...",
-    "...tension mounts before the tournament draw..."
-   ]
-  },
-  "Standardsituation": {
-   "en": "set piece",
-   "ex": [
-    "...dangerous header from the set piece...",
-    "...defending the set piece with everyone back..."
-   ]
-  },
-  "Viererkette": {
-   "en": "back four",
-   "ex": [
-    "...disciplined line held by the back four...",
-    "...breaching through the opponent's back four..."
-   ]
-  },
-  "Außenseiter": {
-   "en": "underdog",
-   "ex": [
-    "...a spirited fight from the underdog...",
-    "...the underdog stuns the crowd here..."
+    "...spotted the clever run in behind...",
+    "...a brilliant run in behind cracks the backline open..."
    ]
   },
   "Gegenpressing": {
    "en": "counter-pressing",
    "ex": [
-    "...immediate counter-pressing wins the ball back...",
-    "...disrupted by aggressive counter-pressing..."
+    "...intense counter-pressing forces the turnover...",
+    "...recovers possession with fierce counter-pressing..."
    ]
   },
-  "K.-o.-Phase": {
-   "en": "knockout stage",
+  "Umschaltspiel": {
+   "en": "transition play",
    "ex": [
-    "...punching their ticket to the knockout stage...",
-    "...no room for error in the knockout stage..."
+    "...deadly transition play caught them off balance...",
+    "...lightning-fast transition play into the final third..."
    ]
   },
-  "Konterfußball": {
-   "en": "counter-attacking football",
+  "Restverteidigung": {
+   "en": "rest defense",
    "ex": [
-    "...a masterclass in counter-attacking football...",
-    "...punished by clinical counter-attacking football..."
+    "...solid rest defense prevents the counterattack...",
+    "...caught lacking any structured rest defense..."
    ]
   },
-  "Abseitsfalle": {
-   "en": "offside trap",
+  "Kompaktheit": {
+   "en": "defensive compactness",
    "ex": [
-    "...sprung the offside trap with that run...",
-    "...beaten by a poorly executed offside trap..."
+    "...showing great defensive compactness in the box...",
+    "...frustrates the attack with defensive compactness..."
    ]
   },
-  "Laufbereitschaft": {
-   "en": "work rate",
+  "Dreierkette": {
+   "en": "three-man backline",
    "ex": [
-    "...exceptional work rate in the midfield...",
-    "...rewarded for their relentless work rate..."
+    "...organizing a disciplined three-man backline...",
+    "...shifts into a three-man backline when building up..."
    ]
   },
-  "Tiefenlauf": {
-   "en": "penetrating run",
+  "Pressing": {
+   "en": "pressing",
    "ex": [
-    "...a brilliant penetrating run behind the defense...",
-    "...tracking the penetrating run into the box..."
+    "...relentless pressing high up the pitch...",
+    "...they force the turnover with aggressive pressing..."
+   ]
+  },
+  "Spielaufbau": {
+   "en": "build-up play",
+   "ex": [
+    "...patient build-up play from the back...",
+    "...a costly interception disrupting the build-up play..."
+   ]
+  },
+  "Torhüter": {
+   "en": "goalkeeper",
+   "ex": [
+    "...an acrobatic fingertip save by the goalkeeper...",
+    "...the goalkeeper commands his penalty area..."
+   ]
+  },
+  "Vereinsrekord": {
+   "en": "club record",
+   "ex": [
+    "...they are on the verge of matching a historic club record...",
+    "...setting a new club record for consecutive away games..."
+   ]
+  },
+  "Tabellenführung": {
+   "en": "league lead",
+   "ex": [
+    "...defending the league lead with authority...",
+    "...dropping crucial points in the fight for the league lead..."
+   ]
+  },
+  "Abwehrriegel": {
+   "en": "defensive wall",
+   "ex": [
+    "...breaking through a stubborn defensive wall...",
+    "...setting up an impenetrable defensive wall..."
+   ]
+  },
+  "Joker": {
+   "en": "substitute",
+   "ex": [
+    "...the substitute makes an instant impact...",
+    "...brought on as a super-substitute late in the match..."
+   ]
+  },
+  "Viererkette": {
+   "en": "back four",
+   "ex": [
+    "...a well-organized back four denying space...",
+    "...caught out behind the back four on the break..."
+   ]
+  },
+  "Innenverteidiger": {
+   "en": "center back",
+   "ex": [
+    "...a commanding header from the towering center back...",
+    "...the center back steps up to start the counterattack..."
+   ]
+  },
+  "Ergebnismanagement": {
+   "en": "game management",
+   "ex": [
+    "...showing mature game management in stoppage time...",
+    "...controlling the tempo through smart game management..."
+   ]
+  },
+  "Belastungssteuerung": {
+   "en": "load management",
+   "ex": [
+    "...rotating the starting eleven for load management...",
+    "...balancing high minutes with proper load management..."
+   ]
+  },
+  "Rückspiel": {
+   "en": "second leg",
+   "ex": [
+    "...everything on the line in this decisive second leg...",
+    "...overturning a two-goal deficit in the second leg..."
+   ]
+  },
+  "Bundestrainer": {
+   "en": "national team head coach",
+   "ex": [
+    "...a bold tactical adjustment by the national team head coach...",
+    "...the national team head coach rallies his players on the touchline..."
+   ]
+  },
+  "Heimvorteil": {
+   "en": "home advantage",
+   "ex": [
+    "...relying on their massive home advantage tonight...",
+    "...the electric crowd provides a distinct home advantage..."
+   ]
+  },
+  "Angriffsfußball": {
+   "en": "attacking soccer",
+   "ex": [
+    "...entertaining the fans with breathless attacking soccer...",
+    "...a masterclass in modern, high-tempo attacking soccer..."
+   ]
+  },
+  "Dribbling": {
+   "en": "dribble",
+   "ex": [
+    "...a sensational solo dribble past three defenders...",
+    "...he loses possession after a risky dribble..."
+   ]
+  },
+  "Qualifikationsgruppe": {
+   "en": "qualifying group",
+   "ex": [
+    "...fighting for top spot in a tough qualifying group...",
+    "...crucial points up for grabs in this qualifying group..."
+   ]
+  },
+  "Gruppenphase": {
+   "en": "group stage",
+   "ex": [
+    "...navigating through the group stage...",
+    "...first match in the group stage..."
+   ]
+  },
+  "Play-offs": {
+   "en": "playoffs",
+   "ex": [
+    "...fighting through the playoffs...",
+    "...a dramatic finish in the playoffs..."
+   ]
+  },
+  "Kette": {
+   "en": "back line",
+   "ex": [
+    "...breaking down that back line...",
+    "...a rock solid back line..."
+   ]
+  },
+  "Länderspiel": {
+   "en": "international match",
+   "ex": [
+    "...his first international match...",
+    "...a huge international match tonight..."
+   ]
+  },
+  "Standards": {
+   "en": "set pieces",
+   "ex": [
+    "...lethal from set pieces...",
+    "...defending poorly on set pieces..."
+   ]
+  },
+  "Manndeckung": {
+   "en": "man marking",
+   "ex": [
+    "...tight man marking across the pitch...",
+    "...escaped his man marking completely..."
+   ]
+  },
+  "Schnittstelle": {
+   "en": "through-ball lane",
+   "ex": [
+    "...threading it into the through-ball lane...",
+    "...closing the through-ball lane just in time..."
+   ]
+  },
+  "Strafraum": {
+   "en": "penalty area",
+   "ex": [
+    "...danger inside the penalty area...",
+    "...scramble in the penalty area..."
+   ]
+  },
+  "Abschluss": {
+   "en": "finish",
+   "ex": [
+    "...what a clinical finish...",
+    "...lacked the composed finish there..."
+   ]
+  },
+  "Anlaufverhalten": {
+   "en": "pressing trigger",
+   "ex": [
+    "...timed his pressing trigger to perfection...",
+    "...great pressing trigger disrupts the build-up..."
    ]
   },
   "Doppelsechs": {
    "en": "double pivot",
    "ex": [
-    "...screening the backline in that double pivot...",
-    "...a rock-solid double pivot in central midfield..."
+    "...bossing the midfield in a double pivot...",
+    "...shielding the defense with a double pivot..."
    ]
   },
-  "Außenbahn": {
-   "en": "flank",
+  "Tiefenläufe": {
+   "en": "runs in behind",
    "ex": [
-    "...speeding down the flank with purpose...",
-    "...whipping a dangerous ball in from the flank..."
+    "...dangerous with runs in behind...",
+    "...tracking those constant runs in behind..."
    ]
   },
-  "Tiefblock": {
-   "en": "low block",
+  "Achtelfinale": {
+   "en": "round of sixteen",
    "ex": [
-    "...frustrated trying to break down the low block...",
-    "...sitting compact in a rigid low block..."
+    "...qualifying for the round of sixteen...",
+    "...high drama in the round of sixteen..."
    ]
   },
-  "Halbraum": {
-   "en": "half-space",
+  "Dreier": {
+   "en": "three points",
    "ex": [
-    "...drifting into that dangerous half-space...",
-    "...finding pocket after pocket in the half-space..."
+    "...bagging all three points away from home...",
+    "...vital three points in the bag..."
    ]
   },
-  "Kettenverschiebung": {
-   "en": "shifting the backline",
+  "Wolf": {
+   "en": "wolf",
    "ex": [
-    "...superb discipline shifting the backline across...",
-    "...a breakdown when shifting the backline..."
+    "...running like a hungry wolf on the counter...",
+    "...showing the natural instincts of a wolf..."
    ]
   },
-  "Passquote": {
-   "en": "passing accuracy",
+  "Rückkehr": {
+   "en": "comeback",
    "ex": [
-    "...boasting an incredible passing accuracy tonight...",
-    "...poor passing accuracy in the final third..."
-   ]
-  },
-  "Box": {
-   "en": "penalty box",
-   "ex": [
-    "...causing absolute chaos inside the penalty box...",
-    "...attacking players flooding the penalty box..."
-   ]
-  },
-  "Zweikampfführung": {
-   "en": "duel success",
-   "ex": [
-    "...dominant in duel success all evening...",
-    "...failing to match the opponent's duel success..."
-   ]
-  },
-  "Positionsspiel": {
-   "en": "positional play",
-   "ex": [
-    "...mastering the principles of positional play...",
-    "...flawless positional play stretches the defense..."
-   ]
-  },
-  "Ballbesitzfußball": {
-   "en": "possession football",
-   "ex": [
-    "...dictating the tempo with possession football...",
-    "...a clinic in patient possession football..."
-   ]
-  },
-  "Schnittstellenpass": {
-   "en": "through ball",
-   "ex": [
-    "...threading an exquisite through ball...",
-    "...cutting the defense open with that through ball..."
-   ]
-  },
-  "Pressinglinie": {
-   "en": "pressing line",
-   "ex": [
-    "...stepping up the pressing line...",
-    "...breaking through the first pressing line with ease..."
-   ]
-  },
-  "Vertikalpass": {
-   "en": "vertical pass",
-   "ex": [
-    "...drilling a sharp vertical pass into midfield...",
-    "...a crisp vertical pass breaks two lines..."
+    "...what a dramatic comeback on the pitch...",
+    "...marking his official comeback tonight..."
    ]
   },
   "Fotofalle": {
    "en": "trail camera",
    "ex": [
-    "...the motion sensor triggered the trail camera...",
-    "...wildlife officers checked the hidden trail camera..."
+    "...caught on the trail camera perfectly...",
+    "...checking the trail camera footage..."
    ]
   },
-  "Wolfswelpe": {
-   "en": "wolf pup",
+  "Wildbiologie": {
+   "en": "wildlife biology",
    "ex": [
-    "...a healthy wolf pup spotted near the den...",
-    "...the camera caught a playful wolf pup..."
+    "...studying movements like in wildlife biology...",
+    "...a fascinating lesson in wildlife biology..."
    ]
   },
   "Wolfsrudel": {
    "en": "wolf pack",
    "ex": [
-    "...the entire wolf pack roams the forest...",
-    "...defending their ground as a tight wolf pack..."
+    "...hunting down the ball like a wolf pack...",
+    "...the defense moves together like a wolf pack..."
    ]
   },
-  "Revier": {
+  "Territorium": {
    "en": "territory",
    "ex": [
-    "...marking every corner of their vast territory...",
-    "...intruders entering foreign territory..."
+    "...defending their own defensive territory...",
+    "...pushing deep into enemy territory..."
    ]
   },
-  "Wildwechsel": {
-   "en": "game trail",
+  "Biotop": {
+   "en": "biotope",
    "ex": [
-    "...tracking fresh paw prints on the game trail...",
-    "...the animals crossed right over the game trail..."
+    "...adapting smoothly to this new biotope...",
+    "...the stadium is a unique biotope of emotions..."
    ]
   },
-  "Artenvielfalt": {
-   "en": "biodiversity",
+  "Artenschützer": {
+   "en": "conservationist",
    "ex": [
-    "...a rich boost for natural biodiversity...",
-    "...protecting biodiversity across the woodlands..."
+    "...protecting the lead like a dedicated conservationist...",
+    "...a true conservationist of defensive discipline..."
    ]
   },
-  "Software-Update": {
-   "en": "patch update",
+  "Naturschutz": {
+   "en": "nature conservation",
    "ex": [
-    "...downloading the latest patch update...",
-    "...the new patch update fixed performance drops..."
+    "...showing respect like in nature conservation...",
+    "...committed to nature conservation on the grounds..."
    ]
   },
-  "Maussteuerung": {
-   "en": "mouse controls",
+  "Monitoring": {
+   "en": "monitoring",
    "ex": [
-    "...switching to responsive mouse controls...",
-    "...aiming cleanly with precision mouse controls..."
+    "...constant monitoring of the player's heart rate...",
+    "...careful monitoring by the video referee..."
+   ]
+  },
+  "Minecraft": {
+   "en": "Minecraft",
+   "ex": [
+    "...building a fortress like in Minecraft...",
+    "...stacking blocks just like in Minecraft..."
+   ]
+  },
+  "Geschwindigkeit": {
+   "en": "pace",
+   "ex": [
+    "...blistering pace down the right flank...",
+    "...setting the pace of the entire match..."
+   ]
+  },
+  "Präzision": {
+   "en": "precision",
+   "ex": [
+    "...delivered with surgical precision...",
+    "...lacking precision on the final pass..."
+   ]
+  },
+  "Update": {
+   "en": "update",
+   "ex": [
+    "...giving us an injury update from the sideline...",
+    "...the squad needed this tactical update..."
    ]
   },
   "Fadenkreuz": {
    "en": "crosshair",
    "ex": [
-    "...locking the crosshair on target...",
-    "...centering the crosshair before building..."
+    "...keeping the striker in his crosshair...",
+    "...lining up the shot right in the crosshairs..."
    ]
   },
   "Inventar": {
    "en": "inventory",
    "ex": [
-    "...clearing space in his inventory...",
-    "...swapping items inside the inventory..."
+    "...taking an inventory of attacking options...",
+    "...plenty of talent in the team's inventory..."
    ]
   },
-  "PvP": {
-   "en": "player versus player",
+  "Steuerung": {
+   "en": "control",
    "ex": [
-    "...dominating the arena in intense player versus player...",
-    "...a true test of player versus player skills..."
+    "...superb ball control under heavy pressure...",
+    "...losing control in the center circle..."
    ]
   },
-  "Latenz": {
-   "en": "input latency",
+  "Gameplay": {
+   "en": "gameplay",
    "ex": [
-    "...zero input latency on that reaction...",
-    "...reducing input latency for smoother action..."
+    "...clean and fast-flowing gameplay today...",
+    "...disrupting the opponent's gameplay completely..."
    ]
   },
   "Biolumineszenz": {
    "en": "bioluminescence",
    "ex": [
-    "Bioluminescence allows deep-sea creatures to create their own light.",
-    "Scientists are fascinated by the chemistry of bioluminescence."
+    "Bioluminescence lights up the dark summer forest.",
+    "Many deep-sea creatures use bioluminescence to hunt."
    ]
   },
   "Enzym": {
    "en": "enzyme",
    "ex": [
-    "An enzyme accelerates chemical reactions inside living cells.",
-    "Without this specific enzyme, the reaction would be too slow."
+    "An enzyme speeds up chemical reactions in cells.",
+    "Luciferase is a special enzyme found in fireflies."
    ]
   },
-  "Mimikry": {
-   "en": "mimicry",
+  "Oxidation": {
+   "en": "oxidation",
    "ex": [
-    "Predators sometimes use mimicry to deceive their unsuspecting prey.",
-    "Visual mimicry is a common survival strategy in nature."
+    "Oxidation releases energy during the chemical process.",
+    "The reaction requires oxygen for oxidation to take place."
    ]
   },
-  "Tentakel": {
-   "en": "tentacle",
+  "Pottwal": {
+   "en": "sperm whale",
    "ex": [
-    "The giant squid uses each long tentacle to grab its prey.",
-    "The tentacles are lined with powerful suction cups."
-   ]
-  },
-  "Chitin": {
-   "en": "chitin",
-   "ex": [
-    "Chitin is a tough substance found in the beaks of squids.",
-    "The sharp rings inside the suckers are reinforced by chitin."
-   ]
-  },
-  "Tribüne": {
-   "en": "grandstand",
-   "ex": [
-    "Thousands of cheering supporters filled the grandstand.",
-    "The stadium featured a revolutionary roof over the main grandstand."
+    "The sperm whale dives deep to hunt for giant squids.",
+    "Scientists found hard squid beaks inside the sperm whale."
    ]
   },
   "Flutlichtanlage": {
    "en": "floodlight system",
    "ex": [
-    "The new floodlight system illuminated the pitch perfectly.",
-    "The match started right after the floodlight system was turned on."
+    "The floodlight system turns the dark pitch bright as day.",
+    "Stuttgart installed a modern floodlight system back in 1963."
    ]
   },
-  "Endrunde": {
-   "en": "final round",
+  "Bundesliga": {
+   "en": "Bundesliga",
    "ex": [
-    "Only the regional winners qualified for the final round.",
-    "The final round was contested in single-elimination matches."
-   ]
-  },
-  "Rekordmeister": {
-   "en": "record champion",
-   "ex": [
-    "The record champion defended its trophy with ease.",
-    "No team has won more league titles than the record champion."
+    "The team fights hard every weekend in the Bundesliga.",
+    "Bundesliga clubs compete for the national championship."
    ]
   }
  },
  "sections": {
   "top": {
-   "kicker": "Bundesliga, 13. Spieltag",
-   "title": "Befreiungsschlag im Krisenduell: Führich führt VfB zum Zittersieg",
-   "teaser": "Nach turbulenten Wochen meldet sich der VfB Stuttgart mit einem hart erkämpften 2:1-Erfolg gegen den 1. FC Union Berlin zurück. Ein Platzverweis der Gäste, taktische Frische und ein überragender Chris Führich bringen den ersehnten Wendepunkt.",
+   "kicker": "Bundesliga",
+   "title": "Befreiungsschlag im Schwabenland: Führich erlöst den VfB",
+   "teaser": "Nach zähen Wochen und dem Frust auf europäischer Bühne meldet sich der VfB Stuttgart in der Bundesliga zurück. Beim hart erkämpften 2:1-Arbeitssieg gegen Union Berlin bricht Chris Führich den Bann.",
    "body": [
     {
-     "h": "Neuer Mut durch gezielte Rotation"
+     "h": "Frische Kräfte gegen den Frust"
     },
     {
-     "p": "Die Erleichterung in der Stuttgarter Arena war nach dem Schlusspfiff mit Händen zu greifen. Hinter dem VfB Stuttgart lagen zähe Tage, geprägt von verunsichernden Auftritten, ergebnislosem Ballbesitz und wachsender Unruhe im Umfeld. Auch der 1. FC Union Berlin reiste mit dem Rücken zur Wand ins Schwabenland – beste Voraussetzungen für ein intensives, von Nervosität und Zweikampfhärte geprägtes Duell zweier Mannschaften auf Formsuche. VfB-Cheftrainer Sebastian Hoeneß hatte im Vorfeld die Zeichen der Zeit erkannt und personell an den richtigen Stellschrauben gedreht. Seine Forderung nach mehr Dynamik spiegelte sich in der Startelf wider. Mit frischen Kräften sollte der Stuttgarter Angriffsmaschine wieder jene Durchschlagskraft verliehen werden, die in den vergangenen Wochen oft vermisst worden war."
+     "p": "Die Erleichterung in der Stuttgarter Arena war nach dem Schlusspfiff mit Händen zu greifen. Hinter dem VfB lagen Tage voller Ernüchterung: Drei Niederlagen nacheinander in der Champions League ohne ein einziges eigenes Tor, dazu eine maue Ausbeute von nur einem Sieg aus den vergangenen sechs Pflichtspielen. Die 0:1-Heimpleite gegen den OSC Lille unter der Woche hatte Spuren hinterlassen. Stürmer Deniz Undav fand deutliche Worte, sprach davon, dass man gefühlt am Boden liege und Nackenschlag auf Nackenschlag folge. Umso größer war die Anspannung vor dem 13. Spieltag gegen den kriselnden 1. FC Union Berlin. Eine Niederlage war verboten, ein sogenannter [[Befreiungsschlag]] dringend gefordert."
     },
     {
-     "p": "Tatsächlich zeigte die Maßnahme von Beginn an Wirkung. Stuttgart agierte im [[Pressing]] griffiger, schob die ersten beiden Linien mutig nach vorne und zwang die Berliner zu unkontrollierten Befreiungsschlägen. Zwar fehlte in den ersten Aktionen noch die letzte Präzision im letzten Drittel, doch die Körpersprache stimmte. Angetrieben von einem spielfreudigen Chris Führich übernahm der VfB das Kommando auf dem Rasen. Hoeneß' Plan, durch gezielte [[Rotation]] läuferische Frische gegen das traditionell physisch starke Defensivbollwerk der Köpenicker zu setzen, ging voll auf. Union zog sich tief in die eigene Hälfte zurück, verteidigte im kompakten 5-3-2-Block und lauerte auf Fehler der Hausherren."
+     "p": "Die Marschroute für das Duell mit den Köpenickern stand unter einem klaren Motto: neue Energie. Das Trainerteam entschied sich bewusst für personelle und taktische Anpassungen, um mehr Tempo auf den Platz zu bringen. Nach Abpfiff lautete das einhellige Fazit: Der Plan, frische Beine und geistige Spritzigkeit zu bringen, ging auf. Die Schwaben attackierten den Gegner mit intensivem Anlaufen und versuchten, das zähe Berliner Abwehrbollwerk mit schnellen Verlagerungen auseinanderzuziehen."
     },
     {
-     "h": "Platzverweis bricht das Berliner Bollwerk"
+     "h": "Führich geht voran und bricht den Bann"
     },
     {
-     "p": "Gegen so tief stehende Gegner braucht es Geduld, Spielverlagerungen und Eins-gegen-eins-Duelle auf den Außenbahnen. Führich war genau der [[Flügelspieler]], den dieser Nachmittag verlangte. Der Nationalspieler forderte jeden Ball, zog immer wieder mit Tempo nach innen und riss so Lücken in die Berliner Fünferkette. Die Partie kippte endgültig zu Gunsten der Schwaben, als sich die Gäste durch ein überhartes Einsteigen selbst schwächten. Der folgerichtige [[Platzverweis]] für Union Berlin veränderte die Statik des Spiels grundlegend: Mit einem Mann mehr auf dem Feld fand der VfB die nötigen Räume zwischen den Linien."
+     "p": "Dass der erlösende Sieg glückte, lag zu großen Teilen an Chris Führich. Der quirlige [[Flügelspieler]] übernahm auf der linken Außenbahn von Beginn an Verantwortung. Immer wieder suchte er das direkte Eins-gegen-eins, forderte flache Anspiele und initiierte mutige [[Tiefenlauf|Tiefenläufe]] hinter die Berliner Schnittstellen. Seine dynamischen Vorstöße brachten die Defensive der Gäste ins Wanken. Führich belohnte sich und sein Team für den Aufwand und leitete den Weg zum ersehnten Erfolg ein, der die Fans auf den Rängen aufatmen ließ."
     },
     {
-     "p": "Stuttgart nutzte die Überzahl eiskalt aus. Führich leitete den entscheidenden Treffer mit einem dynamischen Antritt über die linke Außenbahn selbst ein, behauptete das Spielgerät im Dribbling und setzte seine Mitspieler präzise in Szene. Mit der Führung im Rücken schien der Bann gebrochen. Das 2:0 fiel kurz darauf als Resultat permanenter Belagerung des Berliner Sechzehners. Die Stuttgarter zeigten dabei genau die Reife, die Hoeneß gefordert hatte: Statt hektischer Distanzschüsse wurde der Ball geduldig durch die eigenen Reihen zirkuliert, bis der freie Raum am zweiten Pfosten aufging. Zu diesem Zeitpunkt schien die Partie für die Hausherren gelaufen."
+     "p": "Taktisch zeigte der VfB phasenweise genau die Tugenden, die ihn in der Vorsaison so stark gemacht hatten: aggressives [[Gegenpressing]] unmittelbar nach Ballverlust und ein schnelles, direktes Weiterspielen in die offenen Räume. Wenn die Berliner versuchten, über ihr klassisches [[Umschaltspiel]] gefährliche Konter zu setzen, war die Stuttgarter [[Restverteidigung]] meist aufmerksam postiert. Dadurch verhinderten die Gastgeber lange Zeit, dass Union gefährlich in die torgefährliche Zone vordringen konnte."
     },
     {
-     "h": "Zittern in der Schlussphase"
+     "h": "Defensiv-Puzzle nach personellen Rückschlägen"
     },
     {
-     "p": "Wer allerdings glaubte, die dezimierten Eisernen würden sich kampflos geschlagen geben, sah sich getäuscht. Union bewies Moral, nutzte eine Unachtsamkeit in der Stuttgarter [[Restverteidigung]] und kam wie aus dem Nichts zum 1:2-Anschlusstreffer. Plötzlich kehrten die Zweifel der letzten Wochen in die Köpfe der VfB-Profis zurück. Die Stuttgarter verloren für einige Minuten ihre spielerische Linie, verzettelten sich in Ballverlusten und verloren die [[Kompaktheit]] im Zentrum. Jede hohe Hereingabe und jeder weite Einwurf der Berliner sorgte für Hochspannung im Stuttgarter Strafraum."
+     "p": "Dabei waren die Voraussetzungen in der Stuttgarter Defensive alles andere als rosig. Die personellen Ausfälle wogen schwer: Abwehrmann Ramon Hendriks hatte sich gegen Lille verletzt und fällt für das restliche Kalenderjahr komplett aus. Zudem hatte Kollege Ameen Al-Dakhil in den letzten Auftritten mit folgenschweren Unkonzentriertheiten zu kämpfen. Umso wichtiger war es gegen Union Berlin, dass die letzte Kette maximale [[Kompaktheit]] ausstrahlte und unnötige Fehler im Spielaufbau konsequent vermied."
     },
     {
-     "p": "In den hektischen Schlussminuten rettete der VfB das knappe Ergebnis mit beherztem Abwehrkampf über die Zeit. Taktisch gesehen war dieser Auftritt kein Glanzstück über die vollen 90 Minuten, aber genau der ersehnte Schritt nach vorn. Ein sogenannter Egal-wie-Sieg, der den Knoten lösen und neues Selbstvertrauen für die kommenden Aufgaben freisetzen kann. Nach dem Schlusspfiff feierten Fans und Mannschaft den Befreiungsschlag gemeinsam vor der Kurve. Mit den drei Punkten hält der VfB Anschluss an die internationalen Tabellenplätze, während sich die Krise bei Union Berlin nach der erneuten Niederlage weiter verschärft."
+     "p": "Union Berlin machte es dem VfB jedoch keineswegs leicht. Die Gäste verteidigten zeitweise mit einer extrem tief stehenden Formation, die bei gegnerischem Ballbesitz wie eine massive Fünferkette wirkte, bei eigenem Vorstoß jedoch in eine flexible [[Dreierkette]] überging. Trotz des zwischenzeitlichen Gegentreffers behielten die Stuttgarter die Nerven. Sie ließen sich nicht von der Hektik anstecken und retteten das 2:1 über die Zeit – ein echter Arbeitssieg, bei dem das Ergebnis deutlich über der fußballerischen Ästhetik stand."
+    },
+    {
+     "h": "Ruhe vor dem Pokal-Wochenende"
+    },
+    {
+     "p": "Für den VfB Stuttgart kommt dieser Dreier zum perfekten Zeitpunkt. Nach den spöttischen Scharmützeln rund um Expertenkritik von Lothar Matthäus und den Sorgenfalten im Europapokal kehrt am Neckar vorerst Ruhe ein. Mit dem wichtigen Heimsieg hält der Vizemeister der Vorsaison den Anschluss an die oberen Tabellenplätze. Ein weiteres positives Zeichen für die Zukunft gab es ohnehin schon unter der Woche abseits des Rasens: Das 19-jährige Defensivtalent Yanik Spalt verlängerte seinen Vertrag langfristig bis zum Sommer 2031."
+    },
+    {
+     "p": "Am morgigen Sonntag blickt ganz Stuttgart gespannt auf die Auslosung des DFB-Pokal-Viertelfinales. Mit dem Erfolgserlebnis gegen Union im Rücken lässt sich das nächste Kapitel der Saison deutlich gelassener angehen. Der Knoten im Angriff ist zwar noch nicht vollständig geplatzt, doch die Moral und der Kampfgeist stimmen wieder."
     }
    ],
    "sources": [
     "kicker",
     "sportschau.de",
-    "Stuttgarter Nachrichten",
-    "SPORT1"
+    "SWR",
+    "Stuttgarter Nachrichten"
    ],
    "team": "VfB Stuttgart",
-   "ask": "Glaubst du, dass der VfB Stuttgart durch diesen Arbeitssieg nun eine echte Serie starten kann?",
+   "ask": "Was hilft einer Mannschaft nach einer langen Niederlagenserie am meisten: Taktische Umstellungen oder einfach der unbedingte Kampfgeist?",
    "quiz": [
     {
-     "q": "Wie endete das Bundesligaspiel zwischen dem VfB Stuttgart und Union Berlin?",
+     "q": "Welches Ergebnis sicherte sich der VfB Stuttgart am 13. Spieltag gegen den 1. FC Union Berlin?",
      "o": [
-      "2:1 für den VfB Stuttgart",
-      "1:0 für Union Berlin",
-      "3:2 für den VfB Stuttgart"
+      "2:1",
+      "1:0",
+      "3:1"
      ],
      "a": 0
     },
     {
-     "q": "Welches Ereignis spielte dem VfB Stuttgart laut Text entscheidend in die Karten?",
+     "q": "Welcher Abwehrspieler des VfB fällt nach dem Champions-League-Spiel gegen Lille für den Rest des Jahres aus?",
      "o": [
-      "Ein Elfmeter in der 90. Minute",
-      "Ein Eigentor der Berliner",
-      "Ein Platzverweis gegen einen Berliner Spieler"
+      "Ameen Al-Dakhil",
+      "Yanik Spalt",
+      "Ramon Hendriks"
      ],
      "a": 2
     },
     {
-     "q": "Which team won the match in Stuttgart?",
+     "q": "Which team was defeated by VfB Stuttgart this weekend?",
      "o": [
-      "Union Berlin",
-      "VfB Stuttgart",
-      "FC Bayern"
+      "Lille OSC",
+      "1. FC Union Berlin",
+      "Bayern Munich"
      ],
      "a": 1,
      "tag": "English"
     },
     {
-     "q": "In einem Spiel fallen insgesamt 3 Tore. Der Sieger erzielt 2 davon. Welchen Anteil an den Gesamttoren hat das Verliererteam (1 Tor)?",
+     "q": "Der 19-jährige Yanik Spalt hat seinen Vertrag im Dezember 2026 langfristig bis 2031 verlängert. Über wie viele Jahre läuft der Kontrakt ab 2026?",
      "o": [
-      "Genau ein Drittel (circa 33,3 %)",
-      "Genau die Hälfte (50 %)",
-      "Ein Viertel (25 %)"
+      "5 Jahre",
+      "4 Jahre",
+      "6 Jahre"
      ],
      "a": 0,
      "tag": "Rechnen"
     }
    ],
    "kind": "football",
-   "id": "befreiungsschlag-im-krisenduell-fuhrich-fuhrt-vfb-zum-zitter",
+   "id": "befreiungsschlag-im-schwabenland-fuhrich-erlost-den-vfb",
    "image": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Chris_fuehrich.jpg",
     "author": "Jeollo von VfB-exklusiv.de",
@@ -465,324 +551,243 @@
   "news": [
    {
     "kicker": "FC Bayern München",
-    "title": "Alarmstufe Rot in München: Bayern nach Prag-Debakel gefordert",
-    "teaser": "Fünf Gegentore in der Champions League und wachsender Rückstand in der Liga setzen den FC Bayern massiv unter Druck. Vor dem Duell in Hoffenheim plagen Cheftrainer Vincent Kompany zudem neue Personalsorgen.",
+    "title": "Kompany schlägt Alarm: Bayern-Kater nach Prager Fünferpack",
+    "teaser": "Nach der bitteren 3:5-Heimpleite gegen Slavia Prag brennt an der Säbener Straße der Baum. Ausgerechnet vor dem schweren Gastspiel bei der TSG Hoffenheim wachsen nun auch noch die Personalsorgen.",
     "body": [
      {
-      "h": "Defensives Chaos erschüttert die Säbener Straße"
+      "h": "Katerstimmung nach Prager Albtraum"
      },
      {
-      "p": "Die 0:5-Klatsche gegen Sparta Prag wirkt beim FC Bayern München wie ein heftiges Nachbeben. Fünf Gegentreffer in einem internationalen Pflichtspiel offenbarten erhebliche taktische Mängel im Defensivverbund. Vor allem das gegnerische [[Umschaltspiel]] stürzte die Münchner Hintermannschaft von einer Verlegenheit in die nächste. Wenn die gegnerischen Stürmer mit Tempo auf die Abwehrkette zuliefen, fehlte es der Mannschaft von Trainer Vincent Kompany völlig an der nötigen [[Restverteidigung]]."
+      "p": "Fünf Gegentore in einem einzigen europäischen Pflichtspiel: Das 3:5-Debakel in der Champions League gegen Slavia Prag hat den FC Bayern München bis ins Mark erschüttert. Nach diesem historischen Schock herrscht an der Säbener Straße handfeste Krisenstimmung. Rekordnationalspieler Lothar Matthäus sparte nicht mit scharfen Worten und urteilte öffentlich, die Leistung der Münchner sei ein echtes Debakel gewesen. Auch Cheftrainer Vincent Kompany wurde hinter verschlossenen Türen unmissverständlich deutlich. Nach einer detaillierten Videoanalyse sprach der Trainer die gravierenden taktischen Mängel schonungslos an. Vor allem das fehlerhafte Verhalten gegen das aggressive, hohe [[Pressing]] der tschechischen Gäste offenbarte riesige Lücken. Prag nutzte die Unruhe im bayerischen [[Spielaufbau]] gnadenlos aus. Sobald der Ball verloren ging, fehlte der Mannschaft jegliche [[Kompaktheit]]. Die beiden defensiven Mittelfeldspieler wurden mehrfach überspielt, wodurch die hintere Abwehrreihe völlig blank stand und schutzlos in brandgefährliche Kontersituationen geriet."
      },
      {
-      "p": "Die mangelnde [[Kompaktheit]] zwischen Mittelfeld und Abwehrzentrum ermöglichte es den Pragern immer wieder, mit einfachen Schnittstellenpässen Großchancen zu kreieren. Durch das extrem hohe Aufrücken beider Außenverteidiger boten sich auf den Flügeln riesige Räume, die der tschechische Meister eiskalt nutzte. Das Resultat war ein historischer Dämpfer, der intern eine schonungslose Analyse nach sich zog."
+      "h": "Große Personalsorgen vor dem Hoffenheim-Duell"
      },
      {
-      "h": "Verletzungsschock um Olise und offene T-Frage"
+      "p": "Ausgerechnet vor dem kniffligen Bundesliga-Auswärtsspiel bei der TSG Hoffenheim spitzt sich nun auch noch die personelle Lage drastisch zu. Trainer Vincent Kompany wird seinen Matchplan für die Offensive gehörig umbauen müssen, denn Top-Scorer Michael Olise droht auszufallen. Der französische [[Flügelspieler]] hatte sich gegen Prag zwar auf die Zähne gebissen, doch Kompany erklärte nun besorgt, Olise habe mit sehr großen Schmerzen gespielt. Ein Einsatz am Sonntag käme einem unkalkulierbaren Risiko gleich. Zudem steht auch auf der Torwartposition keine Entwarnung an: [[Torhüter]] Jonas Urbig steht nach seiner Schädelprellung weiterhin nicht zur Verfügung, da der Keeper die medizinischen Vorgaben für eine Rückkehr noch nicht vollständig erfüllt hat. Einziger echter Hoffnungsschimmer für den Bayern-Anhang: Angreifer Serge Gnabry hat seine Beschwerden auskuriert und steht unmittelbar vor der Rückkehr in das Aufgebot."
      },
      {
-      "p": "Als wäre die sportliche Schmach nicht genug, droht nun auch noch Michael Olise mit starken Schmerzen für die kommenden Aufgaben auszufallen. Der französische Offensivkünstler, der in dieser Spielzeit zu den wichtigsten Kreativposten zählte, hinterlässt auf dem rechten Flügel eine spürbare Lücke. Hoffnung macht den Anhängern dagegen Torjäger Harry Kane, der nach seiner Pause vor einer baldigen Rückkehr in die Startelf steht und im gegnerischen [[Strafraum]] wieder für die dringend benötigte Torgefahr sorgen soll."
+      "h": "Hoffenheim wittert die Gunst der Stunde"
      },
      {
-      "p": "Gleichzeitig tobt im Tor eine spannende Weichenstellung: Nach internen Abwägungen zeichnet sich eine Grundsatzentscheidung zwischen Jonas Urbig und Sven Ulreich ab. Kompany benötigt auf der Linie absolute Stabilität, um der verunsicherten Viererkette wieder das nötige Selbstvertrauen zu geben. Jede weitere Unsicherheit im Torhüterspiel würde die ohnehin fragile Lage weiter verschärfen."
-     },
-     {
-      "h": "Der BVB enteilt – Sieg in Sinsheim ist Pflicht"
-     },
-     {
-      "p": "Der Druck auf die Münchner wächst auch durch die Konkurrenz in der Bundesliga rasant. Borussia Dortmund bezwang den FC Augsburg dank einer furiosen ersten Halbzeit souverän und setzte sich an der Tabellenspitze vorerst ab. Für den FC Bayern ist die anstehende Auswärtspartie bei der TSG Hoffenheim damit zu einem echten Schlüsselspiel geworden. Wollen die Bayern im Titelrennen nicht frühzeitig empfindlich ins Hintertreffen geraten, hilft am 13. Spieltag nur ein überzeugender Dreier, der die Zweifel vertreibt."
+      "p": "Die Gastgeber aus Sinsheim wittern derweil ihre große Chance. Die TSG Hoffenheim strotzt nach ihrem glanzvollen 4:1-Erfolg in der Europa League beim RSC Anderlecht vor Selbstvertrauen. Vor allem Routinier Andrej Kramaric lauert auf seine nächste Sternstunde: Der kroatische Torjäger ist statistisch gesehen der gefährlichste aktive Bundesligaspieler gegen den FC Bayern und will die Verunsicherung in Münchens Hintermannschaft eiskalt bestrafen. TSG-Trainer Christian Ilzer warnte zwar davor, dass die Bayern wie ein angeschlagener Boxer besonders gefährlich reagieren könnten, dennoch will Hoffenheim den Favoriten mutig attackieren. Für die Münchner geht es um weit mehr als um Schadensbegrenzung nach der Prager Blamage: Trotz aller Rückschläge steht für den Rekordmeister ein beeindruckender Meilenstein im Raum. Seit Januar 2025 hat Bayern kein einziges Auswärtsspiel in der Bundesliga verloren. Hält diese imposante Serie auch in Hoffenheim, stellt der FCB seinen eigenen historischen [[Vereinsrekord]] ein. Dafür muss das bayerische Team allerdings ein deutlich besseres defensives [[Umschaltspiel]] auf den Platz bringen und einfache Ballverluste im Mittelfeld konsequent vermeiden."
      }
     ],
     "sources": [
+     "kicker",
      "WELT",
-     "SPORT1",
-     "Sport Bild",
-     "n-tv.de",
-     "T-Online"
+     "SPORT1"
     ],
     "team": "FC Bayern München",
-    "ask": "Glaubst du, dass der FC Bayern seine Defensivprobleme mit einem neuen Torwart schnell in den Griff bekommen kann?",
+    "ask": "Glaubst du, dass der FC Bayern seine Abwehrprobleme schnell in den Griff bekommt und am Ende trotzdem Meister wird?",
     "quiz": [
      {
-      "q": "Wie viele Gegentore kassierte der FC Bayern München gegen Sparta Prag?",
+      "q": "Wie ging das Champions-League-Heimspiel des FC Bayern gegen Slavia Prag aus?",
       "o": [
-       "Fünf Gegentore",
-       "Drei Gegentore",
-       "Vier Gegentore"
+       "3:5 verloren",
+       "4:1 gewonnen",
+       "0:0 unentschieden"
       ],
       "a": 0
      },
      {
-      "q": "Welcher Rivale siegte gegen den FC Augsburg und vergrößerte damit den Druck auf die Bayern?",
+      "q": "Welcher Offensivspieler steht vor dem Hoffenheim-Spiel vor der Rückkehr in den Bayern-Kader?",
       "o": [
-       "RB Leipzig",
-       "VfB Stuttgart",
-       "Borussia Dortmund"
+       "Michael Olise",
+       "Jonas Urbig",
+       "Serge Gnabry"
       ],
       "a": 2
      },
      {
-      "q": "What is the English word for 'Torwart'?",
+      "q": "Which English term describes a 'Torhüter'?",
       "o": [
-       "Referee",
+       "Striker",
        "Goalkeeper",
-       "Defender"
+       "Referee"
       ],
       "a": 1,
       "tag": "English"
      },
      {
-      "q": "Gegen Prag gab es 5 Gegentore, gegen Hoffenheim peilt Bayern 0 Gegentore an. Wie hoch ist der Unterschied zwischen beiden Werten?",
+      "q": "Beim 3:5 gegen Prag fielen 8 Treffer. Wie viele Tore fielen in den 90 Minuten durchschnittlich pro Halbzeit?",
       "o": [
-       "5 Tore",
+       "4 Tore",
        "3 Tore",
-       "4 Tore"
+       "5 Tore"
       ],
       "a": 0,
       "tag": "Rechnen"
      }
     ],
     "kind": "football",
-    "id": "alarmstufe-rot-in-munchen-bayern-nach-prag-debakel-gefordert",
-    "image": null
-   },
-   {
-    "kicker": "DFB-Frauen",
-    "title": "WM 2027 in Brasilien: Attraktive Gruppe und ideale Anstoßzeiten für Deutschland",
-    "teaser": "Die DFB-Frauen kennen ihre Gegner für das Turnier 2027 am Zuckerhut: Neben Ex-Weltmeister Norwegen warten Südkorea sowie ein Playoff-Sieger. Fans in Deutschland dürfen sich zudem auf fanfreundliche TV-Zeiten freuen.",
-    "body": [
-     {
-      "h": "Skandinavische Power und asiatische Disziplin"
-     },
-     {
-      "p": "Der Fahrplan für die Weltmeisterschaft 2027 in Brasilien steht. Bei der feierlichen [[Auslosung]] zog das deutsche Team eine anspruchsvolle, aber absolut machbare Vorrundengruppe. Mit Norwegen wartet ein alter Bekannter auf die DFB-Auswahl. Die Skandinavierinnen setzen traditionell auf robuste Physis, gefährliche [[Standardsituation|Standardsituationen]] und athletische Stürmerinnen, die mit Vorliebe eine hoch stehende gegnerische [[Viererkette]] attackieren."
-     },
-     {
-      "p": "Ganz anders präsentiert sich der zweite Gruppenrivale Südkorea. Das asiatische Team zeichnet sich durch enorme Laufarbeit, disziplinierte Staffelung gegen den Ball und aggressives [[Pressing]] aus. Komplettiert wird das Teilnehmerfeld durch den Sieger eines Playoff-Duells zwischen Haiti und Ghana. Dieser vierte Kontrahent geht zwar als klarer [[Außenseiter]] ins Turnier, verfügt jedoch über großes Tempo auf den Außenbahnen, was höchste Konzentration in der Rückwärtsbewegung erfordert."
-     },
-     {
-      "h": "Keine Nachtschichten für die deutschen Fans"
-     },
-     {
-      "p": "Eine besonders erfreuliche Nachricht lieferte der von der FIFA offiziell bestätigte Rahmenterminplan: Die deutschen Anhänger bleiben von ungemütlichen Übertragungen mitten in der Nacht verschont. Dank geschickter Ansetzungen in den brasilianischen Küstenstädten finden alle deutschen Vorrundenspiele zur europäischen Primetime am späten Nachmittag oder Abend statt."
-     },
-     {
-      "p": "Für Bundestrainer und Mannschaft bedeutet das zudem angenehmere Rahmenbedingungen vor Ort. Statt bei extrem drückender Mittagshitze anzutreten, werden die Partien unter milderen Abendtemperaturen angepfiffen. Das erleichtert es der Mannschaft, ihr kräfteraubendes [[Gegenpressing]] über die vollen neunzig Minuten durchzuziehen und das gewohnte Tempo vorzugeben."
-     },
-     {
-      "h": "Die Jagd nach dem dritten Stern"
-     },
-     {
-      "p": "Nach den historischen Titelgewinnen in den Jahren 2003 und 2007 peilt der DFB in Südamerika den dritten WM-Triumph der Verbandsgeschichte an. Gelingt der Einzug in die [[K.-o.-Phase]], hält der Turnierbaum allerdings bereits im Achtelfinale hochkarätige Hürden bereit. Die Gruppenphase dient daher als echter Härtetest, um die ideale Balance aus stabiler Defensive und Durchschlagskraft im Angriff zu finden."
-     }
-    ],
-    "sources": [
-     "sportschau.de",
-     "Kicker",
-     "SPORT1",
-     "n-tv.de"
-    ],
-    "team": "Deutschland",
-    "ask": "Glaubst du, dass die DFB-Frauen bei der WM 2027 in Brasilien zu den Topfavoriten auf den Titel gehören?",
-    "quiz": [
-     {
-      "q": "Welche zwei Nationen stehen neben Deutschland und einem Playoff-Sieger bereits als Gruppengegner fest?",
-      "o": [
-       "Spanien und Japan",
-       "Norwegen und Südkorea",
-       "England und Brasilien"
-      ],
-      "a": 1
-     },
-     {
-      "q": "In welchem Land findet die Frauen-Weltmeisterschaft 2027 statt?",
-      "o": [
-       "USA",
-       "Australien",
-       "Brasilien"
-      ],
-      "a": 2
-     },
-     {
-      "q": "Which word is the English translation of 'Weltmeisterschaft'?",
-      "o": [
-       "World Cup",
-       "Super Cup",
-       "League Title"
-      ],
-      "a": 0,
-      "tag": "English"
-     },
-     {
-      "q": "Deutschland gewann 2007 seinen letzten WM-Titel. Wie viele Jahre liegen zwischen 2007 und der Endrunde 2027?",
-      "o": [
-       "15 Jahre",
-       "20 Jahre",
-       "25 Jahre"
-      ],
-      "a": 1,
-      "tag": "Rechnen"
-     }
-    ],
-    "kind": "football",
-    "id": "wm-2027-in-brasilien-attraktive-gruppe-und-ideale-anstosszei",
-    "image": null
+    "id": "kompany-schlagt-alarm-bayern-kater-nach-prager-funferpack",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_73.jpg/960px-FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_73.jpg",
+     "author": "Werner100359",
+     "license": "CC BY-SA 4.0",
+     "file": "FC_Red_Bull_Salzburg_gegen_Bayern_München_(2025-01-06_Testspiel)_73.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_73.jpg",
+     "portrait": true,
+     "subject": "Vincent Kompany"
+    }
    },
    {
     "kicker": "Bundesliga",
-    "title": "4:1-Gala gegen Leipzig: Köln überrollt die Bullen mit Umschalt-Power",
-    "teaser": "Der 1. FC Köln feiert am 13. Spieltag einen sensationellen Kantersieg gegen RB Leipzig. Taktische Disziplin, kompromissloses Gegenpressing und gnadenlose Konter stürzen den Favoriten ins Verderben.",
+    "title": "Dortmunder Zitter-Sieg: Schlotterbeck mahnt trotz Tabellenführung",
+    "teaser": "Borussia Dortmund behauptet mit einem turbulenten 4:2-Erfolg gegen den FC Augsburg die Bundesliga-Spitze. Doch Kapitän Nico Schlotterbeck spricht nach einem kraftlosen zweiten Durchgang Klartext.",
     "body": [
      {
-      "h": "Überfallartiges Pressing schockt die Gäste"
+      "h": "Turbulenter Heimsieg sichert die Tabellenführung"
      },
      {
-      "p": "Mit einer taktischen Meisterleistung hat der 1. FC Köln am 13. Spieltag der Bundesliga für die faustdicke Überraschung des Wochenendes gesorgt. Die Geißböcke fertigten RB Leipzig im heimischen Stadion mit 4:1 ab. Vom Anpfiff weg überraschte Köln die favorisierten Gäste mit einem extrem aggressiven Angriffspressing. Leipzig fand in der Spieleröffnung kaum freie Passwege, verlor wiederholt im ersten Drittel den Ball und geriet defensiv völlig aus den Fugen."
+      "p": "Borussia Dortmund bleibt das Maß aller Dinge in der Fußball-Bundesliga. Am 13. Spieltag feierten die Schwarz-Gelben einen turbulenten 4:2-Heimsieg gegen den FC Augsburg und verteidigten damit erfolgreich die [[Tabellenführung]]. Vor heimischer Kulisse legten die Dortmunder los wie die Feuerwehr und stellten die Weichen früh auf Sieg. Schnelle Kombinationen über die Außenbahnen brachten die bayerischen Schwaben ein ums andere Mal in Bedrängnis. Der Augsburger [[Abwehrriegel]] fand zunächst kein Mittel gegen das variable Angriffsspiel des BVB, der das Geschehen in der gegnerischen Hälfte dominierte. Auf der Gegenseite sorgte bei den Gästen immerhin eine Einwechslung für ein statistisches Ausrufezeichen: Michael Gregoritsch betrat als [[Joker]] den Rasen und absolvierte seine 299. Partie im deutschen Fußball-Oberhaus, womit er David Alaba als alleinigen österreichischen Rekordspieler der Bundesliga ablöste."
      },
      {
-      "p": "Kölns Matchplan ging bis ins kleinste Detail auf: Statt sich tief an den eigenen Sechzehner zurückzuziehen, schoben die Kölner Mittelfeldspieler immer wieder entschlossen nach vorne. Durch dieses hohe Anlaufen zwang man die gegnerische Abwehr zu unkontrollierten langen Bällen, die von den kopfballstarken Kölner Innenverteidigern mühelos abgefangen wurden."
+      "h": "Schwere Beine nach der Champions-League-Schlacht"
      },
      {
-      "h": "Eiskalte Abschlüsse und perfekte Schnittstellenpässe"
+      "p": "Trotz des am Ende klaren Erfolgs offenbarte der Auftritt der Dortmunder jedoch zwei völlig unterschiedliche Gesichter. Nach dem berauschenden Start verflachte die Partie im zweiten Durchgang spürbar, und die Augsburger kamen gefährlich auf. Die Passgenauigkeit ließ nach, die Abstände zwischen Mittelfeld und eigener [[Viererkette]] wurden größer, und die Dortmunder verloren zeitweise die Kontrolle im zentralen Bereich. BVB-Kapitän Nico Schlotterbeck sprach nach dem Schlusspfiff Klartext über den Leistungseinbruch nach der Pause. Der deutsche [[Innenverteidiger]] führte die nachlassenden Kräfte ganz offen auf die enorme Belastung der vergangenen Tage zurück. Erst unter der Woche hatte Dortmund in der Königsklasse eine kräftezehrende Hitzeschlacht gegen Inter Mailand geschlagen, die der BVB nach einem 0:1-Rückstand dank großer Moral noch in einen dramatischen 2:1-Last-Minute-Sieg umbiegen konnte."
      },
      {
-      "p": "Die Vorentscheidung fiel durch schulbuchmäßigen [[Konterfußball]]. Nach Ballgewinnen schaltete der FC blitzschnell über die Flügel um. Mit präzisen Verlagerungen hebelten die Kölner Angreifer die ungeordnete Leipziger [[Abseitsfalle]] mehrfach aus. Die Leipziger Hintermannschaft offenbarte dabei ungewohnte Abstimmungsprobleme, während Köln jeden individuellen Schnitzer mit eiskalter Chancenverwertung bestrafte."
+      "h": "Schlotterbecks Blick nach vorn"
      },
      {
-      "p": "Besonders beeindruckend war die [[Laufbereitschaft]] der Kölner Mannschaft, die fast jeden zweiten Ball für sich verbuchen konnte. RB Leipzig gelang trotz hochkarätig besetzter Offensive lediglich ein einziger Ehrentreffer. Zu keinem Zeitpunkt fanden die Sachsen die nötige Ruhe am Ball, um ihr gewohntes Kombinationsspiel über das Zentrum aufzuziehen."
-     },
-     {
-      "h": "Köln klettert, Leipzig kassiert herben Rückschlag"
-     },
-     {
-      "p": "Für Leipzig bedeutet das 1:4 einen empfindlichen Dämpfer im Kampf um die Spitzenplätze der Bundesliga. Köln hingegen belohnt sich für eine leidenschaftliche Vorstellung mit drei eminent wichtigen Zählern. Die Geißböcke bewiesen eindrucksvoll, wie man einen spielerisch überlegenen Kontrahenten mit mannschaftlicher Geschlossenheit und gnadenloser Zielstrebigkeit im Umschalten bezwingen kann."
+      "p": "Dass die Akkus nach englischen Wochen irgendwann leer sind, überrascht im modernen Profifußball niemanden. Schlotterbeck ordnete die Situation deshalb realistisch ein und betonte, dass Dortmund sich noch nicht als unangefochtener Primus der Liga sehe, der jeden Gegner spielerisch dominiere. Vielmehr sei es in solchen Phasen entscheidend, Spiele auch mit purer Willenskraft und cleverem [[Ergebnismanagement]] nach Hause zu schaukeln. Für die kommenden Wochen blickt der Abwehrchef jedoch äußerst optimistisch nach vorne: 'Unser Kader wird noch besser', kündigte Schlotterbeck selbstbewusst an. Durch die Rückkehr mehrerer verletzter Schlüsselspieler und anstehende Trainingstage ohne Zwischenspiele im Europapokal dürfte Dortmunds Cheftrainer Niko Kovac bald wieder mehr Möglichkeiten für gezielte [[Belastungssteuerung]] haben. Findet die Borussia diese frische Dynamik wieder, wird es für die Verfolger im Titelrennen extrem schwer."
      }
     ],
     "sources": [
-     "Kicker",
+     "kicker",
      "BILD",
      "sportschau.de"
     ],
-    "team": "1. FC Köln",
-    "ask": "War das 4:1 gegen Leipzig für dich die größte Überraschung des bisherigen Bundesliga-Spieltags?",
+    "team": "Borussia Dortmund",
+    "ask": "Kann Borussia Dortmund den Spitzenplatz bis zum Saisonende verteidigen oder sind die Bayern am Ende wieder vorne?",
     "quiz": [
      {
-      "q": "Wie endete das Bundesliga-Duell zwischen dem 1. FC Köln und RB Leipzig?",
+      "q": "Wie endete das Bundesliga-Spiel zwischen Borussia Dortmund und dem FC Augsburg?",
       "o": [
-       "2:1 für Köln",
-       "4:1 für Köln",
-       "3:0 für Leipzig"
+       "2:1 für Dortmund",
+       "4:2 für Dortmund",
+       "2:2 unentschieden"
       ],
       "a": 1
      },
      {
-      "q": "Am wievielten Bundesliga-Spieltag fand die Partie statt?",
+      "q": "Welcher Augsburger absolvierte sein 299. Bundesliga-Spiel und stellte damit einen Österreicher-Rekord auf?",
       "o": [
-       "Am 11. Spieltag",
-       "Am 15. Spieltag",
-       "Am 13. Spieltag"
+       "David Alaba",
+       "Nico Schlotterbeck",
+       "Michael Gregoritsch"
       ],
       "a": 2
      },
      {
-      "q": "Which English word means 'victory'?",
+      "q": "What is the English term for 'Innenverteidiger'?",
       "o": [
-       "Sieg",
-       "Niederlage",
-       "Eckball"
+       "Center back",
+       "Left winger",
+       "Striker"
       ],
       "a": 0,
       "tag": "English"
      },
      {
-      "q": "In der Partie fielen insgesamt 5 Tore (4 durch Köln, 1 durch Leipzig). Welchen Prozentsatz der Tore erzielte der 1. FC Köln?",
+      "q": "Dortmund gewann 4:2 gegen Augsburg und 2:1 gegen Inter Mailand. Wie viele Tore schoss der BVB in diesen beiden Spielen zusammen?",
       "o": [
-       "80 Prozent",
-       "75 Prozent",
-       "60 Prozent"
+       "5 Tore",
+       "6 Tore",
+       "7 Tore"
       ],
-      "a": 0,
+      "a": 1,
       "tag": "Rechnen"
      }
     ],
     "kind": "football",
-    "id": "4-1-gala-gegen-leipzig-koln-uberrollt-die-bullen-mit-umschal",
-    "image": null
+    "id": "dortmunder-zitter-sieg-schlotterbeck-mahnt-trotz-tabellenfuh",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93069.jpg/960px-2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93069.jpg",
+     "author": "Sandro Halank, Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "file": "2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank–069.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93069.jpg",
+     "portrait": true,
+     "subject": "Nico Schlotterbeck"
+    }
    },
    {
     "kicker": "DFB-Team",
-    "title": "Rückkehr in den Fußball-Tempel: Klopp führt DFB-Elf nach Dortmund",
-    "teaser": "Große Emotionen im kommenden Frühjahr: Bundestrainer Jürgen Klopp kehrt mit der Nationalmannschaft an seine frühere Wirkungsstätte zurück. Am 28. März wartet im Signal Iduna Park der Härtetest gegen Belgien.",
+    "title": "Klopps Dortmund-Rückkehr: Im Tempel geht es um das Final Four",
+    "teaser": "Große Emotionen im Signal Iduna Park: Das DFB-Team trägt sein Nations-League-Viertelfinal-Rückspiel gegen Belgien in Dortmund aus. Für Bundestrainer Jürgen Klopp wird es ein echtes Heimspiel.",
     "body": [
      {
-      "h": "Gänsehaut im Westfalenstadion garantiert"
+      "h": "Gänsehaut-Rückkehr für Bundestrainer Klopp"
      },
      {
-      "p": "Die Nachricht elektrisiert die deutschen Fußballfans: Am 28. März tritt die deutsche Nationalmannschaft im Signal Iduna Park zum Prestigeduell gegen Belgien an. Für Bundestrainer Jürgen Klopp ist es ein ganz besonderer Termin im Kalender. Sieben Jahre lang prägte Klopp als Vereinstrainer bei Borussia Dortmund eine Ära, feierte zwei deutsche Meisterschaften und formte ein Team, das mit bedingungslosem Vollgasfußball begeisterte. Nun kehrt er erstmals als DFB-Chef an die Seitenlinie dieses Stadions zurück. Der Vorverkauf für das Länderspiel startet am 26. Januar 2027, und die Ränge dürften bis auf den letzten Platz gefüllt sein. Klopp selbst betonte bereits im Vorfeld, wie extrem er sich auf diesen Abend vor der berühmten Südtribüne freue."
+      "p": "Es ist die Nachricht, die Fußballfans in ganz Deutschland elektrisiert: Die deutsche Fußball-Nationalmannschaft wird ihr entscheidendes Viertelfinal-[[Rückspiel]] in der UEFA Nations League gegen Belgien im Dortmunder Signal Iduna Park austragen. Für [[Bundestrainer]] Jürgen Klopp wird der 28. März zu einer emotionalen Zeitreise. Jahrelang feierte 'Kloppo' auf der Dortmunder Trainerbank legendäre Meisterschaften und Pokaltriumphe, nun kehrt er erstmals als Chef der DFB-Auswahl an seine alte Wirkungsstätte zurück. 'Ich freue mich extrem und kann es kaum abwarten', strahlte Klopp nach der offiziellen Bestätigung des Spielorts. Die gigantische Südtribüne und die einzigartige Kulisse im größten Stadion des Landes sollen der DFB-Elf jenen entscheidenden [[Heimvorteil]] verschaffen, der für den Einzug in das hochkarätig besetzte Final Four Turnier nötig ist."
      },
      {
-      "h": "Klopps taktische Handschrift greift"
+      "h": "Hohe Einsätze gegen die Roten Teufel"
      },
      {
-      "p": "Sportlich steht die Partie gegen die belgischen 'Roten Teufel' sinnbildlich für den Umbruch im DFB-Team. Klopp verlangt von seiner Mannschaft ein aggressives [[Gegenpressing]], das den Gegner bereits im ersten Drittel einschnüren soll. Dabei setzt der Bundestrainer nicht nur auf etablierte Stars, sondern forciert auch die Entwicklung junger Kräfte. Akteure wie Nathaniel Brown drängen über dynamische Aktionen auf der Außenbahn immer stärker in den Fokus. Im modernen [[Umschaltspiel]] kommt den Außenbahnen eine Schlüsselrolle zu: Klopp erwartet von seinen Schützlingen permanente [[Tiefenlauf|Tiefenläufe]], um die gegnerische Abwehrkette auseinanderzuziehen und Räume im Zentrum zu öffnen."
+      "p": "Sportlich wartet auf die deutsche Nationalelf eine echte Bewährungsprobe. Gegen Belgien geht es über zwei Partien im K.-o.-Modus um alles oder nichts. Das Hinspiel findet nur wenige Tage zuvor auf belgischem Boden statt, ehe die Entscheidung in Dortmund fallen muss. Gegen die individuell glänzend besetzten 'Roten Teufel' will Klopp sein Team mit mutigem [[Angriffsfußball]] und hoher Intensität auf den Rasen schicken. Ein Schlüsselspieler in Klopps Planungen ist Jamal Musiala: Der Bundestrainer betonte unlängst, wie wichtig es sei, dem Ausnahmekönner im Mittelfeld die nötigen Freiheiten im [[Dribbling]] zu gewähren, gleichzeitig aber die defensive Absicherung dahinter nicht zu vernachlässigen. Vor heimischem Publikum soll die DFB-Elf von der ersten Minute an das Tempo diktieren und den Gegner durch geschicktes [[Gegenpressing]] gar nicht erst zur Entfaltung kommen lassen."
      },
      {
-      "h": "Defensive Stabilität als Schlüssel gegen Belgien"
+      "h": "Der Schlüssel zur EM-Qualifikation 2028"
      },
      {
-      "p": "Gegen eine spielstarke Auswahl wie Belgien wird es jedoch vor allem auf die defensive Balance ankommen. Eine kompakte [[Doppelsechs]] im Mittelfeld soll die Passwege ins letzte Drittel zustellen und schnelle Konter des Gegners unterbinden. Wenn die eigene Mannschaft hoch aufrückt, entscheidet die Qualität der [[Restverteidigung]] über Erfolg oder Misserfolg. Die Verteidiger müssen das Spieltempo kontrollieren und bei Ballverlust sofort den Raum verdichten, um nicht in Unterzahlsituationen zu geraten. Für Klopp dient dieses Kräftemessen als echter Gradmesser auf dem Weg zu den kommenden Turnieren. Nach Monaten akribischer Aufbauarbeit will die DFB-Elf in Dortmund beweisen, dass die taktischen Abläufe unter höchstem Wettkampfdruck greifen."
+      "p": "Das Duell mit Belgien birgt noch eine weitere, hochspannende Besonderheit: Es entscheidet über den gesamten Fahrplan der Nationalmannschaft auf dem Weg zur Europameisterschaft 2028 in Großbritannien und Irland. Bei der kürzlich im nordirischen Belfast durchgeführten Auslosung kämpften 54 europäische Nationen um ihre Plätze. Allerdings wurden der deutschen Mannschaft gleich zwei unterschiedliche Konstellationen zugewiesen. Je nachdem, ob Deutschland das Viertelfinale gegen Belgien gewinnt oder verliert, landet das Team in einer anderen [[Qualifikationsgruppe]]. Mögliche Duelle mit der Türkei, Aserbaidschan oder Georgien stehen im Raum. Fest steht nur: Die eigentliche EM-Qualifikation startet erst im März 2027. Mit einem Triumph über Belgien in Klopps geliebter Dortmunder Arena will das DFB-Team nicht nur das Ticket für die Endrunde der Nations League lösen, sondern auch ein unmissverständliches Zeichen an die europäische Konkurrenz senden."
      }
     ],
     "sources": [
+     "kicker",
      "T-Online",
-     "Aachener Zeitung",
-     "WELT",
-     "News zur deutschen Nationalmannschaft"
+     "Aachener Zeitung"
     ],
     "team": "Deutschland",
-    "ask": "Glaubst du, dass Jürgen Klopps intensiver Pressingstil auch auf Länderspielebene dauerhaft erfolgreich sein kann?",
+    "ask": "Welches Stadion in Deutschland erzeugt für dich die beste Stimmung bei einem Länderspiel?",
     "quiz": [
      {
-      "q": "An welchem Datum findet das Länderspiel zwischen Deutschland und Belgien in Dortmund statt?",
+      "q": "An welchem Datum findet das Nations-League-Rückspiel gegen Belgien in Dortmund statt?",
       "o": [
        "28. März",
-       "26. Januar",
-       "12. Dezember"
+       "15. Dezember",
+       "13. Februar"
       ],
       "a": 0
      },
      {
-      "q": "Wie viele Jahre lang war Jürgen Klopp zuvor Cheftrainer bei Borussia Dortmund?",
+      "q": "Gegen welche Nation kämpft Deutschland im Nations-League-Viertelfinale um den Einzug ins Final Four?",
       "o": [
-       "Fünf Jahre",
-       "Neun Jahre",
-       "Sieben Jahre"
+       "Frankreich",
+       "Spanien",
+       "Belgien"
       ],
       "a": 2
      },
      {
-      "q": "Which team will play against Germany in Dortmund?",
+      "q": "What does the English word 'stadium' mean in German?",
       "o": [
-       "France",
-       "Belgium",
-       "Spain"
+       "Kabine",
+       "Stadion",
+       "Torlinie"
       ],
       "a": 1,
       "tag": "English"
      },
      {
-      "q": "Der Ticket-Vorverkauf startet am 26. Januar, das Spiel findet am 28. März statt. Wie viele Tage liegen zwischen diesen beiden Daten? (Tipp: Der Januar hat 31 Tage, der Februar im Nicht-Schaltjahr 28 Tage)",
+      "q": "54 Nationen wurden für die EM-Quali gelost. Wie viele Teams wären in jeder Gruppe, wenn man sie auf 9 gleich große Gruppen aufteilt?",
       "o": [
-       "61 Tage",
-       "54 Tage",
-       "70 Tage"
+       "6 Teams",
+       "5 Teams",
+       "7 Teams"
       ],
       "a": 0,
       "tag": "Rechnen"
      }
     ],
     "kind": "football",
-    "id": "ruckkehr-in-den-fussball-tempel-klopp-fuhrt-dfb-elf-nach-dor",
+    "id": "klopps-dortmund-ruckkehr-im-tempel-geht-es-um-das-final-four",
     "image": {
      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/J%C3%BCrgen_Klopp%2C_Liverpool_vs._Chelsea%2C_UEFA_Super_Cup_2019-08-14_04.jpg",
      "author": "Mehdi Bolourian",
@@ -794,78 +799,159 @@
     }
    },
    {
-    "kicker": "Premier League",
-    "title": "Bollwerk an der Anfield Road: Leeds stoppt Liverpools Offensivpower",
-    "teaser": "Taktische Abnutzungsschlacht in Liverpool: Leeds United erkämpft sich an der Anfield Road ein torloses 0:0. Die 'Reds' bissen sich an der massiven Fünferkette der Gäste über 90 Minuten die Zähne aus.",
+    "kicker": "DFB-Frauen",
+    "title": "WM-Losglück für Wücks Elf: Brasilien ruft, die Fans dürfen ausschlafen",
+    "teaser": "Die Vorrundengruppe für die Weltmeisterschaft 2027 in Brasilien steht: Das deutsche Nationalteam trifft auf alte Bekannte und umgeht dank des Spielplans die gefürchteten Nachtschichten.",
     "body": [
      {
-      "h": "Geduldsspiel gegen die weiße Mauer"
+      "h": "Skandinavische Power und asiatische Disziplin"
      },
      {
-      "p": "Der FC Liverpool hat im Rennen um die Spitzenplätze der Premier League wichtige Punkte liegen gelassen. Am 15. Spieltag kam die Mannschaft an der traditionsreichen Anfield Road nicht über ein 0:0 gegen ein extrem diszipliniert auftretendes Leeds United hinaus. Nach zwei vorangegangenen Niederlagen wollten die Gastgeber eigentlich ein Offensivfeuerwerk zünden, trafen jedoch auf einen Gegner, der sich mit jeder Faser gegen die Angriffswellen stemmte. Leeds zog sich von Beginn an in einen tiefen [[Tiefblock]] zurück und machte die Räume im Abwehrzentrum so eng, dass Liverpool kaum Schnittstellen fand."
+      "p": "Die Lose im brasilianischen Turniersaal bescherten der deutschen Frauen-Nationalmannschaft eine extrem spannende Ausgangslage für die WM 2027. In der [[Gruppenphase]] warten mit Norwegen ein echter europäischer Klassiker sowie mit Südkorea ein taktisch disziplinierter Gegner aus Asien. Der vierte Kontrahent wird erst noch über die weltweiten [[Play-offs]] ermittelt. Bundestrainer Christian Wück und sein Trainerteam blicken nach der Ziehung zuversichtlich auf das Turnier in Südamerika, bei dem der dritte Stern für den DFB angepeilt wird."
      },
      {
-      "h": "Zweikämpfe wie im Tennis – Schlag auf Schlag"
+      "p": "Gegen Norwegen erwartet die deutsche Mannschaft vor allem körperliche Präsenz und schnelles Umschaltspiel über die Außenbahnen. Die Südkoreanerinnen wiederum agieren mit einer kompakten [[Kette]] im Defensivblock und setzen auf blitzschnelles [[Pressing]] im Mittelfeldzentrum. Vor der Auslosung war Deutschland in der offiziellen FIFA-Weltrangliste zwar an den USA vorbeigezogen, rutschte jedoch knapp hinter England auf Rang 3 ab. Für die Setzliste reichte die Platzierung dennoch, um vielen Schwergewichten zunächst aus dem Weg zu gehen."
      },
      {
-      "p": "Beobachter verglichen das intensive Geschehen mit einem Tennis-Match: Nach jedem abgewehrten Ball folgte sofort der nächste lange Schlag. Leeds konzentrierte sich fast ausschließlich auf die Destruktion und überließ Liverpool mehr als 65 Prozent Ballbesitz. Sobald die Gastgeber jedoch in die gefährlichen [[Halbraum|Halbräume]] vorstoßen wollten, schnappte die Leeds-Falle zu. Die Gäste agierten mit einer perfekten [[Kettenverschiebung]], sodass die Liverpooler Außenspieler stets gedoppelt wurden. Auch die Präzision im Passspiel litt unter dem permanenten Druck: Liverpools [[Passquote]] im Angriffsdrittel fiel auf unter 75 Prozent, weil die zündende Idee fehlte."
+      "h": "Gute Nachrichten für die deutschen TV-Zuschauer"
      },
      {
-      "h": "Kein Durchkommen in der gegnerischen Box"
+      "p": "Besonders aufatmen durften die heimischen Fans bei der Bekanntgabe des finalen Spielplans durch die FIFA: Anders als bei vergangenen Turnieren auf dem amerikanischen Kontinent drohen den Zuschauern keine Partien mitten in der Nacht. Alle Anstoßzeiten der DFB-Auswahl wurden so gelegt, dass die Übertragungen in Mitteleuropa am Abend oder späten Nachmittag zu sehen sind. Für junge Kickerinnen und Kicker in der Heimat bedeutet das beste Unterhaltung ohne Schlafmangel an Schultagen."
      },
      {
-      "p": "In der Schlussphase warf Liverpool noch einmal alles nach vorne. Flanke um Flanke segelte in den Strafraum, doch die kopfballstarken Verteidiger von Leeds räumten die eigene [[Box]] kompromisslos frei. Selbst die Standardsituationen brachten kaum Gefahr, da Leeds in der [[Zweikampfführung]] die Lufthoheit behielt. Mit diesem hart erkämpften Zähler belohnte sich der Außenseiter für eine leidenschaftliche Defensivleistung, während Liverpool nun vor der Aufgabe steht, gegen tiefstehende Kontrahenten kreativere Lösungen mit Ball zu entwickeln."
+      "p": "Die Generalprobe und Vorbereitung auf das große Weltturnier beginnt bereits im Frühjahr. Im März bestreitet die DFB-Elf ihr erstes [[Länderspiel]] des Kalenderjahres 2027 auf dem Aachener Tivoli, wo es in der UEFA Nations League gegen Schottland geht. Die jüngste Südamerika-Reise, bei der einem furiosen 10:0-Kantersieg gegen Peru eine lehrreiche 1:2-Niederlage in Argentinien folgte, zeigte bereits, woran die Mannschaft feilen muss: mehr defensive Stabilität bei [[Standards]] und noch mehr Effizienz vor dem gegnerischen Gehäuse."
      }
     ],
     "sources": [
-     "sportschau.de",
-     "SPORT1",
-     "Kicker"
+     "kicker"
     ],
-    "team": "FC Liverpool",
-    "ask": "Wie knackt man als Angreifer am besten einen Gegner, der mit allen elf Spielern am eigenen Strafraum verteidigt?",
+    "team": "Deutschland",
+    "ask": "Glaubst du, dass die DFB-Frauen 2027 ihren dritten Weltmeistertitel holen können?",
     "quiz": [
      {
-      "q": "Wie endete die Premier-League-Partie zwischen Liverpool und Leeds United am 15. Spieltag?",
+      "q": "Gegen welche beiden Teams steht Deutschland bei der WM 2027 sicher in der Gruppe?",
       "o": [
-       "1:1",
-       "0:0",
-       "2:0 für Liverpool"
+       "Brasilien und England",
+       "Norwegen und Südkorea",
+       "USA und Argentinien"
       ],
       "a": 1
      },
      {
-      "q": "Wie viel Prozent Ballbesitz hatte der FC Liverpool in dieser Partie?",
+      "q": "In welchem Stadion bestreiten die DFB-Frauen im März 2027 ihr Heimspiel gegen Schottland?",
       "o": [
-       "Über 65 Prozent",
-       "Genau 50 Prozent",
-       "Unter 40 Prozent"
+       "Signal Iduna Park Dortmund",
+       "Allianz Arena München",
+       "Tivoli Aachen"
       ],
-      "a": 0
+      "a": 2
      },
      {
-      "q": "Where did Liverpool play against Leeds United?",
+      "q": "Which country will host the Women's World Cup in 2027?",
       "o": [
-       "Wembley Stadium",
-       "Old Trafford",
-       "Anfield Road"
+       "Brazil",
+       "Norway",
+       "South Korea"
       ],
-      "a": 2,
+      "a": 0,
       "tag": "English"
      },
      {
-      "q": "Liverpool hatte 65 Prozent Ballbesitz. Welchen Ballbesitzanteil hatte Leeds United im Spiel?",
+      "q": "Die DFB-Frauen gewannen gegen Peru mit 10:0 und verloren gegen Argentinien mit 1:2. Wie groß ist die Tordifferenz aus beiden Spielen zusammen?",
       "o": [
-       "45 Prozent",
-       "35 Prozent",
-       "30 Prozent"
+       "+9 Tore",
+       "+8 Tore",
+       "+11 Tore"
       ],
-      "a": 1,
+      "a": 0,
       "tag": "Rechnen"
      }
     ],
     "kind": "football",
-    "id": "bollwerk-an-der-anfield-road-leeds-stoppt-liverpools-offensi",
+    "id": "wm-losgluck-fur-wucks-elf-brasilien-ruft-die-fans-durfen-aus",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0358.jpg/960px-2025-02-25_Fussball%2C_UEFA_Women%27s_Nations_League%2C_Deutschland_-_%C3%96sterreich_STP_0358.jpg",
+     "author": "Steffen Prößdorf",
+     "license": "CC BY-SA 4.0",
+     "file": "2025-02-25_Fussball,_UEFA_Women's_Nations_League,_Deutschland_-_Österreich_STP_0358.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:2025-02-25_Fussball,_UEFA_Women%27s_Nations_League,_Deutschland_-_%C3%96sterreich_STP_0358.jpg",
+     "portrait": false,
+     "subject": "Christian Wück"
+    }
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Nullnummer an der Anfield Road: Leeds stoppt Liverpools Tormaschine",
+    "teaser": "Der FC Liverpool kommt nach zwei Pleiten nicht über ein 0:0 gegen Leeds United hinaus. In einem wilden Schlagabtausch verhindern starke Abwehrreihen die Tore.",
+    "body": [
+     {
+      "h": "Ein Hin und Her wie auf dem Tennisplatz"
+     },
+     {
+      "p": "Wer an der traditionsreichen Anfield Road ein gemächliches Abtasten erwartet hatte, wurde schnell eines Besseren belehrt. Im Premier-League-Duell des 15. Spieltags entwickelte sich zwischen dem FC Liverpool und Aufsteiger Leeds United eine rasante Begegnung mit zahllosen Umschaltmomenten. Medien verglichen den offenen Schlagabtausch treffend mit einem hochklassigen Tennis-Match: Nach jedem Ballgewinn flog das Spielgerät ohne langes Mittelfeldgeplänkel postwendend in die gefährliche Zone."
+     },
+     {
+      "p": "Liverpool drängte nach zuletzt zwei Niederlagen in Serie vehement auf Wiedergutmachung. Spielmacher Florian Wirtz, der vor wenigen Tagen noch für seine starken Leistungen in Englands Eliteklasse ausgezeichnet worden war, stand dabei unter permanenter Bewachung. Leeds setzte auf aggressive [[Manndeckung]] gegen die kreative Schaltzentrale der Reds und verhinderte geschickt, dass Wirtz die tödlichen Pässe in die [[Schnittstelle]] schlagen konnte."
+     },
+     {
+      "h": "Rettungstaten auf der Linie und eiskalte Konter"
+     },
+     {
+      "p": "Trotz optischer Überlegenheit der Hausherren blieb Leeds im [[Umschaltspiel]] brandgefährlich. Bei den Kontern der Gäste musste Liverpools Defensive mehrfach in höchster Not klären. Verteidiger beider Mannschaften warfen sich aufopferungsvoll in die Schüsse und klärten gleich mehrfach auf der Torlinie. Es fehlte den Angreifern im [[Strafraum]] an der allerletzten Präzision, während die Torhüter mit starken Paraden die Null festhielten."
+     },
+     {
+      "p": "Für Leeds United bedeutet der Punktgewinn beim Meisterschaftsanwärter einen weiteren prestigeträchtigen Meilenstein in einer starken Hinrunde. Liverpool hingegen muss sich den Vorwurf gefallen lassen, die enorme Feldüberlegenheit nicht in klare Treffer umgemünzt zu haben. Wenn der entscheidende [[Abschluss]] fehlt, nützt auch die beste Ballbesitzstatistik nichts – an der Anfield Road herrscht nach drei Ligapartien ohne Sieg nun vorweihnachtlicher Druck."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "sportschau.de",
+     "SPORT1"
+    ],
+    "team": "FC Liverpool",
+    "ask": "Woran liegt es, wenn Topteams gegen Außenseiter trotz vieler Chancen torlos bleiben?",
+    "quiz": [
+     {
+      "q": "Wie endete das Duell zwischen dem FC Liverpool und Leeds United am 15. Spieltag?",
+      "o": [
+       "1:1 Unentschieden",
+       "0:0 Unentschieden",
+       "1:0 Heimsieg für Liverpool"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher deutsche Nationalspieler in Liverpools Reihen wurde im Mittelfeld eng bewacht?",
+      "o": [
+       "Jamal Musiala",
+       "Kai Havertz",
+       "Florian Wirtz"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What color do the players of Liverpool FC wear at home?",
+      "o": [
+       "Blue",
+       "Red",
+       "Yellow"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Liverpool holte aus den vorherigen 2 Partien 0 Punkte und nun 1 Punkt gegen Leeds. Wie viele Punkte holte das Team im Schnitt aus diesen 3 Spielen?",
+      "o": [
+       "Etwa 0,33 Punkte pro Spiel",
+       "Genau 0,5 Punkte pro Spiel",
+       "Genau 1 Punkt pro Spiel"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "nullnummer-an-der-anfield-road-leeds-stoppt-liverpools-torma",
     "image": {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Liverpool_anfield_road_stadium.jpg/960px-Liverpool_anfield_road_stadium.jpg",
      "author": "Arne Müseler",
@@ -877,151 +963,158 @@
     }
    },
    {
-    "kicker": "La Liga",
-    "title": "Flick-Elf unaufhaltsam: Barcelona siegt souverän bei Málaga",
-    "teaser": "Nächster Schritt Richtung Titel: Der FC Barcelona setzt seine Erfolgsserie in La Liga fort. Beim 2:0-Auswärtssieg in Málaga dominierten die Katalanen das Geschehen dank perfekter Ballzirkulation.",
+    "kicker": "Europa League",
+    "title": "Anderlecht rasiert: Asllanis Viererpack-Show beflügelt die TSG",
+    "teaser": "Mit einer fabelhaften Gala stürmt die TSG Hoffenheim zu einem 4:1-Erfolg in Brüssel. Fisnik Asllani belohnt das Vertrauen von Trainer Christian Ilzer und schießt die Kraichgauer vor dem Bayern-Kracher warm.",
     "body": [
      {
-      "h": "Katalanische Ballkontrolle von der ersten Minute"
+      "h": "Eruption auf dem Rasen nach Kabinen-Vorahnung"
      },
      {
-      "p": "Der FC Barcelona bleibt in der spanischen Liga das Maß aller Dinge. Am 16. Spieltag gaben sich die Schützlinge von Trainer Hansi Flick beim Auswärtsspiel gegen den FC Málaga keine Blöße und fuhren einen verdienten 2:0-Erfolg ein. Barcelona kontrollierte die Partie vom Anpfiff weg mit präzisem [[Positionsspiel]] und schnürte den Tabellenletzten phasenweise am eigenen Strafraum ein. Während rund um den Klub Berichte über eine vorzeitige Vertragsverlängerung von Flick kursieren, bewiesen seine Profis auf dem Rasen einmal mehr, wie verinnerlicht die taktischen Mechanismen inzwischen sind."
+      "p": "Es war ein magischer Europapokal-Abend im traditionsreichen Brüsseler Stadion: Die TSG 1899 Hoffenheim fertigte den belgischen Rekordmeister RSC Anderlecht mit 4:1 ab und untermauerte ihre Ambitionen in der Europa League. Zur großen Leitfigur des Auswärtserfolgs schwang sich Stürmer Fisnik Asllani auf, der die gegnerische Abwehr fast im Alleingang zerlegte. Trainer Christian Ilzer verriet nach dem Schlusspfiff mit einem Schmunzeln, dass er die sportliche Explosion seines Angreifers schon bei der Ansprache in der Kabine gespürt habe."
      },
      {
-      "h": "Schnittstellenpässe hebeln Málagas Riegel aus"
+      "p": "Asllani überzeugte nicht nur durch seine gnadenlose Kaltschnäuzigkeit vor dem Tor, sondern glänzte als unermüdlicher Anläufer. Mit klugem [[Anlaufverhalten]] zwang er Anderlechts Innenverteidiger immer wieder zu riskanten Pässen. Ein eroberter Ball, vom Stürmer selbst spitzbübisch als 'Ballklau' betitelt, leitete einen der Treffer perfekt ein. Für den jungen Stürmer ging damit ein Kindheitstraum in Erfüllung, den er mit dem Spielball unter dem Arm sichtlich genoss."
      },
      {
-      "p": "Málaga versuchte, mit zwei dichten Viererketten gegen das katalanische Starensemble gegenzuhalten. Doch Barcelonas variabler [[Ballbesitzfußball]] fand immer wieder Lücken. Die Außenspieler hielten das Spiel extrem breit, wodurch sich im Zentrum Räume für vertikale [[Schnittstellenpass|Schnittstellenpässe]] öffneten. Sobald Málaga versuchte, die eigene [[Pressinglinie]] etwas weiter nach vorne zu schieben, nutzte Barça die Tiefe mit präzisem Direktspiel aus. Vor beiden Toren agierte der Spitzenreiter eiskalt: Kurze Kombinationen über die Flügel hebelten die gegnerische Deckung aus, ehe im Zentrum der entscheidende Pass verwertet wurde."
+      "h": "Reifeprüfung ohne den Rekordtorschützen"
      },
      {
-      "h": "Verdiente Punkte auf dem Weg zur Meisterschaft"
+      "p": "Besonders bemerkenswert an diesem Schützenfest: Die Hoffenheimer mussten komplett ohne ihren etatmäßigen Leader Andrej Kramaric auskommen. Der kroatische Ausnahmekönner, der in der Bundesliga mehr Tore gegen den FC Bayern erzielt hat als jeder andere aktive Profi, wurde geschont. Dass die TSG das Tempo und die spielerische Struktur auch ohne ihren Kapitän hochhielt, beweist die taktische Weiterentwicklung unter Ilzer. Die [[Doppelsechs]] im Mittelfeld sicherte clever ab, während die Flügelspieler schnelle [[Tiefenläufe]] starteten."
      },
      {
-      "p": "Auch in der Defensive ließ Barcelona nichts anbrennen. Die Innenverteidiger schoben weit über die Mittellinie auf und stellten eine funktionierende [[Abseitsfalle]], sodass Málagas Konterversuche fast ausnahmslos bereits im Keim erstickt wurden. Mit nunmehr 16 absolvierten Partien untermauert Barcelona seine Spitzenposition im spanischen Oberhaus. Flick zeigte sich nach dem Schlusspfiff hochzufrieden mit der Ernsthaftigkeit, mit der seine Mannschaft die Pflichtaufgabe gemeistert hatte: Ohne unnötigen Kräfteverschleiß, aber mit maximaler taktischer Reife sicherte sich Barça die nächsten drei Zähler."
+      "p": "Durch den Dreier klettern die Kraichgauer in der Gesamttabelle der Europa League weit nach oben und haben den direkten Einzug ins [[Achtelfinale]] fest im Blick. Viel Zeit zum Jubeln bleibt allerdings nicht: Am Sonntag wartet in der Bundesliga der kriselnde FC Bayern München in Sinsheim. Nach dem Frust über die eigenen Abwehrschnitzer aus den Vormonaten reist Hoffenheim mit gewaltigem Selbstvertrauen an – und hat gezeigt, dass die Mannschaft jeden Gegner defensiv wie offensiv auseinandernehmen kann."
      }
     ],
     "sources": [
-     "Kicker",
-     "Transfermarkt",
-     "Sport Bild"
+     "kicker"
     ],
-    "team": "FC Barcelona",
-    "ask": "Macht es für einen Spitzenklub mehr Sinn, geduldig Ballbesitz zu halten oder nach Ballgewinn sofort volles Risiko zu gehen?",
+    "team": "TSG 1899 Hoffenheim",
+    "ask": "Traust du Hoffenheim nach dieser Gala auch einen Heimsieg gegen die Bayern zu?",
     "quiz": [
      {
-      "q": "Wie ging das La-Liga-Spiel zwischen dem FC Málaga und dem FC Barcelona aus?",
+      "q": "Wie endete das Europa-League-Spiel der TSG Hoffenheim beim RSC Anderlecht?",
       "o": [
-       "1:2",
-       "0:2",
-       "0:0"
-      ],
-      "a": 1
-     },
-     {
-      "q": "Der wievielte Spieltag der Saison 2026/27 wurde in La Liga absolviert?",
-      "o": [
-       "16. Spieltag",
-       "13. Spieltag",
-       "20. Spieltag"
+       "4:1 für Hoffenheim",
+       "2:0 für Anderlecht",
+       "3:3 Unentschieden"
       ],
       "a": 0
      },
      {
-      "q": "Who is the head coach of FC Barcelona in this match?",
+      "q": "Welcher wichtige Hoffenheimer Offensivstar fehlte beim Auswärtssieg in Brüssel?",
       "o": [
-       "Pep Guardiola",
-       "Jürgen Klopp",
-       "Hansi Flick"
+       "Wout Weghorst",
+       "Grischa Prömel",
+       "Andrej Kramaric"
       ],
-      "a": 2,
+      "a": 2
+     },
+     {
+      "q": "In which city did TSG Hoffenheim play against RSC Anderlecht?",
+      "o": [
+       "Paris",
+       "Brussels",
+       "Berlin"
+      ],
+      "a": 1,
       "tag": "English"
      },
      {
-      "q": "In einer La-Liga-Saison gibt es insgesamt 38 Spieltage. 16 Spieltage sind absolviert. Wie viele Spieltage stehen noch aus?",
+      "q": "Hoffenheim erzielte beim 4:1-Sieg vier Tore in einem Spiel. Wie viele Tore erzielt das Team rechnerisch pro 45 Minuten?",
       "o": [
-       "22 Spieltage",
-       "24 Spieltage",
-       "18 Spieltage"
+       "1 Tor pro Halbzeit",
+       "2 Tore pro Halbzeit",
+       "3 Tore pro Halbzeit"
       ],
-      "a": 0,
+      "a": 1,
       "tag": "Rechnen"
      }
     ],
     "kind": "football",
-    "id": "flick-elf-unaufhaltsam-barcelona-siegt-souveran-bei-malaga",
+    "id": "anderlecht-rasiert-asllanis-viererpack-show-beflugelt-die-ts",
     "image": {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2022_Hansi_Flick_%28cropped%29.jpg/960px-2022_Hansi_Flick_%28cropped%29.jpg",
-     "author": "Steffen Prößdorf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Fisnik_Asllani.jpg/960px-Fisnik_Asllani.jpg",
+     "author": "Artur Kraus",
      "license": "CC BY-SA 4.0",
-     "file": "2022_Hansi_Flick_(cropped).jpg",
-     "descUrl": "https://commons.wikimedia.org/wiki/File:2022_Hansi_Flick_(cropped).jpg",
+     "file": "Fisnik_Asllani.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Fisnik_Asllani.jpg",
      "portrait": true,
-     "subject": "Hansi Flick"
+     "subject": "Fisnik Asllani"
     }
    }
   ],
   "transfers": [
    {
     "status": "GERÜCHT",
-    "title": "Arsenal baggert an Leipzigs Nusa",
-    "text": "FC-Arsenal-Coach Mikel Arteta hat auf die Spekulationen um Antonio Nusa von RB Leipzig reagiert. Der norwegische Flügelstürmer steht bei mehreren europäischen Topklubs ganz oben auf dem Wunschzettel.",
+    "title": "Abschiedsgedanken bei Michael Olise?",
+    "text": "Übereinstimmenden Medienberichten zufolge soll Offensivkünstler Michael Olise eine Veränderung anstreben und über einen Abschied vom FC Bayern nachdenken. Ob der Rekordmeister seinen Leistungsträger im Winter oder Sommer ziehen lassen würde, gilt als extrem fraglich.",
+    "source": "fussballdaten.de"
+   },
+   {
+    "status": "HEISS",
+    "title": "Bayern verhandelt über Stürmer-Talent Tresoldi",
+    "text": "Der FC Bayern hat eine erste Entscheidung im Poker um U21-Nationalstürmer Nicolo Tresoldi getroffen. Der Angreifer soll einem Wechsel nach München sehr offen gegenüberstehen, während der Rekordmeister die Optionen für das Winter-Transferfenster prüft.",
+    "source": "Sky.de"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Arteta reagiert auf Nusa-Gerüchte",
+    "text": "Arsenal-Trainer Mikel Arteta hat sich zu den Spekulationen um RB Leipzigs Tempodribbler Antonio Nusa geäußert. Der Premier-League-Klub soll großes Interesse an dem norwegischen Flügelstürmer zeigen.",
     "source": "fussballdaten.de"
    },
    {
     "status": "GERÜCHT",
-    "title": "Stiller vor Wechsel im Sommer?",
-    "text": "VfB-Mittelfeldstratege Angelo Stiller hat seine Berateragentur gewechselt. Der Schritt sorgt für neue Spekulationen über einen möglichen Abschied aus Stuttgart zum Saisonende.",
+    "title": "Signalwirkung beim VfB: Stiller offen für Wechsel",
+    "text": "Nach einer Trennung von seiner bisherigen Berateragentur kursieren neue Spekulationen um VfB-Mittelfeldregisseur Angelo Stiller. Der deutsche Nationalspieler gilt international als begehrt und könnte für neue Angebote bereit sein.",
     "source": "n-tv.de"
    },
    {
-    "status": "HEISS",
-    "title": "Tresoldi im Fokus des FC Bayern",
-    "text": "U21-Nationalstürmer Nicolò Tresoldi zeigt sich offen für einen Wechsel an die Säbener Straße. Der FC Bayern prüft die Personalie für die kommenden Transferfenster ganz genau.",
-    "source": "Sky.de"
-   },
-   {
-    "status": "FIX",
-    "title": "Como bestätigt Klausel für Real-Talent Paz",
-    "text": "Der Präsident von Como 1907 hat bestätigt, dass Real Madrid über eine feste Rückkaufoption für Spielmacher Nico Paz verfügt. Die Königliche Führung beobachtet seine starke Entwicklung in Italien.",
-    "source": "Transfermarkt"
+    "status": "GERÜCHT",
+    "title": "BVB prüft Option in der Premier League",
+    "text": "Borussia Dortmund soll die Fühler nach einem gestandenen Profi aus der englischen Premier League ausgestreckt haben, um den Kader für die Rückrunde punktuell zu verstärken.",
+    "source": "sport.de"
    },
    {
     "status": "GERÜCHT",
-    "title": "Absage: Flick hakt Schlotterbeck ab",
-    "text": "Hansi Flick plant beim FC Barcelona offenbar keinen Vorstoß für Dortmunds Innenverteidiger Nico Schlotterbeck. Barca setzt in der Defensive vorerst auf andere Profile.",
-    "source": "T-Online"
+    "title": "Keine Bayern-Rückkehr für Lewandowski",
+    "text": "Der FC Bayern München hat Gerüchte über eine spektakuläre Rückholaktion von Torjäger Robert Lewandowski deutlich zurückgewiesen. Ein solcher Transfer sei an der Säbener Straße überhaupt kein Thema.",
+    "source": "n-tv.de"
    }
   ],
   "rekorde": [
    {
     "big": "103.000",
-    "title": "Der Jahrhundert-Rekord im Neckarstadion",
-    "teaser": "Im heutigen Heimstadion des VfB Stuttgart strömten einst über 100.000 Menschen zu einem einzigen Fußballspiel.",
+    "title": "Zuschauer-Gigant im Neckarpark",
+    "teaser": "Vor dem Umbau zu einer reinen Fußballarena strömten über 100.000 Menschen in das Stuttgarter Neckarstadion.",
     "body": [
      {
-      "p": "Die heutige MHPArena im Stuttgarter Neckarpark blickt auf eine traditionsreiche Geschichte zurück. Erbaut zwischen 1929 und 1933, bot die Arena damals Deutschlands erste [[Tribüne]] mit einem freitragenden Dach aus Stahlbeton. Nach dem Zweiten Weltkrieg nutzten US-Soldaten die Anlage zunächst für Baseballspiele, ehe sie 1949 offiziell in Neckarstadion umbenannt wurde. Kurz darauf folgte ein bis heute bestehender Meilenstein des deutschen Fußballs."
+      "p": "Die heutige MHPArena im Stuttgarter Neckarpark blickt auf eine faszinierende Geschichte voller Bestmarken zurück. Die Heimspielstätte des Bundesligisten VfB Stuttgart fasst in der modernen Konfiguration exakt 60.058 Zuschauer. Doch in den Nachkriegsjahrzehnten bot die traditionsreiche Schüssel noch weit größeren Menschenmassen Platz."
      },
      {
-      "p": "Am 22. November 1950 trug die deutsche Nationalmannschaft im Neckarstadion das erste offizielle Länderspiel nach Kriegsende gegen die Schweiz aus. Unglaubliche 103.000 Zuschauer verfolgten die Partie live vor Ort – eine historische Rekordkulisse. Auch im Vereinsfußball sorgte die Schüssel für Furore: 1949 sahen 92.000 Fans das Endspiel um die deutsche Meisterschaft zwischen Mannheim und Dortmund. Im Sommer 1963 baute die Stadt schließlich eine moderne [[Flutlichtanlage]] ein, um die Zulassung des VfB Stuttgart für die neugegründete Bundesliga abzusichern. Nach diversen Modernisierungen fasst das Stadion heute exakt 60.058 Fans."
+      "p": "Am 22. November 1950 wurde eine bis heute legendäre Rekordmarke aufgestellt: Das allererste deutsche Nachkriegsländerspiel gegen die Schweiz verfolgten sage und schreibe 103.000 Zuschauer live vor Ort. Um dem enormen Fan-Ansturm damals gerecht zu werden, wurden temporäre Holztribünen errichtet. Nach weiteren Ausbauten der Stehplatzränge in der Cannstatter und Untertürkheimer Kurve besaß das damalige Neckarstadion zeitweise eine reguläre Kapazität von annähernd 100.000 Plätzen."
+     },
+     {
+      "p": "Auch im deutschen Boxsport setzte die Arena Maßstäbe: Im Jahr 1939 sahen über 60.000 Besucher den Kampf zwischen Max Schmeling und Adolf Heuser – eine bis heute unerreichte Bestmarke für deutsche Boxveranstaltungen. Im Sommer 1963 folgte ein weiterer Meilenstein: Um die Auflagen für die neugegründete Bundesliga zu erfüllen, installierte die Stadt kurzfristig eine moderne Flutlichtanlage."
      }
     ],
-    "ask": "Könntest du dir vorstellen, ein Fußballspiel zwischen 100.000 stehenden Fans zu erleben?",
+    "ask": "Sollten moderne Stadien lieber riesige Stehplatzränge für mehr Zuschauer haben oder nur noch Sitzplätze bieten?",
     "quiz": [
      {
-      "q": "Wie viele Zuschauer sahen das Nachkriegs-Länderspiel gegen die Schweiz im Jahr 1950 im Neckarstadion?",
+      "q": "Wie viele Zuschauer sahen das Länderspiel gegen die Schweiz im November 1950 im Neckarstadion?",
       "o": [
-       "60.058 Zuschauer.",
-       "80.000 Zuschauer.",
-       "103.000 Zuschauer."
+       "80.000 Zuschauer",
+       "103.000 Zuschauer",
+       "60.058 Zuschauer"
       ],
-      "a": 2
+      "a": 1
      },
      {
-      "q": "Which German club plays its home games in the MHPArena today?",
+      "q": "Which sport was played in the stadium during the record match in 1950?",
       "o": [
-       "VfB Stuttgart.",
-       "Borussia Dortmund.",
-       "FC Schalke 04."
+       "Soccer",
+       "Ice hockey",
+       "Basketball"
       ],
       "a": 0,
       "tag": "English"
@@ -1032,7 +1125,7 @@
      "Wikipedia"
     ],
     "kind": "rekord",
-    "id": "der-jahrhundert-rekord-im-neckarstadion",
+    "id": "zuschauer-gigant-im-neckarpark",
     "image": {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Stuttgart_stadium.jpg/960px-Stuttgart_stadium.jpg",
      "author": "Arne Müseler",
@@ -1045,33 +1138,36 @@
    },
    {
     "big": "35 Titel",
-    "title": "Die Rekordjagd nach der Meisterschale",
-    "teaser": "Seit 1903 kämpfen deutsche Männerteams um die Meisterschaft, doch ein Klub dominiert die Bestenliste wie kein anderer.",
+    "title": "Münchens historische Meisterserie",
+    "teaser": "Der FC Bayern München thront mit 35 nationalen Meisterschaften an der Spitze der deutschen Rekordlisten.",
     "body": [
      {
-      "p": "Die Geschichte der deutschen Meisterschaft begann im Jahr 1903 mit dem VfB Leipzig als allererstem Titelträger. Bis zur Einführung der Bundesliga zur Saison 1963/64 ermittelten die Regionalmeister den Champion in spannenden [[Endrunde|Endrunden]], die überwiegend im K.-o.-System ausgespielt wurden. Über viele Jahrzehnte thronte der 1. FC Nürnberg an der Spitze, bis er 1987 nach 62 Jahren Regentschaft als Rekordhalter abgelöst wurde."
+      "p": "Die Deutsche Fußballmeisterschaft der Männer wird seit 1903 ausgespielt, der allererste Titelträger war der VfB Leipzig. Über Jahrzehnte hinweg führte der 1. FC Nürnberg das historische Ranking an. Doch im Jahr 1987 begann eine Wachablösung: Nach 62 Nürnberger Rekordjahren übernahm der FC Bayern München die Führung in der ewigen Bestenliste und baute seinen Vorsprung bis heute uneinholbar auf 35 Meisterschaften aus."
      },
      {
-      "p": "Neuer und unangefochtener [[Rekordmeister]] ist der FC Bayern München mit inzwischen 35 gewonnenen Meisterschaften. Zudem setzten die Münchner eine weitere historische Bestmarke: In der Saison 2014/15 holte der Verein als erster Klub überhaupt die Meisterschaft der Männer und der Frauen im selben Spieljahr – ein Kunststück, das der Verein mehrfach wiederholen konnte. Bei den Frauen teilt sich Bayern den Spitzenwert seit Bundesliga-Gründung mit dem 1. FFC Frankfurt und dem VfL Wolfsburg (je sieben Titel). Den ewigen Rekord im Frauenfußball hält dagegen Turbine Potsdam mit zwölf Meisterschaften."
+      "p": "Bis zur Einführung der [[Bundesliga]] im Sommer 1963 wurde der Meister in einer bundesweiten Endrunde im Pokal-Modus ermittelt. Oftmals entschieden K.-o.-Spiele auf neutralen Plätzen über den Titelgewinn. Erst mit der eingleisigen Liga traten die besten Clubs Deutschlands Woche für Woche in Hin- und Rückspielen gegeneinander an. Parallel ermittelte der DFV von 1949 bis 1991 mit der DDR-Oberliga eigene Meister, ehe die ostdeutschen Spitzenvereine integriert wurden."
+     },
+     {
+      "p": "Den Münchnern gelang zudem ein historisches Novum im Vereinsfußball: In der Saison 2014/15 holten sowohl die Männer als auch die Frauenmannschaft die Meisterschaft – dieses Kunststück gelang danach noch mehrfach. Zuvor hatte nur der VfL Wolfsburg beide Trophäen gewonnen, allerdings in unterschiedlichen Spielzeiten."
      }
     ],
-    "ask": "Findest du es spannend, wenn ein Verein so viele Titel sammelt, oder wünschst du dir mehr Abwechslung?",
+    "ask": "Glaubst du, dass jemals wieder ein anderer Verein die 35 Meisterschaften der Bayern einholen kann?",
     "quiz": [
      {
-      "q": "Welcher Verein war bis 1987 für 62 Jahre deutscher Rekordmeister?",
+      "q": "In welchem Jahr löste der FC Bayern München den 1. FC Nürnberg als Rekordmeister ab?",
       "o": [
-       "VfB Leipzig.",
-       "1. FC Nürnberg.",
-       "VfL Wolfsburg."
+       "1963",
+       "1987",
+       "2014"
       ],
       "a": 1
      },
      {
-      "q": "Who was the very first German football champion in 1903?",
+      "q": "What kind of trophy is awarded to the champion of the soccer league?",
       "o": [
-       "VfB Leipzig.",
-       "Bayern Munich.",
-       "Borussia Dortmund."
+       "Championship title",
+       "Olympic medal",
+       "Tennis racket"
       ],
       "a": 0,
       "tag": "English"
@@ -1082,7 +1178,7 @@
      "Wikipedia"
     ],
     "kind": "rekord",
-    "id": "die-rekordjagd-nach-der-meisterschale",
+    "id": "munchens-historische-meisterserie",
     "image": {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Frankfurter_Buchmesse_2015_-_Meisterschale.JPG/960px-Frankfurter_Buchmesse_2015_-_Meisterschale.JPG",
      "author": "JCS",
@@ -1096,34 +1192,37 @@
   ],
   "wissen": [
    {
-    "big": "Tödliche Falle",
-    "title": "Wie Glühwürmchen mit Lichtsignalen jagen",
-    "teaser": "Leuchtkäfer nutzen ihr kaltes Licht nicht nur zur Partnersuche, sondern manche Arten auch als gemeine Finte für Beutetiere.",
+    "big": "2000 Arten",
+    "title": "Eiskaltes Licht im Sommerwald",
+    "teaser": "Leuchtkäfer erzeugen fast ohne Abwärme ihr eigenes Licht, um nachts Signale auszutauschen.",
     "body": [
      {
-      "p": "In lauen Sommernächten zwischen Juni und Juli bieten Glühwürmchen in Mitteleuropa ein faszinierendes Naturschauspiel. Weltweit existieren rund 2000 Arten dieser Käferfamilie. Das Phänomen, bei dem Lebewesen Licht selbst erzeugen, nennt man [[Biolumineszenz]]. Im Hinterleib der Insekten reagiert der Stoff Luciferin mithilfe des Katalysator-[[Enzym|Enzyms]] Luciferase mit Sauerstoff und dem Energieträger ATP. Weil eine innere Schicht das Licht reflektiert und der Panzer stellenweise lichtdurchlässig ist, strahlen die Signale überraschend intensiv nach außen."
+      "p": "Weltweit gibt es rund 2000 Arten von Leuchtkäfern, die auch als Glühwürmchen bekannt sind. Das verblüffende Phänomen, bei dem Lebewesen Licht ausstrahlen, nennt man [[Biolumineszenz]]. Die kleinen Tiere nutzen diesen Effekt als nächtliche Geheimsprache: Männchen und Weibchen finden über artspezifische Leuchtmuster zur Paarung zusammen. Einige Arten blinken im Sekundentakt, andere erzeugen ein sanftes Dauerlicht."
      },
      {
-      "p": "Die Lichtblitze dienen primär dazu, dass Männchen und Weibchen im Dunkeln zueinanderfinden. Die Signale variieren stark nach Rhythmus und Dauer. Bei manchen asiatischen Arten stimmen Tausende Käfer ihr Blinken exakt ab, sodass ganze Baumreihen im identischen Takt aufleuchten. Doch das Licht hat auch eine Schattenseite: Weibchen der Gattung Photuris beherrschen perfekte [[Mimikry]]. Sie ahmen die Blinkcodes anderer Leuchtkäferweibchen nach. Wenn gutgläubige Männchen der Gattung Photinus darauf anspringen und landen, werden sie von der Jägerin kurzerhand verspeist."
+      "p": "Der chemische Trick dahinter ist extrem effizient: Ein Stoff namens Luciferin reagiert mithilfe des [[Enzym|Enzyms]] Luciferase mit Sauerstoff und dem zellulären Energieträger ATP. Bei dieser kontrollierten [[Oxidation]] entsteht kaltes Licht mit einer sehr hohen Quantenausbeute, sodass kaum Energie als Wärme verloren geht. An der Unterseite des Hinterleibs besitzen die Käfer lichtdurchlässige Stellen und eine innere Spiegelschicht, die das Signal wie ein Reflektor verstärkt."
+     },
+     {
+      "p": "In Mitteleuropa leuchten die Insekten vor allem in den warmen Nächten im Juni und Juli. Manche Weibchen aus fernen Regionen beherrschen sogar eine raffinierte Täuschung: Sie ahmen die Blinksignale anderer Arten nach, um anfliegende Männchen anzulocken und zu verspeisen."
      }
     ],
-    "ask": "Kanntest du schon Tiere, die andere Lebewesen mit falschen Signalen austricksen?",
+    "ask": "Warum leuchten Glühwürmchen eigentlich nur in der Nacht und niemals tagsüber?",
     "quiz": [
      {
-      "q": "Warum ahmen weibliche Photuris-Käfer die Lichtsignale anderer Arten nach?",
+      "q": "Welcher Stoff reagiert bei Leuchtkäfern mit Sauerstoff, um Licht zu erzeugen?",
       "o": [
-       "Um fremde Männchen anzulocken und zu fressen.",
-       "Um Feinde im Flug zu blenden und zu vertreiben.",
-       "Um tagsüber die Wärme der Sonne zu speichern."
+       "Luciferin",
+       "Keratin",
+       "Melanin"
       ],
       "a": 0
      },
      {
-      "q": "When do fireflies usually glow in Central Europe?",
+      "q": "What do fireflies produce to communicate in the dark?",
       "o": [
-       "In December and January.",
-       "Between June and July.",
-       "Only in early spring."
+       "Sound",
+       "Light",
+       "Smell"
       ],
       "a": 1,
       "tag": "English"
@@ -1134,7 +1233,7 @@
      "Wikipedia"
     ],
     "kind": "wissen",
-    "id": "wie-gluhwurmchen-mit-lichtsignalen-jagen",
+    "id": "eiskaltes-licht-im-sommerwald",
     "image": {
      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/LampyridaeSpec.png",
      "author": "Edmund Reitter († 15. März 1920)",
@@ -1147,33 +1246,36 @@
    },
    {
     "big": "25 cm",
-    "title": "Die Riesenaugen aus der Tiefsee",
-    "teaser": "In den Tiefen der Meere lauert der geheimnisvolle Riesenkalmar mit den größten Augen des Tierreichs.",
+    "title": "Das Riesenauge der Tiefsee",
+    "teaser": "Mit gigantischen Augen und meterlangen Fangarmen jagt der geheimnisvolle Riesenkalmar in völliger Finsternis.",
     "body": [
      {
-      "p": "In Tiefen von über 300 Metern bis zu 1000 Metern lebt ein Wesen, das Forscher lange Zeit nur aus Seemannsgarn kannten: der Riesenkalmar Architeuthis dux. Der Kopffüßer besitzt zehn Gliedmaßen rund um seine Mundöffnung. Acht davon sind normale Fangarme, zwei sind extrem verlängerte [[Tentakel|Tentakeln]], die im ausgestreckten Zustand mehr als zehn Meter lang werden können. An den Enden sitzen Saugnäpfe, die von scharfen Ringen aus [[Chitin]] gestützt werden."
+      "p": "In einer Meerestiefe von mehreren hundert Metern herrscht eisige Dunkelheit. Genau dort lebt der Riesenkalmar, wissenschaftlich Architeuthis dux genannt. Um in dieser lichtarmen Umgebung überhaupt Beute oder Feinde auszumachen, besitzt das Tier Augen mit einem Durchmesser von bis zu 25 Zentimetern. Sie gehören zu den größten Augen im gesamten Tierreich."
      },
      {
-      "p": "Um in der finsteren Tiefsee Beute und Feinde rechtzeitig zu erkennen, besitzt das Tier Augen mit einem Durchmesser von bis zu 25 Zentimetern – das ist weltweiter Rekord im gesamten Tierreich. Zur Fortbewegung nutzt der Kalmar das Rückstoßprinzip: Er saugt Wasser in seine Mantelhöhle und presst es durch einen Trichter nach draußen. Droht Gefahr durch Fressfeinde wie den Pottwal, stößt er Tinte aus, die nicht als Wolke verpufft, sondern als zusammenhängender Täuschkörper im Wasser schwebt und den Angreifer verwirrt. Mitten zwischen den Fangarmen sitzt zudem ein extrem harter Schnabel, der optisch an einen Papageienschnabel erinnert."
+      "p": "Der Zehnarmige Tintenfisch bewegt sich durch das Wasser, indem er Flüssigkeit in seinen muskulösen Rumpf saugt und diese wie einen Strahlantrieb durch einen Trichter ausstößt. Zur Jagd nutzt er zwei extrem dehnbare Tentakel, die mehr als zehn Meter lang werden können. An deren keulenförmigen Enden sitzen gezähnte Saugnäpfe, die durch Chitinringe verstärkt sind und Beutetiere unerbittlich festhalten."
+     },
+     {
+      "p": "In der Mundöffnung verbirgt sich ein extrem harter, scharfer Schnabel, der stark an einen Papageienschnabel erinnert. Er dient dazu, Nahrung zu zerkleinern. Da der Schnabel das einzige Hartteil im weichen Körper des Kalmars ist, bleibt er im Magen von Fressfeinden wie dem [[Pottwal]] unverdaut erhalten. Anhand dieser Schnäbel können Meeresbiologen erforschen, wo die riesigen Weichtiere auf den Ozeanen vorkommen."
      }
     ],
-    "ask": "Glaubst du, dass in der Tiefsee noch viele unbekannte Riesentiere leben?",
+    "ask": "Welche Vorteile bieten riesige Augen einem Jäger in den Tiefen des Ozeans?",
     "quiz": [
      {
       "q": "Welchen Durchmesser können die Augen eines Riesenkalmars erreichen?",
       "o": [
-       "Bis zu 10 Zentimeter.",
-       "Bis zu 25 Zentimeter.",
-       "Bis zu 50 Zentimeter."
+       "Bis zu 10 Zentimeter",
+       "Bis zu 25 Zentimeter",
+       "Bis zu 50 Zentimeter"
       ],
       "a": 1
      },
      {
-      "q": "How many arms does a giant squid have in total around its mouth?",
+      "q": "How many arms and tentacles does a giant squid have in total?",
       "o": [
-       "Ten arms.",
-       "Eight arms.",
-       "Six arms."
+       "Ten",
+       "Eight",
+       "Six"
       ],
       "a": 0,
       "tag": "English"
@@ -1184,7 +1286,7 @@
      "Wikipedia"
     ],
     "kind": "wissen",
-    "id": "die-riesenaugen-aus-der-tiefsee",
+    "id": "das-riesenauge-der-tiefsee",
     "image": {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Riesenkalmar.jpg/960px-Riesenkalmar.jpg",
      "author": "Stefan Kühn",
@@ -1198,76 +1300,76 @@
   ],
   "stuttgart": [
    {
-    "kicker": "Baden-Württemberg",
-    "title": "Sensation im Dickicht: Fotofalle beweist neues Wolfsrudel im Südwesten",
-    "teaser": "Große Überraschung für Naturforscher in Baden-Württemberg: Eine automatische Wildkamera hat einen jungen Wolfswelpen erfasst. Damit steht fest, dass sich im Land ein weiteres Rudel fest etabliert hat.",
+    "kicker": "Natur & Wildtiere",
+    "title": "Sensationsfund im Wald: Fotofalle beweist neues Wolfsrudel in Baden-Württemberg",
+    "teaser": "Große Überraschung für Wildbiologen im Südwesten: Eine Kamera im Wald hat einen jungen Wolfswelpen erfasst. Damit steht fest, dass sich ein weiteres Wolfsrudel fest im Bundesland angesiedelt hat.",
     "body": [
      {
-      "h": "Der entscheidende Schnappschuss im Unterholz"
+      "h": "Ein Welpe tappt ins Visier der Wildkamera"
      },
      {
-      "p": "Monatelang gab es im Südwesten nur vage Vermutungen, nun liefert die Technik den eindeutigen Beweis. Eine im Wald installierte [[Fotofalle]] hat einen gesunden [[Wolfswelpe|Wolfswelpen]] vor die Linse bekommen. Für Wildtierbiologen ist das ein sensationeller Fund: Ein einzelner Wolf kann auf Wanderschaft sein, doch der Nachweis von Jungtieren belegt zweifelsfrei, dass sich hier ein festes [[Wolfsrudel]] mit eigenem [[Revier]] gebildet hat."
+      "p": "Lange Zeit galt der [[Wolf]] in den heimischen Wäldern Süddeutschlands als verschwunden, doch die [[Rückkehr]] des Raubtiers macht gewaltige Fortschritte. Jetzt lieferte eine unauffällige [[Fotofalle]] im Dickicht des Forsts den entscheidenden Beweis: Auf den Aufnahmen ist ein tapsiger, gesunder Wolfswelpe zu sehen. Für Fachleute der [[Wildbiologie]] ist das ein historischer Moment, denn ein einzelner Wolf auf Wanderschaft macht noch keine dauerhafte Population aus. Erst der Nachweis von eigenem Nachwuchs belegt zweifelsfrei, dass sich ein festes [[Wolfsrudel]] ein neues [[Territorium]] erschlossen hat."
      },
      {
-      "h": "Akribische Spurensuche im Wald"
+      "h": "Streifzüge durch das Unterholz"
      },
      {
-      "p": "Die Fachleute werten solche Aufnahmen mit höchster Präzision aus, ähnlich wie Videoanalysten im Profifußball das gegnerische Stellungsspiel studieren. Durch den [[Wildwechsel]] ziehen Wölfe meist unbemerkt durch dichte Forste. Neben den Bildern sichern die Forscher auch DNA-Spuren wie Haare oder Losung, um die genaue Herkunft der Elterntiere zu bestimmen. Ein solches Monitoring schützt sowohl die scheuen Tiere als auch die heimische Natur."
+      "p": "Wölfe leben hochgradig sozial in festen Familienverbänden, bestehend aus den Elterntieren und den Nachkommen der letzten Jahre. Die Alttiere schützen das Jagdgebiet und sichern die Nahrung der Jungtiere, während die Heranwachsenden spielerisch lernen, Fährten zu lesen und sich lautlos durch das [[Biotop]] zu bewegen. Der Fund zeigt, dass die Wälder in Baden-Württemberg genügend Ruhezonen und Beute bieten, um Welpen erfolgreich großzuziehen. Die Entdeckung löst Begeisterung unter [[Artenschützer|Artenschützern]] aus, die sich seit Jahrzehnten für die Wiederansiedlung und den [[Naturschutz]] starkmachen."
      },
      {
-      "h": "Rückkehr des Spitzenjägers ins Ökosystem"
+      "h": "Monitoring im Dickicht"
      },
      {
-      "p": "Die Rückkehr des Raubtiers gilt im Naturschutz als voller Erfolg für die [[Artenvielfalt]]. Wölfe gelten als scheue Jäger, die Begegnungen mit Menschen meiden und vor allem kranke oder schwache Rehe und Wildschweine erbeuten. Für den Wald bedeutet das eine natürliche Waldverjüngung, da junge Bäume weniger durch Wildverbiss geschädigt werden. Die Entdeckung zeigt eindrucksvoll, wie anpassungsfähig Wildtiere in unserer Kulturlandschaft bleiben."
+      "p": "Die genaue Beobachtung, in der Fachsprache als [[Monitoring]] bezeichnet, wird nun intensiviert. Weitere Kameras und Spurensucher sollen ermitteln, wie viele Welpen insgesamt in dem Wurf heranwachsen und wie groß das Streifgebiet der Familie tatsächlich ist. Die Biologen betonen, dass Wölfe extrem vorsichtige Tiere sind, die den Menschen meiden und meist nur in der Dämmerung aktiv werden."
      }
     ],
     "sources": [
      "SWR"
     ],
     "team": "Baden-Württemberg",
-    "ask": "Findet ihr es gut, dass Wölfe wieder dauerhaft in unseren Wäldern leben?",
+    "ask": "Findest du es gut, dass Wölfe wieder in unseren heimischen Wäldern leben?",
     "quiz": [
      {
-      "q": "Was beweist das Foto des jungen Welpen für die Forscher?",
+      "q": "Was beweist die Aufnahme des Wolfswelpen in der Fotofalle?",
       "o": [
-       "Dass ein einzelner Wolf auf der Durchreise ist",
-       "Dass sich ein neues Wolfsrudel fest niedergelassen hat",
-       "Dass Wölfe im Zoo ausgebrochen sind"
+       "Dass ein einzelner Wolf aus dem Zoo entlaufen ist",
+       "Dass sich ein neues festes Wolfsrudel angesiedelt hat",
+       "Dass Wölfe nun in Großstädten leben"
       ],
       "a": 1
      },
      {
-      "q": "Wie meiden Wölfe den Kontakt mit Menschen im Wald?",
+      "q": "Wie bezeichnen Fachleute die dauerhafte Beobachtung und Erfassung von Wildtieren?",
       "o": [
-       "Sie sind scheu und nutzen geschützte Pfade im dichten Forst",
-       "Sie jagen nur auf offenen Bundesstraßen",
-       "Sie klettern auf hohe Nadelbäume"
+       "Territorium",
+       "Biotop",
+       "Monitoring"
       ],
-      "a": 0
+      "a": 2
      },
      {
       "q": "What is the English word for a young wolf?",
       "o": [
+       "Pup",
        "Kitten",
-       "Foal",
-       "Pup"
+       "Colt"
       ],
-      "a": 2,
+      "a": 0,
       "tag": "English"
      },
      {
-      "q": "Ein Rudel legt am Tag durchschnittlich 24 Kilometer zurück. Wie viele Kilometer wandert es in 5 Tagen?",
+      "q": "Ein Rudel besteht aus 2 Elterntieren und 5 Welpen. Wie viele Tiere gehören insgesamt zu diesem Verband?",
       "o": [
-       "120 Kilometer",
-       "110 Kilometer",
-       "140 Kilometer"
+       "7",
+       "8",
+       "6"
       ],
       "a": 0,
       "tag": "Rechnen"
      }
     ],
     "kind": "stuttgart",
-    "id": "sensation-im-dickicht-fotofalle-beweist-neues-wolfsrudel-im-",
+    "id": "sensationsfund-im-wald-fotofalle-beweist-neues-wolfsrudel-in",
     "image": {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Eurasian_wolf_2.jpg/960px-Eurasian_wolf_2.jpg",
      "author": "User:Mas3cf",
@@ -1281,70 +1383,76 @@
   ],
   "games": [
    {
-    "kicker": "Nintendo Switch",
-    "title": "Maus-Steuerung für Minecraft: Switch-2-Update revolutioniert das Bauen",
-    "teaser": "Klötzchenbauer aufgepasst: Ein brandneues Patch für Minecraft bringt innovative Maus-Funktionen auf die Nintendo Switch 2 und macht die Bedienung so präzise wie am PC.",
+    "kicker": "Minecraft",
+    "title": "Neues Switch-2-Update: Minecraft bekommt Maus-Steuerung für Joy-Con 2",
+    "teaser": "Großes Upgrade für Klötzchenbauer: Ein frisches Update bringt präzises Bauen mit Maus-Funktion auf Nintendos neue Hybridkonsole.",
     "body": [
      {
-      "h": "PC-Präzision auf der Couch"
+      "h": "Präzises Bauen wie am PC"
      },
      {
-      "p": "Wer in Minecraft riesige Festungen hochzieht oder in engen Höhlen gegen Creeper kämpft, brauchte auf Konsolen bisher viel Geduld am Analogstick. Ein frisches [[Software-Update|Update]] schaltet nun auf der Nintendo Switch 2 eine optische [[Maussteuerung]] für die neuen Joy-Con-Controller frei. Damit lässt sich das [[Fadenkreuz]] im Spielgeschehen blitzschnell und pixelgenau bewegen."
+      "p": "Für Millionen Gamer weltweit ist [[Minecraft]] das ultimative Sandbox-Abenteuer. Ob gigantische Schlösser, komplexe Redstone-Maschinen oder tiefste Minenschächte: Der Kreativität sind keine Grenzen gesetzt. Auf Konsolen war das Platzieren einzelner Blöcke mit dem Analogstick zwar möglich, reichte aber in Sachen [[Geschwindigkeit]] und [[Präzision]] selten an eine echte Computermaus heran. Genau hier setzt ein brandneues [[Update]] für Nintendos neue Hardware-Generation an, das die Steuerung grundlegend überarbeitet."
      },
      {
-      "h": "Vorteile für Bauprofis und PvP-Fans"
+      "h": "Mauszeiger per Bewegungssensor"
      },
      {
-      "p": "Durch das neue Steuerungskonzept wird das [[Inventar]] viel schneller sortiert. Im hitzigen [[PvP]] oder beim exakten Setzen von Redstone-Schaltungen bietet die Controller-Maus enorme Tempovorteile. Die Entwickler haben die [[Latenz]] spürbar minimiert, sodass sich das Platzieren von Blöcken so geschmeidig anfühlt wie an einem teuren Gaming-Rechner. Für viele Fans dürfte dieses Feature den Baualltag komplett verändern."
+      "p": "Die Entwickler nutzen die erweiterten Sensoren der neuen Joy-Con-Generation, um eine simulierte Maus-Steuerung direkt ins Spiel zu integrieren. Spieler können nun ihr [[Fadenkreuz]] blitzschnell ausrichten und ihr [[Inventar]] deutlich flüssiger sortieren, ohne mühsam von Feld zu Feld springen zu müssen. Die verfeinerte [[Steuerung]] soll das [[Gameplay]] spürbar beschleunigen, insbesondere wenn es im Überlebensmodus gegen feindliche Kreaturen schnell gehen muss."
+     },
+     {
+      "h": "Besseres Baugefühl für kreative Baumeister"
+     },
+     {
+      "p": "Vor allem im Kreativmodus eröffnet das Feature neue Möglichkeiten: Beim schnellen Setzen langer Mauerreihen oder detailreicher Statuen verhindert die höhere Zielgenauigkeit nervige Fehlplatzierungen. Die Entwickler zeigen damit einmal mehr, wie sie den weltweiten Klassiker durch kontinuierliche Modellpflege frisch halten und moderne Hardware-Funktionen gewinnbringend nutzen."
      }
     ],
     "sources": [
      "Eurogamer.de"
     ],
     "team": "Minecraft",
-    "ask": "Baut ihr in Minecraft lieber mit Gamepad-Stick oder mit präziser Maussteuerung?",
+    "ask": "Baust du in Minecraft lieber riesige Bauwerke im Kreativmodus oder kämpfst du im Survival-Modus um dein Überleben?",
     "quiz": [
      {
-      "q": "Welche Neuerung bringt das Update für Minecraft auf der Switch 2?",
+      "q": "Welche Neuerung bringt das Update für Minecraft auf der Nintendo Switch 2?",
       "o": [
-       "Eine optionale Maus-Steuerung über die neuen Controller",
-       "Ein Verbot von Redstone-Schaltungen",
-       "Die komplette Abschaffung von Monstern"
+       "Eine Maus-Steuerung für die Joy-Con 2",
+       "Einen komplett neuen Endboss",
+       "Eine Begrenzung der Bauhöhe auf 10 Blöcke"
       ],
       "a": 0
      },
      {
-      "q": "Welchen Vorteil bietet die neue Steuerung vor allem?",
+      "q": "Was lässt sich durch die neue Steuerung im Spiel nun deutlich schneller sortieren?",
       "o": [
-       "Blöcke werden automatisch unsichtbar",
-       "Schnellere Menüführung und zielgenaueres Platzieren",
-       "Die Spielwelt wird doppelt so groß generiert"
+       "Das Inventar",
+       "Die Freundesliste",
+       "Der Sound-Mixer"
       ],
-      "a": 1
+      "a": 0
      },
      {
-      "q": "What is the English word for building blocks?",
+      "q": "What is the English word for a tool used to dig stone in Minecraft?",
       "o": [
-       "Clouds",
-       "Swords",
-       "Blocks"
+       "Sword",
+       "Pickaxe",
+       "Shield"
       ],
-      "a": 2,
+      "a": 1,
       "tag": "English"
      },
      {
-      "q": "Ein Spieler baut einen Turm aus 64 Blöcken. Er setzt bereits 48 Blöcke. Wie viele Blöcke fehlen noch?",
+      "q": "Ein Spieler baut eine Mauer aus 4 Reihen mit jeweils 15 Blöcken. Wie viele Blöcke benötigt er insgesamt?",
       "o": [
-       "12 Blöcke",
-       "16 Blöcke",
-       "24 Blöcke"
+       "50",
+       "75",
+       "60"
       ],
-      "a": 1,
+      "a": 2,
       "tag": "Rechnen"
      }
     ],
     "kind": "games",
-    "id": "maus-steuerung-fur-minecraft-switch-2-update-revolutioniert-",
+    "id": "neues-switch-2-update-minecraft-bekommt-maus-steuerung-fur-j",
     "image": {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Minecraft_Beta_1.8.1_Gameplay_Screenshot.png/960px-Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
      "author": "Xbox México",
