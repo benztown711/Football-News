@@ -1,7 +1,7 @@
 // Erzeugt die Tagesausgabe: node scripts/generate.mjs [ausgabe.json]
 // Braucht GEMINI_API_KEY. Optional BLOCKED_NAMES (kommagetrennt, als GitHub-Secret).
 import { readFile, writeFile, mkdir, access } from 'node:fs/promises';
-import { googleNews } from './lib/rss.mjs';
+import { googleNews, feed } from './lib/rss.mjs';
 import { generate } from './lib/gemini.mjs';
 import { findImage, extract } from './lib/wiki.mjs';
 import { checkArticle, checkTransfer, checkGlossaryEntry, fixMarkers, checkEdition, LIMITS } from './lib/gate.mjs';
@@ -32,7 +32,7 @@ async function collect(groups) {
   return out;
 }
 const fmt = groups => groups.map(g => `### ${g.prio ? `Priorität ${g.prio}: ` : ''}${g.label}\n` +
-  (g.items.length ? g.items.map(i => `- ${i.title} (${i.source || 'unbekannt'}, ${i.date ? new Date(i.date).toLocaleDateString('de-DE') : ''})`).join('\n') : '- (keine Meldungen)')).join('\n\n');
+  (g.items.length ? g.items.map(i => `- ${i.title} (${i.source || 'unbekannt'}, ${i.date ? new Date(i.date).toLocaleDateString('de-DE') : ''})${i.desc && i.desc !== i.title && i.desc.length > 40 ? `\n  Anreißer: ${i.desc.slice(0, 400)}` : ''}`).join('\n') : '- (keine Meldungen)')).join('\n\n');
 
 /* ---------- 2. Prompts ---------- */
 const SYSTEM = `Du bist Chefredakteur einer täglichen digitalen Sportzeitung für fußballbegeisterte Kinder und Jugendliche (10 bis 14 Jahre, viele spielen selbst im Verein, Messlatte Klasse 5 und älter).
@@ -40,7 +40,7 @@ Schreibe auf Deutsch auf dem Niveau einer guten Erwachsenen-Sportzeitung (kicker
 Heutiges Datum: ${date}.
 
 Harte Regeln:
-- Nur Fakten, die aus den gelieferten Schlagzeilen oder deiner Google-Suche sicher hervorgehen. Keine erfundenen Ergebnisse, Zahlen, Zitate, Verletzungen oder Transfers. Unsicheres klar als unbestätigt oder Gerücht kennzeichnen. Wenn dir Details fehlen, schreibe Einordnung und Hintergrund statt Erfundenem.
+- Nur Fakten, die aus den gelieferten Schlagzeilen, Anreißern oder deiner Google-Suche sicher hervorgehen. Ergebnisse, Torschützen, Vorlagengeber, Minuten, Tabellenplätze und Zahlen NUR nennen, wenn sie wörtlich in Schlagzeile oder Anreißer stehen. Wähle bevorzugt Themen, zu denen es einen Anreißer gibt. Ohne Anreißer nur das schreiben, was die Schlagzeile hergibt, und den Rest als Hintergrund und Einordnung (Taktik, Bedeutung, Vorgeschichte in allgemeiner Form). Keine erfundenen Ergebnisse, Zahlen, Zitate, Verletzungen oder Transfers. Unsicheres klar als unbestätigt oder Gerücht kennzeichnen. Wenn dir Details fehlen, schreibe Einordnung und Hintergrund statt Erfundenem.
 - Alles in eigenen Worten, keine Sätze aus Quellen übernehmen.
 - Tabu: Sportwetten, Wettquoten, Glücksspiel, Alkohol, Gewalt, sexuelle Themen, drastische Verletzungsdetails, Strafverfahren, Skandale. Verletzungen nur sachlich.
 - Keine Namen von Kindern oder Privatpersonen.
@@ -81,6 +81,18 @@ function keep(a, opts = {}) {
 
 /* ---------- 4. Ablauf ---------- */
 const football = await collect(cfg.football);
+// kicker-Feeds liefern Anreißertexte: vorne einsortieren, damit die KI echte Fakten hat
+for (const k of cfg.kickerFeeds || []) {
+  try {
+    const items = (await feed(k.url, 'kicker')).filter(i => i.desc && !/\/video#|LIVE!/.test(i.link + i.title)).slice(0, 10);
+    let g = football.find(x => x.label === k.label);
+    if (!g) football.push(g = { prio: k.prio, label: k.label, items: [] });
+    const known = new Set(g.items.map(i => i.title));
+    g.items = [...items.filter(i => !known.has(i.title)), ...g.items].slice(0, 16);
+    log(`kicker ${k.label}: ${items.length} Meldungen mit Anreißer`);
+  } catch (e) { log(`kicker-Feed-Fehler ${k.label}: ${e.message}`); }
+}
+football.sort((x, y) => (x.prio || 9) - (y.prio || 9));
 const transfersFeed = await collect(cfg.transfers);
 const stuttgartFeed = await collect(cfg.stuttgart);
 const gamesFeed = await collect(cfg.games);
