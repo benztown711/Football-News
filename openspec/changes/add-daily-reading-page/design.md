@@ -24,7 +24,7 @@
 | Alternative KI | Täglicher Claude-Code-Auftrag über Attis bestehendes Claude-Abo | keine neue Anmeldung, beste Textqualität, verbraucht aber Abo-Kontingent |
 | Verworfen | GitHub Models | Dienst wurde am 30.07.2026 eingestellt |
 | Verworfen | Bezahlte APIs (OpenAI, Anthropic API) | nicht kostenlos |
-| Bilder | eigene SVG-Grafikkarten (Vereinsfarben, Icons, große Zahlen) + Wikimedia Commons (nur CC0/CC BY/CC BY-SA/PD, mit Urheberangabe) | Pressefotos von kicker/BILD/SPORT1 stammen meist von Agenturen (dpa, imago, Getty) und dürfen nicht übernommen werden, auch nicht per Einbettung |
+| Bilder | Echte Fotos von Wikimedia Commons (Hauptbild des Wikipedia-Artikels, nur CC0/CC BY/CC BY-SA/PD) mit Urheber, Lizenz, Link; Ersatz: eigene SVG-Grafikkarte | Atti wünscht echte Fotos. Commons hat aktuelle Spielerfotos (z. B. WM 2026, CC BY-SA 4.0). Pressefotos von kicker/BILD/SPORT1 stammen von Agenturen (dpa, imago, Getty), Quellenangabe macht sie nicht nutzbar |
 | Texte | Fakten in eigenen Worten, Quellenname nennen | Fakten sind frei, Formulierungen nicht |
 | Wissen/Rekorde | nur aus einer abgerufenen Quelle (z. B. Wikipedia-Artikel aus kuratierter Themenliste) zusammenfassen | verhindert erfundene Fakten |
 | Frontend | Vanilla HTML/CSS/JS, kein Framework | schnell auf alten Handys, wenig Wartung |

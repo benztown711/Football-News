@@ -14,8 +14,8 @@ fühlt sich für 10- bis 12-Jährige zu lang an.
   (Sachunterricht, Erdkunde, Bio/Tiere), Stuttgart & BW, Games.
 - Kurze, catchy Artikel mit Lesezeit 2 bis 3 Min. (News) bzw. ca. 1 Min. (Wissen),
   plus eine längere „Story des Tages“ (4 bis 5 Min.).
-- Eigene Grafik-Bilder statt fremder Pressefotos; freie Fotos (Wikimedia Commons) mit
-  Lizenzangabe, wo verfügbar.
+- Echte Fotos mit Bildnachweis (freie Lizenzen, v. a. Wikimedia Commons), eigene
+  Grafik-Karten nur als Ersatz.
 - Leichte Gamification ohne Login: Quiz, Lese-Serie, Abzeichen, nur lokal im Gerät.
 - Automatisierte Qualitäts-Tore (Inhalt, Geräte, Barrierefreiheit, Performance).
 

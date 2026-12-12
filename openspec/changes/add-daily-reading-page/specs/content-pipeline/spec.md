@@ -28,9 +28,19 @@ Das System SHALL Inhalte in eigenen Worten neu schreiben und MUST NOT Sätze aus
 - WHEN ein Absatz mehr als 12 aufeinanderfolgende Wörter mit dem Quelltext teilt
 - THEN wird der Artikel neu generiert oder verworfen
 
-### Requirement: Rechtssichere Bilder
-Das System SHALL nur eigene Grafiken oder frei lizenzierte Bilder (CC0, CC BY, CC BY-SA, gemeinfrei) mit Urheber- und Lizenzangabe verwenden und MUST NOT Pressefotos fremder Medien anzeigen oder einbetten.
+### Requirement: Echte Fotos mit Bildnachweis
+Das System SHALL zu jedem Artikel bevorzugt ein echtes Foto anzeigen, das unter freier Lizenz steht (CC0, CC BY, CC BY-SA, gemeinfrei), primär von Wikimedia Commons (z. B. Hauptbild des Wikipedia-Artikels zu Spieler, Trainer, Stadion, Tier, Ort), und SHALL am Bild Urheber, Lizenz und Quelle nennen. Es MUST NOT Pressefotos von Medien oder Agenturen (kicker, BILD, SPORT1, dpa, imago, Getty u. a.) anzeigen, verlinken oder einbetten, auch nicht mit Quellenangabe.
+
+#### Scenario: Artikel über einen Spieler
+- WHEN ein Artikel eine Hauptperson hat (z. B. Spieler oder Trainer)
+- THEN wird deren freies Foto von Wikimedia Commons gezeigt
+- AND unter dem Bild steht „Foto: Urheber / Lizenz, Wikimedia Commons“ mit Link zur Bildseite
 
 #### Scenario: Kein freies Foto gefunden
 - WHEN zu einem Artikel kein frei lizenziertes Foto existiert
-- THEN wird eine eigene Grafik-Karte (Vereinsfarben, Icon, Kennzahl) erzeugt
+- THEN wird ein freies Foto zum Verein, Stadion oder Thema gewählt
+- AND falls auch das fehlt, eine eigene Grafik-Karte (Vereinsfarben, Kennzahl)
+
+#### Scenario: Foto lädt nicht
+- WHEN ein Foto nicht geladen werden kann
+- THEN erscheint automatisch die Grafik-Karte, ohne leere Fläche

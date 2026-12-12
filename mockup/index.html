@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Morgen-Kick Mockup</title>
-<meta name="claude:search" content="Klickbares Mockup einer täglichen Sportzeitung für Kinder im Boulevard-Stil. Man scrollt durch Story des Tages, Transfer-Ticker, Fußball-News, Rekorde, Wissen, Stuttgart-Rubrik und Games, öffnet Artikel mit Erklär-Begriffen und löst ein Quiz. Rote Kopfzeile, kräftige Schlagzeilen, Trikot-Grafiken statt Fotos.">
+<meta name="claude:search" content="Klickbares Mockup einer täglichen Sportzeitung für Kinder im Boulevard-Stil. Man scrollt durch Story des Tages, Transfer-Ticker, Fußball-News, Rekorde, Wissen, Stuttgart-Rubrik und Games, öffnet Artikel mit Erklär-Begriffen und löst ein Quiz. Rote Kopfzeile, kräftige Schlagzeilen, echte Fotos mit Bildnachweis, sonst Trikot-Grafiken.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -44,7 +44,7 @@ section{margin-top:28px}
 .card .txt{padding:12px 14px 16px}
 .card h3{font-size:25px}
 .card p{margin:6px 0 0;font-size:16px;color:var(--mute)}
-.pic svg{width:100%;height:100%;display:block}
+.pic{position:relative;overflow:hidden}.pic svg{width:100%;height:100%;display:block}.cap{position:absolute;right:0;bottom:0;background:rgba(0,0,0,.6);color:#fff;font-size:11px;padding:2px 6px}.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ticker{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
 .tk{flex:0 0 min(82%,300px);scroll-snap-align:start;background:var(--card);padding:14px;border-left:6px solid var(--c)}
 .tk b{display:inline-block;background:var(--c);color:#fff;font-size:12px;padding:2px 8px;font-weight:800}
@@ -108,7 +108,7 @@ article p{font-size:var(--fs,17px)}
   <section id="stuttgart"><div class="sec"><h2>Stuttgart &amp; BW</h2></div><div class="grid" id="stg"></div></section>
   <section id="games"><div class="sec"><h2>Games</h2><p>Nur Spiele bis USK 12</p></div><div class="grid" id="gag"></div></section>
 </main>
-<footer><div>Private, nicht-kommerzielle Leseseite. Texte KI-unterstützt aus genannten Quellen, eigene Grafiken. Neue Ausgabe jeden Morgen um 6 Uhr.</div></footer>
+<footer><div>Private, nicht-kommerzielle Leseseite. Texte KI-unterstützt aus genannten Quellen. Fotos von Wikimedia Commons unter freien Lizenzen, Urheber jeweils am Bild. Neue Ausgabe jeden Morgen um 6 Uhr.</div></footer>
 
 <div id="art" role="dialog" aria-modal="true" aria-label="Artikel">
   <div class="abar"><button id="back" aria-label="Zurück zur Übersicht">← Zurück</button><span class="sp"></span><button id="fsm" aria-label="Schrift kleiner">A−</button><button id="fsp" aria-label="Schrift größer">A+</button></div>
@@ -132,6 +132,7 @@ function jersey(a,b,num,bg,stripe){
 }
 function bigword(word,bg,fg){return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="180" fill="${bg}"/><circle cx="270" cy="150" r="90" fill="rgba(255,255,255,.08)"/><text x="24" y="120" font-family="Anton,Impact,sans-serif" font-size="88" fill="${fg}">${word}</text></svg>`}
 
+const PH={"vfb-comeback": {"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Stuttgart_stadium.jpg/960px-Stuttgart_stadium.jpg", "a": "Arne Müseler", "l": "CC BY-SA 3.0 de", "f": "Stuttgart_stadium.jpg", "pos": "center"}, "bayern-pressing": {"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_%28cropped%29.jpg/960px-Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_%28cropped%29.jpg", "a": "Bryan Berlin", "l": "CC BY-SA 4.0", "f": "Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_(cropped).jpg", "pos": "top"}, "dfb-kader": {"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-047_%283x4_close-up_cropped%29.jpg/960px-Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-047_%283x4_close-up_cropped%29.jpg", "a": "Bryan Berlin", "l": "CC BY-SA 4.0", "f": "Julian_Nagelsmann_Ecuador_v_Germany_25_June_2026-047_(3x4_close-up_cropped).jpg", "pos": "top"}, "real-clasico": {"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Lamine_Yamal_France_v_Spain_7.24.26-162.jpg/960px-Lamine_Yamal_France_v_Spain_7.24.26-162.jpg", "a": "Bryan Berlin", "l": "CC BY-SA 4.0", "f": "Lamine_Yamal_France_v_Spain_7.24.26-162.jpg", "pos": "top"}, "arsenal-standards": {"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bukayo_Saka_England_v_Ghana_23_June_2026-057_%28cropped%29.jpg/960px-Bukayo_Saka_England_v_Ghana_23_June_2026-057_%28cropped%29.jpg", "a": "Bryan Berlin", "l": "CC BY-SA 4.0", "f": "Bukayo_Saka_England_v_Ghana_23_June_2026-057_(cropped).jpg", "pos": "top"}, "city-liverpool": {"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg/960px-Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg", "a": "Bryan Berlin", "l": "CC BY-SA 4.0", "f": "Erling_Haaland_Morocco_v_Norway_7_June_2026-51.jpg", "pos": "top"}, "wilhelma": {"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Wilhelma_Bauten-pjt1.jpg/960px-Wilhelma_Bauten-pjt1.jpg", "a": "Pjt56", "l": "CC BY-SA 4.0", "f": "Wilhelma_Bauten-pjt1.jpg", "pos": "center"}};
 const A={
  top:{id:'vfb-comeback',kick:'VfB · STORY DES TAGES',t:'Wahnsinn in der Nachspielzeit: Wie der VfB das Spiel noch drehte',teaser:'0:1 nach 80 Minuten, dann zwei Tore in sechs Minuten. Was der Trainer in der Kabine geändert hat und warum ein Wechsel alles entschied.',min:4,pic:jersey('#fff','#e32219','VfB','#e32219',true),credit:'Grafik: eigene Darstellung'},
  news:[
@@ -153,10 +154,12 @@ const A={
  stg:[{id:'wilhelma',kick:'STUTTGART',t:'Nachwuchs in der Wilhelma: Wer ist der Neue im Gehege?',teaser:'Und warum Tierpfleger ihn nachts im Blick behalten.',min:2,pic:bigword('ZOO','#2f6b3a','#ffd60a')}],
  gag:[{id:'fc-update',kick:'EA SPORTS FC',t:'Neues Update: Diese Karten sind jetzt richtig stark',teaser:'Was sich bei Ultimate Team ändert. USK 0.',min:2,pic:bigword('FC','#101820','#00e676')},{id:'minecraft',kick:'MINECRAFT',t:'Neuer Mob angekündigt: Was kann er?',teaser:'Alles, was bisher bekannt ist. USK 6.',min:1,pic:bigword('MC','#4f7a28','#ffffff')}]
 };
-const card=x=>`<button class="card" data-id="${x.id}"><div class="pic">${x.pic}</div><div class="txt"><span class="kick">${esc(x.kick)}</span><h3>${esc(x.t)}</h3><p>${esc(x.teaser)}</p><div class="meta">⏱ ${x.min} Min.</div></div></button>`;
+const pic=x=>{const p=PH[x.id];return `<div class="pic">${x.pic}${p?`<img src="${p.u}" alt="" loading="lazy" style="object-position:center ${p.pos}" onerror="this.nextElementSibling.remove();this.remove()"><span class="cap">Foto: ${esc(p.a)} / ${esc(p.l)}</span>`:''}</div>`};
+const credit=x=>{const p=PH[x.id];return p?`Foto: ${esc(p.a)}, ${esc(p.l)}, <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(p.f)}">Wikimedia Commons</a> `:'Grafik: eigene Darstellung'};
+const card=x=>`<button class="card" data-id="${x.id}">${pic(x)}<div class="txt"><span class="kick">${esc(x.kick)}</span><h3>${esc(x.t)}</h3><p>${esc(x.teaser)}</p><div class="meta">⏱ ${x.min} Min.</div></div></button>`;
 const rc=(x,w)=>`<button class="rc ${w?'wk':''}" data-id="${x.id}"><div class="n">${esc(x.n)}</div><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p></button>`;
 const T=A.top;
-document.getElementById('top-story').innerHTML=`<button class="hero" data-id="${T.id}"><div class="pic">${T.pic}</div><div class="txt"><span class="kick">${esc(T.kick)}</span><h1>${esc(T.t)}</h1><p>${esc(T.teaser)}</p><div class="meta">⏱ ${T.min} Min. · Quiz mit 3 Fragen</div></div></button>`;
+document.getElementById('top-story').innerHTML=`<button class="hero" data-id="${T.id}">${pic(T)}<div class="txt"><span class="kick">${esc(T.kick)}</span><h1>${esc(T.t)}</h1><p>${esc(T.teaser)}</p><div class="meta">⏱ ${T.min} Min. · Quiz mit 3 Fragen</div></div></button>`;
 document.getElementById('tick').innerHTML=A.tick.map(x=>`<div class="tk" style="--c:${x.c}"><b>${x.s}</b><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p></div>`).join('');
 document.getElementById('newsg').innerHTML=A.news.map(card).join('');
 document.getElementById('recg').innerHTML=A.rec.map(x=>rc(x)).join('');
@@ -179,7 +182,7 @@ function openArt(id){
   const x=all.find(a=>a.id===id)||A.top;
   const sample=x.id==='vfb-comeback';
   document.getElementById('artbody').innerHTML=`
-   <div class="pic">${x.pic||A.top.pic}</div><div class="credit">${esc(x.credit||'Grafik: eigene Darstellung')}</div>
+   ${pic(x)}<div class="credit">${credit(x)}</div>
    <span class="kick" style="margin-top:14px">${esc(x.kick||'WISSEN')}</span>
    <h1>${esc(x.t)}</h1>
    <div class="meta">⏱ ${x.min||1} Min. Lesezeit</div>
