@@ -1,5 +1,6 @@
 // Satire-Rubrik (Spec: openspec/changes/add-satire-section)
 // Genau 1 Gemini-Aufruf pro Tag. Ergebnis: 0 oder 1 Artikel mit kind "satire".
+import { readdir, readFile } from 'node:fs/promises';
 
 /** Ton der Rubrik, von Atti gewählt. Werte: "frech" | "bissig" | "schwarz" */
 export const TONE = 'bissig';
@@ -35,7 +36,7 @@ function sourceList(headlines) {
 
 export function buildPrompt({ headlines, date, recentTargets = [], tone = TONE }) {
   const sources = sourceList(headlines);
-  const news = headlines.map((h, i) => `${i + 1}. ${h.title}${h.teaser ? ' — ' + h.teaser : ''}${h.team ? ` [${h.team}]` : ''}`).join('\n');
+  const news = headlines.map((h, i) => `${i + 1}. ${h.title}${(h.teaser || h.desc) ? ' — ' + String(h.teaser || h.desc).slice(0, 200) : ''}${h.team ? ` [${h.team}]` : ''}`).join('\n');
   const srcs = sources.map((s, i) => `${i}: ${typeof s === 'string' ? s : (s.name || '') + ' ' + (s.url || '')}`).join('\n');
   const system = `Du bist Satire-Redakteur einer Fußball-Zeitung für Kinder von 10 bis 14 Jahren (Lesestand Klasse 5, gern anspruchsvoll).
 Schreibe EINE kurze Satire-Meldung im Stil einer seriösen Nachricht über ein offensichtlich absurdes Ereignis.
@@ -115,9 +116,24 @@ export function toArticle(data, { sources, date }) {
     target: data.target || 'neutral',
     image: null,
     ask: 'Woran hast du gemerkt, dass das erfunden ist?',
-    quiz: (data.quiz || []).map((q) => ({ q: q.q, o: q.o, a: Number(q.a), tag: 'satire' })),
+    quiz: (data.quiz || []).map((q) => ({ q: q.q, o: q.o, a: Number(q.a) })),
     selfCheck: data.selfCheck,
   };
+}
+
+/** Ziele (target) der Satire aus den letzten Ausgaben im Archiv (data/archive/JJJJ-MM-TT.json). */
+export async function readRecentTargets(dir = 'data/archive', days = 7, before) {
+  let files;
+  try { files = (await readdir(dir)).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort(); } catch { return []; }
+  if (before) files = files.filter((f) => f.slice(0, 10) < before);
+  const out = [];
+  for (const f of files.slice(-days)) {
+    try {
+      const ed = JSON.parse(await readFile(`${dir}/${f}`, 'utf8'));
+      for (const a of ed.sections?.satire || []) if (a.target && a.target !== 'neutral') out.push(a.target);
+    } catch { /* kaputte Datei ignorieren */ }
+  }
+  return out;
 }
 
 /**
@@ -125,7 +141,8 @@ export function toArticle(data, { sources, date }) {
  * @param {{generate:Function, headlines:Array, date:string, people?:string[], recentTargets?:string[], log?:Function}} ctx
  * @returns {Promise<Array>} 0 oder 1 Artikel
  */
-export async function satire({ generate, headlines = [], date, people = [], recentTargets = [], log = console.warn }) {
+export async function satire({ generate, headlines = [], date, people = [], recentTargets, archiveDir = 'data/archive', log = console.warn }) {
+  recentTargets ??= await readRecentTargets(archiveDir, 7, date);
   const usable = headlines.filter((h) => h?.title && h.sources?.length);
   if (!usable.length) return [];
   const { system, prompt, sources } = buildPrompt({ headlines: usable, date, recentTargets });

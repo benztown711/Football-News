@@ -74,3 +74,25 @@ test('Prompt verbietet Übernahme und echte Personen', () => {
   assert.match(system, /Postillon/);
   assert.match(system, /KEINE echten Personen/);
 });
+
+test('Archiv: Ziele der letzten 7 Ausgaben vor dem Datum', async () => {
+  const { mkdtemp, writeFile } = await import('node:fs/promises');
+  const { tmpdir } = await import('node:os');
+  const { readRecentTargets } = await import('../scripts/sections/satire.mjs');
+  const dir = await mkdtemp(`${tmpdir()}/arch-`);
+  const ed = (t) => JSON.stringify({ sections: { satire: [{ target: t }] } });
+  for (let d = 1; d <= 9; d++) await writeFile(`${dir}/2026-12-0${d}.json`, ed(d % 2 ? 'FC Bayern' : 'neutral'));
+  await writeFile(`${dir}/kaputt.json`, '{');
+  assert.deepEqual(await readRecentTargets(dir, 7, '2026-12-09'), ['FC Bayern', 'FC Bayern', 'FC Bayern']);
+  assert.deepEqual(await readRecentTargets(`${dir}/fehlt`), []);
+});
+
+test('Format aus dem Tageslauf: desc statt teaser, Quellen als Namen', async () => {
+  let seen;
+  const g = async (o) => { seen = o; return { data: structuredClone(fixture) }; };
+  const hl = [{ title: 'Transfer-Rekord', link: 'https://x', date, source: 'kicker', desc: 'Summen steigen', sources: ['kicker'] }];
+  const out = await satire({ generate: g, headlines: hl, date, recentTargets: [], log: () => {} });
+  assert.match(seen.prompt, /Summen steigen/);
+  assert.deepEqual(out[0].sources, ['kicker']);
+  assert.deepEqual(checkSatire(out[0], {}), []);
+});
