@@ -16,13 +16,17 @@ unterscheiden (Medienkompetenz). Jede Satire bekommt deshalb einen Kasten
   „Satire: alles erfunden“.
 - Kasten „Was ist wirklich dran?“ (40 bis 90 Wörter, mit Quelle).
 - Quiz: 1 Frage „Woran erkennst du, dass das Satire ist?“ plus 1 Wissensfrage zum echten Kern.
-- Eigene Texte: Der Postillon dient nur als Stil-Vorbild. Keine Texte, Schlagzeilen oder
-  Pointen werden übernommen, der Postillon wird nicht als Quelle abgerufen.
+- Mix (Wunsch Atti, 12.12.2026): Neue, kindgerechte Sport-Artikel von „Der Postillon“
+  erscheinen im Original mit Quelle und Lizenz (alle Postillon-Texte stehen laut Fußzeile
+  der Seite unter CC BY-NC-SA 3.0 DE, nicht-kommerziell). An allen anderen Tagen eigene
+  Satire im selben Stil, ohne fremde Pointen.
 - Eigenes Content-Gate „Satire-Gate“ mit Sperrthemen und Personenregel.
 - Höchstens 1 Gemini-Aufruf pro Tag für Satire (Free Tier).
 
 ## Nicht im Umfang
-- Satire über reale, namentlich genannte Spieler, Trainer, Schiedsrichter oder Funktionäre.
+- Eigene Satire über reale, namentlich genannte Spieler, Trainer, Schiedsrichter oder Funktionäre.
+- Postillon-Bilder, Postillon-Artikel aus anderen Rubriken, Links auf die Postillon-Seite
+  (dort stehen auch Inhalte für Erwachsene; die Adresse wird nur als Text genannt).
 - Bilder: Satire nutzt nur eigene Grafiken (Stempel, Piktogramme), keine Fotos realer
   Personen, damit nichts wie eine echte Meldung aussieht oder geteilt werden kann.
 
