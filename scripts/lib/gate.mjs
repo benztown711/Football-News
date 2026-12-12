@@ -68,7 +68,7 @@ export function checkEdition(ed) {
   else checkArticle(S.top, { isTop: true }).forEach(x => problems.push(`Top-Story: ${x}`));
   for (const [k, list] of Object.entries(S)) {
     if (k === 'top' || k === 'transfers') continue;
-    (list || []).forEach(a => checkArticle(a).forEach(x => problems.push(`${k}/${a.id}: ${x}`)));
+    [list || []].flat().forEach(a => checkArticle(a).forEach(x => problems.push(`${k}/${a.id}: ${x}`)));
   }
   (S.transfers || []).forEach((t, i) => checkTransfer(t).forEach(x => problems.push(`transfers/${i}: ${x}`)));
   const fatal = !S.top || (S.news || []).length < 3;

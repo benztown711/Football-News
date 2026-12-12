@@ -45,7 +45,16 @@ async function call(model, body) {
     method: 'POST', headers: { 'x-goog-api-key': key(), 'content-type': 'application/json' }, body: JSON.stringify(body)
   });
   const txt = await r.text();
-  if (!r.ok) { const e = new Error(`HTTP ${r.status} ${model}: ${txt.slice(0, 300)}`); e.status = r.status; throw e; }
+  if (!r.ok) {
+    let why = txt.slice(0, 300);
+    try {
+      const d = JSON.parse(txt).error?.details || [];
+      const q = d.flatMap(x => x.violations || []).map(v => v.quotaId).filter(Boolean);
+      const retry = d.find(x => x.retryDelay)?.retryDelay;
+      if (q.length || retry) why = `Kontingent ${[...new Set(q)].join(', ') || '?'}${retry ? `, erneut in ${retry}` : ''}`;
+    } catch {}
+    const e = new Error(`HTTP ${r.status} ${model}: ${why}`); e.status = r.status; throw e;
+  }
   return JSON.parse(txt);
 }
 
