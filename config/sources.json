@@ -55,17 +55,29 @@
   "stuttgart": [
     {
       "label": "Stuttgart",
-      "q": "(Wilhelma OR \"Stuttgart\" Kinder OR Planetarium Stuttgart OR Mercedes-Benz Museum) when:7d"
+      "q": "Stuttgart (Wilhelma OR Planetarium OR Museum OR Kinder OR Familien OR Rekord OR Eröffnung) when:5d"
     },
     {
-      "label": "Baden-Württemberg",
-      "q": "Baden-Württemberg (Forschung OR Rekord OR Tiere OR Erfindung) when:7d"
+      "label": "Sport in Baden-Württemberg",
+      "q": "(\"Stuttgarter Kickers\" OR \"SC Freiburg\" OR Hoffenheim OR \"1. FC Heidenheim\" OR \"Karlsruher SC\" OR \"MHP Riesen\" OR \"Bietigheim Steelers\") when:3d"
+    },
+    {
+      "label": "Baden-Württemberg Wissen und Freizeit",
+      "q": "Baden-Württemberg (Forschung OR Erfindung OR Tiere OR Zoo OR Europa-Park OR Weltraum OR Rekord) when:7d"
     }
   ],
   "games": [
     {
-      "label": "Games",
-      "q": "(Minecraft OR Fortnite OR \"Brawl Stars\" OR \"EA Sports FC\" OR \"Rocket League\" OR \"Mario Kart\" OR Pokémon) Update when:7d"
+      "label": "Games-News",
+      "q": "(Minecraft OR Fortnite OR \"Brawl Stars\" OR \"EA Sports FC\" OR \"Rocket League\" OR \"Mario Kart\" OR Pokémon) (Update OR Season OR neu) when:5d"
+    },
+    {
+      "label": "Games-Tipps",
+      "q": "(\"EA Sports FC\" OR Minecraft OR Fortnite OR \"Brawl Stars\" OR \"Rocket League\") (Tipps OR Tricks OR Guide) when:14d"
+    },
+    {
+      "label": "Games-Rekorde und E-Sport",
+      "q": "(Speedrun OR Weltrekord OR Highscore OR eSport OR Turnier) (Minecraft OR \"Mario Kart\" OR \"Rocket League\" OR \"EA Sports FC\" OR Fortnite OR Pokémon) when:14d"
     }
   ],
   "trustedSources": [
@@ -112,7 +124,18 @@
     "stern.de",
     "WELT",
     "n-tv.de",
-    "Wilhelma"
+    "Wilhelma",
+    "SWR Aktuell",
+    "Badische Zeitung",
+    "Südkurier",
+    "MeinMMO",
+    "Mein-MMO",
+    "Nintendo-Online",
+    "ntower",
+    "GIGA",
+    "Computer Bild",
+    "CHIP",
+    "netzwelt"
   ],
   "_doc_kicker": "kicker-RSS mit Anreißertexten (Faktenbasis). Gruppen mit gleichem label werden zusammengeführt.",
   "kickerFeeds": [

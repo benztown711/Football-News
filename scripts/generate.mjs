@@ -138,7 +138,7 @@ Antwortformat: {"articles": [${ARTICLE_SHAPE}]}` });
 }
 if (!sections.top && sections.news.length) { sections.top = sections.news.shift(); log('Top-Story aus News übernommen'); }
 
-// 4c Transfers, Stuttgart, Games in einem Aufruf
+// 4c Transfers und Stuttgart & BW
 try {
   const r = await generate({ system: SYSTEM, grounding: true, prompt:
 `Transfer-Schlagzeilen:
@@ -147,19 +147,30 @@ ${fmt(transfersFeed)}
 Stuttgart und Baden-Württemberg:
 ${fmt(stuttgartFeed)}
 
-Games:
-${fmt(gamesFeed)}
-
 Aufgaben:
 1. "transfers": 4 bis 6 aktuelle Transfer-Meldungen mit Fokus VfB, Bayern, Bundesliga und europäische Topklubs. Je {"status":"FIX"|"HEISS"|"GERÜCHT","title":"kurz und catchy","text":"1 bis 2 Sätze","source":"Medium"}. FIX nur bei offizieller Bestätigung, HEISS wenn mehrere seriöse Medien berichten, sonst GERÜCHT.
-2. "stuttgart": 0 oder 1 Artikel über etwas Spannendes, Positives aus Stuttgart oder Baden-Württemberg, das 10- bis 14-Jährige interessiert (Tiere, Wilhelma, Forschung, Sport, Events). Keine Kriminalität, keine Unglücke, keine Politik. ${LIMITS.stuttgart[0]} bis ${LIMITS.stuttgart[1]} Wörter. Format wie Artikel unten, Glossar-Begriffe dürfen auch allgemeine Begriffe sein.
-3. "games": 1 bis 2 Artikel zu News über Spiele mit USK-Freigabe bis 12 (EA SPORTS FC, Minecraft, Fortnite, Brawl Stars, Rocket League, Mario Kart, Pokémon). Keine Spiele ab USK 16. Keine Kaufaufforderungen, keine In-Game-Käufe bewerben. ${LIMITS.games[0]} bis ${LIMITS.games[1]} Wörter. Glossar mit Gaming-Begriffen. imageWiki = Wikipedia-Titel des Spiels.
+2. "stuttgart": genau 3 Artikel über verschiedene spannende, positive Themen aus Stuttgart und Baden-Württemberg, die 10- bis 14-Jährige interessieren: möglichst 1 Sport-Thema aus BW (nicht VfB, der kommt in den News; z. B. Kickers, Freiburg, Hoffenheim, Heidenheim, KSC, Basketball, Eishockey), 1 Thema Tiere/Natur/Wissenschaft, 1 Freizeit/Event/Rekord. Keine Kriminalität, keine Unglücke, keine Politik. Nur Fakten aus den Schlagzeilen und Anreißern. Je ${LIMITS.stuttgart[0]} bis ${LIMITS.stuttgart[1]} Wörter. Format wie Artikel unten, Glossar-Begriffe dürfen auch allgemeine Begriffe sein.
 Artikelformat: ${ARTICLE_SHAPE}
-Antwortformat: {"transfers":[...],"stuttgart":[...],"games":[...]}` });
+Antwortformat: {"transfers":[...],"stuttgart":[...]}` });
   for (const t of r.data.transfers || []) if (!checkTransfer(t).length) sections.transfers.push({ status: t.status, title: t.title, text: t.text, source: t.source });
-  for (const raw of r.data.stuttgart || []) { const a = await finish(raw, 'stuttgart', r.sources); if (keep(a)) sections.stuttgart.push(a); }
-  for (const raw of r.data.games || []) { const a = await finish(raw, 'games', r.sources); if (keep(a)) sections.games.push(a); }
-} catch (e) { log(`Transfers/Stuttgart/Games fehlgeschlagen: ${e.message}`); }
+  for (const raw of (r.data.stuttgart || []).slice(0, 3)) { const a = await finish(raw, 'stuttgart', r.sources); if (keep(a)) sections.stuttgart.push(a); }
+} catch (e) { log(`Transfers/Stuttgart fehlgeschlagen: ${e.message}`); }
+
+// 4c2 Games: News, Tipps, Rekorde
+try {
+  const r = await generate({ system: SYSTEM, grounding: true, prompt:
+`Games-Schlagzeilen:
+${fmt(gamesFeed)}
+
+Aufgabe: "games": genau 3 Artikel zu Spielen mit USK-Freigabe bis 12 (EA SPORTS FC, Minecraft, Fortnite, Brawl Stars, Rocket League, Mario Kart, Pokémon), möglichst je einer dieser Arten:
+- "News": Update, neue Season, neues Feature (nur Fakten aus den Schlagzeilen und Anreißern).
+- "Tipp": ein konkreter, praktischer Tipp oder Trick, der die Spielstärke verbessert (z. B. Technik in EA SPORTS FC, Bau-Trick in Minecraft). Nur allgemein bekannte, sichere Spielmechanik, keine erfundenen Details zu neuen Inhalten.
+- "Rekord": Highscore, Speedrun, E-Sport-Turnier. Zahlen, Namen und Ergebnisse nur, wenn sie wörtlich in den Schlagzeilen oder Anreißern stehen; sonst stattdessen eine zweite News oder einen zweiten Tipp.
+Setze das Feld "kicker" (Dachzeile) auf "Games-News", "Profi-Tipp" oder "Rekord". Keine Spiele ab USK 16. Keine Kaufaufforderungen, keine In-Game-Käufe bewerben, keine Glücksspiel-Mechaniken (Lootboxen) loben. Je ${LIMITS.games[0]} bis ${LIMITS.games[1]} Wörter. Glossar mit Gaming-Begriffen. imageWiki = Wikipedia-Titel des Spiels.
+Artikelformat: ${ARTICLE_SHAPE}
+Antwortformat: {"games":[...]}` });
+  for (const raw of (r.data.games || []).slice(0, 3)) { const a = await finish(raw, 'games', r.sources); if (keep(a)) sections.games.push(a); }
+} catch (e) { log(`Games fehlgeschlagen: ${e.message}`); }
 
 // 4d Wissen und Rekorde aus Wikipedia
 try {
