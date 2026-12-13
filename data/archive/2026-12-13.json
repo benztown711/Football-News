@@ -1,0 +1,1184 @@
+{
+ "date": "2026-12-13",
+ "generatedAt": "2026-12-13T06:45:25.534Z",
+ "name": "Matchday",
+ "glossary": {
+  "Taktik": {
+   "en": "tactics",
+   "ex": [
+    "...great tactical setup by the coach...",
+    "...they need to adjust their defensive scheme..."
+   ]
+  },
+  "Mittelfeld": {
+   "en": "midfield",
+   "ex": [
+    "...controlling the center of the pitch...",
+    "...quick transition through the midfield..."
+   ]
+  },
+  "Stürmer": {
+   "en": "forward",
+   "ex": [
+    "...striker waiting for the cross...",
+    "...clinical finish in front of the goal..."
+   ]
+  },
+  "Effizienz": {
+   "en": "efficiency",
+   "ex": [
+    "...clinical finishing right there...",
+    "...converting every single chance..."
+   ]
+  },
+  "Absicherung": {
+   "en": "cover",
+   "ex": [
+    "...leaving no room behind the defenders...",
+    "...solid defensive support in the back..."
+   ]
+  },
+  "Elf": {
+   "en": "starting eleven",
+   "ex": [
+    "...manager names his strong starting eleven...",
+    "...every player in the eleven must fight..."
+   ]
+  },
+  "Rasen": {
+   "en": "pitch",
+   "ex": [
+    "...rolling the ball nicely across the pitch...",
+    "...heavy rain makes the pitch very slippery..."
+   ]
+  },
+  "Defensive": {
+   "en": "defensive line",
+   "ex": [
+    "...holding a very tight defensive line...",
+    "...under massive pressure from the attackers..."
+   ]
+  },
+  "Spieler": {
+   "en": "player",
+   "ex": [
+    "...what an incredible individual player...",
+    "...the young player drives forward with pace..."
+   ]
+  },
+  "Abwehr": {
+   "en": "backline",
+   "ex": [
+    "...the center back commands the backline...",
+    "...clearing the danger away from their goal..."
+   ]
+  },
+  "Pass": {
+   "en": "pass",
+   "ex": [
+    "...delivering a brilliant through pass...",
+    "...seeking options with a short safe pass..."
+   ]
+  },
+  "Hintermannschaft": {
+   "en": "backline",
+   "ex": [
+    "...the backline needs to communicate much better...",
+    "...leaving huge gaps behind the defensive line..."
+   ]
+  },
+  "Zweikampf": {
+   "en": "duel",
+   "ex": [
+    "...winning every important physical duel...",
+    "...strong challenge in the corner flag duel..."
+   ]
+  },
+  "Offensive": {
+   "en": "attack",
+   "ex": [
+    "...building up a dangerous passing attack...",
+    "...putting relentless pressure on the opponent's half..."
+   ]
+  },
+  "Mannschaftsleistung": {
+   "en": "team performance",
+   "ex": [
+    "...a brilliant collective team performance today...",
+    "...everyone must raise their overall team performance..."
+   ]
+  },
+  "Spielfeld": {
+   "en": "pitch",
+   "ex": [
+    "...spreading the ball wide across the entire pitch...",
+    "...controlling every inch of the green pitch..."
+   ]
+  },
+  "Profi": {
+   "en": "professional",
+   "ex": [
+    "...showing true professional experience under pressure...",
+    "...top professional player stepping up to take the shot..."
+   ]
+  },
+  "Trainerteam": {
+   "en": "coaching staff",
+   "ex": [
+    "...the coaching staff discussing tactical changes...",
+    "...working closely with the coaching staff on the sidelines..."
+   ]
+  },
+  "Akteur": {
+   "en": "player",
+   "ex": [
+    "...every single player on the pitch gave their all...",
+    "...key player stepping up in the crucial moment..."
+   ]
+  },
+  "Talent": {
+   "en": "talent",
+   "ex": [
+    "...a young rising talent breaking into the first team...",
+    "...showing incredible natural talent with the ball..."
+   ]
+  },
+  "Nationalspieler": {
+   "en": "international player",
+   "ex": [
+    "...proud international player representing his country...",
+    "...top international player returning from national duty..."
+   ]
+  },
+  "Leistung": {
+   "en": "performance",
+   "ex": [
+    "...delivering a top-class performance under pressure...",
+    "...consistency in every single match performance..."
+   ]
+  },
+  "Rasenteppich": {
+   "en": "pitch",
+   "ex": [
+    "...passing smoothly across the green pitch...",
+    "...playing beautiful football on a pristine pitch..."
+   ]
+  },
+  "Gruppenphase": {
+   "en": "group stage",
+   "ex": [
+    "...advancing comfortably from the group stage...",
+    "...a massive match in the group stage..."
+   ]
+  },
+  "Defensivblock": {
+   "en": "defensive block",
+   "ex": [
+    "...breaking through that stubborn defensive block...",
+    "...they set up in a very disciplined defensive block..."
+   ]
+  },
+  "Umschaltspiel": {
+   "en": "transition play",
+   "ex": [
+    "...lethal transition play on the break...",
+    "...caught out by fast transition play..."
+   ]
+  },
+  "Play-off": {
+   "en": "playoff",
+   "ex": [
+    "...fighting for survival in the playoff...",
+    "...a dramatic winner in the playoff final..."
+   ]
+  },
+  "Pressinglinie": {
+   "en": "pressing line",
+   "ex": [
+    "...stepping up their pressing line aggressively...",
+    "...cutting right through the opponent's pressing line..."
+   ]
+  },
+  "Konter": {
+   "en": "counterattack",
+   "ex": [
+    "...devastating pace on the counterattack...",
+    "...stopping the counterattack with a tactical foul..."
+   ]
+  },
+  "Weltrangliste": {
+   "en": "world rankings",
+   "ex": [
+    "...climbing up the official world rankings...",
+    "...the highest-ranked team in the world rankings..."
+   ]
+  },
+  "Schlagabtausch": {
+   "en": "open exchange",
+   "ex": [
+    "...a breathless and open exchange of attacks...",
+    "...what a wild exchange in the final minutes..."
+   ]
+  },
+  "Gegenpressing": {
+   "en": "counter-pressing",
+   "ex": [
+    "...instant counter-pressing to win the ball back...",
+    "...caught out by aggressive counter-pressing..."
+   ]
+  },
+  "Kompaktheit": {
+   "en": "compactness",
+   "ex": [
+    "...maintaining defensive compactness across the lines...",
+    "...they completely lost their compactness in midfield..."
+   ]
+  },
+  "Schnittstellenpass": {
+   "en": "through ball",
+   "ex": [
+    "...a precision through ball behind the defense...",
+    "...threading a brilliant through ball into the box..."
+   ]
+  },
+  "Tiefenlauf": {
+   "en": "run in behind",
+   "ex": [
+    "...timing his run in behind to perfection...",
+    "...a dynamic run in behind that stretches the line..."
+   ]
+  },
+  "Punkteteilung": {
+   "en": "share of the points",
+   "ex": [
+    "...settling for a fair share of the points...",
+    "...a hard-earned share of the points on the road..."
+   ]
+  },
+  "Tabellenführung": {
+   "en": "top of the table",
+   "ex": [
+    "...holding on to the very top of the table...",
+    "...surrendering their spot at the top of the table..."
+   ]
+  },
+  "Innenverteidiger": {
+   "en": "center back",
+   "ex": [
+    "...the towering center back wins another header...",
+    "...a commanding performance from the center back..."
+   ]
+  },
+  "Spitzenreiter": {
+   "en": "league leaders",
+   "ex": [
+    "...a massive test for the league leaders...",
+    "...the league leaders strike early in the first half..."
+   ]
+  },
+  "Flügellauf": {
+   "en": "wing run",
+   "ex": [
+    "...a blistering wing run down the left touchline...",
+    "...cutting inside after a dangerous wing run..."
+   ]
+  },
+  "Zweikampfführung": {
+   "en": "tackling",
+   "ex": [
+    "...aggressive tackling setting the tone early...",
+    "...flawless tackling inside the penalty box..."
+   ]
+  },
+  "Standard": {
+   "en": "set piece",
+   "ex": [
+    "...whipping in a dangerous set piece...",
+    "...defending against a well-worked set piece..."
+   ]
+  },
+  "Doppelbelastung": {
+   "en": "fixture congestion",
+   "ex": [
+    "...managing squad rotation amid severe fixture congestion...",
+    "...feeling the effects of heavy fixture congestion..."
+   ]
+  },
+  "Kader": {
+   "en": "squad",
+   "ex": [
+    "...testing the true depth of this squad...",
+    "...several key players returning to the squad..."
+   ]
+  },
+  "Akrobatik": {
+   "en": "acrobatic performance",
+   "ex": [
+    "...an incredible acrobatic performance in mid-air...",
+    "...showing unbelievable balance and flexibility..."
+   ]
+  },
+  "Manege": {
+   "en": "circus ring",
+   "ex": [
+    "...stepping right into the center ring...",
+    "...the spotlights illuminate the ring..."
+   ]
+  },
+  "Trapez": {
+   "en": "trapeze",
+   "ex": [
+    "...flying high above on the trapeze...",
+    "...a daring release on the trapeze..."
+   ]
+  },
+  "Jonglage": {
+   "en": "juggling",
+   "ex": [
+    "...world-class juggling technique on display...",
+    "...keeping five balls in the air at once..."
+   ]
+  },
+  "Gymnastik": {
+   "en": "gymnastics",
+   "ex": [
+    "...flawless execution of high-flying gymnastics...",
+    "...pure athleticism and coordination..."
+   ]
+  },
+  "Publikum": {
+   "en": "crowd",
+   "ex": [
+    "...the crowd goes wild after that stunt...",
+    "...silence falls over the crowd..."
+   ]
+  },
+  "Online-Spiel": {
+   "en": "online game",
+   "ex": [
+    "...connecting millions of players in an online game...",
+    "...fast-paced action in this online game..."
+   ]
+  },
+  "Rekord": {
+   "en": "record",
+   "ex": [
+    "...setting an all-time record tonight...",
+    "...that is a mind-blowing record..."
+   ]
+  },
+  "Karte": {
+   "en": "map",
+   "ex": [
+    "...dropping into a brand new section of the map...",
+    "...enemies spotted on the mini map..."
+   ]
+  },
+  "Saison": {
+   "en": "season",
+   "ex": [
+    "...kicking off a new competitive season...",
+    "...grinding for battle pass rewards this season..."
+   ]
+  },
+  "Battle Royale": {
+   "en": "battle royale",
+   "ex": [
+    "...the final circle shrinks in the battle royale...",
+    "...claiming the victory royale in this match..."
+   ]
+  },
+  "Winterfest": {
+   "en": "winter event",
+   "ex": [
+    "...festive challenges during the winter event...",
+    "...unlocking daily gifts in the winter event..."
+   ]
+  },
+  "Skin": {
+   "en": "character skin",
+   "ex": [
+    "...equipping an exclusive character skin...",
+    "...that skin looks totally awesome..."
+   ]
+  },
+  "Biologie": {
+   "en": "biology",
+   "ex": [
+    "Biology is a very popular subject in middle school.",
+    "He loves learning about animals and plants in biology class."
+   ]
+  },
+  "Gewöhnlicher Krake": {
+   "en": "common octopus",
+   "ex": [
+    "The common octopus showed incredible intelligence during the test.",
+    "Divers spotted a common octopus hiding near the coral reef."
+   ]
+  },
+  "Evolution": {
+   "en": "evolution",
+   "ex": [
+    "Evolution explains how animals adapt to their environment.",
+    "Scientists study evolution to understand ocean creatures better."
+   ]
+  },
+  "Skelett": {
+   "en": "skeleton",
+   "ex": [
+    "The octopus has no skeleton, making it extremely flexible.",
+    "Humans have a strong skeleton that protects their organs."
+   ]
+  },
+  "Blauwal": {
+   "en": "blue whale",
+   "ex": [
+    "The blue whale swims gracefully through the cold polar waters.",
+    "Marine biologists study the migration routes of the blue whale."
+   ]
+  },
+  "Säugetier": {
+   "en": "mammal",
+   "ex": [
+    "Even though it lives in the ocean, the blue whale is a mammal.",
+    "Every mammal needs to breathe air at the surface."
+   ]
+  },
+  "Herz": {
+   "en": "heart",
+   "ex": [
+    "The heart of a blue whale is as large as a small car.",
+    "A healthy heart pumps blood through the entire body."
+   ]
+  },
+  "Masse": {
+   "en": "mass",
+   "ex": [
+    "The massive mass of the whale makes it unique in the animal kingdom.",
+    "Scientists calculate the mass of large marine animals."
+   ]
+  },
+  "Champions League": {
+   "en": "Champions League",
+   "ex": [
+    "Every top player wants to score a goal in the Champions League final.",
+    "The Champions League features the best teams in Europe."
+   ]
+  },
+  "Traum": {
+   "en": "dream",
+   "ex": [
+    "Winning the trophy is a lifelong dream for every young player.",
+    "He had a dream of playing professional soccer in a full stadium."
+   ]
+  },
+  "Mannschaft": {
+   "en": "team",
+   "ex": [
+    "The team celebrated their great victory in the locker room.",
+    "A strong team spirit is essential for winning titles."
+   ]
+  },
+  "Historie": {
+   "en": "history",
+   "ex": [
+    "This club has a rich history full of legendary matches.",
+    "They wrote football history with their amazing comeback."
+   ]
+  },
+  "Titel": {
+   "en": "title",
+   "ex": [
+    "Real Madrid added another important title to their museum.",
+    "The captain lifted the championship title into the night sky."
+   ]
+  },
+  "Liga": {
+   "en": "league",
+   "ex": [
+    "The team is fighting for the top spot in the league table.",
+    "Every weekend brings new excitement in the national league."
+   ]
+  },
+  "Struktur": {
+   "en": "structure",
+   "ex": [
+    "The unique club structure gives members a say in elections.",
+    "Good club structure helps young players reach the first team."
+   ]
+  }
+ },
+ "sections": {
+  "top": {
+   "kicker": "VfB Stuttgart",
+   "title": "Der Befreiungsschlag ohne den Kapitän",
+   "teaser": "Der VfB Stuttgart ringt Union Berlin nieder, während Trainer Sebastian Hoeneß auf Deniz Undav verzichtet und eine hitzige Debatte um den Star-Stürmer weitergeht.",
+   "body": [
+    {
+     "h": "Der schwere Weg aus der Krise"
+    },
+    {
+     "p": "Der VfB Stuttgart hat in der Bundesliga die dringend benötigte Trendwende geschafft. Gegen lange Zeit dezimierte Gäste aus Berlin gelang den Schwaben ein knapper, aber enorm wichtiger Arbeitserfolg. Nach sportlichen Rückschlägen und turbulenten Tagen stand vor allem die [[Taktik|Taktik]] und die personelle Aufstellung im Fokus der Beobachter. Trainer Sebastian Hoeneß überraschte dabei viele Experten, als er auf seinen Kapitän und Führungsspieler verzichtete. Es ging dem Coach einzig darum, die tagesaktuell stabilste [[Elf|Elf]] auf den [[Rasen|Rasen]] zu schicken, um den erhofften Befreiungsschlag einzufahren."
+    },
+    {
+     "h": "Rückhalt in der Abwehr gefragt"
+    },
+    {
+     "p": "Gerade in der [[Defensive|Defensive]] drücken den VfB derzeit große Sorgen. Neben den bereits bekannten Personalsorgen schmerzt vor allem der erneute Ausfall in der Viererkette, wodurch andere [[Spieler|Spieler]] im [[Mittelfeld|Mittelfeld]] und in der [[Abwehr|Abwehr]] noch mehr Verantwortung übernehmen müssen. Spieler wie Chris Führich gingen im letzten Spiel als Vorbilder voran und sorgten mit klugen [[Pass|Pässen]] für Entlastung. Dennoch bleibt die Situation angespannt, weil die englischen Wochen viel Kraft kosten und die Konkurrenz in der Tabelle drängt."
+    },
+    {
+     "h": "Trubel um den Sturm"
+    },
+    {
+     "p": "Abseits des Platzes sorgt die Diskussion um die Leistungen und das Auftreten des Angreifers weiterhin für Schlagzeilen. Experten und ehemalige Nationalspieler melden sich regelmäßig zu Wort und bewerten die Körpersprache des Stürmers kritisch. Die Vereinsführung um Sportvorstand Fabian Wohlgemuth versuchte zuletzt, Ruhe in den Club zu bringen und die Diskussionen rund um das Team zu moderieren. Der knappe Erfolg gegen Berlin soll nun die Basis bilden, um in den kommenden Wochen wieder sportliche Schlagzeilen zu schreiben."
+    }
+   ],
+   "sources": [
+    "kicker",
+    "Stuttgarter Nachrichten"
+   ],
+   "team": "VfB Stuttgart",
+   "ask": "Glaubst du, ein Trainer sollte prominente Spieler auch mal auf die Bank setzen, wenn es sportlich kriselt?",
+   "quiz": [
+    {
+     "q": "Wer verzichtete beim VfB-Sieg auf Kapitän Deniz Undav?",
+     "o": [
+      "Sebastian Hoeneß",
+      "Lothar Matthäus",
+      "Fabian Wohlgemuth"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Welches Team war der Gegner des VfB Stuttgart beim jüngsten Bundesliga-Heimspiel?",
+     "o": [
+      "FC Bayern München",
+      "Union Berlin",
+      "Borussia Dortmund"
+     ],
+     "a": 1
+    },
+    {
+     "q": "What is the English term for 'Abwehr' in soccer?",
+     "o": [
+      "Striker",
+      "Defense",
+      "Referee"
+     ],
+     "a": 1,
+     "tag": "English"
+    },
+    {
+     "q": "Wenn der VfB in den letzten sechs Pflichtspielen genau einmal gewonnen hat, wie viele Partien wurden in diesem Zeitraum nicht gewonnen (bei insgesamt sechs Spielen)?",
+     "o": [
+      "5 Spiele",
+      "4 Spiele",
+      "6 Spiele"
+     ],
+     "a": 0,
+     "tag": "Rechnen"
+    }
+   ],
+   "kind": "football",
+   "id": "der-befreiungsschlag-ohne-den-kapitan",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_%28cropped%29.jpg/960px-Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_%28cropped%29.jpg",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "file": "Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_(cropped).jpg",
+    "descUrl": "https://commons.wikimedia.org/wiki/File:Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_(cropped).jpg",
+    "portrait": true,
+    "subject": "Deniz Undav"
+   }
+  },
+  "news": [
+   {
+    "kicker": "FC Bayern",
+    "title": "Personalsorgen und neue Fragen vor dem Auswärtsspiel",
+    "teaser": "Nach dem bitteren Auftritt in der Königsklasse steht für den FC Bayern die schwere Aufgabe in Sinsheim an. Trainer Vincent Kompany muss auf wichtige Leistungsträger verzichten.",
+    "body": [
+     {
+      "h": "Schwierige Vorbereitung auf Sinsheim"
+     },
+     {
+      "p": "Die Stimmung an der Säbener Straße ist nach den jüngkten sportlichen Dämpfern spürbar angespannt. Nach einem völlig verkorksten Auftritt im europäischen Wettbewerb, bei dem die [[Hintermannschaft|Hintermannschaft]] große Schwächen offenbart hatte, gilt es nun, in der heimischen Bundesliga Wiedergutmachung zu betreiben. Trainer Vincent Kompany hat intern klare Worte gefunden, um die Mannschaft wachzurütteln. Die Fehleranalyse fiel hart aus, denn in den entscheidenden [[Zweikampf|Zweikampfen]] ließ der deutsche Rekordmeister zuletzt die nötige Konsequenz vermissen."
+     },
+     {
+      "h": "Verletzungssorgen im Offensivspiel"
+     },
+     {
+      "p": "erschwerend kommt hinzu, dass der Kader personell stark dezimiert ist. Offensivspieler Michael Olise hat nach Angaben aus dem Verein mit großen körperlichen Beschwerden gespielt und wird für das Duell bei der TSG Hoffenheim voraussichtlich ausfallen. Auch Torhüter Jonas Urbig steht nach einer erlittenen Schädelprellung weiterhin nicht zur Verfügung. Immerhin gibt es in der [[Offensive|Offensive]] leise Hoffnung auf die Rückkehr von Serge Gnabry, der dem Spiel der Münchner wieder mehr Tiefe und Torgefahr verleihen könnte."
+     },
+     {
+      "h": "Der Blick auf die Tabelle und Rekorde"
+     },
+     {
+      "p": "In der Bundesliga-Historie gab es gegen die Kraichgauer stets umkämpfte Duelle. Besonders torgefährlich zeigte sich über die Jahre hinweg oft die gegnerische Offensivabteilung, die den Bayern schon manchen schmerzhaften Treffer eingeschenkt hat. Für den FC Bayern geht es am Sonntagnachmittag deshalb nicht nur um drei Punkte, sondern auch um das verlorene Selbstverständnis. Nur mit einer geschlossenen [[Mannschaftsleistung|Mannschaftsleistung]] und absoluter Disziplin auf dem [[Spielfeld|Spielfeld]] lässt sich die schmerzhafte Pleite aus den Köpfen der [[Profi|Profis]] verdrängen."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "SPORT1"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Wie wichtig ist die mentale Stärke, wenn ein Topklub nach einer Niederlage sofort wieder gewinnen muss?",
+    "quiz": [
+     {
+      "q": "Welcher Bayern-Spieler hat laut Trainerangaben mit vielen Schmerzen gespielt und fällt wohl aus?",
+      "o": [
+       "Michael Olise",
+       "Serge Gnabry",
+       "Harry Kane"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Gegen welchen Verein bestreiten die Bayern ihr nächstes Bundesligaspiel?",
+      "o": [
+       "Borussia Dortmund",
+       "TSG Hoffenheim",
+       "VfB Stuttgart"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English term for 'Torhüter'?",
+      "o": [
+       "Goalkeeper",
+       "Winger",
+       "Coach"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn ein Team in einem Spiel fünf Gegentore kassiert, wie viele Tore mehr sind das im Vergleich zu zwei Gegentoren?",
+      "o": [
+       "2 Tore",
+       "3 Tore",
+       "4 Tore"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "personalsorgen-und-neue-fragen-vor-dem-auswartsspiel",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_73.jpg/960px-FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_73.jpg",
+     "author": "Werner100359",
+     "license": "CC BY-SA 4.0",
+     "file": "FC_Red_Bull_Salzburg_gegen_Bayern_München_(2025-01-06_Testspiel)_73.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_73.jpg",
+     "portrait": true,
+     "subject": "Vincent Kompany"
+    }
+   },
+   {
+    "kicker": "DFB-Team",
+    "title": "Klopps Nationalelf-Plan: Wiedersehen in Dortmund",
+    "teaser": "Bundestrainer Jürgen Klopp bereitet das DFB-Team auf die kommenden Aufgaben vor. Das wichtige Viertelfinal-Rückspiel in der Nations League steigt im März in Dortmund.",
+    "body": [
+     {
+      "h": "Große Vorfreude auf das Heimspiel"
+     },
+     {
+      "p": "Die deutsche Nationalmannschaft hat ihren Spielort für das entscheidende Viertelfinal-Rückspiel in der Nations League gegen Belgien gefunden. Am 28. März empfängt das Team von Bundestrainer Jürgen Klopp die belgische Auswahl in Dortmund. Für den Coach, der jahrelang im Signal Iduna Park große Erfolge feierte, ist diese Rückkehr eine ganz besondere sportliche Etappe. Die Vorfreude im gesamten [[Trainerteam|Trainerteam]] und bei den [[Akteur|Akteuren]] ist riesig, in dieser stimmungsvollen Arena um den Einzug in die nächste Runde zu kämpfen."
+     },
+     {
+      "h": "Der Blick auf die EM-Qualifikation"
+     },
+     {
+      "p": "Neben der Nations League richtet sich der Blick des DFB-Stabs bereits auf den Weg zur Europameisterschaft 2028. Bei der Auslosung im nordirischen Belfast landete die deutsche Auswahl in Lostopf 1 und gehört damit zu den gesetzten Top-Nationen in Europa. Da die Qualifikationsgruppen jedoch erst nach dem Abschluss der Nations-League-Duelle endgültig feststehen, müssen sich die Fans noch etwas gedulden. Erst im März wird klar sein, ob die Reise im Auftaktspiel nach Georgien, Aserbaidschan oder zu einem anderen Gegner führt."
+     },
+     {
+      "h": "Individuelle Betreuung der Stars"
+     },
+     {
+      "p": "Ein zentraler Baustein für den Erfolg der Nationalelf ist auch die individuelle Förderung von Ausnahmespielern wie Jamal Musiala. Der Bundestrainer betonte zuletzt, wie wichtig es ist, junge [[Talent|Talente]] optimal zu unterstützen, ohne sie zu überlasten. Mit klaren Absprachen zwischen den Vereinen und dem DFB will das Trainerteam sicherstellen, dass die [[Nationalspieler|Nationalspieler]] topfit zu den Länderspielen reisen und dort ihre beste [[Leistung|Leistung]] auf den [[Rasenteppich|Rasenteppich]] bringen können."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "Aachener Zeitung"
+    ],
+    "team": "Deutschland",
+    "ask": "Findest du es gut, wenn Nationaltrainer eng mit den Vereinen der Spieler zusammenarbeiten?",
+    "quiz": [
+     {
+      "q": "In welcher Stadt findet das Nations-League-Rückspiel gegen Belgien im März statt?",
+      "o": [
+       "München",
+       "Berlin",
+       "Dortmund"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In welchem Lostopf befand sich das deutsche Team bei der Auslosung zur EM-Qualifikation?",
+      "o": [
+       "Topf 1",
+       "Topf 2",
+       "Topf 3"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English term for 'Nationaltrainer' (manager of a national team)?",
+      "o": [
+       "National coach",
+       "Club captain",
+       "Head referee"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn insgesamt 54 Teams an der EM-Qualifikation teilnehmen und Deutschland zu den gesetzten Top-Teams gehört, wie viele Teams gehören dann abzüglich des DFB-Teams theoretisch noch zu den restlichen Teilnehmern?",
+      "o": [
+       "53 Teams",
+       "55 Teams",
+       "52 Teams"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "klopps-nationalelf-plan-wiedersehen-in-dortmund",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/J%C3%BCrgen_Klopp%2C_Liverpool_vs._Chelsea%2C_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "author": "Mehdi Bolourian",
+     "license": "CC BY 4.0",
+     "file": "Jürgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "portrait": true,
+     "subject": "Jürgen Klopp"
+    }
+   },
+   {
+    "kicker": "Frauen-Nationalmannschaft",
+    "title": "WM-Losglück mit Tücke: DFB-Frauen treffen auf Norwegen und Südkorea",
+    "teaser": "Die Gruppen für die Weltmeisterschaft 2027 in Brasilien sind ausgelost. Das deutsche Team trifft in der Vorrunde auf vertraute Rivalinnen, ein defensivstarkes Team aus Asien und ein noch offenes Fragezeichen.",
+    "body": [
+     {
+      "h": "Klassiker gegen Skandinavien und taktische Disziplin"
+     },
+     {
+      "p": "Große Spannung vor der Auslosung am Freitagabend: Bei der Ziehung der Gruppen für das Turnier in Brasilien wurde der deutschen Frauen-Nationalmannschaft eine knifflige Konstellation zugelost. In der [[Gruppenphase]] trifft Deutschland auf Norwegen und Südkorea. Das dritte Ticket geht an den Sieger einer interkontinentalen Play-off-Runde, bei der Haiti und Ghana um den verbleibenden Platz kämpfen."
+     },
+     {
+      "p": "Das Duell mit Norwegen ist ein absoluter Klassiker des europäischen Frauenfußballs. Die Skandinavierinnen verfügen über enorme physische Präsenz und brandgefährliche Zielspielerinnen in der Sturmspitze. Taktisch verlangt dieses Spiel eine fehlerfreie Zuordnung bei gegnerischen Flanken und ruhenden Bällen. Gegen Südkorea wartet wiederum ein ganz anderes Kaliber auf die DFB-Elf: Die Asiatinnen agieren meist aus einem extrem tiefen [[Defensivblock]] heraus, verschieben geschickt die Räume und setzen bei Ballgewinn auf blitzschnelles [[Umschaltspiel]]."
+     },
+     {
+      "h": "Vorbereitung auf unbekannte Kontrahenten"
+     },
+     {
+      "p": "Die genaue Marschroute für die Gruppenphase steht erst fest, wenn das letzte Ticket vergeben ist. Ob das athletisch geprägte Spiel Ghanas oder die quirlige Offensive Haitis über die [[Play-off|Play-offs]] ins deutsche Tableau rückt, entscheidet sich im weiteren Qualifikationsverlauf. Für die DFB-Frauen bedeutet das zusätzliche Videoanalysen, um gegen jeden Spielstil gewappnet zu sein. Gegen kompakt stehende Außenseiter wird es vor allem darauf ankommen, mit präzisem Passspiel die gegnerische [[Pressinglinie]] zu überspielen und gegnerischen [[Konter|Kontern]] frühzeitig die Schärfe zu nehmen."
+     },
+     {
+      "h": "Rückenwind aus dem Länderspieljahr"
+     },
+     {
+      "p": "Der Blick zurück auf die vergangenen Länderspiele zeigt Licht und Schatten. Zwar sorgte ein furioses 10:0 gegen Peru für Begeisterung, doch das vorangegangene 1:2 in Argentinien bremste die Euphorie im DFB-Lager etwas ein. In der offiziellen [[Weltrangliste]] zog Deutschland zwar an den USA vorbei, rutschte jedoch gleichzeitig hinter die Europameisterinnen aus England ab. Das erste Heimspiel im Kalenderjahr 2027 wird das Team am Tivoli in Aachen austragen, um sich den letzten Feinschliff für das globale Turnier am Zuckerhut zu holen."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "sportschau.de",
+     "n-tv.de"
+    ],
+    "team": "Deutschland",
+    "ask": "Gegen welche Art von Gegner tut sich ein Favorit schwerer: gegen robuste Teams wie Norwegen oder gegen defensive Kontermannschaften wie Südkorea?",
+    "quiz": [
+     {
+      "q": "In welchem Land wird die Frauen-Weltmeisterschaft 2027 ausgetragen?",
+      "o": [
+       "In Brasilien",
+       "In Argentinien",
+       "In den USA"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Welche beiden Teams kämpfen in den Play-offs um den freien Platz in der deutschen Gruppe?",
+      "o": [
+       "Peru und Kolumbien",
+       "Haiti und Ghana",
+       "Nigeria und Sambia"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which continent hosts the World Cup 2027?",
+      "o": [
+       "Asia",
+       "Europe",
+       "South America"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Gegen Peru gewann das DFB-Team 10:0, gegen Argentinien verlor es 1:2. Wie viele Tore erzielte Deutschland in diesen beiden Spielen zusammen?",
+      "o": [
+       "11 Tore",
+       "12 Tore",
+       "10 Tore"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "wm-losgluck-mit-tucke-dfb-frauen-treffen-auf-norwegen-und-su",
+    "image": null
+   },
+   {
+    "kicker": "Premier League",
+    "title": "3:3-Wahnsinn im Etihad: City und Chelsea liefern Torspektakel",
+    "teaser": "Sechs Tore, packende Wendungen und ein enorm hohes Tempo: Manchester City und der FC Chelsea trennen sich am 15. Spieltag nach einem offenen Schlagabtausch remis.",
+    "body": [
+     {
+      "h": "Offener Schlagabtausch ohne Atempause"
+     },
+     {
+      "p": "Die Fans im Etihad Stadium bekamen am Samstagabend ein echtes Fußballfest geboten. Im Topspiel des 15. Spieltags der Premier League trennten sich Manchester City und der FC Chelsea nach neunzig packenden Minuten mit einem 3:3-Unentschieden. Beide Trainer setzten voll auf Offensive und suchten ohne taktische Scheuklappen den Weg nach vorne. Für die Zuschauer bedeutete dies einen atemberaubenden [[Schlagabtausch]], bei dem das Geschehen fast pausenlos zwischen den beiden Strafräumen hin und her wogte."
+     },
+     {
+      "p": "Taktisch war das Duell von extrem hohem Pressing geprägt. Beide Mannschaften attackierten den gegnerischen Spielaufbau bereits tief in der gegnerischen Hälfte. Sobald der Ball verloren ging, schalteten die Teams blitzschnell ins aggressive [[Gegenpressing]] um, um das Leder sofort zurückzuerobern. Das führte zwar zu vielen Ballgewinnen in aussichtsreichen Zonen, öffnete aber auf der anderen Seite auch gigantische Räume für den Kontrahenten, wenn die erste Pressingwelle einmal überspielt war."
+     },
+     {
+      "h": "Lücken in der Defensivordnung"
+     },
+     {
+      "p": "Auffällig war, wie verwundbar sich beide Abwehrreihen an diesem Abend präsentierten. Immer wieder fehlte den Defensivformationen die nötige [[Kompaktheit]], um gefährliche [[Schnittstellenpass|Schnittstellenpässe]] in den Rücken der Ketten zu verhindern. Durch mutige, tiefe [[Tiefenlauf|Tiefenläufe]] hebelten sowohl City als auch Chelsea die gegnerische Abseitsfalle mehrfach gekonnt aus. Wer im Mittelfeld auch nur einen Schritt zu spät in den Zweikampf kam, sah sich unmittelbar einem brandgefährlichen Drei-gegen-Drei gegenübergestellt."
+     },
+     {
+      "h": "Punktverluste an der Tabellenspitze"
+     },
+     {
+      "p": "Am Ende steht eine gerechte [[Punkteteilung]], die beiden Rivalen im Meisterrennen jedoch nur bedingt weiterhilft. Da zuvor auch der FC Liverpool beim torlosen 0:0 gegen Leeds United Federn gelassen hatte, verpasste City die Gelegenheit, den Ausrutscher des Konkurrenten voll auszunutzen. Für die Defensivstrategen beider Klubs gibt die Partie reichlich Stoff zur Nachbearbeitung: Sechs Treffer unterhalten zwar die neutralen Beobachter, zeugen auf allerhöchstem Niveau aber auch von mangelnder Absicherung bei eigenem Ballbesitz."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "sportschau.de",
+     "n-tv.de"
+    ],
+    "team": "Manchester City",
+    "ask": "Ist dir als Fan ein torreiches 3:3-Spektakel lieber oder schätzt du ein taktisch diszipliniertes 1:0 mehr?",
+    "quiz": [
+     {
+      "q": "Wie endete das Spitzenspiel zwischen Manchester City und dem FC Chelsea?",
+      "o": [
+       "2:2",
+       "3:3",
+       "4:3 für City"
+      ],
+      "a": 1
+     },
+     {
+      "q": "An welchem Spieltag der Premier League fand die Partie im Etihad Stadium statt?",
+      "o": [
+       "Am 13. Spieltag",
+       "Am 14. Spieltag",
+       "Am 15. Spieltag"
+      ],
+      "a": 2
+     },
+     {
+      "q": "How many goals were scored in total during the match between City and Chelsea?",
+      "o": [
+       "Six goals",
+       "Five goals",
+       "Four goals"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "City und Chelsea teilten sich beim 3:3 die Punkte (je 1 Punkt). Bei einem Sieg gibt es 3 Punkte. Wie viele Punkte ließen beide Klubs zusammen im Vergleich zu zwei Siegen liegen?",
+      "o": [
+       "2 Punkte",
+       "4 Punkte",
+       "3 Punkte"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "3-3-wahnsinn-im-etihad-city-und-chelsea-liefern-torspektakel",
+    "image": null
+   },
+   {
+    "kicker": "Bundesliga",
+    "title": "Tabellenführung verteidigt: BVB zittert sich zum 4:2 gegen Augsburg",
+    "teaser": "Borussia Dortmund behauptet die Spitzenposition in der Bundesliga. Nach einer souveränen ersten Hälfte gerät Schwarz-Gelb gegen Augsburg ins Wanken, rettet den Dreier aber über die Zeit.",
+    "body": [
+     {
+      "h": "Souveräner Start und späte Schwerstarbeit"
+     },
+     {
+      "p": "Borussia Dortmund bleibt an der Spitze der Fußball-Bundesliga. Am 13. Spieltag besiegte der BVB den FC Augsburg im heimischen Stadion mit 4:2 und baute damit sein Punktekonto weiter aus. Was auf dem Papier nach einem klaren Heimerfolg aussieht, entpuppte sich über die volle Spielzeit jedoch als echte Zerreißprobe für das Team von Trainer Niko Kovac."
+     },
+     {
+      "p": "In der Anfangsphase dominierten die Dortmunder das Geschehen beinahe nach Belieben. Mit druckvollen [[Flügellauf|Flügelläufen]] und einer aggressiven [[Zweikampfführung]] setzte der [[Spitzenreiter]] die Fuggerstädter früh unter Druck. Präzise [[Standard|Standards]] und flüssige Kombinationen brachten eine scheinbar komfortable Führung ein. Doch nach dem Seitenwechsel riss der spielerische Faden bei den Gastgebern überraschend ab. Augsburg stellte defensiv um, attackierte mutiger und brachte die schwarz-gelbe Hintermannschaft mehrfach ins Schwimmen."
+     },
+     {
+      "h": "Schlotterbeck moniert zweite Halbzeit"
+     },
+     {
+      "p": "Dass der BVB im zweiten Durchgang spürbar abbildete, sprach auch Abwehrchef Nico Schlotterbeck nach dem Schlusspfiff ganz offen an. Der [[Innenverteidiger]] und Kapitän machte keinen Hehl daraus, dass der Auftritt nach der Pause verbesserungswürdig war. Als Hauptgrund führte er die schwere Müdigkeit der Mannschaft an. Nur wenige Tage nach dem nervenaufreibenden 2:1-Sieg in der Champions League gegen Inter Mailand, bei dem Dortmund Platz 6 in der Königsklasse eroberte, fehlte schlichtweg die Frische im Kopf und in den Beinen."
+     },
+     {
+      "p": "Schlotterbeck betonte jedoch auch die Reife des Teams: Dortmund sei aktuell zwar noch nicht die Übermannschaft der Liga, habe aber trotz schwindender Kräfte die wichtigen Zähler eingefahren. Die [[Doppelbelastung]] aus Europapokal und Meisterschaftskampf fordert ihren Tribut, zumal verletzungsbedingte Ausfälle die Optionen einschränken."
+     },
+     {
+      "h": "Kader-Optimismus vor der Winterpause"
+     },
+     {
+      "p": "Mit Blick auf die kommenden Aufgaben strahlt die sportliche Leitung dennoch Zuversicht aus. Die [[Tabellenführung]] gibt der Mannschaft das nötige Selbstvertrauen für den Jahresendspurt. Sobald die verletzten Leistungsträger ins Mannschaftstraining zurückkehren, wird der Dortmunder [[Kader]] wieder breiter aufgestellt sein. Dann dürften auch die schwächeren Phasen während einer Partie seltener werden, wenn wieder frische Kräfte von der Bank eingewechselt werden können."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "sportschau.de"
+    ],
+    "team": "Borussia Dortmund",
+    "ask": "Sollte ein Trainer bei hoher Führung früher rotieren, um Leistungsträger zu schonen, auch wenn das Spiel dadurch noch einmal eng werden kann?",
+    "quiz": [
+     {
+      "q": "Wie endete das Bundesliga-Spiel zwischen Borussia Dortmund und dem FC Augsburg?",
+      "o": [
+       "3:1 für Dortmund",
+       "4:2 für Dortmund",
+       "2:2 unentschieden"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welchen Grund nannte Kapitän Nico Schlotterbeck für den Leistungsabfall in der zweiten Halbzeit?",
+      "o": [
+       "Müdigkeit nach den englischen Wochen",
+       "Schlechte Platzverhältnisse im Stadion",
+       "Fehlende Motivation gegen Abstiegskandidaten"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What position does Nico Schlotterbeck play on the pitch?",
+      "o": [
+       "Goalkeeper",
+       "Striker",
+       "Center back"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Dortmund gewann gegen Augsburg 4:2 (Tordifferenz +2) und zuvor gegen Inter Mailand 2:1 (Tordifferenz +1). Wie hoch ist die gesamte Tordifferenz aus beiden Partien?",
+      "o": [
+       "+3 Tore",
+       "+4 Tore",
+       "+2 Tore"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "tabellenfuhrung-verteidigt-bvb-zittert-sich-zum-4-2-gegen-au",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93069.jpg/960px-2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93069.jpg",
+     "author": "Sandro Halank, Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "file": "2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank–069.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93069.jpg",
+     "portrait": true,
+     "subject": "Nico Schlotterbeck"
+    }
+   }
+  ],
+  "transfers": [
+   {
+    "status": "GERÜCHT",
+    "title": "Absage an Lewandowski: Eberl beendet Spekulationen",
+    "text": "Der FC Bayern plant keine Rückkehr von Robert Lewandowski als Vertretung für Harry Kane. Sportvorstand Max Eberl dementierte entsprechende Gerüchte um den Polen unmissverständlich.",
+    "source": "Sky.de"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Wechselwunsch in München? Olise will angeblich weg",
+    "text": "Neuen Medienberichten zufolge strebt Michael Olise einen Abschied vom FC Bayern München an. Der französische Offensivstar sucht offenbar eine neue Herausforderung.",
+    "source": "fussballdaten.de"
+   },
+   {
+    "status": "HEISS",
+    "title": "Signal aus Stuttgart: Stiller wieder offen für Transfer",
+    "text": "VfB-Mittelfeldregisseur Angelo Stiller hat durch einen Beraterwechsel neue Spekulationen angeheizt. Der deutsche Nationalspieler gilt nun wieder als offen für Angebote.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "HEISS",
+    "title": "Rückkauf-Option enthüllt: Real verhandelt über Nico Paz",
+    "text": "Der Präsident des Como 1907 bestätigte die vertragliche Höhe der Rückkauf-Option von Nico Paz durch Real Madrid. Die Spanier besitzen weiterhin Zugriff auf das Talent.",
+    "source": "Transfermarkt"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Flick erteilt Absage: Kein Schlotterbeck zu Barca",
+    "text": "Barcelona-Trainer Hansi Flick hat sich gegen eine Verpflichtung von Dortmunds Innenverteidiger Nico Schlotterbeck entschieden. Ein Wechsel nach Katalonien findet somit vorerst nicht statt.",
+    "source": "T-Online"
+   }
+  ],
+  "rekorde": [],
+  "wissen": [],
+  "stuttgart": [
+   {
+    "kicker": "Stuttgart & Region",
+    "title": "Tierisch gute Akrobatik: Stuttgarter Zirkus startet ohne Manege-Tiere durch",
+    "teaser": "Der Stuttgarter Weihnachtszirkus verzichtet komplett auf Wildtiere in der Manege. Stattdessen übernehmen hochklassige Artisten und moderne Lichtshows das Spektakel.",
+    "body": [
+     {
+      "h": "Voller Fokus auf menschliche Höchstleistungen"
+     },
+     {
+      "p": "Wer in diesen Tagen das Zirkuszelt in Stuttgart betritt, erlebt eine echte Transformation. Gleich zwei große Weihnachtszirkusse in der Region verzichten in der aktuellen Spielzeit auf Elefanten, Seelöwen und andere Wildtiere. Stattdessen stehen spektakuläre [[Akrobatik]], schnelle Kunststücke und faszinierende Effekte im Mittelpunkt. Die Macher setzen voll auf menschliches Können im Scheinwerferlicht der [[Manege]]."
+     },
+     {
+      "h": "Tierschutz und moderner Wandel"
+     },
+     {
+      "p": "Mit diesem Schritt reagieren die Veranstalter auf den Wunsch vieler Besucher und Tierschützer. Statt Raubtieren sorgen nun preisgekrönte Artistengruppen für Nervenkitzel. Mit waghalsigen Sprüngen am [[Trapez]], präziser [[Jonglage]] und atemberaubender [[Gymnastik]] begeistern sie das [[Publikum]]. Für die jungen Fans gibt es zudem humorvolle Clownerie ganz ohne Tierdressur."
+     },
+     {
+      "h": "Zahlen und Fakten zur Zirkuszeit"
+     },
+     {
+      "p": "Zwei Zirkus-Ensembles veranstalten in der Landeshauptstadt jeweils 10 Vorstellungen. Das Zelt bietet exakt 2000 Plätze für die Zuschauer. Die Resonanz auf die tierfreie Kunst zeigt, dass rasante Unterhaltung und Nervenkitzel auch völlig ohne tierische Darsteller funktionieren."
+     }
+    ],
+    "sources": [
+     "SWR"
+    ],
+    "team": "Stuttgart",
+    "ask": "Findest du Zirkus-Shows ohne Tiere besser als traditionelle Zirkusse?",
+    "quiz": [
+     {
+      "q": "Worauf verzichten die zwei Weihnachtszirkusse in Stuttgart diesen Winter?",
+      "o": [
+       "Auf Musik",
+       "Auf Lichteffekte",
+       "Auf Wildtiere"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Wie viele Zuschauer passen exakt in das Zirkuszelt pro Vorstellung?",
+      "o": [
+       "2000 Zuschauer",
+       "500 Zuschauer",
+       "10000 Zuschauer"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Publikum' in an arena or circus?",
+      "o": [
+       "Stage",
+       "Crowd",
+       "Ticket"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn 2 Zirkusse jeweils 10 Vorstellungen vor je 2000 Zuschauern geben, wie viele Besucher können insgesamt kommen?",
+      "o": [
+       "40.000 Besucher",
+       "20.000 Besucher",
+       "4.000 Besucher"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "tierisch-gute-akrobatik-stuttgarter-zirkus-startet-ohne-mane",
+    "image": null
+   }
+  ],
+  "games": [
+   {
+    "kicker": "Gaming & Esports",
+    "title": "Rekord-Show in Fortnite: 19 Millionen Fans feiern gigantisches Event",
+    "teaser": "Ein gewaltiges digitales Live-Event hat die Fortnite-Welt erschüttert: Millionen Spieler erlebten den Auftritt von Musiker Drake im Spiel.",
+    "body": [
+     {
+      "h": "Rekordkulisse im Battle Royale"
+     },
+     {
+      "p": "In der Welt des beliebten [[Online-Spiel|Online-Spiels]] Fortnite gab es ein historisches Event. Der Weltstar Drake trat live auf der virtuellen Bühne auf und stellte einen unglaublichen [[Rekord]] auf: Gleich 19 Millionen Spieler verfolgten das Mega-Konzert gleichzeitig auf der virtuellen [[Karte]]. Das Entwicklerstudio nutzte die Gelegenheit, um spektakuläre Spezialeffekte für die aktuelle [[Saison]] im [[Battle Royale]] zu präsentieren."
+     },
+     {
+      "h": "Winterfest und frische Inhalte"
+     },
+     {
+      "p": "Neben musikalischen Highlights steht das jährliche [[Winterfest]] bevor. Laut aktuellen Informationen erwarten die Gamer insgesamt 11 Geschenke und 2 kostenlose [[Skin|Skins]] für ihre Figuren. Zudem gibt es frische Custom-Optionen, um die eigenen Charaktere noch individueller zu gestalten."
+     }
+    ],
+    "sources": [
+     "t3n",
+     "DailyGame.at"
+    ],
+    "team": "Epic Games",
+    "ask": "Sollte es in Spielen wie Fortnite öfter riesige Live-Konzerte geben?",
+    "quiz": [
+     {
+      "q": "Wie viele Gamer verfolgten das Live-Konzert von Drake in Fortnite gleichzeitig?",
+      "o": [
+       "19 Millionen",
+       "1 Million",
+       "500.000"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wie viele Geschenke sind beim angekündigten Winterfest 2026 enthalten?",
+      "o": [
+       "5 Geschenke",
+       "11 Geschenke",
+       "20 Geschenke"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which English word means 'Karte' in a multiplayer video game?",
+      "o": [
+       "Score",
+       "Weapon",
+       "Map"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Beim Winterfest erhält ein Spieler 11 Geschenke und 2 Gratis-Skins. Wie viele Extra-Gegenstände sind das zusammen bei 3 Spielern?",
+      "o": [
+       "39 Gegenstände",
+       "13 Gegenstände",
+       "26 Gegenstände"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "rekord-show-in-fortnite-19-millionen-fans-feiern-gigantische",
+    "image": null
+   }
+  ]
+ }
+}
