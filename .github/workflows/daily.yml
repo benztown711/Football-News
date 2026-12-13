@@ -2,18 +2,15 @@ name: Tagesausgabe
 
 on:
   schedule:
-    # Bewusst nicht zur vollen Stunde: GitHub verzögert oder verwirft dann geplante Läufe bei hoher Last
-    # (am 13.12.2026 fielen 6:00 und 7:00 komplett aus).
-    - cron: '41 5 * * *'
-      timezone: 'Europe/Berlin'
-    - cron: '17 6 * * *'       # zweiter Versuch
-      timezone: 'Europe/Berlin'
-    - cron: '13 7 * * *'       # dritter Versuch
-      timezone: 'Europe/Berlin'
-    - cron: '23 9 * * *'       # nach dem Tageswechsel des Gemini-Kontingents (9 Uhr Berlin)
-      timezone: 'Europe/Berlin'
-    - cron: '47 11 * * *'      # letzter Versuch
-      timezone: 'Europe/Berlin'
+    # Zeiten in UTC (ohne timezone-Schlüssel: damit startete GitHub am 13.12.2026 keinen einzigen geplanten Lauf).
+    # Berlin = UTC+1 (Winter) bzw. UTC+2 (Sommer); der erste erfolgreiche Lauf des Tages gewinnt, spätere überspringen.
+    # Bewusst nicht zur vollen Stunde, weil GitHub dann bei Last Läufe verwirft.
+    - cron: '41 3 * * *'       # Sommer 5:41, Winter 4:41
+    - cron: '41 4 * * *'       # Sommer 6:41, Winter 5:41
+    - cron: '17 5 * * *'       # Ersatzversuch
+    - cron: '23 8 * * *'       # nach dem Tageswechsel des Gemini-Kontingents (9 Uhr Berlin im Winter)
+    - cron: '47 10 * * *'      # Ersatzversuch
+    - cron: '33 13 * * *'      # letzter Versuch
   workflow_dispatch:
   push:
     branches: [claude/project-thread-3iuekq]
