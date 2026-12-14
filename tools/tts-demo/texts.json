@@ -1,0 +1,14 @@
+{
+  "en": [
+    {"id": "en1", "text": "He's offside! The flag is up, and the goal won't count."},
+    {"id": "en2", "text": "What a strike from outside the box! Top corner, the keeper had no chance."},
+    {"id": "en3", "text": "Through ball, one-on-one with the goalkeeper... and he scores!"}
+  ],
+  "de": [
+    {"id": "de1", "text": "Bei der WM 2022 in Katar kam erstmals bei einer Weltmeisterschaft die halbautomatische Abseitserkennung zum Einsatz. Viele Kameras unter dem Stadiondach verfolgen den Ball und Punkte am Körper der Spieler. Die Entscheidung trifft am Ende aber immer noch ein Mensch."}
+  ],
+  "voices": {
+    "en": ["en_US-lessac-high", "en_US-amy-medium", "en_US-ryan-high", "en_US-hfc_female-medium", "en_US-libritts_r-medium"],
+    "de": ["de_DE-thorsten-high", "de_DE-kerstin-low", "de_DE-thorsten_emotional-medium"]
+  }
+}

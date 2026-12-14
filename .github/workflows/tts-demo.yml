@@ -1,0 +1,24 @@
+name: Hörproben (einmalig)
+on:
+  push:
+    branches: [claude/project-thread-3iuekq]
+    paths: ['tools/tts-demo/**', '.github/workflows/tts-demo.yml']
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hörproben erzeugen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: sudo apt-get install -y -qq ffmpeg jq >/dev/null && tools/tts-demo/run.sh
+      - name: Hörproben speichern
+        run: |
+          git config user.name "Matchday Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/tts-demo/out
+          git commit -m "Hörproben [skip ci]" || exit 0
+          git push origin "HEAD:${GITHUB_REF_NAME}"
