@@ -809,6 +809,138 @@
       "tag": "Rechnen"
      }
     ]
+   },
+   {
+    "id": "wilhelma-2",
+    "kind": "stuttgart",
+    "kicker": "Sport in BW",
+    "title": "Kickers-Nachwuchs stürmt die Tabelle",
+    "teaser": "Und warum Tierpfleger ihn nachts im Blick behalten.",
+    "body": [
+     {
+      "p": "Beispieltext für die Testausgabe. Im Echtbetrieb steht hier ein vollständiger Artikel mit 350 bis 550 Wörtern, Zwischenüberschriften, [[Konter|Kontern]] und Taktik-Einordnung."
+     }
+    ],
+    "sources": [
+     "Beispiel"
+    ],
+    "team": "default",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Wilhelma_Bauten-pjt1.jpg/960px-Wilhelma_Bauten-pjt1.jpg",
+     "author": "Pjt56",
+     "license": "CC BY-SA 4.0",
+     "file": "Wilhelma Bauten-pjt1.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Wilhelma_Bauten-pjt1.jpg",
+     "subject": "Wilhelma",
+     "portrait": false
+    },
+    "ask": "Was meinst du dazu?",
+    "quiz": [
+     {
+      "q": "Worum geht es im Artikel?",
+      "o": [
+       "Fußball",
+       "Basketball",
+       "Tennis"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist ein Konter?",
+      "o": [
+       "Ein schneller Gegenangriff",
+       "Ein Eckball",
+       "Eine Auswechslung"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Is this a football article?",
+      "o": [
+       "yes",
+       "no",
+       "maybe"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wie viel ist 11 mal 2?",
+      "o": [
+       "20",
+       "22",
+       "24"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ]
+   },
+   {
+    "id": "wilhelma-3",
+    "kind": "stuttgart",
+    "kicker": "Freizeit",
+    "title": "Europa-Park baut neue Achterbahn",
+    "teaser": "Und warum Tierpfleger ihn nachts im Blick behalten.",
+    "body": [
+     {
+      "p": "Beispieltext für die Testausgabe. Im Echtbetrieb steht hier ein vollständiger Artikel mit 350 bis 550 Wörtern, Zwischenüberschriften, [[Konter|Kontern]] und Taktik-Einordnung."
+     }
+    ],
+    "sources": [
+     "Beispiel"
+    ],
+    "team": "default",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Wilhelma_Bauten-pjt1.jpg/960px-Wilhelma_Bauten-pjt1.jpg",
+     "author": "Pjt56",
+     "license": "CC BY-SA 4.0",
+     "file": "Wilhelma Bauten-pjt1.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Wilhelma_Bauten-pjt1.jpg",
+     "subject": "Wilhelma",
+     "portrait": false
+    },
+    "ask": "Was meinst du dazu?",
+    "quiz": [
+     {
+      "q": "Worum geht es im Artikel?",
+      "o": [
+       "Fußball",
+       "Basketball",
+       "Tennis"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist ein Konter?",
+      "o": [
+       "Ein schneller Gegenangriff",
+       "Ein Eckball",
+       "Eine Auswechslung"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Is this a football article?",
+      "o": [
+       "yes",
+       "no",
+       "maybe"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wie viel ist 11 mal 2?",
+      "o": [
+       "20",
+       "22",
+       "24"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ]
    }
   ],
   "games": [
@@ -817,6 +949,122 @@
     "kind": "games",
     "kicker": "EA Sports FC",
     "title": "Neues Update: Diese Karten sind jetzt richtig stark",
+    "teaser": "Was sich bei Ultimate Team ändert. USK 0.",
+    "body": [
+     {
+      "p": "Beispieltext für die Testausgabe. Im Echtbetrieb steht hier ein vollständiger Artikel mit 350 bis 550 Wörtern, Zwischenüberschriften, [[Konter|Kontern]] und Taktik-Einordnung."
+     }
+    ],
+    "sources": [
+     "Beispiel"
+    ],
+    "team": "default",
+    "image": null,
+    "ask": "Was meinst du dazu?",
+    "quiz": [
+     {
+      "q": "Worum geht es im Artikel?",
+      "o": [
+       "Fußball",
+       "Basketball",
+       "Tennis"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist ein Konter?",
+      "o": [
+       "Ein schneller Gegenangriff",
+       "Ein Eckball",
+       "Eine Auswechslung"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Is this a football article?",
+      "o": [
+       "yes",
+       "no",
+       "maybe"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wie viel ist 11 mal 2?",
+      "o": [
+       "20",
+       "22",
+       "24"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ]
+   },
+   {
+    "id": "fc-update-2",
+    "kind": "games",
+    "kicker": "Profi-Tipp",
+    "title": "So gelingt der perfekte Finesse-Shot",
+    "teaser": "Was sich bei Ultimate Team ändert. USK 0.",
+    "body": [
+     {
+      "p": "Beispieltext für die Testausgabe. Im Echtbetrieb steht hier ein vollständiger Artikel mit 350 bis 550 Wörtern, Zwischenüberschriften, [[Konter|Kontern]] und Taktik-Einordnung."
+     }
+    ],
+    "sources": [
+     "Beispiel"
+    ],
+    "team": "default",
+    "image": null,
+    "ask": "Was meinst du dazu?",
+    "quiz": [
+     {
+      "q": "Worum geht es im Artikel?",
+      "o": [
+       "Fußball",
+       "Basketball",
+       "Tennis"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist ein Konter?",
+      "o": [
+       "Ein schneller Gegenangriff",
+       "Ein Eckball",
+       "Eine Auswechslung"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Is this a football article?",
+      "o": [
+       "yes",
+       "no",
+       "maybe"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wie viel ist 11 mal 2?",
+      "o": [
+       "20",
+       "22",
+       "24"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ]
+   },
+   {
+    "id": "fc-update-3",
+    "kind": "games",
+    "kicker": "Rekord",
+    "title": "Mario-Kart-Speedrun: neue Bestzeit",
     "teaser": "Was sich bei Ultimate Team ändert. USK 0.",
     "body": [
      {
