@@ -1,0 +1,1852 @@
+{
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-15T23:58:32.427Z",
+ "name": "Matchday",
+ "glossary": {
+  "Champions League": {
+   "en": "Champions League",
+   "ex": [
+    "...a classic night in the Champions League...",
+    "...glory in the Champions League..."
+   ]
+  },
+  "Startelf": {
+   "en": "starting lineup",
+   "ex": [
+    "...he cracked the starting lineup today...",
+    "...major shift in the starting lineup..."
+   ]
+  },
+  "Innenverteidiger": {
+   "en": "center back",
+   "ex": [
+    "...the center back steps up...",
+    "...cleared away by the center back..."
+   ]
+  },
+  "Defensive": {
+   "en": "defense",
+   "ex": [
+    "...stout play by the defense...",
+    "...pressure mounts on the defense..."
+   ]
+  },
+  "Kapitän": {
+   "en": "captain",
+   "ex": [
+    "...the captain wears the armband...",
+    "...led by their captain..."
+   ]
+  },
+  "K.-o.-Runde": {
+   "en": "knockout stage",
+   "ex": [
+    "...surviving the knockout stage...",
+    "...high drama in the knockout stage..."
+   ]
+  },
+  "Viertelfinale": {
+   "en": "quarterfinal",
+   "ex": [
+    "...punching their ticket to the quarterfinal...",
+    "...huge match in the quarterfinal..."
+   ]
+  },
+  "Formkrise": {
+   "en": "slump in form",
+   "ex": [
+    "...they are struggling during this slump in form...",
+    "...trying to break out of a bad stretch of play..."
+   ]
+  },
+  "Strafraum": {
+   "en": "penalty area",
+   "ex": [
+    "...he fires it right into the penalty area...",
+    "...cleared away from the eighteen-yard box..."
+   ]
+  },
+  "Spitzenreiter": {
+   "en": "league leaders",
+   "ex": [
+    "...the league leaders extend their margin...",
+    "...a massive victory over the table toppers..."
+   ]
+  },
+  "Torwart": {
+   "en": "goalkeeper",
+   "ex": [
+    "...what a spectacular save by the goalkeeper...",
+    "...the keeper comes out to grab the cross..."
+   ]
+  },
+  "Konter": {
+   "en": "counter-attack",
+   "ex": [
+    "...they push forward on a rapid counter-attack...",
+    "...caught out by a fast break..."
+   ]
+  },
+  "Pressing": {
+   "en": "pressing",
+   "ex": [
+    "...high intensity pressing forces the error...",
+    "...they apply pressure high up the pitch..."
+   ]
+  },
+  "Freistoß": {
+   "en": "free kick",
+   "ex": [
+    "...setting up the wall for the free kick...",
+    "...he curls the free kick over the defense..."
+   ]
+  },
+  "Gegenpressing": {
+   "en": "counter-pressing",
+   "ex": [
+    "...winning the ball back immediately with counter-pressing...",
+    "...they execute the counter-press flawlessly..."
+   ]
+  },
+  "Elfmeter": {
+   "en": "penalty kick",
+   "ex": [
+    "...he places the ball on the penalty spot...",
+    "...scores cleanly from the penalty kick..."
+   ]
+  },
+  "Joker": {
+   "en": "super sub",
+   "ex": [
+    "...the super sub comes off the bench to score...",
+    "...an immediate impact by the substitute..."
+   ]
+  },
+  "Dreierkette": {
+   "en": "three-man defense",
+   "ex": [
+    "...lining up in a back three today...",
+    "...the three-man defense stays tight..."
+   ]
+  },
+  "Außenseiter": {
+   "en": "underdog",
+   "ex": [
+    "...the underdog pulls off a shock victory...",
+    "...defying expectations as the away team..."
+   ]
+  },
+  "Taktik": {
+   "en": "tactics",
+   "ex": [
+    "...a masterclass in tactical discipline...",
+    "...switching their tactics mid-game..."
+   ]
+  },
+  "Arbeitspapier": {
+   "en": "contract",
+   "ex": [
+    "...he signed a new long-term contract today...",
+    "...extending his stay with the club..."
+   ]
+  },
+  "Stürmer": {
+   "en": "striker",
+   "ex": [
+    "...the striker buries it in the back of the net...",
+    "...a clinical finish from the center forward..."
+   ]
+  },
+  "Spielaufbau": {
+   "en": "build-up play",
+   "ex": [
+    "...patient build-up play from the back line...",
+    "...breaking through the lines with precise passing..."
+   ]
+  },
+  "Außenstürmer": {
+   "en": "winger",
+   "ex": [
+    "...the winger uses lightning speed down the flank...",
+    "...cutting inside to take a shot..."
+   ]
+  },
+  "Flanke": {
+   "en": "cross",
+   "ex": [
+    "...whipping a dangerous cross into the box...",
+    "...the header meets the incoming cross..."
+   ]
+  },
+  "Titelverteidiger": {
+   "en": "defending champions",
+   "ex": [
+    "...the defending champions step onto the pitch...",
+    "...looking to retain their crown this season..."
+   ]
+  },
+  "Befreiungsschlag": {
+   "en": "relief win",
+   "ex": [
+    "...what a massive relief win for the club...",
+    "...they finally secured that much-needed relief win..."
+   ]
+  },
+  "Umschaltspiel": {
+   "en": "transition play",
+   "ex": [
+    "...lightning-fast transition play by the away team...",
+    "...punishing the mistake with clinical transition play..."
+   ]
+  },
+  "Rotation": {
+   "en": "squad rotation",
+   "ex": [
+    "...the manager relies heavily on squad rotation this week...",
+    "...smart squad rotation keeps the legs fresh..."
+   ]
+  },
+  "Platzverweis": {
+   "en": "red card",
+   "ex": [
+    "...shown a straight red card for that tackle...",
+    "...forced to play with ten men after the red card..."
+   ]
+  },
+  "Abwehrkette": {
+   "en": "back line",
+   "ex": [
+    "...breaking right through their back line...",
+    "...the back line stepped up to catch him offside..."
+   ]
+  },
+  "Ballbesitzfußball": {
+   "en": "possession football",
+   "ex": [
+    "...patient possession football wearing down the defense...",
+    "...they dominate the tempo with calm possession football..."
+   ]
+  },
+  "Sechzehner": {
+   "en": "penalty box",
+   "ex": [
+    "...a curling strike from just outside the penalty box...",
+    "...scrambling to clear the danger from the penalty box..."
+   ]
+  },
+  "Ligapokal": {
+   "en": "league cup",
+   "ex": [
+    "...advancing to the next round of the league cup...",
+    "...a thrilling clash in the domestic league cup..."
+   ]
+  },
+  "Achtelfinale": {
+   "en": "round of 16",
+   "ex": [
+    "...punching their ticket to the round of 16...",
+    "...a tough matchup awaits them in the round of 16..."
+   ]
+  },
+  "Viererkette": {
+   "en": "back four",
+   "ex": [
+    "...the back four holds a disciplined offside line...",
+    "...shifting across the pitch with a compact back four..."
+   ]
+  },
+  "Umschaltmoment": {
+   "en": "transition moment",
+   "ex": [
+    "...taking full advantage of that rapid transition moment...",
+    "...caught totally unprepared during the transition moment..."
+   ]
+  },
+  "Prestigesieg": {
+   "en": "statement win",
+   "ex": [
+    "...an emphatic statement win against a top rival...",
+    "...sending a huge message across Europe with that statement win..."
+   ]
+  },
+  "Königsklasse": {
+   "en": "Champions League",
+   "ex": [
+    "...another unforgettable night in the Champions League...",
+    "...the magical atmosphere of the Champions League..."
+   ]
+  },
+  "Bundesliga": {
+   "en": "Bundesliga",
+   "ex": [
+    "...competing in the top flight of the Bundesliga...",
+    "...vital points in the Bundesliga race..."
+   ]
+  },
+  "Doppelpack": {
+   "en": "brace",
+   "ex": [
+    "...he seals his brace with that strike...",
+    "...looking to complete a famous brace..."
+   ]
+  },
+  "Eins-gegen-Eins": {
+   "en": "one-on-one",
+   "ex": [
+    "...he stands tall in the one-on-one duel...",
+    "...denied brilliantly in the one-on-one..."
+   ]
+  },
+  "Spitzenmarke": {
+   "en": "top mark",
+   "ex": [
+    "...setting a new top mark this season...",
+    "...reaching the absolute top mark in history..."
+   ]
+  },
+  "Rekordmarke": {
+   "en": "record benchmark",
+   "ex": [
+    "...surpassing the previous record benchmark...",
+    "...establishing an impressive record benchmark..."
+   ]
+  },
+  "Entertainment": {
+   "en": "entertainment",
+   "ex": [
+    "...delivering pure sports entertainment tonight...",
+    "...the fans expect top-level entertainment..."
+   ]
+  },
+  "Aerial": {
+   "en": "aerial shot",
+   "ex": [
+    "...taking off for a stunning aerial...",
+    "...timed that aerial to perfection..."
+   ]
+  },
+  "Matchmaking": {
+   "en": "matchmaking",
+   "ex": [
+    "...searching through matchmaking...",
+    "...balanced matchmaking keeps it tense..."
+   ]
+  },
+  "Rangliste": {
+   "en": "ranked ladder",
+   "ex": [
+    "...climbing up the ranked ladder...",
+    "...top spot on the ladder..."
+   ]
+  },
+  "Server": {
+   "en": "game server",
+   "ex": [
+    "...connecting to the game server...",
+    "...stable performance on the server..."
+   ]
+  },
+  "Boost": {
+   "en": "boost reserve",
+   "ex": [
+    "...managing his boost reserve...",
+    "...burning through all his boost..."
+   ]
+  },
+  "Hitbox": {
+   "en": "hitbox",
+   "ex": [
+    "...clean touch with the front hitbox...",
+    "...the ball clipped the car's hitbox..."
+   ]
+  },
+  "Spawner": {
+   "en": "monster spawner",
+   "ex": [
+    "...triggering the monster spawner...",
+    "...mobs appearing around the spawner..."
+   ]
+  },
+  "Cooldown": {
+   "en": "weapon cooldown",
+   "ex": [
+    "...waiting on the weapon cooldown...",
+    "...attack cancelled by the cooldown..."
+   ]
+  },
+  "Knockback": {
+   "en": "knockback effect",
+   "ex": [
+    "...massive knockback effect pushes him back...",
+    "...dealing heavy knockback on hit..."
+   ]
+  },
+  "Inventar": {
+   "en": "player inventory",
+   "ex": [
+    "...checking his player inventory...",
+    "...no free slots left in the inventory..."
+   ]
+  },
+  "Loot": {
+   "en": "loot drop",
+   "ex": [
+    "...collecting the precious loot drop...",
+    "...huge loot waiting in the chest..."
+   ]
+  },
+  "Skin": {
+   "en": "character skin",
+   "ex": [
+    "...equipping an exclusive character skin...",
+    "...showing off that rare skin..."
+   ]
+  },
+  "Rendering": {
+   "en": "real-time rendering",
+   "ex": [
+    "...smooth real-time rendering on screen...",
+    "...heavy workload during rendering..."
+   ]
+  },
+  "Gameplay": {
+   "en": "core gameplay",
+   "ex": [
+    "...fluid core gameplay in every round...",
+    "...the competitive gameplay shines..."
+   ]
+  },
+  "Events": {
+   "en": "live in-game event",
+   "ex": [
+    "...kicking off the live in-game event...",
+    "...massive turnout for the event..."
+   ]
+  },
+  "Schwirrflug": {
+   "en": "hovering flight",
+   "ex": [
+    "The bird stays in position using rapid hovering flight.",
+    "Special wing movements enable this unique hovering flight."
+   ]
+  },
+  "Lemniskate": {
+   "en": "lemniscate",
+   "ex": [
+    "The wingtips trace a horizontal lemniscate in the air.",
+    "A lemniscate is shaped like a figure eight."
+   ]
+  },
+  "Rippenpaar": {
+   "en": "pair of ribs",
+   "ex": [
+    "An extra pair of ribs provides additional stability.",
+    "Most birds have fewer pairs of ribs."
+   ]
+  },
+  "Extremität": {
+   "en": "limb",
+   "ex": [
+    "The modified limb strikes forward with immense power.",
+    "Mantis shrimps use specialized limbs to hunt."
+   ]
+  },
+  "Komplexauge": {
+   "en": "compound eye",
+   "ex": [
+    "Each compound eye moves independently on a stalk.",
+    "A specialized compound eye allows precise depth perception."
+   ]
+  },
+  "Carapax": {
+   "en": "carapace",
+   "ex": [
+    "The hard carapace covers part of the head.",
+    "A shortened carapace gives the creature greater flexibility."
+   ]
+  },
+  "Nationalmannschaft": {
+   "en": "national team",
+   "ex": [
+    "He was called up to the senior national team.",
+    "Playing for the national team is a big honor."
+   ]
+  },
+  "Verlängerung": {
+   "en": "extra time",
+   "ex": [
+    "The final was decided in extra time.",
+    "Both teams fought hard during extra time."
+   ]
+  },
+  "Ausstiegsklausel": {
+   "en": "release clause",
+   "ex": [
+    "His new contract contains a huge release clause.",
+    "The club set the release clause at one billion euros."
+   ]
+  },
+  "Neigungswinkel": {
+   "en": "angle of inclination",
+   "ex": [
+    "The steep angle of inclination brings fans close to the action.",
+    "The stands were built with a sharp angle of inclination."
+   ]
+  },
+  "Sitzplatz": {
+   "en": "seat",
+   "ex": [
+    "Every spectator has a reserved seat in the arena.",
+    "Thousands of new seats were added to the upper tier."
+   ]
+  },
+  "Stehplatz": {
+   "en": "standing spot",
+   "ex": [
+    "The active supporters prefer a standing spot in the curve.",
+    "League matches allow fans on regular standing spots."
+   ]
+  }
+ },
+ "sections": {
+  "top": {
+   "kicker": "VfB Stuttgart",
+   "title": "Blitz-Comeback in der Abwehr: Wie Hoeneß die VfB-Defensive neu ordnet",
+   "teaser": "Sebastian Hoeneß überrascht beim mühsamen Heimsieg des VfB Stuttgart gegen den 1. FC Union Berlin: Während Kapitän Deniz Undav vorerst auf der Bank Platz nimmt, feiert Abwehrhüne Dan-Axel Zagadou ein unerwartet frühes Comeback.",
+   "body": [
+    {
+     "h": "Erleichterung nach dem Befreiungsschlag"
+    },
+    {
+     "p": "Der VfB Stuttgart hat in der Bundesliga einen enorm wichtigen Heimsieg gefeiert und damit nach turbulenten Tagen den erhofften Befreiungsschlag gelandet. Gegen eine lange Zeit dezimierte Mannschaft des 1. FC Union Berlin mussten die Schwaben hart arbeiten, um die drei Punkte im eigenen Stadion zu behalten. Nach den Enttäuschungen der letzten Wochen, insbesondere der schmerzhaften Niederlage in der [[Champions League]] gegen den französischen Klub OSC Lille, war der Druck auf Cheftrainer Sebastian Hoeneß und sein Team spürbar angewachsen. Die Partie am 13. Spieltag bot den Fans weit mehr als nur das reine Resultat: Sie zeigte, wie flexibel und entschlossen das Trainerteam auf personelle Rückschläge in der Mannschaft reagieren kann. Hoeneß scheute sich nicht davor, die eigene [[Startelf]] mutig umzubauen und taktische Anpassungen vorzunehmen, um den Fokus wieder voll auf den Erfolg auszurichten."
+    },
+    {
+     "h": "Vorzeitiges Comeback: Zagadou bringt Physis"
+    },
+    {
+     "p": "Die größte und überraschendste Wendung des Spiels vollzog sich in der Stuttgarter Abwehrkette. Eigentlich sah der detaillierte Reha- und Trainingsplan vor, dass [[Innenverteidiger]] Dan-Axel Zagadou erst im Januar 2027 nach seiner langwierigen Verletzungspause wieder in den Spielbetrieb zurückkehren sollte. Doch Hoeneß entschied sich kurzfristig für einen Kurswechsel und warf seine ursprünglichen Pläne über den Haufen. Die akute Ausfallsituation in der [[Defensive]] – allen voran das verletzungsbedingte Jahres-Aus von Ramon Hendriks aus dem Lille-Spiel – zwang den Coach zum Handeln. Zagadou wurde früher als gedacht ins kalte Wasser geworfen und dankte es mit einem herausragenden Auftritt. Seine Zweikampfstärke und Ruhe am Ball gaben der Hintermannschaft sofort spürbaren Halt. Hoeneß lobte die Leistung des Rückkehrers im Anschluss schwärmerisch und betonte, dass dieses Comeback schlichtweg die Geschichte der gesamten Partie gewesen sei."
+    },
+    {
+     "h": "Rolle von Kapitän Undav im Scheinwerferlicht"
+    },
+    {
+     "p": "Nicht weniger intensiv wurde die Personalie in der Offensive diskutiert. [[Kapitän]] Deniz Undav musste den Anpfiff überraschend von der Ersatzbank aus verfolgen. Hoeneß stellte klar, dass er ohne Ansehen von Namen schlicht die zum gegnerischen Matchplan am besten passende Elf auf den Platz schicken wollte. Um den Angreifer hatte es in den Tagen zuvor reichlich Wirbel gegeben. Nach öffentlichen Einschätzungen von Fußballexperten wie Lothar Matthäus, Fredi Bobic und Matthias Sammer, die Undavs körperliche Fitness und Einstellung kritisierten, stand der VfB-Spielführer im Rampenlicht. Undav reagierte in den Medien mit gewohnt spöttischem Humor auf die Vorwürfe, während Sportvorstand Fabian Wohlgemuth bemüht war, Ruhe in das Umfeld zu bringen. Dennoch bewies der Trainer mit dem Verzicht auf seinen Spielführer in der Startformation, dass beim VfB Stuttgart das Leistungsprinzip und die Disziplin über allem stehen."
+    },
+    {
+     "h": "Blick auf Pokal und Europapokal"
+    },
+    {
+     "p": "Trotz der anhaltenden Diskussionen sorgt der knappe Liga-Erfolg für spürbare Erleichterung in Cannstatt. Die Stuttgarter halten damit Anschluss an das tabellarische Mittelfeld und blicken wieder zuversichtlicher auf die anstehenden Aufgaben. Auch wenn der VfB in der Königsklasse zuletzt Lehrgeld zahlen musste, bleiben die mathematischen Chancen auf das Erreichen der [[K.-o.-Runde]] durch solide Grundlagen im Defensivverhalten erhalten. Zudem richten sich die Blicke bereits auf das kommende Jahr, wenn im DFB-[[Viertelfinale|Pokal-Viertelfinale]] weitere schwere Aufgaben warten. Für den VfB wird es in den verbleibenden Wochen vor allem darauf ankommen, als kollektive Einheit aufzutreten, die defensive Kompaktheit zu festigen und das gewonnene Selbstvertrauen für den weiteren Saisonverlauf zu nutzen."
+    }
+   ],
+   "sources": [
+    "kicker",
+    "WELT",
+    "SWR"
+   ],
+   "team": "VfB Stuttgart",
+   "ask": "Findest du es richtig, wenn ein Trainer den Kapitän auf die Auswechselbank setzt, um die Mannschaft taktisch umzustellen?",
+   "quiz": [
+    {
+     "q": "Wer feierte beim VfB Stuttgart überraschend früher als geplant sein Comeback?",
+     "o": [
+      "Deniz Undav",
+      "Dan-Axel Zagadou",
+      "Ramon Hendriks"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Gegen welchen Gegner gelang dem VfB Stuttgart der knappe Heimsieg?",
+     "o": [
+      "1. FC Union Berlin",
+      "OSC Lille",
+      "FC Bayern München"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the English expression for 'Innenverteidiger'?",
+     "o": [
+      "Goalkeeper",
+      "Center back",
+      "Striker"
+     ],
+     "a": 1,
+     "tag": "English"
+    },
+    {
+     "q": "Eine Bundesliga-Hinrunde hat 17 Spieltage. Wie viele Spieltage stehen nach dem 13. Spieltag noch aus?",
+     "o": [
+      "4 Spieltage",
+      "5 Spieltage",
+      "3 Spieltage"
+     ],
+     "a": 0,
+     "tag": "Rechnen"
+    }
+   ],
+   "kind": "football",
+   "id": "blitz-comeback-in-der-abwehr-wie-hoeness-die-vfb-defensive-n",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Dan_zagadou1.jpg",
+    "author": "Jeollo von VfB-exklusiv.de",
+    "license": "CC BY 4.0",
+    "file": "Dan_zagadou1.jpg",
+    "descUrl": "https://commons.wikimedia.org/wiki/File:Dan_zagadou1.jpg",
+    "portrait": true,
+    "subject": "Dan-Axel Zagadou"
+   }
+  },
+  "news": [
+   {
+    "kicker": "FC Bayern",
+    "title": "Sinsheim-Schock beim Rekordmeister: Warum die Bayern-Defensive wackelt",
+    "teaser": "Nach der bitteren 1:3-Niederlage bei der TSG Hoffenheim gerät der FC Bayern vor der Winterpause unter Druck. Ersatzkapitän Jonathan Tah fordert Klartext, während das Duell gegen Bremen live im Free-TV wartet.",
+    "body": [
+     {
+      "h": "Deutliche Worte nach der Pleite im Kraichgau"
+     },
+     {
+      "p": "Der FC Bayern München durchlebt kurz vor dem Jahreswechsel eine spürbare [[Formkrise]]. Das 1:3 bei der TSG Hoffenheim hat die Schwachstellen im Spiel des Rekordmeisters offen gelegt. Vor allem in der zweiten Halbzeit agierten die Münchner ungewohnt unsicher und ließen die nötige Stabilität im [[Strafraum]] vermissen. Die Niederlage bedeutete nicht nur das Ende mehrerer imposanter Serien, sondern vergrößerte auch den Abstand auf den [[Spitzenreiter]] Borussia Dortmund auf vier Punkte."
+     },
+     {
+      "p": "Nach dem Abpfiff redete [[Kapitän|Ersatzkapitän]] Jonathan Tah nicht um den heißen Brei herum. Seine Analyse fiel gewohnt deutlich aus: Der Verteidiger forderte energisch, keine Ausreden mehr bei verletzten Leistungsträgern zu suchen. Die Mannschaft müsse endlich aufhören, das Fehlen einzelner Akteure als Vorwand für schwache Leistungen zu nutzen. Auch Sportvorstand Max Eberl versuchte, das Team vor zu harter Kritik zu schützen, doch der sportliche Trend zeigt nach unten."
+     },
+     {
+      "h": "Verletzungssorgen und der Ärger um Ausreden"
+     },
+     {
+      "p": "Die Personallage bleibt in der Tat angespannt. Offensivspieler Michael Olise ging angeschlagen in die Partie und spielte unter großen Schmerzen, weshalb sein Einsatz für die kommenden Aufgaben fraglich ist. Immerhin steht Serge Gnabry vor seiner Rückkehr in den Kader. Ein dauerhaftes Thema bleibt zudem die Torwartposition: Während Stammkeeper Manuel Neuer weiterhin verletzt fehlt, gerät die Debatte um Hoffenheims [[Torwart]] Oliver Baumann in den Fokus. Baumann stellte ausgerechnet gegen die Bayern einen Rekord für die meisten kassierten Gegentore gegen einen einzelnen Klub auf, hielt im aktuellen Duell jedoch die drei Punkte fest."
+     },
+     {
+      "h": "Druck vor dem TV-Kracher gegen Werder Bremen"
+     },
+     {
+      "p": "Um den Ausrutscher wiedergutzumachen, bleibt den Münchnern kaum Zeit zum Durchatmen. Im letzten Ligaspiel des Jahres trifft der FC Bayern am Freitagabend auf SV Werder Bremen. Dieses Traditionsduell wird als kleines Weihnachtsgeschenk für die Fans live im Free-TV übertragen. Gegen die Norddeutschen stehen die Bayern unter großem Siegzwang, um nicht noch weiter hinter den BVB zurückzufallen."
+     },
+     {
+      "p": "Die taktische Anforderung an das Team von Trainer Vincent Kompany ist klar: Das Umschaltspiel muss verbessert werden, um schnelle [[Konter]] des Gegners zu verhindern. Gleichzeitig fordert das Trainerteam ein aggressiveres [[Pressing]] in der gegnerischen Hälfte, damit Chancen nach einem [[Freistoß]] oder durch Kombinationen effizienter genutzt werden. Nur mit einer geschlossenen Mannschaftsleistung kann der Rekordmeister die Wende schaffen."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Glaubst du, dass der FC Bayern trotz der vier Punkte Rückstand noch Deutscher Meister 2027 wird?",
+    "quiz": [
+     {
+      "q": "Wie endete das Auswärtsspiel des FC Bayern München bei der TSG Hoffenheim?",
+      "o": [
+       "0:2",
+       "1:3",
+       "2:2"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher Bayern-Profi forderte nach dem Spiel, nicht mehr über fehlende Spieler zu diskutieren?",
+      "o": [
+       "Serge Gnabry",
+       "Manuel Neuer",
+       "Jonathan Tah"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English word for 'Torwart'?",
+      "o": [
+       "Striker",
+       "Goalkeeper",
+       "Referee"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Der FC Bayern hat 4 Punkte Rückstand auf den BVB. Wie viele Punkte fehlen Bayern, wenn sie 6 Punkte holen und der BVB 3 Punkte holt?",
+      "o": [
+       "1 Punkt",
+       "2 Punkte",
+       "3 Punkte"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "sinsheim-schock-beim-rekordmeister-warum-die-bayern-defensiv",
+    "image": null
+   },
+   {
+    "kicker": "Champions League",
+    "title": "Last-Minute-Jubel in Schwarz-Gelb: BVB stürmt in die Königsklassen-Elite",
+    "teaser": "Durch einen dramatischen 2:1-Erfolg gegen Inter Mailand klettert Borussia Dortmund auf Platz 6 der Champions-League-Tabelle. Trainer Niko Kovac beweist dabei ein goldenes Händchen bei den Einwechslungen.",
+    "body": [
+     {
+      "h": "Aufholjagd gegen das italienische Bollwerk"
+     },
+     {
+      "p": "Borussia Dortmund hat in der Champions League ein beeindruckendes Ausrufezeichen gesetzt. Gegen den italienischen Topklub Inter Mailand lag der BVB zunächst mit 0:1 im Hintertreffen, bewies jedoch große Moral und drehte die Partie im Signal Iduna Park in einen umjubelten 2:1-Sieg. Mit diesem Dreier rückten die Westfalen auf den 6. Tabellenplatz der Königsklasse vor und haben beste Chancen auf den direkten Einzug in das Achtelfinale."
+     },
+     {
+      "p": "Die Begegnung war von hoher Intensität und taktischer Disziplin geprägt. Inter agierte gewohnt abgezockt aus einer kompakten Abwehr heraus. Doch Dortmund ließ sich vom Rückstand nicht aus dem Konzept bringen. Die Mannschaft verstärkte ihr spürbares [[Gegenpressing]] und erarbeitete sich Torchancen aus dem Spielverlauf heraus. Ein umstrittener [[Elfmeter]] sorgte für zusätzliche Brisanz auf den Rängen, worüber nach dem Schlusspfiff beide Teams intensiv diskutierten."
+     },
+     {
+      "h": "Kovacs glückliches Händchen bei den Wechseln"
+     },
+     {
+      "p": "Der Schlüssel zum Erfolg lag in den personellen Umstellungen von Cheftrainer Niko Kovac. Mit seinen Auswechslungen brachte er frischen Wind in die Offensive. Jeder eingewechselte [[Joker]] fügte sich nahtlos in das System ein und setzte entscheidende Impulse gegen die müde werdende Mailänder [[Dreierkette]]. Der späte Siegtreffer in den Schlussminuten belohnte den mutigen Auftritt der Dortmunder."
+     },
+     {
+      "p": "In der Champions League geht die Reise damit positiv weiter. Die Qualifikation für die [[K.-o.-Runde]] rückt immer näher. Auch wenn der BVB vor dem Spiel keineswegs als klarer [[Außenseiter]] galt, unterstreicht das Ergebnis den enormen Reifeprozess, den die Mannschaft in den vergangenen Wochen durchlaufen hat."
+     },
+     {
+      "h": "Meyer-Comeback und Kurs auf die Bundesliga"
+     },
+     {
+      "p": "Neben dem Europapokal-Erfolg gab es auch in der Bundesliga eine bemerkenswerte Geschichte zu verzeichnen. Torhüter Alexander Meyer feierte nach 763 Tagen ohne Ligaspieleinsatz ein Comeback im BVB-Tor. Beim Erfolg gegen Augsburg vertrat er die gewohnte Nummer eins souverän und zeigte keinerlei Unsicherheiten. Diese Nervenstärke wird auch in den kommenden Wochen benötigt."
+     },
+     {
+      "p": "Die feine [[Taktik]] von Kovac zeigt Wirkung: Dortmund präsentiert sich extrem widerstandsfähig. Der Sieg gegen Inter Mailand gibt zusätzlichen Rückenwind für die verbleibenden Aufgaben im Kalenderjahr."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "Borussia Dortmund",
+    "ask": "Traust du Borussia Dortmund zu, in dieser Saison das Finale der Champions League zu erreichen?",
+    "quiz": [
+     {
+      "q": "Wie ging das Champions-League-Spiel zwischen Borussia Dortmund und Inter Mailand aus?",
+      "o": [
+       "1:0",
+       "2:1",
+       "3:2"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Auf welchen Tabellenplatz kletterte der BVB in der Champions League nach dem Sieg?",
+      "o": [
+       "Platz 4",
+       "Platz 6",
+       "Platz 8"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English word for 'Elfmeter'?",
+      "o": [
+       "Corner kick",
+       "Penalty kick",
+       "Throw-in"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wie viele Tage musste BVB-Torwart Alexander Meyer auf seinen nächsten Bundesliga-Einsatz warten?",
+      "o": [
+       "763 Tage",
+       "500 Tage",
+       "365 Tage"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "last-minute-jubel-in-schwarz-gelb-bvb-sturmt-in-die-konigskl",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Signal_iduna_park_stadium_dortmund_2.jpg/960px-Signal_iduna_park_stadium_dortmund_2.jpg",
+     "author": "Arne Müseler / www.arne-mueseler.com",
+     "license": "CC BY-SA 3.0 de",
+     "file": "Signal_iduna_park_stadium_dortmund_2.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Signal_iduna_park_stadium_dortmund_2.jpg",
+     "portrait": false,
+     "subject": "Signal Iduna Park"
+    }
+   },
+   {
+    "kicker": "Frauen-Bundesliga",
+    "title": "Reifeprüfung gegen Barça: Dallmann verlängert, Kracher in der Königsklasse",
+    "teaser": "Die Frauen des FC Bayern stehen in der Champions League vor dem Gipfeltreffen mit dem FC Barcelona. Offensivstar Linda Dallmann setzt vor dem Spiel mit ihrer Vertragsverlängerung bis 2029 ein starkes Zeichen.",
+    "body": [
+     {
+      "h": "Vertragsverlängerung als Signal vor dem Giganten-Duell"
+     },
+     {
+      "p": "Große Neuigkeiten beim FC Bayern München: Die Frauenabteilung des Rekordmeisters hat den Vertrag mit Nationalspielerin Linda Dallmann vorzeitig bis 2029 verlängert. Die 31-jährige Mittelfeldspielerin ist bereits seit 2019 im Verein und gilt als absolute Leistungsträgerin. Mit dem langfristigen [[Arbeitspapier]] wollen die Münchnerinnen ein klares Signal an die Konkurrenz senden: Der Hunger auf nationale und internationale Titel ist ungestillt."
+     },
+     {
+      "p": "Die Vertragsnachricht kommt genau zur rechten Zeit. Am Mittwochabend steht für die Bayern-Frauen die ultimative Reifeprüfung auf dem Programm. In der UEFA Women's Champions League empfängt das Team die Übermannschaft des FC Barcelona. Wer den Europapokal gewinnen will, muss an den Spanierinnen vorbei."
+     },
+     {
+      "h": "Pajor im Fokus des Königsklassen-Schlagers"
+     },
+     {
+      "p": "Beim FC Barcelona steht eine alte Bekannte aus der Bundesliga besonders im Rampenlicht: Ewa Pajor. Die polnische [[Stürmer|Torjägerin]], die früher für Wolfsburg traf, kündigte vor dem Wiedersehen an, ihren Vertrag in Katalonien ebenfalls verlängern zu wollen. Sie bezeichnet Barca als beste Mannschaft der Welt und möchte das erfolgreiche Jahr mit einem Auswärtssieg in München krönen."
+     },
+     {
+      "p": "Taktisch erfordern die Spanierinnen höchste Konzentration. Barcelona zeichnet sich durch einen extrem schnellen [[Spielaufbau]] und präzises Passspiel aus. Für die Bayern-Abwehr wird es darauf ankommen, die Räume eng zu halten und gegnerische Ausflüge über die [[Außenstürmer]] frühzeitig zu unterbinden. Eine scharfe [[Flanke]] in den Sechzehner kann gegen Barça bereits spielentscheidend sein."
+     },
+     {
+      "h": "Die WM-Gruppe 2027 steht fest"
+     },
+     {
+      "p": "Auch abseits der Champions League gibt es wichtige Nachrichten für den deutschen Frauenfußball. Die Auslosung für die Weltmeisterschaft 2027 in Brasilien hat dem DFB-Team spannende Vorrundengegner beschert. Die Mannschaft von Bundestrainer Christian Wück trifft in der Gruppenphase auf Norwegen, Südkorea und einen noch zu ermittelnden Playoff-Sieger. Dank angenehmer Anstoßzeiten kommen die deutschen Fans ohne störende Nachtspiele aus."
+     },
+     {
+      "p": "Im DFB-Pokal steht unterdessen das [[Viertelfinale]] fest. Der [[Titelverteidiger]] FC Bayern hat ein Heimspiel gegen den SC Freiburg zugelost bekommen. Doch der volle Fokus liegt nun erst einmal auf dem Champions-League-Kracher gegen Barcelona."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Glaubst du, dass die Bayern-Frauen den FC Barcelona schlagen können?",
+    "quiz": [
+     {
+      "q": "Bis zu welchem Jahr hat Linda Dallmann ihren Vertrag beim FC Bayern verlängert?",
+      "o": [
+       "2027",
+       "2028",
+       "2029"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Gegen wen spielen die DFB-Frauen bei der WM 2027 unter anderem in der Gruppe?",
+      "o": [
+       "Norwegen und Südkorea",
+       "Brasilien und Spanien",
+       "England und Frankreich"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Stürmer'?",
+      "o": [
+       "Defender",
+       "Striker",
+       "Goalkeeper"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Seit welchem Jahr spielt Linda Dallmann bereits beim FC Bayern München (Verlängerung bis 2029)?",
+      "o": [
+       "Seit 2019",
+       "Seit 2021",
+       "Seit 2023"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "reifeprufung-gegen-barca-dallmann-verlangert-kracher-in-der-",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/FC_Bayern_Campus_Stadion_6147.jpg/960px-FC_Bayern_Campus_Stadion_6147.jpg",
+     "author": "EL Loko",
+     "license": "CC BY 4.0",
+     "file": "FC_Bayern_Campus_Stadion_6147.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:FC_Bayern_Campus_Stadion_6147.jpg",
+     "portrait": false,
+     "subject": "FC Bayern Campus"
+    }
+   },
+   {
+    "kicker": "VfB Stuttgart",
+    "title": "Wirbel um Kapitän Undav: Denkzettel auf der Bank",
+    "teaser": "Erst die öffentliche Debatte um seine Fitness, dann 90 Minuten als Zuschauer beim Zittersieg gegen Union Berlin: Für VfB-Kapitän Deniz Undav verläuft der Jahresendspurt turbulent.",
+    "body": [
+     {
+      "h": "Harte Worte der Experten"
+     },
+     {
+      "p": "Beim VfB Stuttgart kehrte nach dem knappen Heimerfolg gegen Union Berlin sportlich zwar Erleichterung ein, doch rund um das Team dominiert ein anderes Thema: Kapitän Deniz Undav. Der Angreifer sah sich zuletzt deutlicher Kritik prominenter Beobachter ausgesetzt. Rekordnationalspieler Lothar Matthäus hatte öffentlich das Auftreten des Stürmers bemängelt, worauf Undav zunächst noch mit einer Prise Sarkasmus konterte. Wenig später legte Fredi Bobic nach und sprach offen über Defizite im Fitnesszustand des Kapitäns. Sogar Matthias Sammer schaltete sich ein. Auch Sportvorstand Fabian Wohlgemuth musste sich zur anhaltenden Unruhe positionieren."
+     },
+     {
+      "h": "Hoeneß setzt auf das Kollektiv"
+     },
+     {
+      "p": "Die sportliche Antwort auf dem Rasen folgte prompt von Cheftrainer Sebastian Hoeneß – allerdings anders, als viele Fans erwartet hatten. Beim mühsamen Heimsieg gegen lange in Unterzahl agierende Berliner strich Hoeneß seinen Spielführer kurzerhand aus der [[Startelf]] und ließ ihn über die gesamte Spielzeit draußen. Die Begründung des Trainers fiel unmissverständlich aus: Es gehe einzig darum, die zu diesem Zeitpunkt bestmögliche Elf auf das Spielfeld zu schicken. Nach dem Rückschlag in der Königsklasse gegen Lille OSC zählte für den VfB ausschließlich ein [[Befreiungsschlag]], um in der Bundesliga den Anschluss nicht zu verlieren."
+     },
+     {
+      "h": "Fokus auf Dynamik und Pressing"
+     },
+     {
+      "p": "Taktisch lebt das Stuttgarter System unter Hoeneß von extremer Laufarbeit, schnellem [[Gegenpressing]] und explosiven Tiefenläufen. Wenn einem Schlüsselspieler die letzten Prozentpunkte an Spritzigkeit fehlen, gerät die gesamte Statik ins Wanken. Zwar besitzt Undav unbestrittene Qualitäten als Instinktfußballer im [[Strafraum]], doch gegen tief stehende Kontrahenten forderte das Trainerteam mehr defensive Disziplin und schnelles [[Umschaltspiel]]. Durch die gezielte [[Rotation]] bewies Hoeneß, dass kein Akteur einen Freifahrtschein besitzt – nicht einmal der Anführer der Mannschaft."
+     },
+     {
+      "h": "Reaktion auf dem Platz gefordert"
+     },
+     {
+      "p": "Für Undav bedeutet die aktuelle Phase eine echte Bewährungsprobe. Ob er im nächsten Pflichtspiel erneut nur die Rolle als [[Joker]] einnimmt oder sich über engagierte Trainingsarbeit in die Stammformation zurückkämpft, liegt nun an ihm selbst. Der VfB benötigt die Torgefahr seines Kapitäns dringend, um seine Saisonziele zu erreichen. Klar ist aber auch: Nebenschauplätze abseits des Rasens kann sich der Champions-League-Teilnehmer im engen Terminkalender nicht leisten."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "WELT"
+    ],
+    "team": "VfB Stuttgart",
+    "ask": "Sollte ein Trainer seinen Kapitän auf die Bank setzen, wenn die Form nicht stimmt?",
+    "quiz": [
+     {
+      "q": "Gegen welchen Gegner saß Deniz Undav 90 Minuten lang auf der Ersatzbank?",
+      "o": [
+       "Union Berlin",
+       "Lille OSC",
+       "TSG Hoffenheim"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Welcher Experte kritisierte Undavs körperlichen Zustand und sprach von ein paar Kilo zu viel?",
+      "o": [
+       "Jürgen Klopp",
+       "Sebastian Hoeneß",
+       "Fredi Bobic"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English word for 'Kapitän' of a sports team?",
+      "o": [
+       "Referee",
+       "Captain",
+       "Goalkeeper"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Der VfB erzielte beim Heimsieg gegen Union 1 Tor und kassierte 0. Wie viele Gegentore fielen in dieser Partie insgesamt?",
+      "o": [
+       "0",
+       "1",
+       "2"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "wirbel-um-kapitan-undav-denkzettel-auf-der-bank",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_%28cropped%29.jpg/960px-Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_%28cropped%29.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_(cropped).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_(cropped).jpg",
+     "portrait": true,
+     "subject": "Deniz Undav"
+    }
+   },
+   {
+    "kicker": "Carabao Cup",
+    "title": "Cherki-Show im Viertelfinale: ManCity spaziert mit 5:0 weiter",
+    "teaser": "Manchester City lässt im League Cup nichts anbrennen: Gegen den tapferen Drittligisten Bradford City feiert das Starensemble einen Kantersieg und löst souverän das Halbfinalticket.",
+    "body": [
+     {
+      "h": "Blitz-Rot bricht den Außenseiter"
+     },
+     {
+      "p": "Im Viertelfinale des traditionsreichen englischen Ligapokals hat Manchester City seine Pflichtaufgabe mit Bravour gemeistert. Gegen den krassen Außenseiter Bradford City siegte das Team von der Insel standesgemäß mit 5:0. Für den drittklassigen Gast begann der Pokalabigend unter den denkbar ungünstigsten Vorzeichen: Ein extrem früher [[Platzverweis]] schwächte Bradford bereits in der Anfangsphase entscheidend. In Unterzahl war die taktische Marschroute des Außenseiters früh über den Haufen geworfen, während die Skyblues das Geschehen nach Belieben kontrollierten."
+     },
+     {
+      "h": "Zauberfuß Cherki brilliert"
+     },
+     {
+      "p": "Zum Mann des Abends avancierte der technisch versierte Offensivspieler Rayan Cherki. Der Dribbler nutzte die sich bietenden Räume im Angriffsdrittel meisterhaft aus. Immer wieder zog er das Tempo an, setzte seine Mitspieler mit präzisen Schnittstellenpässen in Szene und trat selbst als Torschütze in Erscheinung. Durch sein dominantes Auftreten stellte er die gegnerische [[Abwehrkette]] vor unlösbare Probleme. Für Bradford gab es gegen Citys präzises Passspiel und die enorme Passschärfe schlichtweg keinen Zugriff."
+     },
+     {
+      "h": "Perfekter Ballbesitzfußball"
+     },
+     {
+      "p": "City ließ Ball und Gegner laufen und demonstrierte klassischen [[Ballbesitzfußball]] auf höchstem Niveau. Anstatt nach Führungsminuten nachzulassen, hielten die Citizens den Rhythmus hoch. Durch ständige Verlagerungen über die Außenbahnen hebelten sie das Abwehrbollwerk systematisch aus. Bradford versuchte mit aller Macht, den eigenen [[Sechzehner]] zu verteidigen, konnte die Lücken gegen die individuelle Klasse der City-Stars jedoch nicht schließen. Am Ende stand ein auch in der Höhe hochverdienter 5:0-Erfolg, der keine Fragen offenließ."
+     },
+     {
+      "h": "Kompaktes Polster für den Titelkampf"
+     },
+     {
+      "p": "Mit diesem deutlichen Heimsieg hat City das Halbfinal-Ticket gebucht und unterstreicht seine Ambitionen, auch in dieser Saison um sämtliche Trophäen mitzuspielen. Die frühe Führung und der komfortable Spielverlauf ermöglichten es zudem, wichtige Stammkräfte vor den kommenden Aufgaben in der Liga zu schonen. Während Bradford City erhobenen Hauptes die Heimreise antritt, wartet auf die Elf von Manchester City in der Runde der letzten Vier nun ein ungleich größeres Kaliber."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "Manchester City",
+    "ask": "Sollten Topklubs im Ligapokal öfter jungen Nachwuchsspielern eine Chance geben?",
+    "quiz": [
+     {
+      "q": "Wie endete das Viertelfinalspiel zwischen Manchester City und Bradford City?",
+      "o": [
+       "3:1",
+       "5:0",
+       "4:0"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher Spieler drückte dem Spiel als überragender Akteur seinen Stempel auf?",
+      "o": [
+       "Erling Haaland",
+       "Kevin De Bruyne",
+       "Rayan Cherki"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which number comes after four in English?",
+      "o": [
+       "Five",
+       "Three",
+       "Six"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Manchester City erzielte 5 Tore, Bradford 0. Wie groß ist die Tordifferenz?",
+      "o": [
+       "3",
+       "5",
+       "6"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "cherki-show-im-viertelfinale-mancity-spaziert-mit-5-0-weiter",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Manchester_city_etihad_stadium_%28cropped%29.jpg/960px-Manchester_city_etihad_stadium_%28cropped%29.jpg",
+     "author": "Arne Müseler",
+     "license": "CC BY-SA 3.0 de",
+     "file": "Manchester_city_etihad_stadium_(cropped).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Manchester_city_etihad_stadium_(cropped).jpg",
+     "portrait": false,
+     "subject": "Etihad Stadium (Manchester)"
+    }
+   },
+   {
+    "kicker": "Champions League",
+    "title": "Prestigesieg in London: Real Madrid knackt den Arsenal-Code",
+    "teaser": "Mit taktischer Reife und eiskalter Chancenverwertung feiert Real Madrid einen Auswärtssieg beim FC Arsenal. Die Königlichen stehen damit vorzeitig im Achtelfinale der Champions League.",
+    "body": [
+     {
+      "h": "Londoner Härtetest bestanden"
+     },
+     {
+      "p": "In der Königsklasse hat Real Madrid ein echtes Ausrufezeichen gesetzt. Beim Gastspiel im Emirates Stadium beim FC Arsenal behielten die Spanier in einer packenden Begegnung die Oberhand. Mit diesem Auswärtssieg sicherte sich das weiße Ballett nicht nur wertvolles Prestige auf internationaler Bühne, sondern buchte auch den vorzeitigen Einzug in das [[Achtelfinale]] der Champions League. Die Partie verlangte den Madrilenen von Beginn an alles ab, da Arsenal mit hoher Intensität und druckvollem Angriffsspiel auf die frühe Führung drängte."
+     },
+     {
+      "h": "Die Clásico-Formel greift erneut"
+     },
+     {
+      "p": "Ausschlaggebend für den Erfolg war ein strategischer Kniff, der den Königlichen bereits im spanischen Prestigeduell gegen den FC Barcelona zum Triumph verholfen hatte. Real agierte defensiv äußerst diszipliniert und formierte eine kompakte [[Viererkette]], die von den zentralen Mittelfeldakteuren perfekt abgeschirmt wurde. Anstatt sich in riskanten Ballbesitzphasen zu verstricken, überließ Madrid den Gastgebern phasenweise das Spielgerät und lauerte gezielt auf gegnerische Ballverluste."
+     },
+     {
+      "h": "Gefährliche Umschaltmomente"
+     },
+     {
+      "p": "Sobald sich die Lücke bot, schaltete die Offensive blitzartig um. Über wenige Stationen und mit schnellen Pässen in die Tiefe hebelte Real das Londoner Pressing aus. Jeder gelungene [[Umschaltmoment]] stürzte die aufgerückte Abwehr von Arsenal in Verlegenheit. Vor dem Tor bewiesen die Angreifer ihre bekannte Abgezocktheit und verwandelten die Chancen konsequent. Diese Effizienz zog dem Premier-League-Klub letztlich den Zahn, der trotz optischer Überlegenheit kaum gefährliche Abschlüsse im gegnerischen [[Strafraum]] verbuchen konnte."
+     },
+     {
+      "h": "Reifeprüfung für die K.-o.-Phase"
+     },
+     {
+      "p": "Der Erfolg in England demonstriert eindrucksvoll, warum Real Madrid in K.-o.-Wettbewerben als Maßstab gilt. Selbst unter höchstem gegnerischem Druck bewahrt das Team die Ruhe und schlägt im entscheidenden Augenblick eiskalt zu. Mit der Gewissheit des sicheren Weiterkommens können die Madrilenen den verbleibenden Gruppenspielen gelassen entgegensehen. Für die Konkurrenz in Europa war dieser Auftritt eine deutliche Warnung: Wer den Henkelpott gewinnen will, muss an Real Madrid vorbei."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "Real Madrid",
+    "ask": "Ist eine kompakte Kontertaktik gegen starke Gegner schlauer als ständiger Ballbesitz?",
+    "quiz": [
+     {
+      "q": "Bei welchem englischen Spitzenklub feierte Real Madrid den Prestigesieg?",
+      "o": [
+       "Manchester City",
+       "FC Liverpool",
+       "FC Arsenal"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Was gelang Real Madrid durch den Auswärtserfolg in London vorzeitig?",
+      "o": [
+       "Der Einzug ins Achtelfinale",
+       "Der Gewinn des Titels",
+       "Die Verpflichtung eines neuen Stürmers"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Sieg'?",
+      "o": [
+       "Defeat",
+       "Victory",
+       "Draw"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "In einem Fußballspiel stehen 11 Spieler pro Team auf dem Rasen. Wie viele Akteure beider Mannschaften spielen insgesamt?",
+      "o": [
+       "22",
+       "20",
+       "24"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "prestigesieg-in-london-real-madrid-knackt-den-arsenal-code",
+    "image": null
+   }
+  ],
+  "transfers": [
+   {
+    "status": "GERÜCHT",
+    "title": "Leroy Sané vor Premier-League-Rückkehr?",
+    "text": "Um den ehemaligen Bayern-Star Leroy Sané gibt es neue Spekulationen über eine Rückkehr auf die Insel. Mehrere englische Klubs beobachten seine Situation offenbar ganz genau.",
+    "source": "Joyn"
+   },
+   {
+    "status": "HEISS",
+    "title": "Kaio Jorge beim BVB auf dem Zettel",
+    "text": "Borussia Dortmund prüft offenbar eine Verpflichtung von Stürmer Kaio Jorge, an dem zuvor auch der FC Bayern Interesse signalisiert haben soll. Als Ablösesumme stehen rund 30 Millionen Euro im Raum.",
+    "source": "Fussball Europa"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Stürmersuche: Havertz oder Osimhen für Bayern?",
+    "text": "Der FC Bayern sondiert den Angreifermarkt intensiv: Dabei tauchen hochkarätige Namen wie Kai Havertz und Victor Osimhen als potenzielle Verstärkungen an der Säbener Straße auf.",
+    "source": "90min.de"
+   },
+   {
+    "status": "FIX",
+    "title": "Como bestätigt Reals 80-Millionen-Klausel",
+    "text": "Der Klub-Boss von Como hat offiziell bestätigt, dass Real Madrid eine vertraglich verankerte Rückkaufoption über 80 Millionen Euro für das eigene Nachwuchsjuwel besitzt.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "HEISS",
+    "title": "Barça blockt Angebot für Ferran Torres ab",
+    "text": "Der FC Barcelona hat Medienberichten zufolge eine erste offizielle Offerte für Nationalspieler Ferran Torres abgelehnt.",
+    "source": "kicker"
+   }
+  ],
+  "rekorde": [
+   {
+    "big": "19 Jahre",
+    "title": "Jüngster Welt- und Europameister der Geschichte",
+    "teaser": "Lamine Yamal brach schon als Teenager historische Bestmarken im Weltfußball.",
+    "body": [
+     {
+      "p": "Kaum ein Nachwuchsspieler hat die Fußballwelt so schnell erobert wie Lamine Yamal. Bereits mit 15 Jahren debütierte der Offensivkünstler beim FC Barcelona in der Primera División und wurde kurz darauf zum jüngsten Meister der spanischen Liga. Bei seinem Durchbruch in der A-[[Nationalmannschaft]] erzielte er mit 16 Jahren und 57 Tagen sofort ein Tor – spanischer Rekord. Bei der EURO 2024 glänzte er als jüngster Turnierspieler und Torschütze der EM-Historie und holte direkt den Pokal."
+     },
+     {
+      "p": "Die Krönung folgte bei der Weltmeisterschaft 2026: Nach einem 1:0-Sieg nach [[Verlängerung]] im Endspiel gegen Argentinien kürte sich Yamal im Alter von nur 19 Jahren und 6 Tagen zum jüngsten spanischen Weltmeister aller Zeiten. Er ist damit der erste Fußballer überhaupt, der bereits mit 19 Jahren sowohl Welt- als auch Europameister wurde. Sein Klub Barcelona sicherte sich die Dienste des Ausnahmetalents langfristig bis 2031 – festgeschrieben mit einer [[Ausstiegsklausel]] über eine Milliarde Euro."
+     }
+    ],
+    "ask": "Glaubst du, dass ein Spieler in so jungen Jahren schon den Druck einer ganzen Nation aushalten kann?",
+    "quiz": [
+     {
+      "q": "Gegen welches Team gewann Lamine Yamal mit Spanien das WM-Finale 2026?",
+      "o": [
+       "Frankreich",
+       "Argentinien",
+       "Kroatien"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which trophy did Lamine Yamal win with Spain in 2024?",
+      "o": [
+       "The European Championship",
+       "The Olympic Gold Medal",
+       "The Copa América"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Rekord",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "rekord",
+    "id": "jungster-welt-und-europameister-der-geschichte",
+    "image": null
+   },
+   {
+    "big": "75.024",
+    "title": "Münchens rote Festung am Franz-Beckenbauer-Platz",
+    "teaser": "Die Allianz Arena bietet Platz für über 75.000 Fans und hat eine berühmte neue Adresse.",
+    "body": [
+     {
+      "p": "Die Allianz Arena in Fröttmaning gehört zu den modernsten Fußballtempeln Europas. Bei nationalen Bundesligapartien fasst die Spielstätte des FC Bayern München exakt 75.024 Zuschauer. Diese Gesamtkapazität setzt sich unter anderem aus 61.682 Sitzplätzen und 13.342 Stehplätzen zusammen. Auf den drei Rängen erleben die Fans das Spielgeschehen hautnah: Der [[Neigungswinkel]] steigt von 24 Grad im Unterrang über 30 Grad im Mittelrang bis auf steile 34 Grad im obersten Rang an."
+     },
+     {
+      "p": "Auch international setzte das Stadion Meilensteine als Spielort zweier Europameisterschaften (2021 und 2024) sowie der Weltmeisterschaft 2006. Neben den Rängen bietet das angeschlossene Parkhaus rund 11.000 Stellplätze für Autos. Seit dem 1. Mai 2025 trägt das Stadion zudem eine ganz besondere Anschrift: Zu Ehren der bayerischen Vereinslegende Franz Beckenbauer lautet die offizielle Adresse Franz-Beckenbauer-Platz 5 – eine bleibende Hommage an seine berühmte Rückennummer."
+     }
+    ],
+    "ask": "Stehst du im Stadion lieber im Fanblock oder schaust du das Spiel lieber entspannt von einem Sitzplatz aus?",
+    "quiz": [
+     {
+      "q": "Wie viele Plätze bietet die Allianz Arena bei nationalen Pflichtspielen insgesamt?",
+      "o": [
+       "69.344 Plätze",
+       "71.137 Plätze",
+       "75.024 Plätze"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which German club plays its home matches in the Allianz Arena?",
+      "o": [
+       "FC Bayern München",
+       "Borussia Dortmund",
+       "Hamburger SV"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Rekord",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "rekord",
+    "id": "munchens-rote-festung-am-franz-beckenbauer-platz",
+    "image": null
+   }
+  ],
+  "wissen": [
+   {
+    "big": "385",
+    "title": "Körperlängen pro Sekunde im Sturzflug",
+    "teaser": "Kolibris sind echte Flugkünstler und schlagen im Sturzflug sogar Kampfjets.",
+    "body": [
+     {
+      "p": "Kolibris gehören zu den spektakulärsten Fliegern im gesamten Tierreich. Bei der Balz erreicht der nur etwa zehn Zentimeter große Annakolibri eine Geschwindigkeit von 385 Körperlängen in einer einzigen Sekunde. Das entspricht 98 km/h. Bezogen auf die eigene Körpergröße ist er damit schneller als ein Wanderfalke, der auf 200 Längen kommt, oder moderne Kampfjets, die lediglich etwa das 40-fache ihrer Länge schaffen. Bei diesem Manöver hält der kleine Vogel das Zehnfache der normalen Erdbeschleunigung aus."
+     },
+     {
+      "p": "Möglich wird diese Leistung durch einen einzigartigen Körperbau. Kolibris bewegen ihre Flügel im [[Schwirrflug]] 40- bis 50-mal pro Sekunde, wobei die Flügelspitzen eine liegende [[Lemniskate]] – also eine Acht – beschreiben. Ihre Handknochen sind länger als Ober- und Unterarm, und extrem flexible Gelenke erlauben es ihnen, auf der Stelle zu verharren, seitwärts oder sogar rückwärts zu fliegen. Gut ein Viertel ihres Gewichts macht allein die starke Flugmuskulatur aus. Zudem schlägt das Herz der kleinen Vögel im Normalbetrieb 400- bis 500-mal pro Minute, während acht [[Rippenpaar|Rippenpaare]] ihrem Brustkorb Stabilität verleihen."
+     }
+    ],
+    "ask": "Glaubst du, dass Flugzeuge sich in Zukunft noch mehr von den Flugmanövern der Kolibris abschauen sollten?",
+    "quiz": [
+     {
+      "q": "Wie viele Flügelschläge vollführt ein Kolibri im Schwirrflug pro Sekunde?",
+      "o": [
+       "10 bis 20 Schläge",
+       "40 bis 50 Schläge",
+       "100 bis 120 Schläge"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which small animal can fly backwards?",
+      "o": [
+       "The hummingbird",
+       "The eagle",
+       "The penguin"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "korperlangen-pro-sekunde-im-sturzflug",
+    "image": null
+   },
+   {
+    "big": "Keulenschlag",
+    "title": "Zertrümmerer am Meeresgrund",
+    "teaser": "Fangschreckenkrebse besitzen hochentwickelte Augen und Schläge mit enormer Wucht.",
+    "body": [
+     {
+      "p": "In den tropischen Meeren lauert ein Raubtier mit Waffen, die selbst harte Schalen mühelos knacken: der Fangschreckenkrebs. Forscher unterteilen die rund 400 bekannten Arten nach ihrer Jagdmethode in Speerer und Schmetterer. Während Speerer weiche Fische mit dolchartigen Dornen aufspießen, setzen Schmetterer auf keulenartig umgewandelte [[Extremität|Extremitäten]]. Diese hammerartigen Fangbeine schnellen mit solch extremer Wucht hervor, dass sie Schneckenhäuser, Muscheln oder Krabbenpanzer im Nu zertrümmern."
+     },
+     {
+      "p": "Gleichzeitig verfügen diese Krebstiere über ein hochkomplexes Sehsystem. Ihre gestielten [[Komplexauge|Komplexaugen]] sind nierenförmig und in drei getrennte Zonen unterteilt, was den Tieren räumliches Sehen beim Zielen ermöglicht. Ein beweglicher freier Thorax zwischen Rumpf und Hinterleib sorgt dafür, dass die Krebse extrem wendig bleiben. Der vordere Schutzschild, der sogenannte [[Carapax]], bedeckt bei ihnen nicht den gesamten Rumpf, was ihnen enorme Bewegungsfreiheit in ihren Meereshöhlen verschafft."
+     }
+    ],
+    "ask": "Findest du es faszinierender, wie Schmetterer Beute zertrümmern, oder wie Speerer jagen?",
+    "quiz": [
+     {
+      "q": "Wie erlegen Schmetterer unter den Fangschreckenkrebsen ihre Beute?",
+      "o": [
+       "Mit giftigen Bissen",
+       "Mit einem elektrischen Schlag",
+       "Mit hammerartigen Schlägen ihrer Fangbeine"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Where do mantis shrimps hunt their prey?",
+      "o": [
+       "In tropical seas",
+       "In cold rivers",
+       "In high mountains"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "zertrummerer-am-meeresgrund",
+    "image": null
+   }
+  ],
+  "stuttgart": [
+   {
+    "kicker": "Bundesliga",
+    "title": "Hlozek-Doppelpack schockt Bayern: Hoffenheim triumphiert im Kraichgau",
+    "teaser": "Mit einer mutigen Vorstellung ringt die TSG Hoffenheim den Rekordmeister FC Bayern München mit 3:1 nieder. Matchwinner Adam Hlozek schnürt einen Doppelpack.",
+    "body": [
+     {
+      "h": "Effiziente TSG knackt Bayerns Defensive"
+     },
+     {
+      "p": "Großer Jubel in der Rhein-Neckar-Region: Die TSG Hoffenheim hat für ein echtes Ausrufezeichen in der [[Bundesliga]] gesorgt. Mit einer enorm laufintensiven und disziplinierten Leistung bezwang das Team aus Sinsheim den FC Bayern München verdient mit 3:1. Matchwinner war Angreifer Adam Hlozek, der mit einem starken [[Doppelpack]] die Verunsicherung in der Münchner Hintermannschaft gnadenlos ausnutzte und zwei Treffer selbst erzielte."
+     },
+     {
+      "h": "Ulreich verhindert höhere Pleite – Serien reißen"
+     },
+     {
+      "p": "Die Bayern fanden gegen das extrem griffige [[Pressing]] der TSG kaum spielerische Lösungen. Selbst als die Gäste versuchten, den Ballvortrag durch frühes [[Gegenpressing]] zu kontrollieren, hebelten die Hoffenheimer das Zentrum mit schnellen Tiefenläufen aus. Nur Keeper Sven Ulreich bewahrte den Favoriten mit mehreren starken Paraden im [[Eins-gegen-Eins]] vor einer noch deutlicheren Niederlage. Durch den Erfolg rissen gleich drei bemerkenswerte Serien der Münchner, während Hoffenheim drei ganz wichtige Punkte einfuhr."
+     }
+    ],
+    "sources": [
+     "sportschau.de",
+     "Kicker",
+     "Sport Bild"
+    ],
+    "team": "TSG 1899 Hoffenheim",
+    "ask": "Glaubst du, dass Hoffenheim dieses Jahr um die europäischen Plätze mitspielen kann?",
+    "quiz": [
+     {
+      "q": "Wer erzielte beim 3:1-Sieg der Hoffenheimer zwei Tore?",
+      "o": [
+       "Sven Ulreich",
+       "Adam Hlozek",
+       "Vincent Kompany"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wie viele bemerkenswerte Serien der Bayern rissen durch die Niederlage?",
+      "o": [
+       "Zwei",
+       "Vier",
+       "Drei"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English word for a player scoring two goals in a match?",
+      "o": [
+       "Brace",
+       "Hat-trick",
+       "Corner"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Beim 3:1 fielen insgesamt 4 Tore. Wie viel Prozent aller Tore im Spiel erzielte Hoffenheim?",
+      "o": [
+       "75 Prozent",
+       "50 Prozent",
+       "25 Prozent"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "hlozek-doppelpack-schockt-bayern-hoffenheim-triumphiert-im-k",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Adam_Hlo%C5%BEek%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%282%29.jpg/960px-Adam_Hlo%C5%BEek%2C_2022-07-31%2C_Saisoner%C3%B6ffnung_Bayer_04%2C_Leverkusen_%282%29.jpg",
+     "author": "Pyaet",
+     "license": "CC BY-SA 4.0",
+     "file": "Adam_Hložek,_2022-07-31,_Saisoneröffnung_Bayer_04,_Leverkusen_(2).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Adam_Hlo%C5%BEek,_2022-07-31,_Saisoner%C3%B6ffnung_Bayer_04,_Leverkusen_(2).jpg",
+     "portrait": true,
+     "subject": "Adam Hložek"
+    }
+   },
+   {
+    "kicker": "Natur & Schwarzwald",
+    "title": "Der Grüne Riese von Todtmoos: Schwarzwald feiert neue Rekord-Tanne",
+    "teaser": "Im Südschwarzwald ragt ein echter Gigant empor: Eine XXL-Tanne in Todtmoos bricht alle Bestmarken und ist offiziell der höchste Baum in ganz Baden-Württemberg.",
+    "body": [
+     {
+      "h": "Ein wahrer Gigant im Bergwald"
+     },
+     {
+      "p": "Der Schwarzwald ist weltweit berühmt für seine dichten Nadelwälder, doch ein Exemplar stiehlt derzeit allen die Schau. In Todtmoos steht offiziell die höchste Tanne in ganz Baden-Württemberg. Nach präzisen forstwirtschaftlichen Messungen wurde der spektakuläre Baum als neue [[Spitzenmarke]] bestätigt. Forstexperten sprechen von einem beeindruckenden Naturdenkmal, das extrem widrigen Witterungsbedingungen und Stürmen über Jahrzehnte hinweg erfolgreich getrotzt hat."
+     },
+     {
+      "h": "Perfekte Bedingungen im Südschwarzwald"
+     },
+     {
+      "p": "Dass gerade im Südschwarzwald eine solche [[Rekordmarke]] erreicht wird, liegt am optimalen Mikroklima der Region: Reichlich Niederschlag, tiefe Bodenschichten und eine geschützte Hanglage bieten den Wurzeln ideale Nährstoffe. Für Naturbegeisterte, Wanderer und Schulklassen hat sich das Tal rund um Todtmoos damit zu einem echten Anziehungspunkt entwickelt. Der Baum zeigt eindrucksvoll, welche faszinierenden Rekorde die heimische Natur direkt vor unserer Haustür hervorbringen kann."
+     }
+    ],
+    "sources": [
+     "Südkurier",
+     "SWR"
+    ],
+    "team": "Baden-Württemberg",
+    "ask": "Was war der höchste oder älteste Baum, den du bisher bei einem Ausflug im Wald gesehen hast?",
+    "quiz": [
+     {
+      "q": "In welcher baden-württembergischen Gemeinde steht die Rekord-Tanne?",
+      "o": [
+       "Todtmoos",
+       "Kirchheim",
+       "Stuttgart"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Welche Art von Baum hält den neuen Rekord?",
+      "o": [
+       "Eine Eiche",
+       "Eine Tanne",
+       "Eine Buche"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English word for a very tall tree?",
+      "o": [
+       "Grass",
+       "River",
+       "Tree"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Ein normaler Nadelbaum ist 25 Meter hoch. Ein Rekordbaum misst 65 Meter. Wie viele Meter ist der Rekordbaum höher?",
+      "o": [
+       "30 Meter",
+       "40 Meter",
+       "50 Meter"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "der-grune-riese-von-todtmoos-schwarzwald-feiert-neue-rekord-",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Schwarzwald_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png/960px-Schwarzwald_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png",
+     "author": "Thoroe",
+     "license": "CC BY-SA 3.0",
+     "file": "Schwarzwald_-_Deutsche_Mittelgebirge,_Serie_A-de.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Schwarzwald_-_Deutsche_Mittelgebirge,_Serie_A-de.png",
+     "portrait": true,
+     "subject": "Schwarzwald"
+    }
+   },
+   {
+    "kicker": "Kultur & Freizeit",
+    "title": "Manege frei ohne Tiere: Moderne Weihnachtszirkusse begeistern Baden-Württemberg",
+    "teaser": "Neue Showkonzepte zur Weihnachtszeit: Zwei Weihnachtszirkusse in Baden-Württemberg setzen ganz bewusst auf Akrobatik und Magie statt auf Tiere in der Manege.",
+    "body": [
+     {
+      "h": "Fokus auf Weltklasse-Artistik"
+     },
+     {
+      "p": "In der festlichen Winterzeit gehört der Zirkusbesuch für viele Familien zur festen Tradition. In Baden-Württemberg setzen nun zwei große Weihnachtszirkusse ein ganz klares Zeichen: Sie verzichten in ihren Programmen vollständig auf Elefanten, Raubtiere oder Seelöwen. Stattdessen stellen die Macher menschliche Höchstleistungen ins Zentrum des Geschehens. Mit atemberaubender Luftakrobatik, rasanten Trampolin-Acts und poetischen Jonglage-Nummern begeistern internationale Zirkuskünstler das Publikum."
+     },
+     {
+      "h": "Zeitgemäßes Entertainment für die ganze Familie"
+     },
+     {
+      "p": "Dieser Schritt trifft bei den Besuchern auf große Zustimmung. Immer mehr Menschen wünschen sich tierfreundliche Shows, in denen die Magie durch innovative Lichttechnik, Live-Musik und spektakuläre Körperbeherrschung erzeugt wird. Die Zirkusdirektionen beweisen mit vollen Rängen, dass moderne Unterhaltung auch ohne Wildtiere faszinieren kann. Für junge Zirkusfans bietet das neue Programm Nervenkitzel pur, wenn Akrobaten in schwindelerregender Höhe unter der Zirkuskuppel scheinbar die Schwerkraft überwinden."
+     }
+    ],
+    "sources": [
+     "SWR"
+    ],
+    "team": "Baden-Württemberg",
+    "ask": "Gefällt dir ein Zirkus nur mit Akrobaten und Clowns besser als mit Tieren?",
+    "quiz": [
+     {
+      "q": "Worauf verzichten die beiden vorgestellten Weihnachtszirkusse vollständig?",
+      "o": [
+       "Auf Musik und Licht",
+       "Auf Tiere in der Manege",
+       "Auf Akrobatik"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wie viele Weihnachtszirkusse in Baden-Württemberg verzichten laut Bericht auf Tiere?",
+      "o": [
+       "Zwei",
+       "Fünf",
+       "Zehn"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which English word describes an acrobat performing high in the air?",
+      "o": [
+       "Goalkeeper",
+       "Acrobat",
+       "Referee"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Eine Zirkus-Show dauert 120 Minuten. Die Pause beträgt 20 Minuten. Wie viele Minuten reine Show-Zeit verbleiben?",
+      "o": [
+       "90 Minuten",
+       "100 Minuten",
+       "110 Minuten"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "manege-frei-ohne-tiere-moderne-weihnachtszirkusse-begeistern",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Circus_roncalli.jpg/960px-Circus_roncalli.jpg",
+     "author": "Unbekannt",
+     "license": "CC BY-SA 3.0",
+     "file": "Circus_roncalli.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Circus_roncalli.jpg",
+     "portrait": false,
+     "subject": "Zirkus"
+    }
+   }
+  ],
+  "games": [
+   {
+    "kicker": "Games-News",
+    "title": "Punkte zurück bei Betrug: Rocket League rüstet auf",
+    "teaser": "In Season 25 geht Entwickler Psyonix härter gegen unfaires Spiel vor und entschädigt ehrliche Spieler. Gleichzeitig heizen Gerüchte über einen gewaltigen Technik-Sprung im März 2027 die Stimmung an.",
+    "body": [
+     {
+      "h": "Gerechtigkeit im gewerteten Modus"
+     },
+     {
+      "p": "Wer auf dem virtuellen Rasen alles gibt, will faire Duelle erleben. In schnellen Spielen entscheiden oft Millisekunden über Sieg oder Niederlage bei einem waghalsigen [[Aerial|Flugball]]. Wenn jedoch Schummler unerlaubte Hilfsmittel nutzen, kippt die Balance im [[Matchmaking]]. Psyonix zieht nun in Season 25 eine klare Grenze: Spieler, die durch manipulierte Partien Rangpunkte verloren haben, bekommen diese Zähler nun offiziell zurückerstattet, sobald der Übeltäter überführt und gesperrt wurde."
+     },
+     {
+      "h": "Winter-Events und frische Spielmodi"
+     },
+     {
+      "p": "Neben dem verbesserten Schutz für die [[Rangliste|Ranglisten]] bringt die neue Saison auch inhaltliche Neuerungen auf die [[Server|Server]]. Mit der Hall of Fame und dem traditionellen Frosty Fest stehen festliche Herausforderungen an. Für das Gameplay bedeutet das vor allem: präzises Stellungsspiel, kluges Verwalten von [[Boost]] und saubere Treffer an den Kanten der gegnerischen [[Hitbox]]."
+     },
+     {
+      "h": "Kommt die große Technik-Revolution?"
+     },
+     {
+      "p": "Hinter den Kulissen sorgt noch eine weitere Meldung für gewaltigen Gesprächsstoff in der Community: Nach fast zwölf Jahren auf dem Markt könnte im März 2027 eine völlig neue Ära anbrechen. Branchenberichte deuten auf eine grundlegende Modernisierung der Spiel-Engine hin. Ein solcher technischer Umstieg würde flüssigere Bewegungsabläufe und noch realistischere Ballphysik ermöglichen, ohne die geliebte Kernmechanik zu verändern."
+     }
+    ],
+    "sources": [
+     "XboxDynasty",
+     "DailyGame.at"
+    ],
+    "team": "Rocket League",
+    "ask": "Sollten Rangpunkte in Online-Spielen immer automatisch erstattet werden, wenn ein Gegner betrügt?",
+    "quiz": [
+     {
+      "q": "Was passiert in Season 25, wenn man gegen nachgewiesene Cheater verloren hat?",
+      "o": [
+       "Man verliert doppelt so viele Punkte.",
+       "Man erhält die verlorenen Rangpunkte erstattet.",
+       "Das gesamte Spiel wird für eine Woche gesperrt."
+      ],
+      "a": 1
+     },
+     {
+      "q": "Für welchen Monat wird laut Gerüchten eine neue Ära für Rocket League erwartet?",
+      "o": [
+       "März 2027",
+       "Dezember 2026",
+       "August 2028"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for a car?",
+      "o": [
+       "Plane",
+       "Boat",
+       "Car"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn Rocket League im März 2027 fast 12 Jahre alt wird, in welchem Jahr erschien es ungefähr?",
+      "o": [
+       "2015",
+       "2018",
+       "2021"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "punkte-zuruck-bei-betrug-rocket-league-rustet-auf",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rocket_League_coverart.jpg/960px-Rocket_League_coverart.jpg",
+     "author": "jjdhd Beirnrj Psyonix Studios",
+     "license": "CC BY-SA 4.0",
+     "file": "Rocket_League_coverart.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Rocket_League_coverart.jpg",
+     "portrait": false,
+     "subject": "Rocket League"
+    }
+   },
+   {
+    "kicker": "Profi-Tipp",
+    "title": "Prüfungskammern meistern: Taktik gegen die Wellen",
+    "teaser": "Die unterirdischen Prüfungskammern fordern Abenteurer mit hartnäckigen Gegnern heraus. Mit der richtigen Raumaufteilung und klugem Schild-Einsatz sicherst du dir die Schätze gefahrlos.",
+    "body": [
+     {
+      "h": "Distanzkontrolle vor dem Spawner"
+     },
+     {
+      "p": "In den gefährlichen Korridoren der Prüfungskammern entscheiden Vorbereitung und Disziplin. Sobald du dich einem [[Spawner]] näherst, startet die Kampfsequenz. Gehe niemals blindlings in das Zentrum des Raumes. Nutze stattdessen Blöcke, um dir eine kleine Deckung zu bauen. So verhinderst du, dass fliegende Geschosse oder schnelle Nahkämpfer deine eigene [[Hitbox]] von allen Seiten gleichzeitig attackieren."
+     },
+     {
+      "h": "Geduld bei den Abklingzeiten"
+     },
+     {
+      "p": "Die Prüfungswellen verlangen gutes Timing. Wenn du mit Schwert oder Streitkolben zuschlägst, musst du den [[Cooldown]] der Waffe zwingend abwarten, um vollen Schaden und spürbaren [[Knockback]] zu erzeugen. Ein zu hektischer Schlag schwächt den Angriff massiv ab und lässt dir keine Zeit, den Schild rechtzeitig zu heben. Schalte zuerst Gegner mit Fernkampfangriffen aus, um ungestört manövrieren zu können."
+     },
+     {
+      "h": "Tresore und Beuteverwaltung"
+     },
+     {
+      "p": "Hast du alle Wellen besiegt, spuckt der Spawner den begehrten Prüfungsschlüssel aus. Behalte dabei immer die Übersicht deines [[Inventar|Inventars]]. Öffne die Tresore erst, wenn der Raum vollständig gesichert und ausgeleuchtet ist. So schnappst du dir den wertvollen [[Loot]] ohne das Risiko, von nachrückenden Monstern überrascht zu werden."
+     }
+    ],
+    "sources": [
+     "games.gg"
+    ],
+    "team": "Minecraft",
+    "ask": "Kämpfst du in Höhlen lieber mit Pfeil und Bogen auf Distanz oder direkt mit Schild und Schwert?",
+    "quiz": [
+     {
+      "q": "Was sollte man tun, bevor man sich einem Spawner in den Kammern nähert?",
+      "o": [
+       "Blindlings in die Raummitte rennen",
+       "Sich eine schützende Deckung mit Blöcken bauen",
+       "Alle eigenen Rüstungsteile ablegen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Was belohnt den Spieler nach dem erfolgreichen Abschluss aller Gegnerwellen?",
+      "o": [
+       "Ein Prüfungsschlüssel für Tresore",
+       "Ein automatischer Spielneustart",
+       "Der Verlust aller Items"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which tool is best used to mine stone in the game?",
+      "o": [
+       "Fishing rod",
+       "Pickaxe",
+       "Shears"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Spieler findet 12 Prüfungsschlüssel und verbraucht 7 davon an Tresoren. Wie viele Schlüssel bleiben übrig?",
+      "o": [
+       "3",
+       "4",
+       "5"
+      ],
+      "a": 2,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "prufungskammern-meistern-taktik-gegen-die-wellen",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Minecraft_Beta_1.8.1_Gameplay_Screenshot.png/960px-Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "author": "Xbox México",
+     "license": "CC BY 3.0",
+     "file": "Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "portrait": false,
+     "subject": "Minecraft"
+    }
+   },
+   {
+    "kicker": "Rekord",
+    "title": "19 Millionen Fans live dabei: Drake stellt Fortnite-Rekord auf",
+    "teaser": "Ein virtuelles Mega-Event sprengt alle bisherigen Dimensionen: Superstar Drake versammelt unglaubliche 19 Millionen Fans gleichzeitig auf den Servern.",
+    "body": [
+     {
+      "h": "Zuschauer-Explosion im virtuellen Stadion"
+     },
+     {
+      "p": "Dass Videospiele längst gigantische Unterhaltungsbühnen sind, ist bekannt. Doch die jüngsten Zahlen eines Live-Auftritts von US-Rapper Drake stellen alles in den Schatten: Satte 19 Millionen Spieler verfolgten das Spektakel zeitgleich auf der Karte. Das Event forderte die weltweite Server-Architektur bis an die Belastungsgrenze, während die Community in eigens gestalteten Arenen feierte."
+     },
+     {
+      "h": "Rekord trotz juristischem Gegenwind"
+     },
+     {
+      "p": "Die Bestmarke ist umso bemerkenswerter, da es im Vorfeld heftigen Wirbel um Lizenzrechte und einen Streit mit dem Musikriesen Universal Music gegeben hatte. Die Fans ließen sich davon nicht beirren: Pünktlich zum Start des Events strömten Millionen Avatare mit frischen [[Skin|Skins]] in die Lobbys. Solche Ingame-Events erfordern enorme Rechenleistung für das synchrone [[Rendering]] von Animationen und Soundeffekten für unzählige Teilnehmer gleichzeitig."
+     },
+     {
+      "h": "Digitale Weltklasse als Maßstab"
+     },
+     {
+      "p": "Für Entwickler Epic Games beweist dieser Meilenstein einmal mehr die Vormachtstellung im Live-Service-Segment. Das Zusammenspiel aus packendem [[Gameplay]], regelmäßigen [[Events]] und Popkultur-Highlights bindet ein Millionenpublikum. Der Rekord von 19 Millionen Live-Zuschauern setzt die Messlatte für künftige virtuelle Konzerte in ungeahnte Höhen."
+     }
+    ],
+    "sources": [
+     "WELT"
+    ],
+    "team": "Fortnite",
+    "ask": "Gefallen dir solche riesigen Live-Konzerte in Spielen oder willst du lieber nur ganz normales Gameplay erleben?",
+    "quiz": [
+     {
+      "q": "Wie viele Fans verfolgten den Auftritt von Drake in Fortnite live?",
+      "o": [
+       "1,9 Millionen",
+       "19 Millionen",
+       "90 Millionen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Mit welchem Musikkonzern gab es im Vorfeld des Events einen Streit?",
+      "o": [
+       "Sony Music",
+       "Warner Music",
+       "Universal Music"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English word for a huge musical show?",
+      "o": [
+       "Concert",
+       "Kitchen",
+       "Library"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn 19 Millionen Fans zusahen und 5 Millionen davon auf Konsolen spielten, wie viele sahen auf anderen Geräten zu?",
+      "o": [
+       "14 Millionen",
+       "12 Millionen",
+       "15 Millionen"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "19-millionen-fans-live-dabei-drake-stellt-fortnite-rekord-au",
+    "image": null
+   }
+  ],
+  "satire": [
+   {
+    "id": "nach-gegentor-debakel-fc-bayern-mauert-eigenes-tor-bis-zur-w",
+    "kind": "satire",
+    "kicker": "SATIRE",
+    "label": "Satire: alles erfunden",
+    "title": "Nach Gegentor-Debakel: FC Bayern mauert eigenes Tor bis zur Winterpause komplett zu",
+    "teaser": "Um im letzten Spiel des Jahres endlich ohne Gegentreffer zu bleiben, greift der Rekordmeister zu Ziegeln und Schnellzement.",
+    "body": [
+     {
+      "p": "Beim FC Bayern herrscht nach den jüngsten Pleiten gegen Slavia Prag und Hoffenheim allerhöchste Alarmstufe. Um den Kasten im letzten Bundesliga-Spiel des Jahres gegen Werder Bremen endlich sauber zu halten, hat die sportliche Leitung eine radikale taktische Umstellung beschlossen: Das Münchner Tor wird von Maurern mit soliden Ziegelsteinen blickdicht verschlossen."
+     },
+     {
+      "p": "„Moderne Defensivarbeit verlangt kreative Lösungen“, erklärte ein Vereinssprecher bei einer kurzfristig einberufenen Pressekonferenz. „Wir haben wochenlang über Raumdeckung, Pressinglinien und Restverteidigung diskutiert. Dabei lag die simpelste Antwort auf unsere Abwehrprobleme die ganze Zeit im Baumarkt.“"
+     },
+     {
+      "p": "Der Plan sieht vor, dass kurz vor dem Anpfiff zwei Lagen Qualitätsbeton zwischen die Pfosten gegossen werden. Ein Schiedsrichter-Sprecher äußerte zunächst leichte Bedenken, lenkte nach Rücksprache mit dem Video-Assistenten jedoch ein: Im offiziellen Regelwerk stehe schließlich nirgends ausdrücklich, dass ein Tor aus durchlässiger Luft bestehen müsse. Solange die Mauer vereinsfarben lackiert werde, liege kein Regelverstoß vor."
+     },
+     {
+      "p": "Auch für den Münchner Torwart bedeutet die Maßnahme spürbare Entlastung: Er soll die 90 Minuten künftig auf einem Liegestuhl vor der Mauer verbringen und heißen Tee trinken. Nur ein einziges Problem sei vereinsintern noch ungelöst: Der Bauantrag für das Bauwerk liegt aktuell noch zur Prüfung beim städtischen Bauamt."
+     },
+     {
+      "h": "Was ist wirklich dran?"
+     },
+     {
+      "p": "Der FC Bayern München durchlebt kurz vor der Winterpause eine handfeste Abwehrkrise. Nach einer überraschenden 3:5-Niederlage in der Champions League gegen Slavia Prag kassierte der Rekordmeister auch in der Bundesliga beim 1:3 gegen die TSG Hoffenheim gleich drei Gegentreffer. Vor dem abschließenden Jahresduell gegen Werder Bremen wird über die vielen einfachen Fehler in der Münchner Defensive gestritten."
+     }
+    ],
+    "minutes": 1,
+    "words": 246,
+    "sources": [
+     "kicker"
+    ],
+    "team": null,
+    "target": "FC Bayern München",
+    "image": null,
+    "ask": "Woran hast du gemerkt, dass das erfunden ist?",
+    "quiz": [
+     {
+      "q": "Woran erkennst du sofort, dass diese Meldung frei erfunden ist?",
+      "o": [
+       "Fußballtore dürfen nicht zugemauert werden und ein Schiri würde das niemals erlauben.",
+       "Der FC Bayern hat in dieser Saison noch überhaupt kein Gegentor kassiert.",
+       "Das Bauamt in München arbeitet am Wochenende nicht."
+      ],
+      "a": 0
+     },
+     {
+      "q": "Warum wird im echten Fußball aktuell über die Abwehr der Bayern diskutiert?",
+      "o": [
+       "Weil die Mannschaft gegen Prag und Hoffenheim insgesamt acht Gegentore kassierte.",
+       "Weil der Verein vergessen hat, für die Bundesliga Tornetze zu kaufen.",
+       "Weil alle Verteidiger gleichzeitig in den Urlaub gefahren sind."
+      ],
+      "a": 0
+     }
+    ],
+    "rejectedOrigins": [
+     "https://www.der-postillon.com/2026/11/kimmich-haare-ziehen.html",
+     "https://www.der-postillon.com/2026/11/rummenigge-kimmich.html"
+    ]
+   }
+  ]
+ }
+}
