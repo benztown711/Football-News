@@ -1,0 +1,1685 @@
+{
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T10:45:01.054Z",
+ "name": "Matchday",
+ "glossary": {
+  "Zehner": {
+   "en": "attacking midfielder",
+   "ex": [
+    "...he operates as the classic number ten in the pocket...",
+    "...a brilliant turn by the attacking midfielder..."
+   ]
+  },
+  "Halbraum": {
+   "en": "half-space",
+   "ex": [
+    "...finding pockets of space right in the half-space...",
+    "...they overload the right half-space brilliantly..."
+   ]
+  },
+  "Zwischenlinienraum": {
+   "en": "space between the lines",
+   "ex": [
+    "...drifting into the space between the lines...",
+    "...they cannot let him turn between the lines..."
+   ]
+  },
+  "Steilpass": {
+   "en": "through ball",
+   "ex": [
+    "...threads a magnificent through ball into the box...",
+    "...the through ball was just a fraction too heavy..."
+   ]
+  },
+  "Tiefenlauf": {
+   "en": "run in behind",
+   "ex": [
+    "...timed his run in behind to perfection...",
+    "...a devastating run in behind the defensive line..."
+   ]
+  },
+  "Gegenpressing": {
+   "en": "counter-pressing",
+   "ex": [
+    "...immediate counter-pressing wins the ball back high...",
+    "...caught in their relentless counter-pressing trap..."
+   ]
+  },
+  "Doppelsechs": {
+   "en": "double pivot",
+   "ex": [
+    "...shielding the back four in a double pivot...",
+    "...the double pivot controls the tempo of this match..."
+   ]
+  },
+  "Restverteidigung": {
+   "en": "rest defense",
+   "ex": [
+    "...their rest defense remains solid even on the attack...",
+    "...a lapse in rest defense leaves them wide open..."
+   ]
+  },
+  "Ballbesitzfußball": {
+   "en": "possession-based soccer",
+   "ex": [
+    "...dominating the tempo with possession-based soccer...",
+    "...patient build-up through possession-based soccer..."
+   ]
+  },
+  "Schnittstellenpass": {
+   "en": "through ball",
+   "ex": [
+    "...threading an inch-perfect through ball...",
+    "...splitting the entire backline with a through ball..."
+   ]
+  },
+  "DFB-Pokal": {
+   "en": "German Cup",
+   "ex": [
+    "...another dramatic night in the German Cup...",
+    "...punching their ticket to the German Cup quarter-finals..."
+   ]
+  },
+  "Torabschluss": {
+   "en": "shot on goal",
+   "ex": [
+    "...unleashing a powerful shot on goal...",
+    "...denied on his first-time shot on goal..."
+   ]
+  },
+  "Umschaltspiel": {
+   "en": "transition play",
+   "ex": [
+    "...punishing them with lightning-fast transition play...",
+    "...struggling to recover during transition play..."
+   ]
+  },
+  "Pressinglinie": {
+   "en": "pressing line",
+   "ex": [
+    "...bypassing the opponent's first pressing line...",
+    "...organizing a relentless pressing line up front..."
+   ]
+  },
+  "Kompaktheit": {
+   "en": "defensive compactness",
+   "ex": [
+    "...frustrating the attack with great defensive compactness...",
+    "...losing their defensive compactness in the second half..."
+   ]
+  },
+  "Viererkette": {
+   "en": "back four",
+   "ex": [
+    "...holding a disciplined and organized back four...",
+    "...breaking down that stubborn back four..."
+   ]
+  },
+  "Außenverteidiger": {
+   "en": "full-back",
+   "ex": [
+    "...overlapping on the wing as an attacking full-back...",
+    "...denying the cross with great defending by the full-back..."
+   ]
+  },
+  "Nations League": {
+   "en": "Nations League",
+   "ex": [
+    "...competing for silverware in the Nations League...",
+    "...a high-stakes quarter-final in the Nations League..."
+   ]
+  },
+  "Lostopf": {
+   "en": "pot",
+   "ex": [
+    "...drawn as the top seed out of pot one...",
+    "...avoiding heavyweights from the first pot..."
+   ]
+  },
+  "Staffelung": {
+   "en": "tactical staggering",
+   "ex": [
+    "...maintaining proper tactical staggering across the pitch...",
+    "...caught flat-footed without dynamic tactical staggering..."
+   ]
+  },
+  "Umschaltmoment": {
+   "en": "transition moment",
+   "ex": [
+    "...capitalizing quickly in the transition moment...",
+    "...defending the transition moment with disciplined positioning..."
+   ]
+  },
+  "Schnittstelle": {
+   "en": "gap in the defensive line",
+   "ex": [
+    "...threading a pinpoint pass through the gap in the defensive line...",
+    "...exploiting a tiny gap in the defensive line..."
+   ]
+  },
+  "Abwehrriegel": {
+   "en": "defensive block",
+   "ex": [
+    "...breaking down this compact defensive block...",
+    "...their low defensive block held firm..."
+   ]
+  },
+  "Pressing": {
+   "en": "pressing",
+   "ex": [
+    "...intense high pressing pays off immediately...",
+    "...escaping the opponent's aggressive pressing..."
+   ]
+  },
+  "Zweikampfführung": {
+   "en": "tackling",
+   "ex": [
+    "...relentless tackling in the middle third...",
+    "...superb tackling stops the counterattack..."
+   ]
+  },
+  "Play-offs": {
+   "en": "playoffs",
+   "ex": [
+    "...fighting to avoid the dangerous playoffs...",
+    "...secured home advantage in the playoffs..."
+   ]
+  },
+  "Viertelfinale": {
+   "en": "quarterfinal",
+   "ex": [
+    "...cruising into the European quarterfinal...",
+    "...a thrilling matchup waiting in the quarterfinal..."
+   ]
+  },
+  "Überzahlspiel": {
+   "en": "numerical superiority",
+   "ex": [
+    "...creating numerical superiority in midfield...",
+    "...exploiting the numerical superiority out wide..."
+   ]
+  },
+  "Konter": {
+   "en": "counterattack",
+   "ex": [
+    "...hit them with a lethal counterattack...",
+    "...halting the counterattack with a professional foul..."
+   ]
+  },
+  "Abwehrchef": {
+   "en": "defensive leader",
+   "ex": [
+    "...commanding the backline like a true defensive leader...",
+    "...their defensive leader organized the wall..."
+   ]
+  },
+  "Lufthoheit": {
+   "en": "aerial dominance",
+   "ex": [
+    "...showing total aerial dominance on set pieces...",
+    "...lost their aerial dominance inside the box..."
+   ]
+  },
+  "Angriffsspiel": {
+   "en": "offensive play",
+   "ex": [
+    "...fluent offensive play carving open spaces...",
+    "...stifling their dangerous offensive play..."
+   ]
+  },
+  "Zweikampf": {
+   "en": "tackle",
+   "ex": [
+    "...a perfectly timed tackle stops the counter...",
+    "...he dives into the tackle without hesitation..."
+   ]
+  },
+  "Flanke": {
+   "en": "cross",
+   "ex": [
+    "...a dangerous cross whipped into the six-yard box...",
+    "...his cross cleared away by the defender..."
+   ]
+  },
+  "Lobby": {
+   "en": "lobby",
+   "ex": [
+    "...waiting in the pre-game lobby...",
+    "...squad gathered in the lobby..."
+   ]
+  },
+  "Matchmaking": {
+   "en": "matchmaking",
+   "ex": [
+    "...searching for a ranked matchmaking queue...",
+    "...balanced matchmaking system..."
+   ]
+  },
+  "Patch": {
+   "en": "patch",
+   "ex": [
+    "...downloading the latest patch...",
+    "...massive balance changes in this patch..."
+   ]
+  },
+  "Hitbox": {
+   "en": "hitbox",
+   "ex": [
+    "...precision shot on the enemy hitbox...",
+    "...tighter hitbox gives an advantage..."
+   ]
+  },
+  "Battle Royale": {
+   "en": "battle royale",
+   "ex": [
+    "...last squad standing in the battle royale...",
+    "...dropping into the battle royale arena..."
+   ]
+  },
+  "Rangliste": {
+   "en": "ranked ladder",
+   "ex": [
+    "...climbing up the ranked ladder...",
+    "...top tier on the ladder..."
+   ]
+  },
+  "Aerial": {
+   "en": "aerial",
+   "ex": [
+    "...soaring through the air for an aerial...",
+    "...spectacular aerial save on the goal line..."
+   ]
+  },
+  "Dribbling": {
+   "en": "dribbling",
+   "ex": [
+    "...keeping control with smooth dribbling...",
+    "...flicking the ball after tight dribbling..."
+   ]
+  },
+  "Boost": {
+   "en": "boost",
+   "ex": [
+    "...burning all remaining boost...",
+    "...grabbing the corner boost pad..."
+   ]
+  },
+  "Timing": {
+   "en": "timing",
+   "ex": [
+    "...flawless timing on the jump...",
+    "...poor timing cost them the goal..."
+   ]
+  },
+  "Rotation": {
+   "en": "rotation",
+   "ex": [
+    "...disciplined defensive rotation...",
+    "...caught out of position during rotation..."
+   ]
+  },
+  "E-Sport": {
+   "en": "esports",
+   "ex": [
+    "...massive growth across modern esports...",
+    "...competing in high-stakes esports..."
+   ]
+  },
+  "Aufklärung": {
+   "en": "scouting",
+   "ex": [
+    "...active scouting reveals the flank...",
+    "...reconnaissance gives early warning..."
+   ]
+  },
+  "Minimap": {
+   "en": "minimap",
+   "ex": [
+    "...checking enemy pings on the minimap...",
+    "...glancing down at the minimap..."
+   ]
+  },
+  "Infrastruktur": {
+   "en": "server infrastructure",
+   "ex": [
+    "...robust server infrastructure under heavy load...",
+    "...scaling up server infrastructure..."
+   ]
+  },
+  "First-Person": {
+   "en": "first-person view",
+   "ex": [
+    "...switching directly into first-person view...",
+    "...intense combat from a first-person perspective..."
+   ]
+  },
+  "Echtzeit": {
+   "en": "real-time",
+   "ex": [
+    "...rendering every explosion in real-time...",
+    "...synchronized in real-time..."
+   ]
+  },
+  "Kavitationsblase": {
+   "en": "cavitation bubble",
+   "ex": [
+    "The rapid water jet creates an expanding cavitation bubble.",
+    "When the cavitation bubble collapses, it releases massive energy."
+   ]
+  },
+  "Druckimpuls": {
+   "en": "pressure pulse",
+   "ex": [
+    "The shockwave sends a strong pressure pulse through the water.",
+    "Small prey animals get stunned instantly by the pressure pulse."
+   ]
+  },
+  "Sonolumineszenz": {
+   "en": "sonoluminescence",
+   "ex": [
+    "Scientists study sonoluminescence to understand how light is produced by sound.",
+    "The collapsing bubble triggers sonoluminescence with extreme heat."
+   ]
+  },
+  "Wembley-Stadion": {
+   "en": "Wembley Stadium",
+   "ex": [
+    "The final will take place in front of a sellout crowd at Wembley Stadium.",
+    "Walking out of the tunnel at Wembley Stadium is an unforgettable feeling."
+   ]
+  },
+  "Nationalstadion": {
+   "en": "national stadium",
+   "ex": [
+    "Every country dreams of lifting a trophy inside its national stadium.",
+    "The national stadium hosts the most important international fixtures."
+   ]
+  },
+  "Arena": {
+   "en": "stadium arena",
+   "ex": [
+    "The modern arena offers top-tier facilities for the players.",
+    "Fans created an electric atmosphere inside the arena."
+   ]
+  }
+ },
+ "sections": {
+  "top": {
+   "kicker": "VfB Stuttgart",
+   "title": "Stuttgarts neuer Chefdenker: Wie El Khannouss den VfB aus dem Tief zieht",
+   "teaser": "Während Kapitän Deniz Undav im Fokus öffentlicher Debatten steht, übernimmt Bilal El Khannouss beim VfB Stuttgart das Kommando. Der 22-jährige Techniker blüht in neuer Rolle auf und füllt das Führungsvakuum.",
+   "body": [
+    {
+     "h": "Der stille Aufstieg zum neuen Taktgeber"
+    },
+    {
+     "p": "Die Wochen vor der Winterpause verlangen dem VfB Stuttgart alles ab. Nach durchwachsenen Auftritten und anhaltendem Gegenwind von außen drohte die spielerische Leichtigkeit der Schwaben endgültig zu verblassen. Vor allem um Kapitän Deniz Undav entbrannte zuletzt eine heftige Kontroverse: Experten wie Lothar Matthäus und Fredi Bobic sparten nicht mit harter Kritik an dessen Form und Physis. Doch während viele Leistungsträger im Formtief feststecken, nutzt ein junger Profi das Vakuum: Bilal El Khannouss. Der 22-jährige marokkanische Nationalspieler entwickelt sich klammheimlich zum neuen Herzstück der Stuttgarter Mannschaft – wie ein Kapitän ohne Binde."
+    },
+    {
+     "p": "Trainer Sebastian Hoeneß hat El Khannouss in den vergangenen Partien mit spürbar mehr Verantwortung ausgestattet. Wo der Techniker zu Saisonbeginn noch als Ergänzungsspieler zwischen Genieblitzen und Ballverlusten schwankte, strahlt er nun erstaunliche Reife aus. Als klassischer [[Zehner]] oder einrückender Spielmacher bestimmt er den Rhythmus, fordert das Leder auch unter höchstem Bedrängnis und scheut keinen Zweikampf. In einer Phase, in der das Selbstvertrauen der Mannschaft bröckelte, übernimmt der Marokkaner genau jene Führungsrolle, die man eigentlich von den erfahrenen Kräften erwartet hätte."
+    },
+    {
+     "h": "Taktische Reife zwischen den Ketten"
+    },
+    {
+     "p": "Aus taktischer Sicht ist der Aufstieg von El Khannouss ein wahrer Glücksfall für das Stuttgarter System. Hoeneß setzt traditionell auf ein dominantes Positionsspiel, bei dem die Besetzung der [[Halbraum|Halbräume]] über Sieg oder Niederlage entscheidet. Genau hier liegt die Spezialdisziplin des 22-Jährigen: El Khannouss bewegt sich überaus clever in den gegnerischen [[Zwischenlinienraum|Zwischenlinienräumen]], also der Zone zwischen der feindlichen Abwehrkette und dem Mittelfeld. Findet ein Zuspiel den Weg zu ihm, dreht er mit wenigen Ballkontakten auf und initiiert sofort gefährliche Aktionen."
+    },
+    {
+     "p": "Bemerkenswert ist dabei vor allem sein Auge für präzise [[Steilpass|Steilpässe]]. Sobald die gegnerische Abwehrkette herausrückt, um ihn zu stellen, bedient El Khannouss mit perfektem Timing die [[Tiefenlauf|Tiefenläufe]] der Stürmer oder der nachrückenden Außenbahnspieler. Doch seine Renaissance beschränkt sich nicht nur auf den Ballbesitz. Auch im defensiven Umschaltmoment geht der Youngster voran: Beim aggressiven [[Gegenpressing]] setzt er die gegnerische [[Doppelsechs]] früh unter Druck und erobert zweite Bälle zurück, bevor die Stuttgarter [[Restverteidigung]] überhaupt in Bedrängnis geraten kann. Dieses Gesamtpaket aus technischer Finesse und harter Defensivarbeit macht ihn derzeit unersetzlich."
+    },
+    {
+     "h": "Zusammenhalt und mentale Stärke im Krisenwinter"
+    },
+    {
+     "p": "Dass El Khannouss derart befreit aufspielt, ist auch dem geschlossenen Zusammenhalt innerhalb der Kabine zu verdanken. Trotz des Gegenwinds für Stürmer Undav demonstriert das Team Einigkeit. Nationalspieler Maximilian Mittelstädt stellte unmissverständlich klar, dass jeder Einzelne hinter dem Kapitän stehe. Auch Vorstandsvorsitzender Alexander Wehrle trat Spekulationen über angebliche Notverkäufe oder vereinsinterne Krisen entschieden entgegen und stärkte den Spielern öffentlich den Rücken. Dieser Schutzwall ermöglicht es Hoffnungsträgern wie El Khannouss, ohne lähmenden Druck aufzuspielen."
+    },
+    {
+     "p": "Zusätzliche Stabilität verleiht die unerwartet frühe Rückkehr von Dan-Axel Zagadou. Der Innenverteidiger sollte eigentlich erst im neuen Kalenderjahr wieder auf dem Rasen stehen, doch Hoeneß warf den ursprünglichen Plan kurzerhand um – und wurde belohnt. Mit Zagadou im Abwehrzentrum und El Khannouss als kreativem Schaltzentrum gewinnt das VfB-Gerüst seine Balance zurück. Die Stuttgarter beweisen, dass sie Rückschläge auffangen können, selbst wenn andere Akteure Zeit brauchen, um ihr Topniveau wiederzufinden."
+    },
+    {
+     "h": "Der Blick nach vorn: Kiel und die K.-o.-Wochen"
+    },
+    {
+     "p": "Für den VfB Stuttgart steht in den kommenden Wochen viel auf dem Spiel. Im DFB-Pokal ergab die Auslosung ein spannendes Viertelfinal-Duell bei Holstein Kiel – eine Pflichtaufgabe auf dem Papier, aber ein echter Härtetest im rauen Nordwind. Das Viertelfinale wird in den ersten beiden Februar-Wochen ausgetragen, wobei drei der vier Duelle im Free-TV zu sehen sind. Für El Khannouss bietet sich dort die nächste große Bühne, um seinen Status als unverzichtbarer Schlüsselspieler zu untermauern."
+    },
+    {
+     "p": "Mit seinen 22 Jahren zeigt El Khannouss bereits eine Abgeklärtheit, die man sonst nur bei Routiniers findet. Zum Vergleich: Bundesliga-Urgestein Christopher Trimmel von Union Berlin ist mit 39 Jahren fast doppelt so alt und verfügt über 17 Jahre mehr Lebenserfahrung im Profigeschäft. Dass ein so junger Marokkaner den Traditionsverein aus Cannstatt durch ein stürmisches Zwischentief steuert, nötigt Respekt ab. Finden nun auch Undav und Co. wieder zu alter Stärke, könnte dieser Winter nicht als Krisenzeit, sondern als der Moment in Erinnerung bleiben, in dem Bilal El Khannouss zum echten Chef des VfB Stuttgart reifte."
+    }
+   ],
+   "sources": [
+    "kicker",
+    "Transfermarkt"
+   ],
+   "team": "VfB Stuttgart",
+   "ask": "Glaubt ihr, dass junge Spieler wie El Khannouss ein Team besser durch Krisen führen können als ältere Profis, die unter Druck stehen?",
+   "quiz": [
+    {
+     "q": "Welcher 22-jährige Offensivspieler zeigt beim VfB Stuttgart derzeit überraschende Führungsqualitäten?",
+     "o": [
+      "Maximilian Mittelstädt",
+      "Bilal El Khannouss",
+      "Dan-Axel Zagadou"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Gegen welchen Verein tritt der VfB Stuttgart im Viertelfinale des DFB-Pokals an?",
+     "o": [
+      "Holstein Kiel",
+      "FC Augsburg",
+      "TSG Hoffenheim"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the English word for a tactical playmaker wearing number 10?",
+     "o": [
+      "Goalkeeper",
+      "Referee",
+      "Attacking midfielder"
+     ],
+     "a": 2,
+     "tag": "English"
+    },
+    {
+     "q": "Bilal El Khannouss ist 22 Jahre alt, Union-Routinier Christopher Trimmel 39. Wie viele Jahre beträgt der Altersunterschied zwischen den beiden Profis?",
+     "o": [
+      "17 Jahre",
+      "15 Jahre",
+      "19 Jahre"
+     ],
+     "a": 0,
+     "tag": "Rechnen"
+    }
+   ],
+   "kind": "football",
+   "id": "stuttgarts-neuer-chefdenker-wie-el-khannouss-den-vfb-aus-dem",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg/960px-Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "file": "Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg",
+    "descUrl": "https://commons.wikimedia.org/wiki/File:Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg",
+    "portrait": true,
+    "subject": "Bilal El Khannouss"
+   }
+  },
+  "news": [
+   {
+    "kicker": "VfB Stuttgart",
+    "title": "Kritik an Undav verpufft: Wie der VfB Stuttgart die Reihen schließt",
+    "teaser": "Nach scharfer Expertenkritik an Deniz Undav stellen sich Vereinsführung und Mitspieler demonstrativ vor ihren Kapitän. Vorstandsboss Alexander Wehrle weist Krisengerüchte und Verkaufsdruck energisch zurück.",
+    "body": [
+     {
+      "h": "Heftiger Gegenwind für den Kapitän"
+     },
+     {
+      "p": "Der VfB Stuttgart erlebt in dieser Phase der Saison unruhige Tage. Mitten im Zentrum der öffentlichen Diskussionen steht Kapitän Deniz Undav. Nach einer durchwachsenen Spielzeit und sichtbarer Formschwäche sah sich der Offensivmann deutlicher Kritik ausgesetzt. Rekordnationalspieler Lothar Matthäus bemängelte das Verhalten des Angreifers, während Ex-Manager Fredi Bobic sogar von Fitnessdefiziten und ein paar Kilo zu viel sprach. In einer Saisonphase, in der die Schwaben um ihre spielerische Leichtigkeit ringen, geriet der Spielführer damit zur Zielscheibe von Grundsatzdebatten."
+     },
+     {
+      "h": "Wehrle und Mittelstädt kontern die Experten"
+     },
+     {
+      "p": "Die Reaktion aus Cannstatt folgte prompt. Anstatt Verunsicherung zuzulassen, demonstrieren die Stuttgarter geschlossene Einheit. Vorstandsvorsitzender Alexander Wehrle trat Spekulationen über finanziellen Druck und angebliche Spielerverkäufe vehement entgegen: Derartige Behauptungen seien schlichtweg falsch, und von einer echten Krise wolle er nichts wissen. Auch Sportvorstand Fabian Wohlgemuth stellte sich vor den Stürmer. Noch bedeutender für die Stimmung im Team ist die Rückendeckung aus der Kabine. Nationalspieler Maximilian Mittelstädt betonte stellvertretend für die gesamte Mannschaft, dass jeder Einzelne bedingungslos hinter Undav stehe."
+     },
+     {
+      "h": "Taktischer Schlüsselspieler für Sebastian Hoeneß"
+     },
+     {
+      "p": "Rein sportlich bleibt Undav für das Spielkonzept von Trainer Sebastian Hoeneß von zentraler Bedeutung. Im anspruchsvollen [[Ballbesitzfußball]] der Stuttgarter agiert er nicht als klassische Sturmspitze, sondern als mitspielender Zehner oder hängender Stürmer. Seine Stärke liegt darin, sich geschickt in die [[Zwischenlinienraum|Zwischenlinienräume]] fallen zu lassen, gegnerische Innenverteidiger aus deren Abwehrverbund zu locken und durch präzise [[Schnittstellenpass|Schnittstellenpässe]] die Außenstürmer in Szene zu setzen. Fehlt ihm die absolute Frische, leidet zwar das aggressive [[Gegenpressing]], doch seine spielerische Übersicht ist kaum zu ersetzen. Durch geschicktes Ballbehaupten bindet er Gegenspieler und schafft Platz für dynamische [[Tiefenlauf|Tiefenläufe]] der nachrückenden Mittelfeldspieler."
+     },
+     {
+      "h": "Fokus auf Freiburg und den DFB-Pokal"
+     },
+     {
+      "p": "Zusätzlichen Rückhalt liefert die vorzeitige Rückkehr von Abwehrrecke Dan-Axel Zagadou, der die Defensive früher als gedacht stabilisiert. Vor der kniffligen Auswärtsaufgabe am 14. Spieltag beim SC Freiburg und dem bevorstehenden Viertelfinale im [[DFB-Pokal]] bei Zweitligist Holstein Kiel braucht Stuttgart seinen Anführer in Bestform. Der interne Schulterschluss soll Undav die nötige Ruhe geben, um auf dem Platz sportlich zu antworten: mit harter Arbeit gegen den Ball und Entschlossenheit beim [[Torabschluss]]."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "Transfermarkt",
+     "SWR"
+    ],
+    "team": "VfB Stuttgart",
+    "ask": "Findest du es richtig, wenn sich ein Verein bei Gegenwind bedingungslos vor seinen Kapitän stellt, oder gehört Kritik im Profifußball einfach dazu?",
+    "quiz": [
+     {
+      "q": "Welcher VfB-Profi stellte klar, dass die gesamte Mannschaft hinter Deniz Undav steht?",
+      "o": [
+       "Maximilian Mittelstädt",
+       "Fredi Bobic",
+       "Lothar Matthäus"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Gegen welchen Verein tritt der VfB Stuttgart im Viertelfinale des DFB-Pokals an?",
+      "o": [
+       "SC Freiburg",
+       "FC Bayern München",
+       "Holstein Kiel"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What piece of equipment does a team captain wear around the arm during a match?",
+      "o": [
+       "A whistle",
+       "An armband",
+       "A glove"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "In der Bundesliga sind vor dem Duell in Freiburg bereits 13 Spieltage absolviert. Eine Saison hat 34 Spieltage. Wie viele Spieltage verbleiben nach dem 14. Spieltag noch?",
+      "o": [
+       "20 Spieltage",
+       "18 Spieltage",
+       "21 Spieltage"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "kritik-an-undav-verpufft-wie-der-vfb-stuttgart-die-reihen-sc",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_%28cropped%29.jpg/960px-Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_%28cropped%29.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_(cropped).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_(cropped).jpg",
+     "portrait": true,
+     "subject": "Deniz Undav"
+    }
+   },
+   {
+    "kicker": "FC Bayern",
+    "title": "Alarmsignale in München: Bayerns Brandherd vor dem Werder-Duell",
+    "teaser": "Nach der 1:3-Pleite in Hoffenheim wächst der Druck auf den FC Bayern. Vier Zähler Rückstand auf Dortmund und neue Personalsorgen belasten den Rekordmeister vor dem Jahresabschluss gegen Werder Bremen.",
+    "body": [
+     {
+      "h": "Rückschlag im Kraichgau reißt Serien ab"
+     },
+     {
+      "p": "Der Jahresabschluss entwickelt sich für den FC Bayern München zum Stresstest. Durch die ernüchternde 1:3-Niederlage bei der TSG Hoffenheim endeten beim Tabellenzweiten gleich drei beachtliche Serien auf einmal. Viel alarmierender ist jedoch der Blick auf das Klassement: Der Rückstand auf Tabellenführer Borussia Dortmund ist auf vier Punkte angewachsen. Vor allem im zweiten Durchgang bot die Mannschaft von Chefcoach Vincent Kompany ein besorgniserregendes Bild. Wenn der Rekordmeister den Ball verlor, fehlte es an Entschlossenheit. Das gegnerische [[Umschaltspiel]] hebelte die Münchner Defensive mehrfach mühelos aus."
+     },
+     {
+      "h": "Tah fordert Haltung, Lahm zweifelt an der Taktik"
+     },
+     {
+      "p": "Nach dem Schlusspfiff fand Ersatzkapitän Jonathan Tah deutliche Worte. Der Nationalspieler mahnte, die Mannschaft müsse endlich aufhören darüber zu reden, dass wichtige Kräfte verletzt fehlen. Sportvorstand Max Eberl versuchte zwar, sein Team nach dem Motto der drei Musketiere öffentlich abzuschirmen, doch die Kritik von außen wird lauter. Sogar Weltmeister und Klubikone Philipp Lahm äußerte öffentlich fundamentale Zweifel. Lahm vertritt die Ansicht, dass der FC Bayern unter Kompany taktisch falsch agiert. Kritisiert wird vor allem eine extrem hoch stehende Abwehrkette, der ohne funktionierende [[Restverteidigung]] die Absicherung gegen weite Bälle fehlt."
+     },
+     {
+      "h": "Vakuum im Zentrum und fehlende Absicherung"
+     },
+     {
+      "p": "Komanys Spielidee basiert auf intensivem Angriffspressing. Wenn gegnerische Spielmacher jedoch die erste [[Pressinglinie]] mit klugen Pässen überspielen, offenbaren sich im Zentrum erhebliche Freiräume. Fehlt es an [[Kompaktheit]] zwischen Abwehr und Mittelfeld, gerät die [[Viererkette]] unter Dauerdruck. Um mehr Balance herzustellen, fordern Taktikexperten eine stabilere [[Doppelsechs]], die gegnerische Konter im Keim erstickt. Gleichzeitig müssen die Aufgaben für jeden [[Außenverteidiger]] diszipliniert geregelt sein: Schalten sich beide Flügelverteidiger simultan in die Offensive ein, klaffen auf den Außenbahnen riesige Lücken."
+     },
+     {
+      "h": "Spannung vor dem Free-TV-Kracher gegen Bremen"
+     },
+     {
+      "p": "Vor dem letzten Pflichtspiel des Jahres am Freitagabend gegen den SV Werder Bremen, das live im Free-TV zu sehen ist, verschärft sich die personelle Notlage weiter. Der Trainer sprach von neuen Fragezeichen im Aufgebot. Am Rande sorgte Ex-Stürmerstar Robert Lewandowski für Gesprächsstoff, der scherzhaft seine Hilfe anbot, einen Winterwechsel aber ausschloss. Gegen die formstarken Bremer steht Bayern gewaltig unter Zugzwang: Ein weiterer Ausrutscher würde die Krise kurz vor Weihnachten verschärfen."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "SPORT1",
+     "n-tv.de"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Sollte ein Trainer an seinem offensiven Pressing-Stil festhalten, selbst wenn die Abwehr bei Kontern anfällig ist?",
+    "quiz": [
+     {
+      "q": "Wer forderte nach dem 1:3 in Hoffenheim, man müsse aufhören, über verletzte Spieler zu klagen?",
+      "o": [
+       "Max Eberl",
+       "Vincent Kompany",
+       "Jonathan Tah"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Wie viele Punkte Rückstand hat der FC Bayern aktuell auf Spitzenreiter Borussia Dortmund?",
+      "o": [
+       "4 Punkte",
+       "2 Punkte",
+       "6 Punkte"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English term for the player who guards the goal line?",
+      "o": [
+       "Striker",
+       "Goalkeeper",
+       "Midfielder"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Borussia Dortmund führt die Tabelle mit 4 Punkten vor Bayern an. Dortmund verliert sein Spiel (0 Punkte), Bayern holt einen Sieg (3 Punkte). Wie viele Punkte Vorsprung hat Dortmund danach noch?",
+      "o": [
+       "1 Punkt",
+       "2 Punkte",
+       "3 Punkte"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "alarmsignale-in-munchen-bayerns-brandherd-vor-dem-werder-due",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_73.jpg/960px-FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_73.jpg",
+     "author": "Werner100359",
+     "license": "CC BY-SA 4.0",
+     "file": "FC_Red_Bull_Salzburg_gegen_Bayern_München_(2025-01-06_Testspiel)_73.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_73.jpg",
+     "portrait": true,
+     "subject": "Vincent Kompany"
+    }
+   },
+   {
+    "kicker": "DFB-Team",
+    "title": "Klopps komplizierter Fahrplan: Wie das DFB-Team ins Länderspieljahr blickt",
+    "teaser": "Bundestrainer Jürgen Klopp steht vor wegweisenden Monaten. Auf das Nations-League-Duell mit Belgien in Dortmund folgt das Rätsel um die EM-Qualifikation 2028, deren Auslosung noch ein großes Fragezeichen bereithält.",
+    "body": [
+     {
+      "h": "Heimspiel-Atmosphäre gegen Belgien in Dortmund"
+     },
+     {
+      "p": "Für die deutsche Nationalmannschaft wirft das Länderspieljahr 2027 bereits weite Schatten voraus. Bundestrainer Jürgen Klopp blickt auf seine ersten echten Prüfungen im K.-o.-Format. Am 28. März bestreitet die DFB-Auswahl ihr Viertelfinal-Rückspiel der [[Nations League]] gegen Belgien – und der Verband wählte dafür einen traditionsreichen Schauplatz: den Signal Iduna Park in Dortmund. Vor heimischer Kulisse will die DFB-Elf den Einzug in die Endrunde perfekt machen. Gegen die talentierte belgische Mannschaft verlangt Klopp von seinen Akteuren maximale Leidenschaft und ein druckvolles Spiel nach vorne."
+     },
+     {
+      "h": "Das Auslosungs-Rätsel von Belfast"
+     },
+     {
+      "p": "Ungewöhnlich kompliziert gestaltet sich der weitere Weg zur Europameisterschaft 2028 in Großbritannien und Irland. Bei der Auslosung im nordirischen Belfast wurden die Gruppen eingeteilt, an denen insgesamt 54 Nationen teilnehmen. Deutschland zählte zwar zu den besten Teams in [[Lostopf|Topf 1]], doch gegen wen die Nationalelf ab März 2027 antritt, steht kurioserweise noch gar nicht endgültig fest. Das liegt direkt an den Partien gegen Belgien: Je nach Ausgang der Viertelfinalduelle greifen zwei unterschiedliche Szenarien. So könnte die Qualifikation mit einer Auswärtsreise nach Georgien oder Aserbaidschan beginnen, bei einer anderen Konstellation droht ein emotionales Duell mit der Türkei."
+     },
+     {
+      "h": "Klopps taktische Handschrift und die Rolle Musialas"
+     },
+     {
+      "p": "Inhaltlich arbeitet der Bundestrainer intensiv daran, seine taktischen Prinzipien im Team zu verankern. Sein gefürchtetes [[Gegenpressing]] setzt eine präzise [[Staffelung]] aller Mannschaftsteile voraus. Geht der Ball im Angriffsdrittel verloren, müssen alle Feldspieler sofort umschalten, um gegnerische [[Umschaltmoment|Umschaltmomente]] abzufangen. Eine zentrale Schlüsselrolle kommt dabei Jamal Musiala zu. Klopp erklärte öffentlich, wie er das Ausnahmetalent bestmöglich unterstützen will: mit gezielten Freiräumen im [[Halbraum]] und klaren Laufwegen, damit Musiala seine herausragenden Dribbelstärken ausspielen kann. Flache Pässe in die gegnerische [[Schnittstelle]] sollen die Angreifer gefährlich vor das Tor bringen."
+     },
+     {
+      "h": "Fokus auf die sportliche Zukunft"
+     },
+     {
+      "p": "Während Klopp die Weichen für die kommenden Jahre stellt, sorgten Aussagen von Torwart Oliver Baumann über frühere Entscheidungen von Ex-Bundestrainer Julian Nagelsmann kurzzeitig für Nebengeräusche. Für den aktuellen Stab spielen diese Debatten der Vergangenheit jedoch keine Rolle mehr. Das primäre Ziel lautet, eine stabile Einheit zu formen, die gegen Belgien den nächsten Entwicklungsschritt nachweist."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "T-Online",
+     "SPORT1"
+    ],
+    "team": "Deutschland",
+    "ask": "Glaubst du, dass Deutschland unter Bundestrainer Jürgen Klopp ein Top-Favorit auf den Titel bei der EM 2028 ist?",
+    "quiz": [
+     {
+      "q": "In welchem Stadion trägt das DFB-Team am 28. März sein Nations-League-Rückspiel gegen Belgien aus?",
+      "o": [
+       "In München",
+       "In Dortmund",
+       "In Frankfurt"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Warum stand Deutschlands EM-Qualifikationsgruppe nach der Ziehung in Belfast noch nicht fest?",
+      "o": [
+       "Weil der DFB Protest eingelegt hatte",
+       "Weil die Auslosung abgebrochen wurde",
+       "Weil das Ergebnis der Nations-League-Spiele gegen Belgien abgewartet werden muss"
+      ],
+      "a": 2
+     },
+     {
+      "q": "How many teams play against each other in an official soccer match?",
+      "o": [
+       "Two teams",
+       "Four teams",
+       "Three teams"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Insgesamt 54 Nationen kämpfen um die Qualifikation zur EM 2028. Wenn sich 24 Teams für das Turnier qualifizieren: Wie viele Mannschaften scheiden aus?",
+      "o": [
+       "28 Mannschaften",
+       "30 Mannschaften",
+       "32 Mannschaften"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "klopps-komplizierter-fahrplan-wie-das-dfb-team-ins-landerspi",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/J%C3%BCrgen_Klopp%2C_Liverpool_vs._Chelsea%2C_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "author": "Mehdi Bolourian",
+     "license": "CC BY 4.0",
+     "file": "Jürgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "portrait": true,
+     "subject": "Jürgen Klopp"
+    }
+   },
+   {
+    "kicker": "Champions League der Frauen",
+    "title": "Gala gegen den Champion: Bayern-Frauen stürmen ins Viertelfinale",
+    "teaser": "Mit einem furiosen Auftritt gegen Titelverteidiger FC Barcelona setzen die Bayern-Frauen ein dickes Ausrufezeichen in Europa. Angeführt von Doppelpackerin Klara Bühl zieht der deutsche Meister vorzeitig in die Runde der letzten Acht ein.",
+    "body": [
+     {
+      "h": "Überfallartiges Pressing überrumpelt Barcelona"
+     },
+     {
+      "p": "Wer gegen den amtierenden Sieger der Königsklasse bestehen will, braucht Mut und eine perfekte taktische Ordnung. Die Fußballerinnen des FC Bayern München wählten im Prestigeduell gegen den FC Barcelona keinen ängstlichen [[Abwehrriegel]], sondern attackierten den spanischen Ballbesitz-Giganten von der ersten Sekunde an im hohen [[Pressing]]. Das Team zwang die Gäste durch geschicktes Zustellen der Passwege zu Ballverlusten im ersten Drittel."
+     },
+     {
+      "p": "Die Belohnung für diesen enormen Aufwand folgte prompt: Angetrieben von einer glänzend aufgelegten Linda Dallmann, die ihren Vertrag in München vor wenigen Tagen langfristig bis 2029 verlängert hatte, schaltete der Bundesligist blitzschnell um. Flügelstürmerin Klara Bühl erwies sich als eiskalte Vollstreckerin und schockte Barcelona mit einem Doppelpack. Bereits zur Pause war die Partie zugunsten der Münchnerinnen vorentschieden, die Katalaninnen fanden gegen die giftige [[Zweikampfführung]] und das dynamische [[Umschaltspiel]] kein Gegenmittel."
+     },
+     {
+      "h": "Bühl-Gala beendet Transfer-Gerüchte"
+     },
+     {
+      "p": "Der Auftritt von Bühl war nicht nur sportlich herausragend, sondern setzte auch abseits des Rasens ein Signal. Zuletzt hatte es immer wieder Gerüchte über ein Werben Barcelonas um die deutsche Nationalspielerin gegeben. Bayern-Präsident Herbert Hainer nutzte die Halbzeitpause für eine deutliche Ansage: Er sehe an diesem Tag absolut keinen Grund, warum Bühl nach Barcelona wechseln sollte. München zeigte auf beeindruckende Art, dass man im Kampf um die europäische Krone voll auf Augenhöhe agiert."
+     },
+     {
+      "p": "Trotz des Triumphs mahnte Linda Dallmann nach dem Abpfiff zur Konzentration. Man dürfe stolz auf diesen Prestigeerfolg sein, sich jedoch noch nicht zu viel darauf einbilden. Durch den Sieg sicherte sich der FC Bayern nicht nur einen Platz unter den besten vier Teams der Ligaphase, sondern vermied auch den riskanten Umweg über die [[Play-offs]]. Mit der direkten Qualifikation für das [[Viertelfinale]] im Rücken sendet München eine klare Botschaft an die gesamte europäische Konkurrenz."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "sportschau.de",
+     "FAZ"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Glaubst du, dass die Bayern-Frauen in dieser Saison das Zeug dazu haben, die Champions League zu gewinnen?",
+    "quiz": [
+     {
+      "q": "Wer erzielte beim Bayern-Sieg gegen Barcelona zwei Tore?",
+      "o": [
+       "Linda Dallmann",
+       "Klara Bühl",
+       "Ewa Pajor"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Bis zu welchem Jahr hat Linda Dallmann ihren Vertrag beim FC Bayern verlängert?",
+      "o": [
+       "Bis 2029",
+       "Bis 2027",
+       "Bis 2028"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which team did Bayern defeat in this match?",
+      "o": [
+       "Real Madrid",
+       "Arsenal",
+       "Barcelona"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Linda Dallmann spielt seit 2019 für den FC Bayern und hat bis 2029 verlängert. Über wie viele Jahre erstreckt sich dieser gesamte Zeitraum?",
+      "o": [
+       "8 Jahre",
+       "10 Jahre",
+       "12 Jahre"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "gala-gegen-den-champion-bayern-frauen-sturmen-ins-viertelfin",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2023-07-03_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6563_by_Stepro-2.jpg/960px-2023-07-03_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6563_by_Stepro-2.jpg",
+     "author": "Steffen Prößdorf",
+     "license": "CC BY-SA 4.0",
+     "file": "2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6563_by_Stepro-2.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6563_by_Stepro-2.jpg",
+     "portrait": false,
+     "subject": "Klara Bühl"
+    }
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Bollwerk mit Zukunft: Arsenal bindet Timber langfristig",
+    "teaser": "Der FC Arsenal stellt die Weichen für eine erfolgreiche Zukunft. Nach Mittelfeldmotor Declan Rice hat nun auch Abwehr-Allrounder Jurrien Timber sein Arbeitspapier in London vorzeitig verlängert.",
+    "body": [
+     {
+      "h": "Artetas defensive Schaltzentrale bleibt intakt"
+     },
+     {
+      "p": "Die Fans der Gunners dürfen aufatmen: Nach den Verhandlungen mit Mittelfeld-Stratege Declan Rice meldete der Tabellenspitzenklub aus Nord-London nun auch bei Jurrien Timber Vollzug. Der niederländische Nationalspieler, der nach seinem Wechsel und einer langen Pause gereift zurückkehrte, ist aus dem taktischen Konzept von Trainer Mikel Arteta nicht mehr wegzudenken. Seine Vertragsverlängerung ist ein zentraler Baustein in Arsenals Mission, den Meistertitel in der Premier League zu erobern."
+     },
+     {
+      "p": "Arteta schätzt an Timber vor allem dessen enorme Variabilität. Der 25-Jährige agiert formell meist als [[Außenverteidiger]], rückt aber im Ballbesitz regelmäßig ins Zentrum ein. In dieser Rolle als sogenannter inverser Verteidiger schafft Timber ein zahlenmäßiges [[Überzahlspiel]] im Mittelfeld. Dadurch können die Gunners das Spieltempo kontrollieren und gefährliche gegnerische [[Konter]] bereits im Keim ersticken."
+     },
+     {
+      "h": "Stabilität als Fundament für den Titelkampf"
+     },
+     {
+      "p": "Gemeinsam mit Declan Rice als Abräumer vor der [[Viererkette]] bildet Timber das defensive Rückgrat der Mannschaft. Die Gunners verfügen über eine der stabilsten Abwehrreihen Europas, die sich durch herausragende [[Restverteidigung]] und kompromissloses Zweikampfverhalten auszeichnet. Nach mehreren Saisons, in denen Manchester City am Ende knapp die Nase vorn hatte, setzt Arsenal nun auf personelle Kontinuität und langfristige Planungssicherheit."
+     },
+     {
+      "p": "Durch die Unterschriften von Rice und Timber schiebt Arsenal allen Wechselspekulationen einen Riegel vor. Das Team hat gelernt, unter höchstem Druck die Nerven zu bewahren und Rückschläge wegzustecken. Mit einer gefestigten Defensive und klarer taktischer Rollenverteilung schickt sich Arteta an, die Titel-Dürre zu beenden und Arsenal wieder zur unangefochtenen Nummer eins in England zu formen."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "n-tv.de",
+     "BILD"
+    ],
+    "team": "FC Arsenal",
+    "ask": "Ist eine überragende Defensive wichtiger für den Meistertitel als ein Sturm, der viele Tore schießt?",
+    "quiz": [
+     {
+      "q": "Welcher Mittelfeldspieler hatte kurz vor Jurrien Timber seinen Vertrag bei Arsenal verlängert?",
+      "o": [
+       "Martin Ödegaard",
+       "Bukayo Saka",
+       "Declan Rice"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Welche taktische Sonderrolle nimmt Timber häufig im Ballbesitz ein?",
+      "o": [
+       "Er rückt als inverser Verteidiger ins Mittelfeldzentrum",
+       "Er spielt als klassischer Mittelstürmer",
+       "Er bleibt fest an der Eckfahne stehen"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What position does Jurrien Timber mainly play?",
+      "o": [
+       "Goalkeeper",
+       "Defender",
+       "Striker"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Premier-League-Kader umfasst 25 Profis. Wenn 2 Schlüsselspieler ihre Verträge verlängert haben, wie viele Spieler des Kaders haben diesen Schritt in der Meldung noch nicht vollzogen?",
+      "o": [
+       "23 Spieler",
+       "21 Spieler",
+       "24 Spieler"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "bollwerk-mit-zukunft-arsenal-bindet-timber-langfristig",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/GAE_-_Ajax_-_52788075131_%28Jurri%C3%ABn_Timber%29.jpg/960px-GAE_-_Ajax_-_52788075131_%28Jurri%C3%ABn_Timber%29.jpg",
+     "author": "Carlo Bruil Fotografie",
+     "license": "CC BY 2.0",
+     "file": "GAE_-_Ajax_-_52788075131_(Jurriën_Timber).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:GAE_-_Ajax_-_52788075131_(Jurri%C3%ABn_Timber).jpg",
+     "portrait": true,
+     "subject": "Jurriën Timber"
+    }
+   },
+   {
+    "kicker": "VfB Stuttgart",
+    "title": "Der Turm ist zurück: Zagadous Blitz-Comeback stabilisiert den VfB",
+    "teaser": "Eigentlich sollte Dan-Axel Zagadou erst im neuen Kalenderjahr wieder auf dem Rasen stehen. Doch Trainer Sebastian Hoeneß zog den Comeback-Plan vor – und wurde mit einer Abwehr-Machtdemonstration belohnt.",
+    "body": [
+     {
+      "h": "Hoeneß wirft den Reha-Plan über den Haufen"
+     },
+     {
+      "p": "In einer Phase, in der beim VfB Stuttgart die Nerven nach einigen Rückschlägen blank lagen, sorgte Trainer Sebastian Hoeneß für eine faustdicke Überraschung. Innenverteidiger Dan-Axel Zagadou stand völlig unerwartet wieder in der Startelf. Die ursprünglichen Planungen der medizinischen Abteilung hatten vorgesehen, den Franzosen erst nach der Winterpause im Januar schrittweise heranzuführen. Doch Hoeneß erkannte die Dringlichkeit und schenkte seinem [[Abwehrchef]] sofort das Vertrauen."
+     },
+     {
+      "p": "Das Wagnis zahlte sich voll aus. Zagadou, der intern wegen seiner ruhigen und besonnenen Art geschätzt wird, verlieh der Stuttgarter Hintermannschaft auf Anhieb eine zuvor vermisste Ruhe. Seine körperliche Präsenz und seine enorme [[Lufthoheit]] sorgten dafür, dass die Stuttgarter Strafraumbeherrschung bei gegnerischen Flanken und Standardsituationen sofort wieder auf Champions-League-Niveau lag."
+     },
+     {
+      "h": "Taktische Ruhe im Stuttgarter Spielaufbau"
+     },
+     {
+      "p": "Zagadous Wert für das VfB-Spiel bemisst sich jedoch nicht allein an abgewehrten Bällen. Mit seinem linken Fuß bildet der baumlange Verteidiger das ideale Pendant in der Spieleröffnung. Gegen hoch anlaufende Gegner behielt er unter Bedrängnis stets die Übersicht, brach mit flachen Pässen die erste gegnerische Pressinglinie auf und leitete so das Stuttgarter [[Angriffsspiel]] ein. Dadurch wurde auch die [[Doppelsechs]] davor spürbar entlastet."
+     },
+     {
+      "p": "Während Diskussionen um Formkrisen und Spielerzukunft die Schlagzeilen rund um den Wasen beherrschten, sendete dieses Comeback die wichtigste sportliche Antwort. Hoeneß adelte die Rückkehr als die eigentliche Geschichte des Spiels. Mit einem fitten Zagadou erhält der VfB seine defensive [[Kompaktheit]] zurück – ein essenzieller Faktor vor den kommenden Herausforderungen im Ligabetrieb und dem anstehenden Pokal-Viertelfinale."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "Transfermarkt"
+    ],
+    "team": "VfB Stuttgart",
+    "ask": "Sollten Trainer verletzte Führungsspieler sofort wieder von Beginn an einsetzen oder lieber behutsam als Einwechsler aufbauen?",
+    "quiz": [
+     {
+      "q": "Wann sollte Dan-Axel Zagadou laut dem ursprünglichen Plan eigentlich zurückkehren?",
+      "o": [
+       "Erst zur neuen Saison",
+       "Erst im Januar nach der Winterpause",
+       "Im Februar zum Pokal-Viertelfinale"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welche Eigenschaft Zagadous half der Stuttgarter Defensive laut Artikel sofort?",
+      "o": [
+       "Seine enorme Schnelligkeit auf den Flügeln",
+       "Seine Einsätze als Torwart",
+       "Seine Lufthoheit und ruhige Spieleröffnung"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which coach decided to start Zagadou earlier than planned?",
+      "o": [
+       "Sebastian Hoeneß",
+       "Jürgen Klopp",
+       "Vincent Kompany"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Das Viertelfinale im DFB-Pokal wird in den ersten 2 Februar-Wochen ausgetragen (insgesamt 14 Tage). Wenn 3 von 4 Spielen im Free-TV laufen, wie viel Prozent der Viertelfinalspiele sind das?",
+      "o": [
+       "75 Prozent",
+       "50 Prozent",
+       "25 Prozent"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "der-turm-ist-zuruck-zagadous-blitz-comeback-stabilisiert-den",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Dan_zagadou1.jpg",
+     "author": "Jeollo von VfB-exklusiv.de",
+     "license": "CC BY 4.0",
+     "file": "Dan_zagadou1.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Dan_zagadou1.jpg",
+     "portrait": true,
+     "subject": "Dan-Axel Zagadou"
+    }
+   }
+  ],
+  "transfers": [
+   {
+    "status": "FIX",
+    "title": "Arsenal bindet Timber langfristig",
+    "text": "Nach Declan Rice hat auch Abwehrspieler Jurrien Timber seinen Vertrag beim FC Arsenal vorzeitig verlängert. Die Gunners sichern sich damit langfristig das Fundament ihrer Defensive.",
+    "source": "kicker"
+   },
+   {
+    "status": "HEISS",
+    "title": "Bayern treibt Tresoldi-Deal voran",
+    "text": "Der FC Bayern sucht neue Offensivkräfte und führt frische Gespräche mit der Beraterseite von Talent Nicolo Tresoldi. Die Münchner wollen die Verhandlungen zügig intensivieren.",
+    "source": "FCBinside"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Tauschdeal um VfB-Stratege Stiller?",
+    "text": "Rund um VfB-Mittelfeldmotor Angelo Stiller kursieren Spekulationen über ein spektakuläres Tauschangebot eines europäischen Spitzenklubs. Ob Stuttgart seinen Schlüsselspieler ziehen lässt, gilt aber als äußerst fraglich.",
+    "source": "Fussball Europa"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "BVB-Verteidiger Schlotterbeck offen für Wechsel",
+    "text": "Nationalspieler Nico Schlotterbeck zieht offenbar Optionen für einen Wechsel im Winter in Betracht. Unter anderem Manchester United soll seine Fühler nach der Dortmunder Abwehrsäule ausgestreckt haben.",
+    "source": "fussballdaten.de"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Baumann reagiert auf Bayern-Gerüchte",
+    "text": "Hoffenheims Nationalkeeper Oliver Baumann hat sich zu Spekulationen über ein Interesse des FC Bayern geäußert. Der Torwart konzentriert sich jedoch voll auf den Liga-Alltag bei der TSG.",
+    "source": "SPORT1"
+   }
+  ],
+  "rekorde": [
+   {
+    "big": "1923",
+    "title": "Englands ewige Fußballkathedrale",
+    "teaser": "Von 1923 bis 2003 prägte das originale Wembley-Stadion den Weltfußball, ehe 2007 an gleicher Stelle eine hochmoderne Nachfolge-Arena eröffnet wurde.",
+    "body": [
+     {
+      "p": "Kaum ein Name weckt im internationalen Fußball so viel Ehrfurcht wie das berühmte [[Wembley-Stadion]]. Das traditionsreiche Bauwerk fungierte von 1923 bis zu seiner Schließung im Jahr 2003 exakt acht Jahrzehnte lang als das zentrale englische [[Nationalstadion]]. Generationen von Spielern träumten davon, einmal auf diesem geschichtsträchtigen Rasen um Pokale zu kämpfen."
+     },
+     {
+      "p": "Nach dem Abschied vom alten Stadion entstand am selben Standort ein gigantischer Neubau, der im Jahr 2007 feierlich eingeweiht wurde. Die neue [[Arena]] führt das sportliche Vermächtnis des Vorgängers fort und dient als feste Heimspielstätte für große Endspiele und Länderspiele der englischen Nationalmannschaft."
+     },
+     {
+      "p": "Ob historischer Fußballtempel oder moderne Großarena: Wembley bleibt das pulsierende Herz des englischen Fußballs. Die Brücke zwischen der Ära ab 1923 und dem Neubau von 2007 verbindet die glorreiche Geschichte des Sports direkt mit der Gegenwart."
+     }
+    ],
+    "ask": "Findest du es gut, historische Stadien durch moderne Neubauten zu ersetzen, oder geht dadurch Tradition verloren?",
+    "quiz": [
+     {
+      "q": "In welchem Jahr wurde das neu erbaute Wembley-Stadion eröffnet?",
+      "o": [
+       "1923",
+       "2003",
+       "2007"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Wembley is the famous national stadium of which country?",
+      "o": [
+       "England",
+       "Germany",
+       "Brazil"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Rekord",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "rekord",
+    "id": "englands-ewige-fussballkathedrale",
+    "image": null
+   }
+  ],
+  "wissen": [
+   {
+    "big": "> 5000 K",
+    "title": "Die heißeste Geheimwaffe im Riff",
+    "teaser": "Ein winziger Krebs erzeugt beim Zuschnappen seiner Schere Blasen, die für einen kurzen Moment heißer glühen als die Oberfläche der Sonne.",
+    "body": [
+     {
+      "p": "In den Korallenriffen der Weltmeere lauert ein Jäger mit einer verblüffenden Superkraft: der Knallkrebs. Die meist bodenlebenden Tiere besitzen oft eine gewaltige Schere, die fast so viel Masse wie der gesamte restliche Körper auf die Waage bringt. Bei Gattungen wie Alpheus verwandelt sich diese Schere in eine biologische Hochleistungswaffe."
+     },
+     {
+      "p": "Über einen speziellen Halte- und Rastmechanismus spannt der Krebs die Schere auf. Löst sich die Verbindung, schlägt der Scherenfinger mit extrem hoher Geschwindigkeit zu und schießt einen rasanten Wasserstrahl hervor. An der Grenze zum Umgebungswasser bildet sich dadurch eine winzige [[Kavitationsblase]]. Wenn diese Blase schlagartig in sich zusammenfällt, entsteht ein gewaltiger [[Druckimpuls]] von bis zu 80 Bar in direkter Umgebung."
+     },
+     {
+      "p": "Durch die Implosion tritt das Phänomen der [[Sonolumineszenz]] auf: Ein ultrakurzer Lichtblitz leuchtet auf, bei dem Wissenschaftler Spitzenwerte von über 5000 Kelvin ermittelt haben. Mit dieser Schockwelle betäubt der Krebs Beutetiere wie Würmer oder kleine Fische und schlägt Fressfeinde in die Flucht. Im Zweiten Weltkrieg waren die Kolonien der Krebse sogar so laut, dass sie die Sonaranlagen von Kriegsschiffen störten."
+     }
+    ],
+    "ask": "Hättest du gedacht, dass ein kleiner Krebs unter Wasser Temperaturen wie auf der Sonnenoberfläche erzeugen kann?",
+    "quiz": [
+     {
+      "q": "Was passiert physikalisch, wenn die Schere des Knallkrebses zuschnappt?",
+      "o": [
+       "Der Krebs stößt ein giftiges Sekret ins Wasser aus.",
+       "Ein Wasserstrahl erzeugt eine implodierende Kavitationsblase.",
+       "Zwei Steine werden mechanisch aneinander gerieben."
+      ],
+      "a": 1
+     },
+     {
+      "q": "What animals can pistol shrimp stun with their powerful pressure wave?",
+      "o": [
+       "Small fish",
+       "Giant whales",
+       "Big sea turtles"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "die-heisseste-geheimwaffe-im-riff",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Alpheus_distinguendus.jpg",
+     "author": "OpenCage",
+     "license": "CC BY-SA 2.5",
+     "file": "Alpheus_distinguendus.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Alpheus_distinguendus.jpg",
+     "portrait": false,
+     "subject": "Knallkrebse"
+    }
+   }
+  ],
+  "stuttgart": [
+   {
+    "kicker": "Conference League",
+    "title": "Freiburgs Europa-Reise: Matchball in Litauen",
+    "teaser": "Der SC Freiburg tritt am 6. Spieltag der Conference League beim litauischen Vertreter FK Kauno Zalgiris an. Mit einem Sieg wollen die Breisgauer das direkte Ticket für das Achtelfinale lösen.",
+    "body": [
+     {
+      "h": "Kompaktes Zentrum ohne Zielspieler"
+     },
+     {
+      "p": "Die Breisgauer reisen mit klarer Marschroute ins Baltikum: Bei FK Kauno Zalgiris geht es im letzten Spieltag der Ligaphase um nichts Geringeres als den direkten Einzug in das Achtelfinale der UEFA Conference League. Das Team muss dabei allerdings auf Angreifer Igor Matanovic verzichten, der die Reise nach Litauen nicht mit angetreten hat. Taktisch erfordert dieser Ausfall Anpassungen in der vordersten Linie, da der Sport-Club ohne seinen wuchtigen Zielspieler mehr auf schnelle Kombinationen und flache Zuspiele setzen dürfte."
+     },
+     {
+      "h": "Dominanz und hohes Pressing gefragt"
+     },
+     {
+      "p": "Gegen den litauischen Kontrahenten kommt es vor allem auf ein strukturiertes [[Gegenpressing]] an, um Ballverluste im gegnerischen Drittel sofort zu korrigieren. Trainer und Team wollen von Beginn an die Spielkontrolle übernehmen und mit aggressivem [[Zweikampf]]-Verhalten im Mittelfeld Fehler erzwingen. Wenn die Breisgauer ihre gewohnte Kompaktheit abrufen, haben sie die besten Chancen, die K.-o.-Phase ohne den Umweg über die Play-offs zu erreichen."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "sportschau.de",
+     "WELT"
+    ],
+    "team": "SC Freiburg",
+    "ask": "Glaubst du, der SC Freiburg kann in dieser Saison einen europäischen Pokal gewinnen?",
+    "quiz": [
+     {
+      "q": "Gegen welchen Verein tritt der SC Freiburg in Litauen an?",
+      "o": [
+       "FK Kauno Zalgiris",
+       "Vilnius FK",
+       "Suduva Marijampole"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Welcher Angreifer fehlt dem SC Freiburg in dieser Begegnung?",
+      "o": [
+       "Michael Gregoritsch",
+       "Lucas Höler",
+       "Igor Matanovic"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Where does the match take place?",
+      "o": [
+       "In Spain",
+       "In Lithuania",
+       "In Germany"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Freiburg bestreitet das 6. Gruppenspiel. Nach 4 Spielen hatten sie 10 Punkte. Wie viele Punkte könnten sie mit zwei weiteren Siegen (je 3 Punkte) maximal erreichen?",
+      "o": [
+       "16 Punkte",
+       "14 Punkte",
+       "18 Punkte"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "freiburgs-europa-reise-matchball-in-litauen",
+    "image": null
+   },
+   {
+    "kicker": "Wissenschaft & Raumfahrt",
+    "title": "Hallo Weltall! Emmendinger Schüler funken die ISS an",
+    "teaser": "Ein außergewöhnlicher Schultag in Baden-Württemberg: Jugendliche aus Emmendingen durften direkt mit Astronauten auf der Internationalen Raumstation telefonieren.",
+    "body": [
+     {
+      "h": "Live-Schalte in 400 Kilometer Höhe"
+     },
+     {
+      "p": "Physikunterricht der Extraklasse: Schülerinnen und Schüler aus dem badischen Emmendingen haben per Funktechnik direkten Kontakt zur Internationalen Raumstation ISS aufgenommen. Für wenige Minuten öffnete sich ein Zeitfenster, in dem die Raumstation mit gewaltiger Geschwindigkeit über Europa hinwegzog und ein störungsfreies Signal möglich machte. Die Jugendlichen nutzten die Gelegenheit, um den Astronauten persönliche Fragen über das Leben in der Schwerelosigkeit und Experimente im Orbit zu stellen."
+     },
+     {
+      "h": "Technik, Präzision und Teamgeist"
+     },
+     {
+      "p": "Für das Projekt brauchte es enorme Vorbereitung. Die Funkantennen mussten exakt auf die Flugbahn der Station ausgerichtet werden – vergleichbar mit einer präzisen [[Flanke]] im Stadion, die millimetergenau den Mitspieler im Strafraum findet. Für die Schüler war dieses wissenschaftliche Experiment ein unvergessliches Erlebnis, das zeigte, wie faszinierend Naturwissenschaften und moderne Funktechnik in der Praxis sind."
+     }
+    ],
+    "sources": [
+     "SWR"
+    ],
+    "team": "Deutschland",
+    "ask": "Welche Frage hättest du den Astronauten auf der ISS gestellt?",
+    "quiz": [
+     {
+      "q": "Aus welcher Stadt stammen die Schüler, die mit der Raumstation telefoniert haben?",
+      "o": [
+       "Freiburg",
+       "Emmendingen",
+       "Offenburg"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Mit wem haben die Jugendlichen über Funk gesprochen?",
+      "o": [
+       "Mit einem U-Boot-Kapitän",
+       "Mit Bergsteigern im Himalaya",
+       "Mit Astronauten auf der ISS"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What did the students use to talk to space?",
+      "o": [
+       "A radio connection",
+       "A letter",
+       "A football"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Die Funkverbindung stand für 9 Minuten. Die Schüler durften 18 Fragen stellen. Wie viele Minuten blieben im Durchschnitt pro Frage?",
+      "o": [
+       "0,5 Minuten (30 Sekunden)",
+       "1,5 Minuten (90 Sekunden)",
+       "2 Minuten (120 Sekunden)"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "hallo-weltall-emmendinger-schuler-funken-die-iss-an",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
+     "author": "NASA",
+     "license": "Public domain",
+     "file": "The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
+     "portrait": false,
+     "subject": "Internationale Raumstation"
+    }
+   },
+   {
+    "kicker": "Rekorde im Schwarzwald",
+    "title": "XXL-Tanne in Todtmoos bricht Baden-Württemberg-Rekord",
+    "teaser": "Im Südschwarzwald steht ein echter Riese: Eine Tanne in Todtmoos wurde offiziell als höchster Baum in ganz Baden-Württemberg bestätigt.",
+    "body": [
+     {
+      "h": "Ein Baumgigant im Südschwarzwald"
+     },
+     {
+      "p": "Der Schwarzwald ist für seine dichten Wälder berühmt, doch nun sorgt eine ganz besondere Entdeckung für Staunen: In Todtmoos steht ein monumentales Nadelgehölz, das den Titel als höchste Tanne des gesamten Bundeslandes trägt. Mit ihrer gewaltigen Krone überragt sie alle anderen Bäume der Umgebung bei Weitem. Experten haben den Baum genau vermessen und den Status als Landesrekord offiziell bestätigt."
+     },
+     {
+      "h": "Robust wie eine Abwehrkette"
+     },
+     {
+      "p": "Dass ein Baum über viele Jahrzehnte derart in die Höhe wachsen kann, erfordert perfekte Bedingungen im Boden und enorme Widerstandskraft gegen Stürme. Ähnlich wie eine eingespielte [[Viererkette]], die im Strafraum kein Durchkommen erlaubt, trotzt die Baumkrone auch heftigen Witterungen. Für Naturfans und Wanderer im Schwarzwald ist der Baumriese ein spektakuläres Ausflugsziel und ein beeindruckendes Zeugnis heimischer Natur."
+     }
+    ],
+    "sources": [
+     "Südkurier"
+    ],
+    "team": "Deutschland",
+    "ask": "Warst du schon einmal im Schwarzwald wandern und hast riesige Bäume gesehen?",
+    "quiz": [
+     {
+      "q": "In welchem Ort im Schwarzwald steht die Rekord-Tanne?",
+      "o": [
+       "Todtmoos",
+       "Titisee",
+       "Baiersbronn"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Welchen Rekord hält der Baum?",
+      "o": [
+       "Ältester Baum Europas",
+       "Höchste Tanne in Baden-Württemberg",
+       "Breitester Stamm der Welt"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What kind of plant broke the record in the Black Forest?",
+      "o": [
+       "A flower",
+       "A bush",
+       "A tree"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Ein normaler Nadelbaum ist 25 Meter hoch. Ein Rekordbaum misst 60 Meter. Wie viele Meter Unterschied liegen zwischen beiden?",
+      "o": [
+       "35 Meter",
+       "45 Meter",
+       "25 Meter"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "xxl-tanne-in-todtmoos-bricht-baden-wurttemberg-rekord",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Schwarzwald_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png/960px-Schwarzwald_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png",
+     "author": "Thoroe",
+     "license": "CC BY-SA 3.0",
+     "file": "Schwarzwald_-_Deutsche_Mittelgebirge,_Serie_A-de.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Schwarzwald_-_Deutsche_Mittelgebirge,_Serie_A-de.png",
+     "portrait": true,
+     "subject": "Schwarzwald"
+    }
+   }
+  ],
+  "games": [
+   {
+    "kicker": "Games-News",
+    "title": "Winterfest und Update: Warum die Fortnite-Server stillstehen",
+    "teaser": "Große Wartungsarbeiten zum Jahresende: Entwickler schalten die Fortnite-Server für das Winterfest ab und bringen frische Inhalte ins Spiel.",
+    "body": [
+     {
+      "h": "Serverpause vor dem großen Fest"
+     },
+     {
+      "p": "Wer sich am heutigen Spieltag in die [[Lobby]] einloggen wollte, blickte vielerorts ins Leere: Die Fortnite-Server reagieren vorübergehend nicht. Grund dafür sind planmäßige Wartungsarbeiten für das neue Update, das das traditionelle Winterfest 2026 vorbereitet. Bei solchen großen Versionssprüngen schalten die Entwickler das gesamte Netzwerk ab, um die Datenbanken zu synchronisieren und neue Programmcodes aufzuspielen."
+     },
+     {
+      "h": "Rückkehr der Hütte und neue Geschenke"
+     },
+     {
+      "p": "Im Mittelpunkt der Aktualisierung steht die Rückkehr der beliebten Winterfesthütte. Dort können Spieler in den kommenden Tagen wieder virtuelle Geschenke auspacken und neue kosmetische Designs freischalten. Begleitet wird das Event von einem eigens produzierten Kurzfilm, in dem ein gestohlener Schlitten im Mittelpunkt steht. Vor dem Freischalten der [[Matchmaking]]-Warteschlangen müssen alle Spieler den umfangreichen [[Patch]] herunterladen."
+     },
+     {
+      "h": "Wettkampf-Pause für die Community"
+     },
+     {
+      "p": "Für Ranglisten-Spieler bedeutet die Ausfallzeit eine Zwangspause. Taktische Absprachen im Team und das Training von Zielgenauigkeit oder Bau-Routinen müssen warten, bis die Server wieder hochfahren. Erst wenn die [[Hitbox]]-Berechnungen und die Spielphysik im neuen Update stabil laufen, öffnen sich die Tore für die nächste Runde im [[Battle Royale]]."
+     }
+    ],
+    "sources": [
+     "GamePro",
+     "Mein-MMO",
+     "DailyGame.at",
+     "PLAY3.DE"
+    ],
+    "team": "Fortnite",
+    "ask": "Freust du dich beim Winterfest mehr über kostenlose Geschenke oder über neue Spielmodi?",
+    "quiz": [
+     {
+      "q": "Was kehrt laut den Ankündigungen zum Winterfest 2026 zurück?",
+      "o": [
+       "Ein riesiges Fußballstadion",
+       "Die Winterfesthütte",
+       "Ein Raumschiff"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Warum waren die Server von Fortnite vorübergehend nicht erreichbar?",
+      "o": [
+       "Wegen eines Hackerangriffs",
+       "Wegen Wartungsarbeiten für ein großes Update",
+       "Wegen einer Umbenennung des Spiels"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is inside a gift box?",
+      "o": [
+       "A car",
+       "A present",
+       "A tree"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Update ist 8 Gigabyte groß. Die Internetleitung lädt 2 Gigabyte pro Minute herunter. Wie viele Minuten dauert der Download?",
+      "o": [
+       "4 Minuten",
+       "6 Minuten",
+       "16 Minuten"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "winterfest-und-update-warum-die-fortnite-server-stillstehen",
+    "image": null
+   },
+   {
+    "kicker": "Profi-Tipp",
+    "title": "Fennec-Geheimnis in Rocket League: Warum die Kastenform gewinnt",
+    "teaser": "Viele Profis schwören neben dem Octane auf den Fennec. Seine Kastenform liefert entscheidende Vorteile bei Ballkontrolle und Schusskraft.",
+    "body": [
+     {
+      "h": "Die optische Deckungsgleichheit nutzen"
+     },
+     {
+      "p": "In Rocket League teilen sich viele Autos dieselbe unsichtbare Kollisionsbox. Sowohl der klassische Octane als auch der Fennec nutzen exakt die Octane-[[Hitbox]]. Der große Unterschied liegt in der visuellen Wahrnehmung: Während die Nase des Octane nach vorne hin spitz abfällt, besitzt der Fennec eine kastenförmige Karosserie. Dadurch entspricht das sichtbare 3D-Modell fast perfekt den Kanten der eigentlichen Trefferzone."
+     },
+     {
+      "h": "Perfekte Schüsse durch saubere Kanten"
+     },
+     {
+      "p": "Dieser optische Vorteil zahlt sich vor allem bei präzisen Treffern aus. Um einen harten Ball aufs Tor zu bringen, musst du die Kugel mit einer Ecke deiner Fahrzeugkiste treffen. Beim Fennec siehst du diese Kanten viel deutlicher als bei runderen Modellen. Ob bei einem schnellen [[Aerial]] in der Luft oder einem gezielten Direktschuss: Das Timing für den optimalen Treffpunkt fällt vielen Spielern mit dem Fennec spürbar leichter."
+     },
+     {
+      "h": "Bessere Kontrolle am Boden"
+     },
+     {
+      "p": "Auch beim Ballführen auf dem Wagendach, dem sogenannten [[Dribbling]], hilft die flache Oberseite. Wenn du das Spielgerät balancierst, erkennst du exakt, wann der Ball nach vorne wegzurutschen droht. In Kombination mit einem gezielten Einsatz von [[Boost]] kannst du den Gegenspieler blitzschnell mit einem Heber überwinden und Tempowechsel einleiten."
+     }
+    ],
+    "sources": [
+     "games.gg",
+     "XboxDynasty"
+    ],
+    "team": "Rocket League",
+    "ask": "Fährst du in Rocket League lieber wendige oder kastenförmige Autos – und warum?",
+    "quiz": [
+     {
+      "q": "Welche Hitbox teilt sich der Fennec mit einem anderen bekannten Fahrzeug?",
+      "o": [
+       "Dominus-Hitbox",
+       "Octane-Hitbox",
+       "Breakout-Hitbox"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Was ist der größte visuelle Vorteil des Fennec gegenüber spitzeren Autos?",
+      "o": [
+       "Er fährt automatisch schneller",
+       "Seine Kastenform passt sehr genau zur unsichtbaren Trefferbox",
+       "Er hat unendlich viel Boost"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What does a car need to accelerate quickly in Rocket League?",
+      "o": [
+       "Boost",
+       "Water",
+       "A parachute"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Spieler erzielt in 5 Partien insgesamt 15 Tore. Wie viele Tore schießt er im Durchschnitt pro Spiel?",
+      "o": [
+       "2 Tore",
+       "3 Tore",
+       "5 Tore"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "fennec-geheimnis-in-rocket-league-warum-die-kastenform-gewin",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rocket_League_coverart.jpg/960px-Rocket_League_coverart.jpg",
+     "author": "jjdhd Beirnrj Psyonix Studios",
+     "license": "CC BY-SA 4.0",
+     "file": "Rocket_League_coverart.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Rocket_League_coverart.jpg",
+     "portrait": false,
+     "subject": "Rocket League"
+    }
+   },
+   {
+    "kicker": "Rekord",
+    "title": "19 Millionen Fans gleichzeitig: Mega-Konzert bricht Fortnite-Rekorde",
+    "teaser": "Mit einem virtuellen Großevent und neuem Spielmodus stellt Fortnite eine neue Bestmarke auf: 19 Millionen Fans feierten gemeinsam online.",
+    "body": [
+     {
+      "h": "Historischer Höchststand im virtuellen Stadion"
+     },
+     {
+      "p": "Zahlen, von denen selbst die größten Fußballstadien der Welt nur träumen können: Insgesamt 19 Millionen Spieler versammelten sich zeitgleich auf den Servern von Fortnite. Anlass für diesen gewaltigen Ansturm war der Start von 'Fortnite Infinite' samt neuem First-Person-Modus sowie ein virtueller Live-Auftritt des Musikstars Drake. Trotz eines Streits mit dem Musikkonzern Universal Music lockte das Event Massen vor die Bildschirme."
+     },
+     {
+      "h": "E-Sport-Dimensionen und Server-Belastung"
+     },
+     {
+      "p": "Für die technische Infrastruktur war der Tag ein absoluter Härtetest. Wenn Millionen von Nutzern zur gleichen Sekunde in die virtuelle Arena strömen, geraten selbst riesige Serverzentren an ihre Grenzen. Doch die Stabilität hielt, sodass die Fans das Spektakel gemeinsam in Echtzeit verfolgen konnten. Im [[E-Sport]] und Gaming-Bereich setzt diese Marke neue Maßstäbe für digitale Gemeinschaftserlebnisse."
+     },
+     {
+      "h": "First-Person als neuer taktischer Blickwinkel"
+     },
+     {
+      "p": "Neben dem Musikevent sorgte vor allem die neue Ego-Perspektive für Begeisterung. Statt wie gewohnt von hinten über die Schulter der eigenen Spielfigur zu blicken, zwingt der First-Person-Modus zu völlig anderer Raumorientierung. Das Sichtfeld verengt sich, wodurch das Abfangen von Überraschungsangriffen und die visuelle [[Aufklärung]] über [[Minimap]] und Gehör noch wichtiger werden als im klassischen Modus."
+     }
+    ],
+    "sources": [
+     "Eurogamer.de",
+     "WELT"
+    ],
+    "team": "Fortnite",
+    "ask": "Guckst du dir Konzerte oder Events lieber im Videospiel oder in echt an?",
+    "quiz": [
+     {
+      "q": "Wie viele Spieler waren laut den Rekordberichten gleichzeitig im Spiel?",
+      "o": [
+       "10 Millionen",
+       "19 Millionen",
+       "25 Millionen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher Musiker trat im Rahmen des Rekord-Events in Fortnite auf?",
+      "o": [
+       "Drake",
+       "Ed Sheeran",
+       "Travis Scott"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for a huge crowd of spectators?",
+      "o": [
+       "Audience",
+       "Building",
+       "Player"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "In ein normales Stadion passen 60.000 Zuschauer. Wie viele solcher Stadien bräuchte man theoretisch für 180.000 Fans?",
+      "o": [
+       "2 Stadien",
+       "3 Stadien",
+       "4 Stadien"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "19-millionen-fans-gleichzeitig-mega-konzert-bricht-fortnite-",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Drake_July_2016.jpg",
+     "author": "The Come Up Show",
+     "license": "CC BY 2.0",
+     "file": "Drake_July_2016.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Drake_July_2016.jpg",
+     "portrait": true,
+     "subject": "Drake (Rapper)"
+    }
+   }
+  ],
+  "satire": [
+   {
+    "id": "uefa-qualifikation-zu-kompliziert-teams-mussen-kunftig-auf-v",
+    "kind": "satire",
+    "kicker": "SATIRE",
+    "label": "Satire: alles erfunden",
+    "title": "UEFA-Qualifikation zu kompliziert: Teams müssen künftig auf Verdacht an Stadiontoren klingeln",
+    "teaser": "Weil selbst Spitzenmathematiker den neuen Turniermodus nicht mehr verstehen, führt der europäische Fußballverband das praktische Spontan-Länderspiel ein.",
+    "body": [
+     {
+      "p": "Große Verwirrung auf den europäischen Verbandsfluren: Weil nach der jüngsten Auslosung zur EM-Qualifikation wegen verflochtener Nations-League-Klauseln monatelang unklar bleibt, wer überhaupt gegen wen antreten muss, zieht die UEFA nun drastische Konsequenzen. Ab sofort wird der gesamte Rahmenterminkalender durch ein unbürokratisches Klingel-System ersetzt."
+     },
+     {
+      "p": "„Wir haben drei Wochen lang mit elf Computern und zwei Quantenphysikern versucht auszurechnen, ob Team A nun in Gruppe C oder Gruppe G gegen Team D spielen darf, falls Team B an einem Dienstag im März unentschieden spielt“, erklärte ein sichtlich erschöpfter Verbandssprecher in Nyon. „Am Ende kam als Ergebnis nur die Zahl 42 und ein rauchendes Rechenzentrum heraus. Deshalb vereinfachen wir das Verfahren.“"
+     },
+     {
+      "p": "Nach dem neuen Reglement packen die Nationalmannschaften an den vorgesehenen Spieltagen einfach ihre Trikottaschen, steigen in den Mannschaftsbus und fahren los. Wer an einem fremden Stadion anklopft und drinnen elf andere Spieler in Fußballschuhen vorfindet, darf direkt ein offizielles Qualifikationsspiel anpfeifen lassen."
+     },
+     {
+      "p": "Für die Wertung gelten klare Regeln: Wer zuerst am Mittelkreis steht, bekommt das Heimrecht, und wer die Eckfahnen vergessen hat, startet mit einem Gegentor Rückstand. Erst wenn bis Mitternacht niemand öffnet, wird die Partie als 0:0 gewertet und beide Teams teilen sich die Punkte – vorausgesetzt, der Busfahrer findet bis dahin wieder die Autobahn."
+     },
+     {
+      "h": "Was ist wirklich dran?"
+     },
+     {
+      "p": "Bei der Auslosung der Qualifikationsgruppen zur Europameisterschaft 2028 stand für einige Mannschaften, darunter auch Deutschland, der genaue Gegnerpool zunächst nicht fest. Der Grund ist das komplizierte Zusammenspiel zwischen den neuen Gruppen und den anstehenden Viertelfinal-Spielen der Nations League: Erst nach deren Abschluss im Frühjahr wird endgültig klar, in welcher Vierer- oder Fünfergruppe die Teams tatsächlich um die EM-Tickets spielen."
+     }
+    ],
+    "minutes": 2,
+    "words": 261,
+    "sources": [
+     "kicker"
+    ],
+    "team": null,
+    "target": "UEFA",
+    "image": null,
+    "ask": "Woran hast du gemerkt, dass das erfunden ist?",
+    "quiz": [
+     {
+      "q": "Woran erkennst du sofort, dass die Nachricht frei erfunden ist?",
+      "o": [
+       "Nationalmannschaften reisen nicht planlos herum, um an fremden Stadien zu klingeln.",
+       "Die UEFA hat ihren Hauptsitz in Wahrheit in Berlin.",
+       "Länderspiele dürfen laut Regelbuch nur sonntags stattfinden."
+      ],
+      "a": 0
+     },
+     {
+      "q": "Warum stand die deutsche EM-Qualifikationsgruppe nach der Auslosung noch nicht fest?",
+      "o": [
+       "Weil der Ausgang von Spielen in der Nations League abgewartet werden musste.",
+       "Weil der DFB vergessen hatte, die Einschreibegebühr zu überweisen.",
+       "Weil noch keine Fußbälle für das Turnier hergestellt wurden."
+      ],
+      "a": 0
+     }
+    ],
+    "rejectedOrigins": [
+     "https://www.der-postillon.com/2026/11/hoeness-verletzt.html",
+     "https://www.der-postillon.com/2026/11/goodbye-klopp.html"
+    ]
+   }
+  ]
+ }
+}
