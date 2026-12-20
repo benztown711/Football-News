@@ -1,0 +1,1714 @@
+{
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T09:56:05.661Z",
+ "name": "Matchday",
+ "glossary": {
+  "Sechser": {
+   "en": "defensive midfielder",
+   "ex": [
+    "...anchoring the midfield tonight...",
+    "...sweeping up loose balls in front of the backline..."
+   ]
+  },
+  "Winterpause": {
+   "en": "winter break",
+   "ex": [
+    "...heading into the winter break with three points...",
+    "...their final fixture before the winter break..."
+   ]
+  },
+  "Doppelsechs": {
+   "en": "double pivot",
+   "ex": [
+    "...operating in a dynamic double pivot...",
+    "...shielding the defense as a double pivot..."
+   ]
+  },
+  "Innenverteidiger": {
+   "en": "center back",
+   "ex": [
+    "...the French center back rises highest...",
+    "...rock solid display from the center back..."
+   ]
+  },
+  "Umschaltspiel": {
+   "en": "transition play",
+   "ex": [
+    "...deadly on the transition play...",
+    "...caught out during defensive transition..."
+   ]
+  },
+  "Kompaktheit": {
+   "en": "compactness",
+   "ex": [
+    "...maintaining great defensive compactness...",
+    "...shifting across the pitch with incredible compactness..."
+   ]
+  },
+  "Gegenpressing": {
+   "en": "counter-pressing",
+   "ex": [
+    "...ruthless counter-pressing high up the pitch...",
+    "...won the ball back through immediate counter-pressing..."
+   ]
+  },
+  "Tiefenlauf": {
+   "en": "run in behind",
+   "ex": [
+    "...making a dangerous run in behind...",
+    "...timed that run in behind to perfection..."
+   ]
+  },
+  "Schaffenskrise": {
+   "en": "slump in form",
+   "ex": [
+    "...he is desperate to end his scoring slump...",
+    "...trying to battle through a tough slump..."
+   ]
+  },
+  "Kapitän": {
+   "en": "captain",
+   "ex": [
+    "...the captain leads his team onto the pitch...",
+    "...wielding the armband with authority..."
+   ]
+  },
+  "Doppelpass": {
+   "en": "one-two",
+   "ex": [
+    "...a neat one-two to break through the lines...",
+    "...executed a slick one-two at the edge of the box..."
+   ]
+  },
+  "Zwischenlinienraum": {
+   "en": "pocket of space",
+   "ex": [
+    "...he picks up the ball in that pocket of space...",
+    "...drifting into the pocket between defense and midfield..."
+   ]
+  },
+  "Pressing": {
+   "en": "pressing",
+   "ex": [
+    "...intense pressing forces a turnover...",
+    "...triggering the high pressing trap..."
+   ]
+  },
+  "Standardsituation": {
+   "en": "set piece",
+   "ex": [
+    "...a dangerous set piece from twenty yards out...",
+    "...defending firmly against every set piece..."
+   ]
+  },
+  "Startelf": {
+   "en": "starting lineup",
+   "ex": [
+    "...named in the starting lineup tonight...",
+    "...back in the starting lineup after resting..."
+   ]
+  },
+  "Spielmacher": {
+   "en": "playmaker",
+   "ex": [
+    "...the German playmaker dictates the tempo...",
+    "...finding space like only a true playmaker can..."
+   ]
+  },
+  "Vorlagengeber": {
+   "en": "assist provider",
+   "ex": [
+    "...now the league's top assist provider...",
+    "...the assist provider serves it on a silver platter..."
+   ]
+  },
+  "Flanke": {
+   "en": "cross",
+   "ex": [
+    "...whipping in a dangerous cross from the right...",
+    "...met the looping cross with a powerful header..."
+   ]
+  },
+  "Doppelpack": {
+   "en": "brace",
+   "ex": [
+    "...capping off his afternoon with a stunning brace...",
+    "...sealing the brace with a clinical finish..."
+   ]
+  },
+  "Strafraum": {
+   "en": "penalty box",
+   "ex": [
+    "...unmarked inside the penalty box...",
+    "...scramble inside the six-yard box and penalty area..."
+   ]
+  },
+  "Umschaltmoment": {
+   "en": "attacking transition",
+   "ex": [
+    "...lethal in attacking transition once again...",
+    "...capitalizing on a swift attacking transition..."
+   ]
+  },
+  "Fernschuss": {
+   "en": "long-range shot",
+   "ex": [
+    "...unleashing a fierce long-range shot...",
+    "...testing the keeper with a speculative long-range shot..."
+   ]
+  },
+  "Abseitsfalle": {
+   "en": "offside trap",
+   "ex": [
+    "...the defense sprung the offside trap perfectly...",
+    "...caught out by a well-timed offside trap..."
+   ]
+  },
+  "Verteidigerin": {
+   "en": "defender",
+   "ex": [
+    "...the central defender clears off the line...",
+    "...stepped up cleanly to stop the counterattack..."
+   ]
+  },
+  "Direktabnahme": {
+   "en": "first-time volley",
+   "ex": [
+    "...hammered the first-time volley into the net...",
+    "...an audacious first-time volley on the fly..."
+   ]
+  },
+  "Torhüterin": {
+   "en": "goalkeeper",
+   "ex": [
+    "...the goalkeeper had no chance on that strike...",
+    "...making a fingertip save to preserve the lead..."
+   ]
+  },
+  "Gruppensieg": {
+   "en": "group victory",
+   "ex": [
+    "...clinching group victory on the final matchday...",
+    "...battling fiercely for group victory and top seeding..."
+   ]
+  },
+  "K.-o.-Runde": {
+   "en": "knockout stage",
+   "ex": [
+    "...punched their ticket to the knockout stage...",
+    "...high stakes football in the knockout stage..."
+   ]
+  },
+  "Viertelfinale": {
+   "en": "quarterfinal",
+   "ex": [
+    "...advancing safely into the quarterfinal...",
+    "...facing a heavyweight clash in the quarterfinal..."
+   ]
+  },
+  "Bundestrainer": {
+   "en": "national team head coach",
+   "ex": [
+    "...the head coach making bold tactical changes...",
+    "...intense instructions from the head coach on the sideline..."
+   ]
+  },
+  "Platzverweis": {
+   "en": "red card expulsion",
+   "ex": [
+    "...the referee shows the red card without hesitation...",
+    "...down to ten men after that crucial sending-off..."
+   ]
+  },
+  "Defensivblock": {
+   "en": "low defensive block",
+   "ex": [
+    "...sitting deep in a disciplined low block...",
+    "...unable to penetrate that organized defensive block..."
+   ]
+  },
+  "Viererkette": {
+   "en": "back four",
+   "ex": [
+    "...the back four stepped up to trap the winger...",
+    "...trouble organizing their back four tonight..."
+   ]
+  },
+  "Erstuntersuchung": {
+   "en": "initial examination",
+   "ex": [
+    "...the vet started the initial examination carefully...",
+    "...passed the initial examination with flying colors..."
+   ]
+  },
+  "Server": {
+   "en": "server",
+   "ex": [
+    "...the server is responding with zero lag...",
+    "...all players are connected to the central server..."
+   ]
+  },
+  "Update": {
+   "en": "update",
+   "ex": [
+    "...this new update changes the entire meta...",
+    "...downloading the latest update right now..."
+   ]
+  },
+  "Patch Notes": {
+   "en": "patch notes",
+   "ex": [
+    "...the patch notes confirm a massive weapon tuning...",
+    "...reading through the balance adjustments in the patch notes..."
+   ]
+  },
+  "Battle Royale": {
+   "en": "battle royale",
+   "ex": [
+    "...it is down to the final duo in this battle royale...",
+    "...surviving the chaos of the battle royale lobby..."
+   ]
+  },
+  "Zone": {
+   "en": "zone",
+   "ex": [
+    "...the storm zone is shrinking rapidly...",
+    "...they need to rotate into the safe zone immediately..."
+   ]
+  },
+  "Lobby": {
+   "en": "match lobby",
+   "ex": [
+    "...waiting together in the prematch lobby...",
+    "...readying up inside the lobby for the next drop..."
+   ]
+  },
+  "Live-Event": {
+   "en": "live event",
+   "ex": [
+    "...millions of spectators are watching this live event...",
+    "...the map transforms completely during the live event..."
+   ]
+  },
+  "Kite": {
+   "en": "kiting",
+   "ex": [
+    "...he is kiting the enemy tanks flawlessly...",
+    "...great backward kiting keeps him out of harm's way..."
+   ]
+  },
+  "Gadget": {
+   "en": "gadget ability",
+   "ex": [
+    "...pops the gadget to escape the blast...",
+    "...that gadget activation secured the final gem..."
+   ]
+  },
+  "Cooldown": {
+   "en": "cooldown period",
+   "ex": [
+    "...waiting out the long ultimate cooldown...",
+    "...his dash is still on cooldown right now..."
+   ]
+  },
+  "Starpower": {
+   "en": "star power",
+   "ex": [
+    "...that specific star power gives him extra reload speed...",
+    "...her star power makes a massive tactical difference..."
+   ]
+  },
+  "Hitbox": {
+   "en": "hitbox",
+   "ex": [
+    "...the attack just clipped the edge of his hitbox...",
+    "...a narrow hitbox allows for dodging in tight corners..."
+   ]
+  },
+  "Ultimate": {
+   "en": "super ability",
+   "ex": [
+    "...unleashes the ultimate across the whole field...",
+    "...charging up the super with precise poke shots..."
+   ]
+  },
+  "Server-Kapazität": {
+   "en": "server capacity",
+   "ex": [
+    "...the massive server capacity handled the player wave...",
+    "...scaling up server capacity ahead of the concert..."
+   ]
+  },
+  "Avatar": {
+   "en": "in-game avatar",
+   "ex": [
+    "...customizing the player avatar with festive gear...",
+    "...thousands of avatars danced in front of the stage..."
+   ]
+  },
+  "Stream": {
+   "en": "live broadcast",
+   "ex": [
+    "...tuning in to watch the official stream...",
+    "...the high definition stream peaked at record numbers..."
+   ]
+  },
+  "Gaming-Community": {
+   "en": "gaming community",
+   "ex": [
+    "...the passionate gaming community reacted with applause...",
+    "...bringing together players across the gaming community..."
+   ]
+  },
+  "In-Game": {
+   "en": "in-game",
+   "ex": [
+    "...earning exclusive rewards directly in-game...",
+    "...an immersive in-game show like no other..."
+   ]
+  },
+  "Movement": {
+   "en": "movement mechanics",
+   "ex": [
+    "...fluid movement mechanics allow for great escapes...",
+    "...mastering the slide jump movement around corners..."
+   ]
+  },
+  "Erdtrabant": {
+   "en": "natural satellite",
+   "ex": [
+    "The moon is Earth's only natural satellite.",
+    "Tides are caused by the pull of our natural satellite."
+   ]
+  },
+  "Mondoberfläche": {
+   "en": "lunar surface",
+   "ex": [
+    "The lander touched down safely on the lunar surface.",
+    "Astronauts gathered soil samples directly from the lunar surface."
+   ]
+  },
+  "Raumsonde": {
+   "en": "space probe",
+   "ex": [
+    "The space probe sent back high-resolution images of the crater.",
+    "Engineers lost contact with the robotic space probe."
+   ]
+  },
+  "Satellit": {
+   "en": "satellite",
+   "ex": [
+    "A weather satellite monitors storm movements from above.",
+    "The communications satellite transmits signals across the globe."
+   ]
+  },
+  "Erdorbit": {
+   "en": "Earth orbit",
+   "ex": [
+    "The cargo ship successfully reached low Earth orbit.",
+    "Thousands of instruments travel through Earth orbit every day."
+   ]
+  },
+  "Solarmodul": {
+   "en": "solar panel",
+   "ex": [
+    "Each solar panel generates electricity using sunlight.",
+    "Technicians inspected the exterior solar panel for any damage."
+   ]
+  },
+  "Triple": {
+   "en": "treble",
+   "ex": [
+    "The squad celebrated winning the historic treble.",
+    "Only top clubs manage to secure the league, cup, and European treble."
+   ]
+  },
+  "Stammspieler": {
+   "en": "regular starter",
+   "ex": [
+    "The midfielder proved himself as a reliable regular starter.",
+    "Injuries prevented the regular starter from playing on Saturday."
+   ]
+  }
+ },
+ "sections": {
+  "top": {
+   "kicker": "Bundesliga",
+   "title": "Browns Sechser-Coup und Upas Tor-Befreiung: Wie Bayern dem Lazarett trotzt!",
+   "teaser": "Trotz arger Personalnot feiert der FC Bayern zum Jahresabschluss einen erlösenden Heimsieg gegen Werder Bremen. Taktik-Chef Vincent Kompany zaubert Nathaniel Brown auf der Sechs aus dem Hut, während Abwehrkante Dayot Upamecano hinten aufräumt und vorne jubelt.",
+   "body": [
+    {
+     "h": "Notfallplan im Mittelfeld: Browns Sechser-Premiere"
+    },
+    {
+     "p": "Die Vorzeichen vor dem Eröffnungsspiel des 14. Bundesliga-Spieltags standen für den FC Bayern München alles andere als günstig. Ein handfestes Formtief und ein überfülltes Lazarett machten Trainer Vincent Kompany das Leben schwer. Unmittelbar vor dem Duell mit dem SV Werder Bremen folgte die nächste Hiobsbotschaft: Auch Aleksandar Pavlovic meldete sich verletzt ab. Da dem Rekordmeister bereits Spielmacher Jamal Musiala schmerzlich fehlt – Innenverteidiger Jonathan Tah stärkte seinem Nationalmannschaftskollegen unter der Woche öffentlich den Rücken und sprach ihm Mut zu –, musste im Mittelfeldzentrum eine radikale Lösung her."
+    },
+    {
+     "p": "Kompany entschied sich gegen eine Systemumstellung und zog stattdessen einen echten Überraschungscoup aus dem Ärmel: Er beorderte Nathaniel Brown, der normalerweise als dynamischer Außenverteidiger über den linken Flügel marschiert, erstmals in seiner Profikarriere auf die Position als [[Sechser]]. In einer Phase, in der die Münchner dringend defensive Stabilität und Ballsicherheit benötigten, wuchs der Neuzugang über sich hinaus. Brown interpretierte die Rolle nicht wie ein Notnagel, sondern agierte wie ein erfahrener Stratege und entwickelt sich damit rasant zur unverzichtbaren Allzweckwaffe im Bayern-Kader."
+    },
+    {
+     "h": "Taktische Disziplin: Was die neue Rolle verlangt"
+    },
+    {
+     "p": "Die Sechser-Position gilt im modernen Fußball als das taktische Herzstück jeder Mannschaft. Hier entscheidet sich, wie schnell ein Team den Ball erobert und wie kontrolliert es den Spielaufbau vorantreibt. Brown agierte vor der Abwehrkette mit bemerkenswerter Spielintelligenz. Anstatt sich in riskante Dribblings zu verstricken, setzte er auf eine hohe Passquote und ein sauberes Positionsspiel. Er verhinderte gefährliche Passwege der Bremer in den Zwischenlinienraum und sorgte dafür, dass die Mannschaftsteile eng beieinanderblieben. Diese taktische [[Kompaktheit]] war die Grundvoraussetzung, um den Gästen von der Weser den Zahn zu ziehen."
+    },
+    {
+     "p": "Besonders beeindruckend war Browns Verhalten im [[Umschaltspiel]]. Sobald die Münchner den Ball verloren, orientierte er sich blitzschnell nach hinten oder attackierte den ballführenden Gegenspieler im aggressiven [[Gegenpressing]]. Dadurch fing er Bremer Konter ab, noch bevor die Angreifer mit gefährlichen [[Tiefenlauf|Tiefenläufen]] hinter die Münchner Kette vordringen konnten. Ob als Abräumer im Zweikampf oder als Ballverteiler in einer asymmetrischen [[Doppelsechs]]: Brown bewies, dass man mit Übersicht und taktischem Verständnis auch auf völlig ungewohntem Terrain herausragende Leistungen abrufen kann."
+    },
+    {
+     "h": "Upamecano glänzt als Fels und Torschütze"
+    },
+    {
+     "p": "Während Brown im Mittelfeld für Ruhe sorgte, riss in der Abwehrzentrale Dayot Upamecano das Spiel an sich. Der französische [[Innenverteidiger]] präsentierte sich als absolute Bank in der Defensive: Nahezu unbezwingbar in direkten Luftduellen und kompromisslos am Boden strahlte er die Autorität aus, die der Defensive in den Wochen zuvor gefehlt hatte. Doch Upamecano begnügte sich am Freitagabend nicht mit Defensivarbeit. Bei einem offensiven Standard schaltete er am schnellsten, belohnte sich als Torjäger und feierte seinen Treffer mit einem auffälligen, viel diskutierten Torjubel, der pure Erleichterung signalisierte."
+    },
+    {
+     "p": "Für Werder Bremen bedeutete der Auftritt in München die Fortsetzung eines bitteren Trends: Die Hanseaten kassierten die dritte Niederlage in Serie und beenden einen punktlosen Dezember. Obwohl Bremen versuchte, die Ausfälle der Bayern auszunutzen, fand die Offensive der Gäste gegen das Bollwerk um Upamecano kein Durchkommen. Bayerns Abwehrchef beweist damit einmal mehr, dass er in Topform zu den besten Verteidigern Europas gehört, wenn Konzentration und Timing stimmen."
+    },
+    {
+     "h": "Fan-Protest und Erleichterung vor der Pause"
+    },
+    {
+     "p": "Rund um die Partie ging es allerdings nicht nur sportlich heiß her. Vor dem Anpfiff sorgten die Anhänger beider Vereine für deutliche Bilder auf den Rängen. Mit Bannern und dem klaren Appell „Übernehmt Verantwortung“ protestierten die Fanszenen gegen die Ansetzungspolitik und die späten Anstoßzeiten der Liga. Trotz dieser spürbaren Unruhe im Stadion behielten die Profis auf dem Rasen den Fokus. Trainer Vincent Kompany, der trotz heftiger Kritik zuletzt betont hatte, dass es ihm nicht um grundlegende Kursänderungen gehe, sah sich in seinem Vertrauen in den bestehenden Matchplan bestätigt."
+    },
+    {
+     "p": "Mit diesem Heimsieg im letzten Pflichtspiel des Kalenderjahres verabschiedet sich der FC Bayern München mit einem Erfolgserlebnis in die wohlverdiente [[Winterpause]]. Trotz des dünnen Kaders und des wachsenden Lazaretts hat das Team Charakter bewiesen. Für Nathaniel Brown und Dayot Upamecano endet das Halbjahr als persönlicher Triumph – und als starkes Signal an die Konkurrenz, dass mit den Bayern im Meisterschaftsrennen weiter fest zu rechnen ist."
+    }
+   ],
+   "sources": [
+    "kicker"
+   ],
+   "team": "FC Bayern München",
+   "ask": "Findest du es clever von einem Trainer, Außenverteidiger ins Mittelfeldzentrum zu beordern, oder sollte jeder Profi strikt auf seiner Stammposition bleiben?",
+   "quiz": [
+    {
+     "q": "Auf welcher für ihn ungewohnten Position lief Nathaniel Brown gegen Werder Bremen auf?",
+     "o": [
+      "Als Mittelstürmer",
+      "Als Sechser im defensiven Mittelfeld",
+      "Als rechter Innenverteidiger"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Welcher Bayern-Star überzeugte hinten als Fels in der Brandung und trat zusätzlich als Torschütze in Erscheinung?",
+     "o": [
+      "Dayot Upamecano",
+      "Jonathan Tah",
+      "Aleksandar Pavlovic"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the German meaning of the English football term 'home win'?",
+     "o": [
+      "Auswärtssieg",
+      "Unentschieden",
+      "Heimsieg"
+     ],
+     "a": 2,
+     "tag": "English"
+    },
+    {
+     "q": "Die Bundesliga-Hinrunde umfasst 17 Spieltage. Das Duell fand am 14. Spieltag statt. Wie viele Spieltage fehlen den Teams noch bis zum Ende der Hinrunde?",
+     "o": [
+      "5 Spieltage",
+      "3 Spieltage",
+      "2 Spieltage"
+     ],
+     "a": 1,
+     "tag": "Rechnen"
+    }
+   ],
+   "kind": "football",
+   "id": "browns-sechser-coup-und-upas-tor-befreiung-wie-bayern-dem-la",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Dayot_Upamecano_France_v_Senegal_16_June_2026-402_%28cropped%29.jpg/960px-Dayot_Upamecano_France_v_Senegal_16_June_2026-402_%28cropped%29.jpg",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "file": "Dayot_Upamecano_France_v_Senegal_16_June_2026-402_(cropped).jpg",
+    "descUrl": "https://commons.wikimedia.org/wiki/File:Dayot_Upamecano_France_v_Senegal_16_June_2026-402_(cropped).jpg",
+    "portrait": true,
+    "subject": "Dayot Upamecano"
+   }
+  },
+  "news": [
+   {
+    "kicker": "VfB Stuttgart",
+    "title": "Ruhe für Undav, Bühne frei für El Khannouss: Stuttgarts neuer Regisseur",
+    "teaser": "Während Stuttgarts Angreifer Deniz Undav mit einer Formkrise kämpft, stellt sich die sportliche Führung vor ihn. Auf dem Rasen schlüpft derweil Bilal El Khannouss in eine tragende Rolle.",
+    "body": [
+     {
+      "h": "Volle Rückendeckung für den Stürmer"
+     },
+     {
+      "p": "Die Diskussionen um Deniz Undav wollten in den vergangenen Tagen nicht abreißen. VfB-Cheftrainer Sebastian Hoeneß zog deshalb eine deutliche Grenze: Zu Undavs aktueller [[Schaffenskrise]] sei bereits alles gesagt worden – nun müsse das Thema endlich ruhen. Hoeneß will den Fokus vor dem schweren Auswärtsspiel beim SC Freiburg komplett auf das Sportliche lenken. Auch aus der Kabine gibt es demonstrative Unterstützung: Nationalspieler Maximilian Mittelstädt betonte öffentlich, dass jeder einzelne Akteur voll hinter Undav stehe. Vorstandschef Alexander Wehrle trat zeitgleich Gerüchten um eine angebliche Krise oder finanzielle Zwänge zu Spielerverkäufen vehement entgegen und bezeichnete solche Darstellungen als schlichtweg falsch."
+     },
+     {
+      "h": "El Khannouss lenkt das Spiel"
+     },
+     {
+      "p": "Sportlich tut sich in dieser anspruchsvollen Phase ein anderer Profi hervor: Der 22-jährige Bilal El Khannouss entwickelt sich bei den Schwaben immer mehr zu einer echten Führungskraft im Mittelfeld. Beobachter bezeichnen den marokkanischen Spielgestalter bereits als [[Kapitän]] ohne Binde. Mit feiner Ballbehandlung und bemerkenswerter Übersicht fordert El Khannouss das Spielgerät unentwegt an, bestimmt den Rhythmus und entlastet seine Mitspieler durch kluge Verlagerungen. Wenn der Gegner hoch attackiert, löst er brenzlige Situationen mit cleveren [[Doppelpass|Doppelpässen]] auf engstem Raum."
+     },
+     {
+      "h": "Taktische Reife zwischen den Linien"
+     },
+     {
+      "p": "Besonders wertvoll ist sein Gespür für den sogenannten [[Zwischenlinienraum]]. El Khannouss positioniert sich geschickt im Rücken der gegnerischen Sechser, dreht bei Pässen aus der Abwehrkette blitzschnell auf und treibt das Stuttgarter [[Umschaltspiel]] mit Zug zum Tor an. Damit nimmt er enormen Druck von seinen Mitspielern, die sich nach Balleroberungen sofort in freie Räume absetzen können. Hoeneß schätzt zudem seine Disziplin gegen den Ball: Der Techniker zieht sich bei gegnerischem Spielaufbau nicht zurück, sondern kurbelt das kollektive [[Pressing]] in vorderster Front energisch an."
+     },
+     {
+      "h": "Blick auf den Jahresabschluss"
+     },
+     {
+      "p": "Die Reifeprüfung folgt nun im badisch-schwäbischen Duell gegen Freiburg. Gegen die kompakten Breisgauer, die über gut getimte [[Standardsituation|Standardsituationen]] brandgefährlich sind, braucht der VfB maximale Geduld. Für El Khannouss ist ein Platz in der Stuttgarter [[Startelf]] nach den jüngsten Gala-Auftritten praktisch garantiert. Wenn er die Fäden weiter so souverän zieht, könnte das auch seinem Sturmpartner Undav den Weg zurück zur Leichtigkeit ebnen."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "Stuttgarter Nachrichten"
+    ],
+    "team": "VfB Stuttgart",
+    "ask": "Glaubst du, dass Deniz Undav die Formkrise bis zum Start des neuen Jahres komplett abschütteln kann?",
+    "quiz": [
+     {
+      "q": "Wie alt ist der Stuttgarter Mittelfeldregisseur Bilal El Khannouss?",
+      "o": [
+       "20 Jahre",
+       "22 Jahre",
+       "25 Jahre"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher Teamkollege stärkte Deniz Undav öffentlich den Rücken?",
+      "o": [
+       "Maximilian Mittelstädt",
+       "Alexander Nübel",
+       "Angelo Stiller"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What does the English word 'captain' mean?",
+      "o": [
+       "Schiedsrichter",
+       "Spielführer",
+       "Trainer"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Eine Bundesliga-Saison hat 34 Spieltage. Am 14. Spieltag geht es in die Winterpause. Wie viele Spieltage müssen in der Rückrunde noch absolviert werden?",
+      "o": [
+       "20 Spieltage",
+       "18 Spieltage",
+       "22 Spieltage"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "ruhe-fur-undav-buhne-frei-fur-el-khannouss-stuttgarts-neuer-",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_%28cropped%29.jpg/960px-Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_%28cropped%29.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_(cropped).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Deniz_Undav_Ecuador_v_Germany_25_June_2026-203_(cropped).jpg",
+     "portrait": true,
+     "subject": "Deniz Undav"
+    }
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Wirtz führt Liverpool zum Triumph: Spurs-Abwehr an der Anfield Road zerlegt",
+    "teaser": "Der FC Liverpool setzt am 16. Spieltag der Premier League ein Ausrufezeichen. Nationalspieler Florian Wirtz glänzt gegen Tottenham Hotspur als Rekord-Vorbereiter.",
+    "body": [
+     {
+      "h": "Blitzstart der Gäste abgewehrt"
+     },
+     {
+      "p": "Das Duell an der legendären Anfield Road begann mit einem regelrechten Paukenschlag: Tottenham-Stürmer Dominic Solanke entwischte der Innenverteidigung der Reds bereits nach vierzig Sekunden und vergab nur hauchdünn die Gästeführung. Nach diesem Schreckmoment schaltete Liverpool umgehend auf Angriff. Die Mannschaft übernahm die Initiative, baute ruhigen Ballbesitz auf und fand dank überlegener Raumaufteilung rasch die Kontrolle über das Geschehen im 16. Saisonspiel."
+     },
+     {
+      "h": "Wirtz zieht alle Register"
+     },
+     {
+      "p": "Im Mittelpunkt der Offensiv-Maschinerie stand Florian Wirtz. Der deutsche [[Spielmacher]] bot sich auf den Halbpositionen an, narrte Gegenspieler mit schnellen Körpertäuschungen und setzte seine Vorderleute mit millimetergenauen Pässen in Szene. Mit seinen Vorarbeiten avancierte Wirtz an diesem Spieltag zum statistisch besten [[Vorlagengeber]] der gesamten englischen Eliteliga. Egal ob flache Bälle durch die Schnittstellen oder butterweiche [[Flanke|Flanken]] aus dem Halbfeld: Der Mittelfeldstratege sezierte die gegnerische Abwehrkette nach Belieben."
+     },
+     {
+      "h": "Gakpos eiskalte Doppelpack-Show"
+     },
+     {
+      "p": "Die millimetergenauen Vorlagen verwertete vor allem einer: Cody Gakpo. Der niederländische Angreifer krönte seine bärenstarke Leistung mit einem [[Doppelpack]]. Beim ersten Tor tauchte er nach einem feinen Zuspiel von Wirtz sträflich frei im gegnerischen [[Strafraum]] auf und schob überlegt ein. Später schlug Gakpo erneut eiskalt zu, als Liverpool blitzschnelle [[Umschaltmoment|Umschaltmomente]] nutzte, um Tottenhams aufgerückte Defensive mit Tempo zu überrumpeln."
+     },
+     {
+      "h": "Taktische Disziplin bricht Tottenhams Gegenwehr"
+     },
+     {
+      "p": "Tottenham versuchte im zweiten Durchgang mit höherem Risiko zurückzuschlagen, lief sich an Liverpools kompakter Restabsicherung aber immer wieder fest. Ein gefährlicher [[Fernschuss]] strich zwar knapp über das Gehäuse, doch echte Chancen blieben Mangelware, da die Spurs regelmäßig in Liverpools disziplinierte [[Abseitsfalle]] tappten. Für Liverpool bedeutet dieser souveräne Dreier weiteren Rückenwind im Titelrennen, während Tottenham den Anschluss an die Spitzenplätze vorerst abreißt."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "SPORT1",
+     "Transfermarkt",
+     "sportschau.de"
+    ],
+    "team": "FC Liverpool",
+    "ask": "Ist Florian Wirtz deiner Meinung nach aktuell der beste Spielmacher der gesamten Premier League?",
+    "quiz": [
+     {
+      "q": "Wer erzielte für den FC Liverpool einen Doppelpack gegen Tottenham?",
+      "o": [
+       "Florian Wirtz",
+       "Mohamed Salah",
+       "Cody Gakpo"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Nach wie vielen Sekunden hatte Spurs-Stürmer Solanke die frühe Führung verpasst?",
+      "o": [
+       "Nach 40 Sekunden",
+       "Nach 15 Sekunden",
+       "Nach 90 Sekunden"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Torjäger' or 'Stürmer'?",
+      "o": [
+       "Defender",
+       "Striker",
+       "Goalkeeper"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Die Premier League umfasst insgesamt 38 Spieltage. Liverpool hat gerade den 16. Spieltag absolviert. Wie viele Ligaspiele stehen für die Reds noch aus?",
+      "o": [
+       "24 Spieltage",
+       "20 Spieltage",
+       "22 Spieltage"
+      ],
+      "a": 2,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "wirtz-fuhrt-liverpool-zum-triumph-spurs-abwehr-an-der-anfiel",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_%28cropped%29.jpg/960px-Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_%28cropped%29.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_(cropped).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_(cropped).jpg",
+     "portrait": true,
+     "subject": "Florian Wirtz"
+    }
+   },
+   {
+    "kicker": "Champions League",
+    "title": "Bühl-Feuerwerk gegen Barcelona: Bayern-Frauen setzen klares Ausrufezeichen",
+    "teaser": "Mit einem überragenden ersten Durchgang schlagen die Bayern-Frauen den FC Barcelona in der Champions League. Nach Klara Bühls Doppelpack macht Präsident Herbert Hainer eine deutliche Ansage.",
+    "body": [
+     {
+      "h": "Gala-Vorstellung vor der Pause"
+     },
+     {
+      "p": "Die Fußballerinnen des FC Bayern München haben auf der europäischen Bühne eine herausragende Duftmarke hinterlassen. Im Topspiel der Champions-League-Gruppenphase überrollten die Münchnerinnen den favorisierten Titelverteidiger FC Barcelona in den ersten 45 Minuten förmlich. Angeführt von einer glänzend aufgelegten Klara Bühl brannte der deutsche Meister ein Offensivfeuerwerk ab. Bühl belohnte die mutige Taktik mit einem sehenswerten [[Doppelpack]] noch vor dem Pausenpfiff und brachte den amtierenden Champion damit früh ins Wanken."
+     },
+     {
+      "h": "Präsident Hainer schiebt Gerüchten den Riegel vor"
+     },
+     {
+      "p": "Bühls starke Auftritte hatten zuletzt das Interesse der Katalanen geweckt. Doch Bayern-Präsident Herbert Hainer bezog direkt in der Halbzeitpause unmissverständlich Stellung: Er sehe heute überhaupt keinen Grund, warum Bühl nach Barcelona wechseln sollte. Hainer unterstrich damit die Ambitionen der Münchnerinnen, ihre absolute Leistungsträgerin langfristig an der Isar zu halten und im europäischen Konzert ganz oben mitzuspielen. Die deutliche Botschaft: Der FC Bayern muss keine Stammkräfte mehr an internationale Rivalen abgeben."
+     },
+     {
+      "h": "Taktischer Schlüssel: Druck und Zugriff"
+     },
+     {
+      "p": "Auf dem Rasen basierte der Coup auf einer bis ins Detail einstudierten Marschroute. Mit aggressivem [[Gegenpressing]] schnürten die Bayern Barcelonas gefürchtetes Aufbauspiel frühzeitig ein. Ballgewinne wurden postwendend in die Tiefe transportiert. Bei Bühls Treffern hebelte Bayerns Offensive die spanischen [[Verteidigerin|Verteidigerinnen]] mit schnellem Direktspiel aus. Ein Treffer fiel nach einer sehenswerten [[Direktabnahme]], bei der die gegnerische [[Torhüterin]] ohne jeden Abwehrreflex blieb."
+     },
+     {
+      "h": "Harter Weg in der K.-o.-Phase"
+     },
+     {
+      "p": "Durch den Prestige-Erfolg hielt Bayern die Chance auf den [[Gruppensieg]] aufrecht und sicherte sich einen Spitzenplatz unter den besten Teams der Gruppenphase. Für die anstehende [[K.-o.-Runde]] sind leichte Aufgaben ohnehin passé: Bei der Auslosung der Play-off-Pfade droht den Münchnerinnen im [[Viertelfinale]] entweder Paris Saint-Germain oder der FC Arsenal. Nach der Gala gegen Barcelona muss der FC Bayern jedoch keinen Gegner in Europa fürchten."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Haben die Bayern-Frauen nach diesem Sieg gegen Barcelona das Zeug dazu, die Champions League zu gewinnen?",
+    "quiz": [
+     {
+      "q": "Wer erzielte beim Bayern-Sieg gegen Barcelona in der ersten Halbzeit zwei Tore?",
+      "o": [
+       "Lea Schüller",
+       "Klara Bühl",
+       "Giulia Gwinn"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welche beiden Klubs kommen laut Auslosung im Viertelfinale als Gegner für die Bayern infrage?",
+      "o": [
+       "Real Madrid oder Chelsea",
+       "VfL Wolfsburg oder Juventus",
+       "FC Arsenal oder Paris Saint-Germain"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What does the English word 'victory' mean?",
+      "o": [
+       "Sieg",
+       "Niederlage",
+       "Unentschieden"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Klara Bühl traf in der ersten Halbzeit (45 Spielminuten) doppelt. Wie viele Minuten vergingen im ersten Durchgang rechnerisch im Durchschnitt pro erzieltem Bayern-Tor?",
+      "o": [
+       "22,5 Minuten",
+       "30 Minuten",
+       "15 Minuten"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "buhl-feuerwerk-gegen-barcelona-bayern-frauen-setzen-klares-a",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2023-07-03_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6563_by_Stepro-2.jpg/960px-2023-07-03_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6563_by_Stepro-2.jpg",
+     "author": "Steffen Prößdorf",
+     "license": "CC BY-SA 4.0",
+     "file": "2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6563_by_Stepro-2.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6563_by_Stepro-2.jpg",
+     "portrait": false,
+     "subject": "Klara Bühl"
+    }
+   },
+   {
+    "kicker": "DFB-Team",
+    "title": "Showdown in Dortmund: Klopps Masterplan für Belgien und die EM-Quali",
+    "teaser": "Für Bundestrainer Jürgen Klopp wird das Frühjahr zur ersten großen Reifeprüfung: Im Nations-League-Viertelfinale wartet Belgien mit dem Rückspiel in Dortmund. Zudem steht der komplizierte Fahrplan zur Europameisterschaft 2028 fest.",
+    "body": [
+     {
+      "h": "Heimspiel-Atmosphäre im Signal Iduna Park"
+     },
+     {
+      "p": "Die deutsche Nationalmannschaft hat ihr erstes großes Etappenziel für das neue Länderspieljahr fest im Visier. Wie der Deutsche Fußball-Bund bekanntgab, wird das prestigeträchtige Rückspiel im [[Viertelfinale]] der UEFA Nations League gegen Belgien im Dortmunder Signal Iduna Park ausgetragen. Der Termin steht bereits fest: Am 28. März will die Auswahl von [[Bundestrainer]] Jürgen Klopp vor heimischer Kulisse das Ticket für das Final-Four-Turnier lösen. Für Klopp ist es eine emotionale Rückkehr an seine alte Wirkungsstätte, vor allem aber eine taktische Bewährungsprobe. Gegen die spielstarken Belgier fordert der Coach ein aggressives [[Pressing]] und schnelle Ballgewinne im Mittelfeld, um die gegnerische Defensive früh unter Druck zu setzen."
+     },
+     {
+      "h": "Das Kuriosum bei der EM-Auslosung"
+     },
+     {
+      "p": "Parallel wirft bereits das nächste Großturnier seine Schatten voraus: die Europameisterschaft 2028 in Großbritannien und Irland. Bei der Auslosung der Qualifikationsgruppen im nordirischen Belfast war Deutschland als einer der Gruppenköpfe gesetzt. Insgesamt 54 Nationen kämpfen um die begehrten Startplätze. Dennoch herrscht bei den DFB-Verantwortlichen noch eine ungewohnte Ungewissheit: Gegen wen Deutschland in der Vorausscheidung antreten muss, entscheidet sich erst nach den Duellen gegen die Belgier Ende März. Je nach Ausgang des K.-o.-Duells landet die deutsche Elf in unterschiedlichen Konstellationen – möglich sind Auftaktspiele in Georgien oder Aserbaidschan, aber auch ein brisantes Aufeinandertreffen mit der Türkei steht im Raum."
+     },
+     {
+      "h": "Klopps Handschrift im Umschaltspiel"
+     },
+     {
+      "p": "Für die DFB-Auswahl kommt es in den kommenden Monaten darauf an, die taktischen Prinzipien des neuen Trainers zu verinnerlichen. Klopp setzt auf vertikalen Tempofußball, bei dem nach Balleroberung innerhalb weniger Sekunden der Torabschluss gesucht wird. In den vergangenen Monaten fehlte der Mannschaft bisweilen die defensive Stabilität gegen Konter. Umso wichtiger wird es sein, dass die [[Kompaktheit]] zwischen den Mannschaftsteilen gewahrt bleibt. Mit dem Rückhalt der Dortmunder Fans und einer klaren taktischen Ausrichtung will die DFB-Elf das Kräftemessen gegen Belgien als Sprungbrett nutzen, um mit vollem Selbstvertrauen in die EM-Qualifikation zu starten."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "Deutschland",
+    "ask": "Glaubst du, dass Jürgen Klopp die deutsche Nationalmannschaft wieder zu einem Titel führen kann?",
+    "quiz": [
+     {
+      "q": "An welchem Datum findet das Viertelfinal-Rückspiel gegen Belgien in Dortmund statt?",
+      "o": [
+       "Am 28. März",
+       "Am 15. April",
+       "Am 10. Juni"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In welcher Stadt wurden die Gruppen für die EM-Qualifikation 2028 ausgelost?",
+      "o": [
+       "Dublin",
+       "London",
+       "Belfast"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In which city will the second leg against Belgium be played?",
+      "o": [
+       "Munich",
+       "Dortmund",
+       "Berlin"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Insgesamt 54 Nationalteams nehmen an der EM-Qualifikation teil. Wenn genau 24 Teams das Turnierticket lösen, wie viele Teams scheiden dann aus?",
+      "o": [
+       "30",
+       "28",
+       "32"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "showdown-in-dortmund-klopps-masterplan-fur-belgien-und-die-e",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/J%C3%BCrgen_Klopp%2C_Liverpool_vs._Chelsea%2C_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "author": "Mehdi Bolourian",
+     "license": "CC BY 4.0",
+     "file": "Jürgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "portrait": true,
+     "subject": "Jürgen Klopp"
+    }
+   },
+   {
+    "kicker": "La Liga",
+    "title": "30-Sekunden-Blitz und Abwehrschlacht: Barça siegt in Unterzahl",
+    "teaser": "Raphinha trifft nach einer halben Minute, danach folgt purer Nervenkitzel: Trotz eines Platzverweises und des Ausfalls von Garcia rettet der FC Barcelona am 17. Spieltag einen knappen Sieg gegen San Sebastián ins Ziel.",
+    "body": [
+     {
+      "h": "Traumstart durch Raphinhas Geistesblitz"
+     },
+     {
+      "p": "Der 17. Spieltag der spanischen Primera División bot für die Fans des FC Barcelona die gesamte Bandbreite an Emotionen. Gegen Real Sociedad San Sebastián erwischten die Katalanen einen perfekten Einstand: Nach nicht einmal dreißig Sekunden zappelte der Ball bereits im Netz. Angreifer Raphinha nutzte eine Unachtsamkeit in der gegnerischen Hintermannschaft eiskalt aus und erzielte die Führung für die Hausherren. Mit aggressivem Anlaufen überraschte Barça die Gäste komplett, die in den ersten Ballbesitzphasen noch gar keine Ordnung gefunden hatten. Es war einer der schnellsten Treffer der laufenden Saison und schien die Weichen früh auf Heimsieg zu stellen."
+     },
+     {
+      "h": "Rückschläge erzwingen den Defensivblock"
+     },
+     {
+      "p": "Doch die scheinbare Leichtigkeit währte nicht lange. San Sebastián steigerte die Zweikampfhärte und fand über ein strukturiertes Positionsspiel immer besser in die Partie. Barcelona musste zudem zwei schwere Rückschläge verkraften: Abwehrspieler Garcia musste verletzt vom Feld, und kurz darauf schwächte sich Barça durch einen folgenschweren [[Platzverweis]] selbst. Plötzlich in Unterzahl, sah sich das Team gezwungen, die taktische Ausrichtung radikal anzupassen. Statt des gewohnten Ballbesitzspiels zog sich die Mannschaft tief in die eigene Hälfte zurück und formierte einen dichten [[Defensivblock]] in einer 4-4-1-Staffelung."
+     },
+     {
+      "h": "Disziplinierte Abwehrarbeit sichert drei Punkte"
+     },
+     {
+      "p": "In der zweiten Halbzeit rollte Angriff auf Angriff auf das Gehäuse der Katalanen zu. Doch San Sebastián fand trotz optischer Überlegenheit kaum Lücken im Abwehrzentrum. Barcelonas Defensive glänzte durch diszipliniertes Verschieben, blockte entscheidende Schüsse ab und setzte bei Ballgewinnen auf schnelle [[Umschaltmoment|Umschaltmomente]]. Trotz immensen Drucks und hitziger Schlussminuten brachten die Blaugrana die knappe Führung über die vollen 90 Minuten. Durch diesen hart erkämpften Arbeitssieg hält der FC Barcelona seine Spitzenposition im Titelrennen fest und bewies vor allem eines: enorme Widerstandskraft in schwierigen Phasen."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "Transfermarkt"
+    ],
+    "team": "FC Barcelona",
+    "ask": "Sollte ein Team in Unterzahl immer nur verteidigen oder weiter mutig nach vorne spielen?",
+    "quiz": [
+     {
+      "q": "Wie schnell erzielte Raphinha den Führungstreffer gegen San Sebastián?",
+      "o": [
+       "Nach etwa zehn Minuten",
+       "Nach einer halben Minute",
+       "Nach knapp fünf Minuten"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher Spieler von Barcelona musste verletzungsbedingt ausgewechselt werden?",
+      "o": [
+       "Pedri",
+       "Lewandowski",
+       "Garcia"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What color is the red card in soccer?",
+      "o": [
+       "Red",
+       "Blue",
+       "Green"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Ligaspiel dauert 90 Minuten. Raphinha traf nach 0,5 Minuten. Wie viele Minuten reguläre Spielzeit blieben San Sebastián ab diesem Zeitpunkt noch?",
+      "o": [
+       "88,5 Minuten",
+       "89,5 Minuten",
+       "89,0 Minuten"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "30-sekunden-blitz-und-abwehrschlacht-barca-siegt-in-unterzah",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Camp_Nou_aerial_%28cropped%29.jpg/960px-Camp_Nou_aerial_%28cropped%29.jpg",
+     "author": "Oh-Barcelona.com from Barcelona, Spain",
+     "license": "CC BY 2.0",
+     "file": "Camp_Nou_aerial_(cropped).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial_(cropped).jpg",
+     "portrait": false,
+     "subject": "Camp Nou"
+    }
+   },
+   {
+    "kicker": "Europa League",
+    "title": "Ilzers Pressing-Gala: Asllani zaubert Hoffenheim zum 4:1-Erfolg",
+    "teaser": "Mit furiosem Angriffsfußball und vier Toren stürmt die TSG Hoffenheim beim RSC Anderlecht zum Auswärtssieg. Angreifer Fisnik Asllani glänzt als eiskalter Vollstrecker und belohnt den taktischen Mut von Trainer Christian Ilzer.",
+    "body": [
+     {
+      "h": "Asllanis Glanztat ohne Kramaric"
+     },
+     {
+      "p": "Die TSG Hoffenheim hat auf internationalem Parkett ein echtes Ausrufezeichen gesetzt. Beim traditionsreichen RSC Anderlecht triumphierten die Kraichgauer mit einem beeindruckenden 4:1-Erfolg und bauten ihre glänzende Ausgangslage in der UEFA Europa League weiter aus. Besonders bemerkenswert: Der Bundesligist musste auf seinen langjährigen Schlüsselspieler Andrej Kramaric verzichten. Doch anstatt in Ehrfurcht zu erstarren, sprang ein anderer Offensivakteur in die Bresche. Stürmer Fisnik Asllani erwischte einen absoluten Sahnetag, wirbelte die belgische Hintermannschaft durcheinander und krönte seine Leistung mit Torgefahr und unbändigem Einsatzwillen."
+     },
+     {
+      "h": "Balleroberung mit System"
+     },
+     {
+      "p": "Hoffenheims Cheftrainer Christian Ilzer hatte den spektakulären Auftritt seines Schützlings bereits im Vorfeld gespürt: Schon in der Kabine vor dem Anpfiff habe er Asllanis enorme Entschlossenheit gesehen. Taktisch basierte der Hoffenheimer Triumph auf extrem griffigem [[Gegenpressing]]. Immer wieder attackierten die Gäste den gegnerischen Spielaufbau im letzten Drittel. Ein zentrales Element war der sogenannte Ballklau: Durch gezieltes Zustellen der Passwege erzwangen die Hoffenheimer verhängnisvolle Ballverluste der Hausherren. Asllani agierte dabei als vorderster Wellenbrecher, der nicht nur Bälle abfing, sondern mit schnellen Tiefenläufen sofort den direkten Weg zum Tor suchte."
+     },
+     {
+      "h": "Glänzende Aussichten für die K.-o.-Runde"
+     },
+     {
+      "p": "Anderlecht fand gegen das enorme Tempo und die körperliche Präsenz der TSG über die gesamte Spieldauer kein wirksames Gegenmittel. Mit vier erzielten Auswärtstreffern bewiesen die Kraichgauer ihre internationale Reife und Effizienz. Durch diesen Dreier klettert Hoffenheim in der Tabelle der Europa League weiter nach oben und hat beste Chancen, sich direkt für die nächste Runde zu qualifizieren. Das Team beendet das Jahr 2026 mit breiter Brust und hat bewiesen, dass das von Ilzer etablierte Pressingsystem auch auf europäischer Bühne absolute Spitzenklasse darstellt."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "TSG Hoffenheim",
+    "ask": "Ist aggressives Pressing für dich der attraktivste Spielstil im modernen Fußball?",
+    "quiz": [
+     {
+      "q": "Wie endete das Europa-League-Spiel zwischen Anderlecht und Hoffenheim?",
+      "o": [
+       "1:4 für Hoffenheim",
+       "0:2 für Hoffenheim",
+       "2:3 für Hoffenheim"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Welcher erfahrene Stürmer fehlte der TSG Hoffenheim in Anderlecht?",
+      "o": [
+       "Maximilian Beier",
+       "Wout Weghorst",
+       "Andrej Kramaric"
+      ],
+      "a": 2
+     },
+     {
+      "q": "How many goals did Hoffenheim score against Anderlecht?",
+      "o": [
+       "Three",
+       "Four",
+       "Five"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Hoffenheim gewann mit 4:1, es fielen also insgesamt 5 Tore. Welchen Prozentsatz aller Tore im Spiel erzielte Hoffenheim?",
+      "o": [
+       "75 Prozent",
+       "80 Prozent",
+       "85 Prozent"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "ilzers-pressing-gala-asllani-zaubert-hoffenheim-zum-4-1-erfo",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Fisnik_Asllani.jpg/960px-Fisnik_Asllani.jpg",
+     "author": "Artur Kraus",
+     "license": "CC BY-SA 4.0",
+     "file": "Fisnik_Asllani.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Fisnik_Asllani.jpg",
+     "portrait": true,
+     "subject": "Fisnik Asllani"
+    }
+   }
+  ],
+  "transfers": [
+   {
+    "status": "FIX",
+    "title": "Zinchenko wechselt nach Belgien",
+    "text": "Der viermalige englische Meister Oleksandr Zinchenko verlässt die Premier League und setzt seine Karriere offiziell in Belgien fort.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "HEISS",
+    "title": "Arsenal baggert an Nusa – Leipzig blockt",
+    "text": "Der FC Arsenal ist sich laut übereinstimmenden Berichten bereits mit Offensivtalent Antonio Nusa einig. RB Leipzig schließt einen Transfer im anstehenden Winter jedoch kategorisch aus.",
+    "source": "Transfermarkt"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Bayern und Real jagen Szoboszlai",
+    "text": "Sowohl der FC Bayern München als auch Real Madrid sollen Liverpools Mittelfeldmotor Dominik Szoboszlai ganz oben auf dem Zettel haben.",
+    "source": "Fussball Europa"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Endrick will weg – Mou stellt sich quer",
+    "text": "Sturmtalent Endrick drängt offenbar auf einen Vereinswechsel. Trainer José Mourinho erteilte den Wechselabsichten jedoch vorerst eine deutliche Absage.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Barça lässt Torres nicht ziehen",
+    "text": "Der FC Barcelona hat Medienberichten zufolge eine erste offizielle Offerte für Angreifer Ferran Torres abgewiesen.",
+    "source": "kicker"
+   }
+  ],
+  "rekorde": [],
+  "wissen": [
+   {
+    "big": "12",
+    "title": "Menschen standen bisher auf dem Mond",
+    "teaser": "Zwischen 1969 und 1972 schrieben zwölf Astronauten Raumfahrtgeschichte auf unserem Nachbarn im All.",
+    "body": [
+     {
+      "p": "Wusstest du schon, wie wenige Menschen bislang ihren Fuß auf den Mond gesetzt haben? Obwohl der [[Erdtrabant]] seit Jahrzehnten erforscht wird, betraten im Rahmen des US-amerikanischen Apollo-Programms insgesamt lediglich zwölf Raumfahrer die Mondoberfläche. Den historischen Anfang machten Neil Armstrong und Buzz Aldrin bei der Mission Apollo 11 am 21. Juli 1969 um 3:56 Uhr mitteleuropäischer Zeit."
+     },
+     {
+      "p": "Der Weg dorthin war ein harter Wettlauf im Weltall. Bereits am 13. September 1959 schlug die sowjetische Sonde Lunik 2 gezielt auf dem Mond auf – sie war der erste menschengemachte Flugkörper dort. Am 3. Februar 1966 glückte der Sowjetunion mit Luna 9 die allererste weiche Landung. Die USA zogen am 2. Juni 1966 mit Surveyor 1 nach."
+     },
+     {
+      "p": "Bis heute schafften nach den USA und der Sowjetunion nur wenige Nationen eine sanfte Landung auf der [[Mondoberfläche]]: China erreichte dies 2013 mit der [[Raumsonde]] Chang’e 3, Indien im August 2023 mit Chandrayaan-3 und Japan im Januar 2024 mit SLIM. Im Februar 2024 glückte dem US-Unternehmen Intuitive Machines zudem die erste Landung eines privat entwickelten Landers."
+     }
+    ],
+    "ask": "Würdest du gerne als Astronaut zu einer Mission auf die Mondoberfläche fliegen?",
+    "quiz": [
+     {
+      "q": "Welches Land schaffte im August 2023 mit Chandrayaan-3 eine weiche Landung auf dem Mond?",
+      "o": [
+       "Japan",
+       "Indien",
+       "China"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English word for 'Mond'?",
+      "o": [
+       "Moon",
+       "Star",
+       "Sun"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "menschen-standen-bisher-auf-dem-mond",
+    "image": null
+   },
+   {
+    "big": "93 Min.",
+    "title": "Für eine komplette Umrundung der Erde",
+    "teaser": "Die Internationale Raumstation rast mit enormem Tempo in rund 400 Kilometern Höhe um unseren Heimatplaneten.",
+    "body": [
+     {
+      "p": "Wusstest du schon, wie rasant sich die Internationale Raumstation ISS bewegt? Für eine einzige komplette Erdumrundung benötigt die Station lediglich rund 93 Minuten. Sie kreist in etwa 400 Kilometern Höhe mit einer Bahnneigung von 51,6 Grad in östlicher Richtung. Die ISS ist das größte menschengemachte Objekt im All und der größte künstliche [[Satellit]] im gesamten [[Erdorbit]]."
+     },
+     {
+      "p": "Auch ihre Abmessungen sind gewaltig: Bei rechtwinklig ausgerichteten [[Solarmodul|Solarmodulen]] erstreckt sich die Station über etwa 109 Meter Länge, 51 Meter Breite und 73 Meter Höhe. Ihre Masse beträgt rund 450 Tonnen. Der Aufbau begann am 20. November 1998, als eine Proton-Schwerlastrakete das russische Modul Sarja ins All beförderte. Insgesamt waren rund 40 Aufbauflüge nötig."
+     },
+     {
+      "p": "Die ISS ist ein Gemeinschaftsprojekt von 16 Staaten und fünf Raumfahrtagenturen, darunter NASA, Roskosmos und die europäische ESA. Seit dem 2. November 2000 leben und forschen Raumfahrer durchgehend an Bord der Station."
+     }
+    ],
+    "ask": "Könntest du dir vorstellen, monatelang in 400 Kilometern Höhe auf einer Raumstation zu leben?",
+    "quiz": [
+     {
+      "q": "Seit welchem Datum ist die ISS dauerhaft von Raumfahrern bewohnt?",
+      "o": [
+       "Seit dem 20. November 1998",
+       "Seit dem 2. November 2000",
+       "Seit dem 15. August 2008"
+      ],
+      "a": 1
+     },
+     {
+      "q": "How do you say 'Erde' in English?",
+      "o": [
+       "Sky",
+       "Space",
+       "Earth"
+      ],
+      "a": 2,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "fur-eine-komplette-umrundung-der-erde",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
+     "author": "NASA",
+     "license": "Public domain",
+     "file": "The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
+     "portrait": false,
+     "subject": "Internationale Raumstation"
+    }
+   }
+  ],
+  "stuttgart": [
+   {
+    "kicker": "2. Bundesliga",
+    "title": "Torspektakel im Wildpark: Dynamo düpiert den KSC",
+    "teaser": "Ein packender Schlagabtausch hielt die Fans im Karlsruher Wildpark in Atem. Am Ende jubelte Dynamo Dresden über einen spektakulären Auswärtserfolg.",
+    "body": [
+     {
+      "h": "Offener Schlagabtausch von Beginn an"
+     },
+     {
+      "p": "Der 16. Spieltag der 2. Bundesliga bot den Anhängern im Karlsruher Wildpark beste Unterhaltung, endete für die Hausherren des Karlsruher SC aber in einer bitteren Enttäuschung. Gegen die mutig aufspielenden Gäste von Dynamo Dresden entwickelte sich eine rasante Partie, in der die taktische Grundordnung beider Teams immer wieder ins Wanken geriet. Beide Mannschaften suchten ihr Heil im vertikalen [[Umschaltspiel]], wodurch sich im Mittelfeld riesige Räume auftaten."
+     },
+     {
+      "h": "Defensive Nachlässigkeiten kosten KSC den Lohn"
+     },
+     {
+      "p": "Besonders in den gefährlichen Zonen vor dem gegnerischen Kasten schenkten sich beide Vereine nichts. Die Sachsen nutzten Abstimmungsfehler in der badischen [[Viererkette]] resolut aus. Dresden agierte im Strafraum mit beeindruckender Effizienz und ließ sich auch von Rückschlägen nicht aus dem Konzept bringen. Für die Badener rächte sich die mangelnde defensive Absicherung bei eigenen Vorstößen, sodass die Gäste mit schnellen Tempogegenstößen immer wieder für Gefahr sorgten."
+     },
+     {
+      "h": "Dresden triumphiert im Spektakel"
+     },
+     {
+      "p": "Am Ende eines echten Fußballkrimis stand ein verdienter Auswärtssieg für Dynamo Dresden. Während die Gäste wichtige Zähler im Tableau einfahren konnten, muss der Karlsruher SC seine defensive Stabilität hinterfragen. Vor allem die Zuteilung bei schnellen gegnerischen Gegenangriffen dürfte dem Trainerteam um Chefcoach Christian Eichner in der Videoanalyse einige Kopfschmerzen bereiten."
+     }
+    ],
+    "sources": [
+     "sportschau.de",
+     "Transfermarkt"
+    ],
+    "team": "Karlsruher SC",
+    "ask": "Sollte ein Trainer bei einem offenen Schlagabtausch lieber mauern oder weiter voll auf Offensive setzen?",
+    "quiz": [
+     {
+      "q": "Welcher Spieltag der 2. Bundesliga stand im Wildpark auf dem Programm?",
+      "o": [
+       "14. Spieltag",
+       "16. Spieltag",
+       "18. Spieltag"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wer konnte das spektakuläre Duell für sich entscheiden?",
+      "o": [
+       "Dynamo Dresden",
+       "Karlsruher SC",
+       "Niemand, das Spiel endete unentschieden"
+      ],
+      "a": 0
+     },
+     {
+      "q": "How do you say 'Sieg' in English?",
+      "o": [
+       "Loss",
+       "Draw",
+       "Victory"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "In der 2. Bundesliga gibt es 34 Spieltage. Wie viele Runden stehen nach dem 16. Spieltag noch aus?",
+      "o": [
+       "18 Spieltage",
+       "16 Spieltage",
+       "20 Spieltage"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "torspektakel-im-wildpark-dynamo-dupiert-den-ksc",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/KSC_HSV_06082023.jpg/960px-KSC_HSV_06082023.jpg",
+     "author": "Juanzorro",
+     "license": "CC BY-SA 4.0",
+     "file": "KSC_HSV_06082023.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:KSC_HSV_06082023.jpg",
+     "portrait": false,
+     "subject": "Wildparkstadion"
+    }
+   },
+   {
+    "kicker": "Wissenschaft & Natur",
+    "title": "Funkkontakt ins All und tierischer Nachwuchs im Südwesten",
+    "teaser": "Schüler aus Emmendingen sprachen direkt mit Astronauten im Weltraum. Zeitgleich gab es für kleine Wasserschweine im Zoo einen wichtigen Medizin-Check.",
+    "body": [
+     {
+      "h": "Direktschaltung zur Raumstation"
+     },
+     {
+      "p": "Spannende Wissenschaft hautnah erlebten Schülerinnen und Schüler im badischen Emmendingen: Ihnen gelang eine echte Funkverbindung zur Internationalen Raumstation ISS. Über modernste Funktechnik stellten die Jugendlichen den Raumfahrern im Erdorbit persönliche Fragen über das Leben in der Schwerelosigkeit und naturwissenschaftliche Experimente im All. Für die Schulgemeinschaft war der erfolgreiche Kontakt ein unvergessliches Highlight, das monatelange Vorbereitung erforderte."
+     },
+     {
+      "h": "Erster Gesundheitscheck für Baby-Capybaras"
+     },
+     {
+      "p": "Bodenständiger, aber nicht weniger aufregend ging es bei einer tierischen Untersuchung zu: Junge Wasserschweine – auch bekannt als Capybaras – meisterten im Südwesten ihre offizielle [[Erstuntersuchung]]. Die Tiermediziner prüften das Gewicht, das dichte Fell sowie die Zähne der kleinen Nager. Die südamerikanischen Wasserschweine gelten als größte Nagetiere der Erde und begeistern Tierfreunde durch ihr friedliches Wesen."
+     },
+     {
+      "h": "Begeisterung für Forschung und Biologie"
+     },
+     {
+      "p": "Egal ob modernste Raumfahrttechnik oder die Beobachtung des Tierreichs: Der Südwesten zeigt, wie spannend Natur und Technik im Alltag sein können. Beide Aktionen beweisen, wie wichtig Neugierde und Fachwissen sind – sei es, um Funksignale über hunderte Kilometer in die Umlaufbahn zu senden oder den gesunden Start junger Zootiere zu sichern."
+     }
+    ],
+    "sources": [
+     "SWR"
+    ],
+    "team": "Baden-Württemberg",
+    "ask": "Würdest du lieber einen Tag auf der Raumstation ISS verbringen oder als Tierarzt im Zoo arbeiten?",
+    "quiz": [
+     {
+      "q": "Aus welcher Stadt stammen die Schüler, die mit der ISS funken durften?",
+      "o": [
+       "Freiburg",
+       "Stuttgart",
+       "Emmendingen"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Welche Tierart stand bei der Erstuntersuchung im Mittelpunkt?",
+      "o": [
+       "Wasserschweine",
+       "Feldhasen",
+       "Meerschweinchen"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Tier'?",
+      "o": [
+       "Plant",
+       "Animal",
+       "Stone"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Auf der ISS kreisen 7 Astronauten. Wenn 3 davon einen Außeneinsatz machen, wie viele bleiben drinnen?",
+      "o": [
+       "4 Astronauten",
+       "3 Astronauten",
+       "5 Astronauten"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "funkkontakt-ins-all-und-tierischer-nachwuchs-im-sudwesten",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
+     "author": "NASA",
+     "license": "Public domain",
+     "file": "The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
+     "portrait": false,
+     "subject": "Internationale Raumstation"
+    }
+   },
+   {
+    "kicker": "Freizeit & Rekorde",
+    "title": "Gigant im Schwarzwald: XXL-Tanne knackt alle Rekorde",
+    "teaser": "Im Schwarzwald steht der neue Baum-Champion des Landes: Eine gewaltige Tanne in Todtmoos stellt alle bisherigen Rekorde in den Schatten.",
+    "body": [
+     {
+      "h": "Naturwunder im Südschwarzwald"
+     },
+     {
+      "p": "Der Schwarzwald ist weltweit für seine dichten Wälder bekannt, doch nun gibt es ein ganz besonderes Natur-Spektakel zu bestaunen: In der Gemeinde Todtmoos steht offiziell die höchste Tanne Baden-Württembergs. Mit ihren gewaltigen Ausmaßen überragt der Baumriese alle anderen Nadelbäume des Landes und lockt bereits zahlreiche Wanderer und Naturbegeisterte in das Waldgebiet."
+     },
+     {
+      "h": "Exakte Vermessung bestätigt den Rekord"
+     },
+     {
+      "p": "Dank präziser forstwirtschaftlicher Messtechnik steht das Rekordergebnis zweifelsfrei fest. Forstexperten ermittelten die genaue Höhe und die beachtliche Stammdicke der Tanne. Der Baum profitierte über Jahrzehnte hinweg von idealen Bodenbedingungen, ausreichend Niederschlag und einem geschützten Standort im Tal, der ihn vor schweren Sturmschäden bewahrte."
+     },
+     {
+      "h": "Ausflugsziel für Abenteurer"
+     },
+     {
+      "p": "Für Familien und Jugendliche aus der Region ist der Baum ein perfektes Ziel für eine Entdeckertour am Wochenende. Der Rekordbaum zeigt eindrucksvoll, welche Kraft in der heimischen Natur steckt, wenn Wälder nachhaltig gepflegt und geschützt werden. Wer den Riesen aus nächster Nähe betrachtet, spürt schnell die Ehrfurcht vor der jahrzehntelangen Wachstumsgeschichte."
+     }
+    ],
+    "sources": [
+     "Südkurier"
+    ],
+    "team": "Schwarzwald",
+    "ask": "Was beeindruckt dich an alten Rekordbäumen am meisten: ihr Alter oder ihre enorme Höhe?",
+    "quiz": [
+     {
+      "q": "In welchem Ort im Schwarzwald steht die Rekord-Tanne?",
+      "o": [
+       "Todtmoos",
+       "Titisee",
+       "Triberg"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Welche Baumart sicherte sich den Landesrekord?",
+      "o": [
+       "Eiche",
+       "Tanne",
+       "Buche"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Translate into English: 'Ein sehr hoher Baum.'",
+      "o": [
+       "A small river.",
+       "A fast runner.",
+       "A very tall tree."
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Eine normale Tanne ist 25 Meter hoch, ein XXL-Baum misst 65 Meter. Wie groß ist die Differenz?",
+      "o": [
+       "40 Meter",
+       "35 Meter",
+       "45 Meter"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "gigant-im-schwarzwald-xxl-tanne-knackt-alle-rekorde",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Schwarzwald_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png/960px-Schwarzwald_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png",
+     "author": "Thoroe",
+     "license": "CC BY-SA 3.0",
+     "file": "Schwarzwald_-_Deutsche_Mittelgebirge,_Serie_A-de.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Schwarzwald_-_Deutsche_Mittelgebirge,_Serie_A-de.png",
+     "portrait": true,
+     "subject": "Schwarzwald"
+    }
+   }
+  ],
+  "games": [
+   {
+    "kicker": "Games-News",
+    "title": "Winterfest ist da: Fortnite rollt Version 44.10 aus",
+    "teaser": "Die Server laufen wieder und die Schneeballschlachten können beginnen: Mit Version 44.10 startet Fortnite pünktlich in das alljährliche Winterfest.",
+    "body": [
+     {
+      "h": "Rückkehr nach der Serverpause"
+     },
+     {
+      "p": "Nach planmäßigen Wartungsarbeiten meldeten die Entwickler grünes Licht: Die [[Server]] sind wieder online und das traditionelle Winterfest ist gestartet. Für Millionen Spieler auf der ganzen Welt bedeutet das [[Update]] auf Version 44.10 eine festlich dekorierte Insel, thematische Herausforderungen und frischen Wind im Gameplay."
+     },
+     {
+      "h": "Taktische Anpassungen im Schnee"
+     },
+     {
+      "p": "Wie gewohnt bringt ein Versionssprung offizielle [[Patch Notes]] mit sich, die Anpassungen an der Spielbalance dokumentieren. Im klassischen [[Battle Royale]] sorgen winterliche Elemente für neue dynamische Spielzüge: Rutschige Eisflächen verändern das Movement, während Schneelandschaften neue Deckungsmöglichkeiten bieten. Wer sich taktisch klug in der [[Zone]] positioniert, nutzt die veränderte Sichtlinie zu seinem Vorteil."
+     },
+     {
+      "h": "Gemeinsam aus der Lobby starten"
+     },
+     {
+      "p": "Neben optischen Neuerungen steht das Winterfest vor allem für Teamplay. Direkt aus der [[Lobby]] heraus können Squads in zeitlich begrenzte Modi springen. Solch ein saisonales [[Live-Event]] erfordert eingespielte Rotationen und blitzschnelle Absprachen, um unter den veränderten Bedingungen die entscheidenden Runden für sich zu entscheiden."
+     }
+    ],
+    "sources": [
+     "GamePro",
+     "Mein-MMO"
+    ],
+    "team": "Fortnite",
+    "ask": "Welche Winter-Features machen dir in Fortnite am meisten Spaß: die Eis-Mechaniken oder spezielle Schneeball-Gegenstände?",
+    "quiz": [
+     {
+      "q": "Welche Versionsnummer brachte das Winterfest-Update auf die Server?",
+      "o": [
+       "Version 42.00",
+       "Version 44.10",
+       "Version 50.12"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Was verändern Eisflächen im Spielgeschehen laut Artikel?",
+      "o": [
+       "Sie senken die Lebenspunkte drastisch",
+       "Sie löschen das Inventar",
+       "Sie beeinflussen das Movement der Spielfiguren"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What falls from the sky in winter?",
+      "o": [
+       "Snow",
+       "Sand",
+       "Leaves"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn ein Patch von Version 44.00 auf 44.10 springt: Um wie viel Hundertstel erhöht sich die Versionsnummer?",
+      "o": [
+       "0,10",
+       "0,01",
+       "1,00"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "winterfest-ist-da-fortnite-rollt-version-44-10-aus",
+    "image": null
+   },
+   {
+    "kicker": "Profi-Tipp",
+    "title": "Brawl Stars: So dominierst du mit High-Speed-Brawlern",
+    "teaser": "Tempo ist die stärkste Waffe in Brawl Stars: Wer Charaktere wie Max oder Bibi effektiv steuern will, braucht perfekte Ausdauer, Reichweitenkontrolle und kühles Timing.",
+    "body": [
+     {
+      "h": "Geschwindigkeit als Schutzschild"
+     },
+     {
+      "p": "Schnelle Brawler leben von ständiger Bewegung. Anstatt stumpf nach vorne zu stürmen, nutzt du dein Grundtempo, um gegnerische Projektile ins Leere laufen zu lassen. Durch geschicktes [[Kite|Kiten]] hältst du Feinde exakt auf maximaler Distanz deiner eigenen Angriffe. Dadurch teilst du verlässlich Schaden aus, während die gegnerische Trefferfläche leer ausgeht."
+     },
+     {
+      "h": "Timing bei Gadget und Cooldown"
+     },
+     {
+      "p": "Ein häufiger Anfängerfehler ist das überhastete Aktivieren von Fähigkeiten. Ein defensives [[Gadget]] wie ein Sprint- oder Schildschub rettet dich nur, wenn du den [[Cooldown]] im Blick behältst. Zünde deine Hilfsmittel gezielt, um gefährlichen Flächenangriffen zu entkommen oder einen geschwächten Kontrahenten hinter einer Wand abzufangen."
+     },
+     {
+      "h": "Die richtige Starpower-Wahl"
+     },
+     {
+      "p": "Die passende [[Starpower]] entscheidet über deinen Spielstil. Wähle passive Boni, die dein Nachladetempo verbessern oder deine [[Hitbox]] absichern, wenn du aggressiv vorstößt. Sobald deine [[Ultimate]] geladen ist, zwingst du das gegnerische Team zum Rückzug und schaffst wertvollen Raum für deine Mitspieler."
+     }
+    ],
+    "sources": [
+     "games.gg"
+    ],
+    "team": "Brawl Stars",
+    "ask": "Welche Brawler-Klasse liegt dir mehr: pfeilschnelle Scharfschützen oder robuste Nahkämpfer?",
+    "quiz": [
+     {
+      "q": "Was bedeutet der Begriff 'Kiten' in schnellen Duellen?",
+      "o": [
+       "Den Gegner auf Distanz halten und im Rückzug attackieren",
+       "Sich dauerhaft im Busch verstecken",
+       "Das Spiel neu starten"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Worauf sollte man beim Einsatz eines Gadgets laut Guide besonders achten?",
+      "o": [
+       "Auf die Internetverbindung",
+       "Auf den Cooldown und den richtigen Moment",
+       "Dass alle Teamkameraden dasselbe Gadget nutzen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which word describes a very fast character?",
+      "o": [
+       "Slow",
+       "Quick",
+       "Heavy"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Gadget hat eine Abklingzeit von 15 Sekunden. Wie oft kann es theoretisch in genau 60 Sekunden maximal ausgelöst werden (ohne Startverzögerung)?",
+      "o": [
+       "2 Mal",
+       "3 Mal",
+       "5 Mal"
+      ],
+      "a": 2,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "brawl-stars-so-dominierst-du-mit-high-speed-brawlern",
+    "image": null
+   },
+   {
+    "kicker": "Rekord",
+    "title": "19 Millionen Fans: Drake pulverisiert Zuschauer-Rekorde in Fortnite",
+    "teaser": "Gigantische Zahlen im virtuellen Stadion: US-Rapper Drake lockte unfassbare 19 Millionen Fans gleichzeitig zu seinem virtuellen Auftritt in Fortnite.",
+    "body": [
+     {
+      "h": "Historischer Ansturm auf die Server"
+     },
+     {
+      "p": "Virtuelle Events haben in den vergangenen Jahren immer wieder Rekorde gebrochen, doch diese Marke setzt neue Maßstäbe: Ganze 19 Millionen Fans verfolgten den Auftritt von Weltstar Drake live im Spiel. Trotz anhaltender Differenzen mit seiner Plattenfirma feierte der Musiker damit einen Meilenstein der digitalen Popkultur."
+     },
+     {
+      "h": "Extreme Belastungsprobe für das Netzwerk"
+     },
+     {
+      "p": "Damit ein derartiges Spektakel ohne Spielabbrüche über die Bühne geht, muss die [[Server-Kapazität]] bis an das absolute Limit optimiert werden. Millionen Spieler steuern zeitgleich ihren eigenen [[Avatar]] über die Konzertbühne. Jeder Tastendruck, jeder Soundeffekt und jede visuelle Animation muss synchron übertragen werden, damit das Erlebnis flüssig bleibt."
+     },
+     {
+      "h": "Die wachsende Macht digitaler Welten"
+     },
+     {
+      "p": "Der Rekord beweist eindrucksvoll, wie stark Gaming-Plattformen zu digitalen Kulturzentren werden. Nicht nur klassische E-Sport-Turniere oder ein kompetitiver [[Stream]] fesseln das Publikum, sondern gemeinsame Erlebnisse der gesamten [[Gaming-Community]]. Fortnite behauptet damit seinen Spitzenplatz als interaktive Bühne für globale Großevents."
+     }
+    ],
+    "sources": [
+     "WELT"
+    ],
+    "team": "Fortnite",
+    "ask": "Guckst du dir Konzerte und Shows lieber live im echten Leben an oder als digitales In-Game-Event?",
+    "quiz": [
+     {
+      "q": "Wie viele Fans verfolgten Drakes Auftritt in Fortnite?",
+      "o": [
+       "10 Millionen",
+       "15 Millionen",
+       "19 Millionen"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Was war laut Artikel technisch besonders anspruchsvoll an der Show?",
+      "o": [
+       "Die Server-Kapazität und Synchronisation für Millionen Avatare",
+       "Das Schneiden von Musikvideos",
+       "Das Programmieren einer neuen Konsole"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for a huge music show?",
+      "o": [
+       "Match",
+       "Concert",
+       "Race"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn 19 Millionen Fans zusahen und zuvor ein Rekord bei 12 Millionen lag: Wie groß ist der Zuwachs?",
+      "o": [
+       "7 Millionen",
+       "6 Millionen",
+       "8 Millionen"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "19-millionen-fans-drake-pulverisiert-zuschauer-rekorde-in-fo",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Drake_July_2016.jpg",
+     "author": "The Come Up Show",
+     "license": "CC BY 2.0",
+     "file": "Drake_July_2016.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Drake_July_2016.jpg",
+     "portrait": true,
+     "subject": "Drake (Rapper)"
+    }
+   }
+  ],
+  "satire": [
+   {
+    "id": "historischer-meilenstein-borussia-monchengladbach-plant-ries",
+    "kind": "satire",
+    "kicker": "SATIRE",
+    "label": "Satire: alles erfunden",
+    "title": "Historischer Meilenstein: Borussia Mönchengladbach plant Riesenparty für 100. Spieltag als Tabellenletzter",
+    "teaser": "Statt Abstiegspanik herrscht am Niederrhein Feststimmung: Borussia Mönchengladbach will das drohende Jubiläum am Tabellenende mit einer Gala und Sondertrikots zelebrieren.",
+    "body": [
+     {
+      "p": "Große Zahlen verlangen nach großen Feiern. Weil Borussia Mönchengladbach zum 99. Mal in der Vereinsgeschichte auf dem 18. Tabellenplatz übernachten musste, laufen im Stadion nun die Vorbereitungen für das ganz große Fest. Sobald das Team noch eine weitere Runde ganz unten verbringt, ist die magische Marke von 100 Spieltagen als Schlusslicht geknackt – ein Rekord, den der Klub keinesfalls sang- und klanglos verstreichen lassen will."
+     },
+     {
+      "p": "„Andere Vereine verfallen in Hektik, wenn sie ganz unten stehen, aber wir setzen auf Vereinstreue zum Tabellenkeller“, erklärte ein Sprecher der Gladbacher Marketing-Abteilung auf Anfrage. Für das historische Ereignis sei bereits ein umfangreiches Programm ausgearbeitet worden. Neben einem exklusiven Sondertrikot mit aufgedruckter Roter Laterne sei ein Fanschal mit der Aufschrift „100 Spieltage Kellerkind – Aus Tradition standhaft“ in Produktion gegangen."
+     },
+     {
+      "p": "Auch im Stadion selbst plant der Verein Neuerungen für den Festtag. Die VIP-Lounges werden für das Wochenende symbolisch in den Heizungskeller verlegt, und im Fanshop gibt es Rabatt auf alle Artikel, die ganz unten im Regal liegen. Ein Autokorso durch die Stadt ist ebenfalls angedacht – allerdings strikt entlang der geografisch tiefsten Straßen Mönchengladbachs."
+     },
+     {
+      "p": "Einen kleinen Haken gibt es allerdings noch: Sollte die Mannschaft am kommenden Spieltag versehentlich gewinnen und auf Platz 17 klettern, müsste die gesamte Feier verschoben werden. Bei den Verantwortlichen rechnet man mit diesem Pannen-Szenario jedoch vorsichtshalber nicht."
+     },
+     {
+      "h": "Was ist wirklich dran?"
+     },
+     {
+      "p": "Borussia Mönchengladbach belegte in der Bundesliga zum 99. Mal in der Klubgeschichte den letzten Tabellenplatz. Vor dem Traditionsverein standen in diesem unrühmlichen historischen Ranking nur wenige andere Klubs, weshalb Sportmedien vor einem traurigen Jubiläum warnten. Borussia kämpft in der Liga um wichtige Punkte, um den 100. Spieltag auf Rang 18 abzuwenden."
+     }
+    ],
+    "minutes": 2,
+    "words": 267,
+    "sources": [
+     "kicker"
+    ],
+    "team": null,
+    "target": "Borussia Mönchengladbach",
+    "image": null,
+    "ask": "Woran hast du gemerkt, dass das erfunden ist?",
+    "quiz": [
+     {
+      "q": "Woran merkt man sofort, dass diese Meldung frei erfunden ist?",
+      "o": [
+       "Kein echter Fußballklub würde eine Feier veranstalten, weil er 100-mal Tabellenletzter war.",
+       "Borussia Mönchengladbach war in Wahrheit noch nie in der Bundesliga.",
+       "Im Fußball gibt es überhaupt keine Tabellenplätze."
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ist der reale Hintergrund dieses Berichts?",
+      "o": [
+       "Gladbach stand historisch gesehen zum 99. Mal auf dem letzten Bundesliga-Platz.",
+       "Gladbach hat gerade zum 100. Mal die deutsche Meisterschaft gewonnen.",
+       "Gladbach hat ein neues Stadion gebaut, das komplett unter der Erde liegt."
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ]
+ }
+}
