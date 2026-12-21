@@ -1,0 +1,1755 @@
+{
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T11:32:46.147Z",
+ "name": "Matchday",
+ "glossary": {
+  "Positionsspiel": {
+   "en": "positional play",
+   "ex": [
+    "...flawless positional play through the middle...",
+    "...breaking down the lines with disciplined positional play..."
+   ]
+  },
+  "Mittelfeldpressing": {
+   "en": "mid-block press",
+   "ex": [
+    "...stepping up in a compact mid-block press...",
+    "...caught off guard by that intense mid-block press..."
+   ]
+  },
+  "Passwege": {
+   "en": "passing lanes",
+   "ex": [
+    "...shutting down those passing lanes quickly...",
+    "...finding the space between tight passing lanes..."
+   ]
+  },
+  "Spielmacher": {
+   "en": "playmaker",
+   "ex": [
+    "...the gifted playmaker orchestrates the attack...",
+    "...picked out cleanly by their star playmaker..."
+   ]
+  },
+  "Restverteidigung": {
+   "en": "rest defense",
+   "ex": [
+    "...caught without adequate rest defense on the break...",
+    "...solid rest defense prevents any counterattack..."
+   ]
+  },
+  "Absicherung": {
+   "en": "defensive cover",
+   "ex": [
+    "...providing essential defensive cover behind the ball...",
+    "...lacking defensive cover when the full back pushed high..."
+   ]
+  },
+  "Umschaltspiel": {
+   "en": "transition play",
+   "ex": [
+    "...devastating transition play punished the mistake...",
+    "...struggling to control their opponent's rapid transition play..."
+   ]
+  },
+  "Innenverteidiger": {
+   "en": "center back",
+   "ex": [
+    "...the center back clears the danger with a towering header...",
+    "...great recovery tackle by the French center back..."
+   ]
+  },
+  "Zweikampf": {
+   "en": "duel",
+   "ex": [
+    "...he wins the physical duel inside the penalty box...",
+    "...strong duel on the ground keeps the play alive..."
+   ]
+  },
+  "Stellungsspiel": {
+   "en": "positioning",
+   "ex": [
+    "...superb defensive positioning cuts off the passing lane...",
+    "...flawless positioning denies any counter opportunity..."
+   ]
+  },
+  "Mittelfeld": {
+   "en": "midfield",
+   "ex": [
+    "...they dominate the midfield battle right from kickoff...",
+    "...quick turnover forced in the middle of the park..."
+   ]
+  },
+  "Doppelsechs": {
+   "en": "double pivot",
+   "ex": [
+    "...operating in a double pivot to protect the back line...",
+    "...the double pivot controls the tempo cleanly..."
+   ]
+  },
+  "Rekordmeister": {
+   "en": "record champions",
+   "ex": [
+    "...the German record champions push forward again...",
+    "...another routine home victory for the record champions..."
+   ]
+  },
+  "Strafstoß": {
+   "en": "penalty kick",
+   "ex": [
+    "...he steps up to take the crucial penalty kick...",
+    "...the referee points directly to the spot for a penalty kick..."
+   ]
+  },
+  "Flügel": {
+   "en": "wing",
+   "ex": [
+    "...flying down the right wing at blistering pace...",
+    "...dangerous low cross whipped in from the wing..."
+   ]
+  },
+  "Gegenstoß": {
+   "en": "counterattack",
+   "ex": [
+    "...launching a devastating counterattack in seconds...",
+    "...caught out of position by a rapid counterattack..."
+   ]
+  },
+  "Tiefpunkt": {
+   "en": "low point",
+   "ex": [
+    "...a new low point in their disappointing season...",
+    "...trying to bounce back from an absolute low point..."
+   ]
+  },
+  "Zuordnung": {
+   "en": "marking",
+   "ex": [
+    "...poor zonal marking leaves the striker wide open...",
+    "...disciplined man marking pays off inside the box..."
+   ]
+  },
+  "Schlusslicht": {
+   "en": "bottom team",
+   "ex": [
+    "...the bottom team searches desperately for points...",
+    "...a massive upset orchestrated by the league's bottom team..."
+   ]
+  },
+  "Strafraum": {
+   "en": "penalty area",
+   "ex": [
+    "...he creates pure chaos inside the penalty area...",
+    "...clearing the ball away from the danger in the penalty area..."
+   ]
+  },
+  "Vorlage": {
+   "en": "assist",
+   "ex": [
+    "...picks up a gorgeous assist on the third goal...",
+    "...an inch-perfect pass leads directly to the assist..."
+   ]
+  },
+  "Doppelpack": {
+   "en": "brace",
+   "ex": [
+    "...he seals his brace with a clinical strike...",
+    "...celebrating a brilliant birthday brace in style..."
+   ]
+  },
+  "Abwehrkette": {
+   "en": "back line",
+   "ex": [
+    "...splitting the back line with one through ball...",
+    "...the compact back line holds firm under pressure..."
+   ]
+  },
+  "Ballbesitz": {
+   "en": "possession",
+   "ex": [
+    "...controlling long spells of comfortable possession...",
+    "...turning sterile possession into a dangerous attack..."
+   ]
+  },
+  "Viertelfinale": {
+   "en": "quarterfinal",
+   "ex": [
+    "...reaching the quarterfinal in dramatic fashion...",
+    "...a massive clash in the quarterfinal stage..."
+   ]
+  },
+  "Härtetest": {
+   "en": "acid test",
+   "ex": [
+    "...facing an early acid test tonight...",
+    "...this match is a genuine acid test for the squad..."
+   ]
+  },
+  "Viererkette": {
+   "en": "back four",
+   "ex": [
+    "...stepping up the back four in unison...",
+    "...caught flat-footed in the back four..."
+   ]
+  },
+  "Endrunde": {
+   "en": "final tournament",
+   "ex": [
+    "...booking their ticket to the final tournament...",
+    "...massive expectations entering the final tournament..."
+   ]
+  },
+  "Angriffsfußball": {
+   "en": "attacking soccer",
+   "ex": [
+    "...committed to fearless attacking soccer...",
+    "...rewarded for their proactive attacking soccer..."
+   ]
+  },
+  "Defensivreihe": {
+   "en": "defensive line",
+   "ex": [
+    "...breaching the high defensive line...",
+    "...organizing the defensive line after a turnover..."
+   ]
+  },
+  "Kompaktheit": {
+   "en": "compactness",
+   "ex": [
+    "...losing defensive compactness in the middle...",
+    "...showing tremendous compactness under pressure..."
+   ]
+  },
+  "Flügelspiel": {
+   "en": "wing play",
+   "ex": [
+    "...stretching the field with rapid wing play...",
+    "...dangerous wing play on both sides..."
+   ]
+  },
+  "Sechzehner": {
+   "en": "penalty area",
+   "ex": [
+    "...causing chaos inside the penalty area...",
+    "...scrambling clear from the penalty area..."
+   ]
+  },
+  "Standardsituationen": {
+   "en": "set pieces",
+   "ex": [
+    "...extremely threatening from set pieces...",
+    "...conceding too many easy set pieces..."
+   ]
+  },
+  "Gegenpressing": {
+   "en": "counter-pressing",
+   "ex": [
+    "...winning the ball back with relentless counter-pressing...",
+    "...caught out by aggressive counter-pressing..."
+   ]
+  },
+  "Flankenspiel": {
+   "en": "crossing play",
+   "ex": [
+    "...stretching the defense through pinpoint crossing play...",
+    "...relying on dangerous crossing play from the wings..."
+   ]
+  },
+  "Zweikampfführung": {
+   "en": "tackling",
+   "ex": [
+    "...dominating the midfield with solid tackling...",
+    "...flawless tackling inside the box..."
+   ]
+  },
+  "Halbzeitpause": {
+   "en": "halftime break",
+   "ex": [
+    "...heading into the halftime break with a lead...",
+    "...tactical adjustments made during the halftime break..."
+   ]
+  },
+  "Abwehr": {
+   "en": "defense",
+   "ex": [
+    "...cutting straight through the opponent's defense...",
+    "...standing tall in a resolute defense..."
+   ]
+  },
+  "Katalaninnen": {
+   "en": "Catalans",
+   "ex": [
+    "...a bitter defeat for the Catalans tonight...",
+    "...the Catalans pushing forward in search of an equalizer..."
+   ]
+  },
+  "Passspiel": {
+   "en": "passing game",
+   "ex": [
+    "...impressive passing game by the home team...",
+    "...they control the tempo with crisp passing..."
+   ]
+  },
+  "Torchance": {
+   "en": "scoring chance",
+   "ex": [
+    "...great scoring chance right in front of goal...",
+    "...he misses a huge scoring chance..."
+   ]
+  },
+  "Keeper": {
+   "en": "goalkeeper",
+   "ex": [
+    "...the goalkeeper makes a brilliant save...",
+    "...straight into the hands of the keeper..."
+   ]
+  },
+  "Verteidiger": {
+   "en": "defender",
+   "ex": [
+    "...the defender tackles just in time...",
+    "...great clearance by the defender..."
+   ]
+  },
+  "Fußballteam": {
+   "en": "soccer team",
+   "ex": [
+    "...a strong performance by the soccer team...",
+    "...the soccer team celebrates their win..."
+   ]
+  },
+  "Defensive": {
+   "en": "defense",
+   "ex": [
+    "...a solid defense keeps a clean sheet...",
+    "...they break through the opponent's defense..."
+   ]
+  },
+  "Spielfeld": {
+   "en": "pitch",
+   "ex": [
+    "...the players walk onto the pitch...",
+    "...rain makes the pitch slippery..."
+   ]
+  },
+  "Heimspiel": {
+   "en": "home game",
+   "ex": [
+    "...the crowd cheers during this big home game...",
+    "...another victory in their home game..."
+   ]
+  },
+  "Stürmer": {
+   "en": "striker",
+   "ex": [
+    "...the striker shoots from long range...",
+    "...what a goal by the striker..."
+   ]
+  },
+  "Fankurve": {
+   "en": "supporters' stand",
+   "ex": [
+    "...loud chants coming from the supporters' stand...",
+    "...the supporters' stand goes crazy after the goal..."
+   ]
+  },
+  "Derby": {
+   "en": "derby match",
+   "ex": [
+    "...it is always intense in a derby match...",
+    "...a classic derby match with lots of drama..."
+   ]
+  },
+  "Cheftrainer": {
+   "en": "head coach",
+   "ex": [
+    "...the head coach gives instructions from the sideline...",
+    "...a bold tactical decision by the head coach..."
+   ]
+  },
+  "Sturm": {
+   "en": "attackers",
+   "ex": [
+    "...the attackers push forward quickly...",
+    "...great combination play in the attack..."
+   ]
+  },
+  "Rasen": {
+   "en": "grass pitch",
+   "ex": [
+    "...the ball rolls smoothly across the grass pitch...",
+    "...the grass pitch is in perfect condition..."
+   ]
+  },
+  "EA SPORTS FC": {
+   "en": "EA SPORTS FC",
+   "ex": [
+    "...dominating the pitch in EA SPORTS FC...",
+    "...climbing the competitive divisions..."
+   ]
+  },
+  "Dribbling": {
+   "en": "dribbling",
+   "ex": [
+    "...incredible dribbling past two defenders...",
+    "...keeping close control while dribbling..."
+   ]
+  },
+  "Halbraum": {
+   "en": "half-space",
+   "ex": [
+    "...exploiting the open half-space...",
+    "...slipping a pass through the half-space..."
+   ]
+  },
+  "Achtermacher": {
+   "en": "central attacking midfielder",
+   "ex": [
+    "...the central midfielder pushes up to shoot...",
+    "...arriving late on the edge of the box..."
+   ]
+  },
+  "Staffelung": {
+   "en": "defensive shape",
+   "ex": [
+    "...holding a compact defensive shape...",
+    "...the opponent lost their defensive shape..."
+   ]
+  },
+  "Rocket League": {
+   "en": "Rocket League",
+   "ex": [
+    "...high octane action in Rocket League...",
+    "...unbelievable aerial save in Rocket League..."
+   ]
+  },
+  "E-Sport": {
+   "en": "esports",
+   "ex": [
+    "...a massive crowd at the esports arena...",
+    "...professional esports athletes competing today..."
+   ]
+  },
+  "Rotation": {
+   "en": "rotation",
+   "ex": [
+    "...flawless defensive rotation keeps them safe...",
+    "...caught out of position after a bad rotation..."
+   ]
+  },
+  "Konter": {
+   "en": "counterattack",
+   "ex": [
+    "...lightning fast counterattack downfield...",
+    "...punishing the mistake with a counterattack..."
+   ]
+  },
+  "Luftkampf": {
+   "en": "aerial contest",
+   "ex": [
+    "...soaring high to win the aerial contest...",
+    "...timing the jump perfectly for the aerial contest..."
+   ]
+  },
+  "Doppelangriff": {
+   "en": "double commit",
+   "ex": [
+    "...disastrous double commit leaves the net open...",
+    "...avoiding the double commit with clear communication..."
+   ]
+  },
+  "Brawl Stars": {
+   "en": "Brawl Stars",
+   "ex": [
+    "...climbing the trophy road in Brawl Stars...",
+    "...intense tactical showdown in Brawl Stars..."
+   ]
+  },
+  "Zentrum": {
+   "en": "mid lane",
+   "ex": [
+    "...controlling the mid lane with long range fire...",
+    "...pushing forward through the mid lane..."
+   ]
+  },
+  "Lebensleiste": {
+   "en": "health bar",
+   "ex": [
+    "...watching the health bar drop rapidly...",
+    "...stepping back to regenerate the health bar..."
+   ]
+  },
+  "Wandbaustein": {
+   "en": "cover wall",
+   "ex": [
+    "...taking shelter behind the cover wall...",
+    "...breaking down the cover wall with a super..."
+   ]
+  },
+  "Pinching": {
+   "en": "pinching",
+   "ex": [
+    "...executing a textbook pinching maneuver...",
+    "...trapped by the pinching defense..."
+   ]
+  },
+  "Zonenverteidigung": {
+   "en": "zone control",
+   "ex": [
+    "...establishing dominant zone control...",
+    "...breaking through their zone control..."
+   ]
+  },
+  "Gasplanet": {
+   "en": "gas giant",
+   "ex": [
+    "Jupiter is the most massive gas giant in the entire solar system.",
+    "Scientists study the atmospheric storms on a distant gas giant."
+   ]
+  },
+  "Äquator": {
+   "en": "equator",
+   "ex": [
+    "Winds blow violently near the equator of the planet.",
+    "The rotation speed reaches its maximum at the equator."
+   ]
+  },
+  "Ringe": {
+   "en": "planetary rings",
+   "ex": [
+    "Stunning planetary rings circle around the distant world.",
+    "Debris forms bright planetary rings visible through binoculars."
+   ]
+  },
+  "Dichte": {
+   "en": "density",
+   "ex": [
+    "The low density allows the body to float in water.",
+    "Engineers calculate the average density of the material."
+   ]
+  },
+  "Titel": {
+   "en": "championship title",
+   "ex": [
+    "The striker lifted another championship title with pride.",
+    "They celebrated winning their first championship title."
+   ]
+  },
+  "Torjäger": {
+   "en": "goalscorer",
+   "ex": [
+    "The prolific goalscorer netted twice in the final.",
+    "Every top club searches for a reliable goalscorer."
+   ]
+  },
+  "Stadion": {
+   "en": "stadium",
+   "ex": [
+    "Thousands of fans gathered outside the stadium before kickoff.",
+    "The roaring stadium cheered every single goal."
+   ]
+  },
+  "Zuschauerrekord": {
+   "en": "attendance record",
+   "ex": [
+    "The historic match set a brand new attendance record.",
+    "Officials announced a broken attendance record tonight."
+   ]
+  }
+ },
+ "sections": {
+  "top": {
+   "kicker": "VfB Stuttgart",
+   "title": "Katerstimmung unterm Weihnachtsbaum: Freiburg schockt den VfB im Baden-Württemberg-Duell",
+   "teaser": "Ein extrem bitteres Jahresende für den VfB Stuttgart: Im prestigeträchtigen Baden-Württemberg-Duell kassieren die Schwaben beim SC Freiburg eine späte 1:2-Niederlage. Während der Sport-Club auf Rang zwei überwintert, reißt beim Vizemeister der Anschluss an die Königsklasse ab.",
+   "body": [
+    {
+     "h": "Der Schock in den Schlussminuten"
+    },
+    {
+     "p": "Die Enttäuschung stand Cheftrainer Sebastian Hoeneß und seinen Spielern nach dem Schlusspfiff tief ins Gesicht geschrieben. Mit leeren Blicken schlichen die Profis des VfB Stuttgart über den Rasen des Freiburger Stadions. Ausgerechnet im prestigeträchtigen Baden-Württemberg-Duell am 14. Spieltag, der letzten Bundesliga-Runde vor der kurzen Winterpause, kassierten die Schwaben einen schmerzhaften Nackenschlag. Durch das späte 1:2 gegen den badischen Nachbarn verabschiedet sich der VfB mit Katerstimmung in die Feiertage. Für die Stuttgarter war es ein extrem demoralisierender Ausgang einer Partie, die über weite Strecken auf Messers Schneide gestanden hatte."
+    },
+    {
+     "p": "Dabei hatte sich die Mannschaft von Sebastian Hoeneß fest vorgenommen, das Kalenderjahr 2026 mit einem Statement-Sieg abzuschließen. Doch am Ende jubelten die Gastgeber um Trainer Julian Schuster. Freiburgs Matchwinner Keisuke Goto hatte seinen großen Auftritt offenbar schon vor dem Anpfiff geahnt: Bei einem Kaffee-Date hatte der Offensivmann scherzhaft angekündigt, ein echter Derby-Typ zu sein – und ließ auf dem Platz Taten folgen. Freiburg nutzte eine defensive Unordnung der Stuttgarter in der Schlussphase eiskalt aus, belohnte sich für eine couragierte Leistung und schockte den Favoriten in den letzten Minuten."
+    },
+    {
+     "h": "Taktische Blockaden und verlorene Leichtigkeit"
+    },
+    {
+     "p": "Wer das Spiel über die volle Distanz analysierte, sah zwei völlig unterschiedliche taktische Grundordnungen aufeinandertreffen. Der VfB Stuttgart versuchte wie gewohnt, über ballbesitzorientiertes [[Positionsspiel]] und dominante Staffelung im Zentrum das Geschehen zu kontrollieren. Die Mittelfeldachse suchte immer wieder nach Lücken in den gegnerischen Ketten, doch Freiburgs Trainer Julian Schuster hatte seine Mannschaft exzellent eingestellt. Die Breisgauer zogen sich phasenweise in ein kompaktes [[Mittelfeldpressing]] zurück, machten die [[Passwege]] durch das Zentrum konsequent dicht und zwangen den VfB zu weiten Zirkulationen auf den Außenbahnen."
+    },
+    {
+     "p": "Sobald die Stuttgarter versuchten, Tempo aufzunehmen, unterband der Sport-Club die Vorstöße durch aggressives Zweikampfverhalten. Dem VfB fehlte in vielen Szenen schlichtweg die Leichtigkeit und die Passschärfe aus der vergangenen Spielzeit. Zwar gab es Lichtblicke wie Bilal El Khannouss, der in Abwesenheit anderer Routiniers mehr und mehr Verantwortung an sich riss, das Offensivspiel anzukurbeln versuchte und sich als spielstarker [[Spielmacher]] empfahl. Doch im letzten Angriffsdrittel verpufften viele Angriffe ohne klare Torabschlüsse. Die Freiburger Defensive umstellte die Stuttgarter Spitzen geschickt und verhinderte gefährliche Schnittstellenbälle."
+    },
+    {
+     "h": "Freiburg jubelt auf Rang zwei, Stuttgart verliert den Anschluss"
+    },
+    {
+     "p": "Die Konsequenzen dieses 14. Spieltags sind für beide Vereine gravierend, könnten aber gegensätzlicher kaum sein. Der SC Freiburg setzt seinen bemerkenswerten Höhenflug nahtlos fort. Nach dem direkten Einzug ins Achtelfinale der UEFA Conference League krönten die Breisgauer ihre englischen Wochen mit drei Punkten gegen den Nachbarn und überwintern sensationell auf dem zweiten Tabellenplatz. Für Julian Schuster ein Traumstart in seine Amtszeit, auch wenn sein überschwänglicher Jubel an der Seitenlinie vielleicht noch das eine oder andere private Nachspiel hat, wie er nach Abpfiff mit einem Augenzwinkern andeutete."
+    },
+    {
+     "p": "Beim VfB Stuttgart hingegen droht der Traum von der erneuten Qualifikation zur Champions League in weite Ferne zu rücken. Durch die Last-Minute-Niederlage verloren die Schwaben vorerst den direkten Anschluss an die begehrten Top-Vier-Plätze. Vor allem mental wiegt der Ausgang schwer: Bereits in den vergangenen Wochen hatte der Vizemeister mehrfach mit Problemen zu kämpfen, die Selbstverständlichkeit im eigenen Spiel ist spürbar verloren gegangen. Die Diskussionen rund um das Team und Kapitän Deniz Undav, der zuletzt in einer Formkrise steckte und den Trainer Hoeneß öffentlich schützen wollte, dürften in den kommenden Tagen kaum leiser werden."
+    },
+    {
+     "h": "Hausaufgaben für die Winterpause"
+    },
+    {
+     "p": "Für Hoeneß und seinen Trainerstab beginnt nun eine intensive Phase der Analyse. Wenn die Bundesliga im Januar wieder den Spielbetrieb aufnimmt, muss der VfB vor allem an seiner defensiven [[Restverteidigung]] und der defensiven [[Absicherung]] bei gegnerischen Umschaltmomenten arbeiten. In Freiburg geriet die Stuttgarter Hintermannschaft in den entscheidenden Phasen unter Druck, weil nach eigenen Ballverlusten das gegnerische [[Umschaltspiel]] nicht frühzeitig gestoppt werden konnte. Ein einziger unachtsamer Moment in der Rückwärtsbewegung reichte aus, um ein ganzes Spiel aus der Hand zu geben."
+    },
+    {
+     "p": "Die kurze Pause bis zum Wiederbeginn im neuen Jahr müssen die Schwaben nutzen, um den Kopf freizubekommen und die Akkus aufzuladen. Vorstandsboss Alexander Wehrle hatte zwar vor der Partie betont, dass der Verein wirtschaftlich nicht unter Druck stehe und keine Krise herrsche, doch die sportliche Tabelle lügt nicht. Um im neuen Jahr wieder an die europäischen Ränge heranzurücken, muss der VfB Stuttgart jene Zielstrebigkeit und Kaltschnäuzigkeit wiederfinden, die den Klub in den Vormonaten noch ausgezeichnet hatten."
+    }
+   ],
+   "sources": [
+    "kicker",
+    "sportschau.de",
+    "Stuttgarter Nachrichten"
+   ],
+   "team": "VfB Stuttgart",
+   "ask": "Glaubst du, dass der VfB Stuttgart nach der Winterpause noch die Champions-League-Plätze erreichen kann?",
+   "quiz": [
+    {
+     "q": "Wie endete das Baden-Württemberg-Duell am 14. Spieltag zwischen Freiburg und Stuttgart?",
+     "o": [
+      "2:1 für den SC Freiburg",
+      "1:1-Unentschieden",
+      "2:0 für den VfB Stuttgart"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Auf welchem Tabellenplatz überwintert der siegreiche SC Freiburg nach dem Erfolg?",
+     "o": [
+      "Platz 4",
+      "Platz 1",
+      "Platz 2"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which team won the match in Freiburg?",
+     "o": [
+      "VfB Stuttgart",
+      "SC Freiburg",
+      "Bayern Munich"
+     ],
+     "a": 1,
+     "tag": "English"
+    },
+    {
+     "q": "Eine Bundesliga-Saison hat 34 Spieltage. Wie viele Spieltage verbleiben nach dem 14. Spieltag noch im neuen Jahr?",
+     "o": [
+      "20 Spieltage",
+      "18 Spieltage",
+      "22 Spieltage"
+     ],
+     "a": 0,
+     "tag": "Rechnen"
+    }
+   ],
+   "kind": "football",
+   "id": "katerstimmung-unterm-weihnachtsbaum-freiburg-schockt-den-vfb",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sebastian_hoeness.jpg",
+    "author": "Jeollo von VfB-exklusiv.de",
+    "license": "CC BY 4.0",
+    "file": "Sebastian_hoeness.jpg",
+    "descUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_hoeness.jpg",
+    "portrait": true,
+    "subject": "Sebastian Hoeneß"
+   }
+  },
+  "news": [
+   {
+    "kicker": "FC Bayern München",
+    "title": "Kompany ist Persönlichkeit des Jahres – Upamecano glänzt als Fels in der Brandung",
+    "teaser": "Große Ehre für den Bayern-Trainer: Vincent Kompany wurde vom kicker zur Persönlichkeit des Jahres 2026 gewählt. Auf dem Rasen glänzt derweil Dayot Upamecano als unverzichtbarer Abwehrchef und Torschütze.",
+    "body": [
+     {
+      "h": "Trainer-Auszeichnung nach bewegtem Halbjahr"
+     },
+     {
+      "p": "Große Auszeichnung kurz vor dem Weihnachtsfest: Das Sportmagazin kicker hat Bayerns Cheftrainer Vincent Kompany zur Persönlichkeit des Jahres 2026 gekürt. Damit tritt der Belgier an der Säbener Straße in prominente Fußstapfen – im Vorjahr ging dieser Titel noch an Starstürmer Harry Kane. Die Ehrung unterstreicht, wie intensiv und prägend die vergangenen Monate für den Trainer waren, der die Münchner trotz personeller Rückschläge und immensen Drucks stabilisierte."
+     },
+     {
+      "h": "Upamecano führt Defensive und Offensive an"
+     },
+     {
+      "p": "Dass der FC Bayern das Kalenderjahr mit einem versöhnlichen Heimsieg gegen den SV Werder Bremen beendete und die Punkte im Meisterschaftsrennen einfuhr, lag maßgeblich an [[Innenverteidiger|Innenverteidigern]] wie Dayot Upamecano. Der französische Nationalspieler avancierte in den vergangenen Monaten zum absoluten Dauerbrenner im Abwehrzentrum. Gegen Bremen überzeugte er nicht nur durch sein resolutes [[Zweikampf|Zweikampfverhalten]] und starkes [[Stellungsspiel]], sondern trat auch selbst als Torschütze in Erscheinung. Folgerichtig belohnte ihn die Fachpresse mit einer Nominierung in die renommierte kicker-Elf des 14. Spieltags."
+     },
+     {
+      "h": "Taktische Flexibilität trotz personeller Engpässe"
+     },
+     {
+      "p": "Die Bayern mussten zum Jahresabschluss improvisieren. Weil neben Offensivkünstler Jamal Musiala kurzfristig auch Aleksandar Pavlovic passen musste, stellte Kompany das taktische Gerüst um. Nathaniel Brown rückte überraschend auf die Sechser-Position im defensiven [[Mittelfeld]] und interpretierte die Rolle als bewegliche Allzweckwaffe. Über die [[Doppelsechs]] gelang es den Münchnern, die Räume gegen Bremer Gegenstöße konsequent zuzustellen. Mit dieser taktischen Reife und der defensiven Stabilität um Upamecano geht der Rekordmeister in die kurze Winterpause, ehe im Januar die Jagd nach weiteren Titeln wieder Fahrt aufnimmt."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Glaubst du, dass Vincent Kompany den FC Bayern in dieser Saison zum Champions-League-Titel führen kann?",
+    "quiz": [
+     {
+      "q": "Wer wurde vor Vincent Kompany als kicker-Persönlichkeit des Jahres ausgezeichnet?",
+      "o": [
+       "Thomas Müller",
+       "Harry Kane",
+       "Manuel Neuer"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher Bayern-Spieler überzeugte gegen Bremen auf der ungewohnten Sechser-Position?",
+      "o": [
+       "Nathaniel Brown",
+       "Dayot Upamecano",
+       "Jonathan Tah"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Innenverteidiger'?",
+      "o": [
+       "striker",
+       "winger",
+       "center back"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Die Bundesliga absolvierte bis zur Winterpause 14 Spieltage einer Saison mit 34 Spieltagen. Wie viele Partien verbleiben noch im neuen Jahr?",
+      "o": [
+       "20",
+       "18",
+       "22"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "kompany-ist-personlichkeit-des-jahres-upamecano-glanzt-als-f",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_73.jpg/960px-FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_73.jpg",
+     "author": "Werner100359",
+     "license": "CC BY-SA 4.0",
+     "file": "FC_Red_Bull_Salzburg_gegen_Bayern_München_(2025-01-06_Testspiel)_73.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_73.jpg",
+     "portrait": true,
+     "subject": "Vincent Kompany"
+    }
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Arsenal triumphiert im 5-Tore-Krimi – Manchester United stürzt ans Tabellenende",
+    "teaser": "Spektakel im Emirates Stadium: Der FC Arsenal ringt Manchester United mit 3:2 nieder. Während die Gunners oben dranbleiben, verbringen die Red Devils die Festtage auf dem letzten Platz.",
+    "body": [
+     {
+      "h": "Fünf Treffer und pure Leidenschaft in London"
+     },
+     {
+      "p": "Die englische Premier League bot am 16. Spieltag beste Unterhaltung, endete für einen traditionsreichen Spitzenklub jedoch im Desaster. Der FC Arsenal empfing Manchester United im Emirates Stadium und setzte sich in einer hochdramatischen Auseinandersetzung mit 3:2 durch. Für die Mannschaft von Mikel Arteta war es ein hart erkämpfter Erfolg, bei dem beide Angriffsreihen mit offenem Visier agierten. Manchester United hielt über weite Strecken dagegen, wackelte jedoch in den entscheidenden Phasen der defensiven Zuordnung."
+     },
+     {
+      "h": "Aufregung um Elfmeter und späte Tore"
+     },
+     {
+      "p": "Die Begegnung bot neben hohem Tempo auch hitzige Diskussionen. Im Fokus stand unter anderem ein umstrittener [[Strafstoß]], der den Gästen aus Manchester zugesprochen wurde und auf den Rängen für Unmut sorgte. Selbst ehemalige Klub-Legenden stritten nach dem Abpfiff im TV-Studio darüber, ob die Schiedsrichterentscheidung vertretbar gewesen sei. United nutzte die Gelegenheit vom Kreidepunkt zwar, doch Arsenal zeigte sich unbeeindruckt, erhöhte den Druck über die Flügel und schlug im zweiten Durchgang eiskalt zurück."
+     },
+     {
+      "h": "United verbringt Weihnachten als Schlusslicht"
+     },
+     {
+      "p": "Während die Gunners durch die drei Zähler den Anschluss an die absolute Tabellenspitze wahren, bedeutet die Pleite für Manchester United den sportlichen Tiefpunkt. Der Traditionsklub stürzt durch das 2:3 auf Rang 20 ab und geht tatsächlich als „Weihnachts-Schlusslicht“ der Premier League in die verbleibenden Feiertagsspiele. Die Abwehrprobleme und individuelle Unkonzentriertheiten wurden im Duell mit Arsenal gnadenlos bestraft – eine schwere Hypothek für die kommenden Aufgaben im neuen Jahr."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "sportschau.de",
+     "SPORT1",
+     "FAZ"
+    ],
+    "team": "FC Arsenal",
+    "ask": "Glaubst du, Manchester United kann den Abstiegskampf schnell hinter sich lassen?",
+    "quiz": [
+     {
+      "q": "Wie endete das Prestigeduell zwischen Arsenal und Manchester United?",
+      "o": [
+       "2:1",
+       "3:2",
+       "4:0"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Auf welchem Tabellenplatz überwintert Manchester United nach der Niederlage?",
+      "o": [
+       "Auf dem letzten Platz (Rang 20)",
+       "Auf Rang 15",
+       "Auf Rang 10"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Strafstoß'?",
+      "o": [
+       "corner kick",
+       "throw-in",
+       "penalty kick"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Im Spiel fielen insgesamt 5 Tore. Wie viele Tore erzielte Manchester United, wenn Arsenal 3 Treffer markierte?",
+      "o": [
+       "1",
+       "2",
+       "3"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "arsenal-triumphiert-im-5-tore-krimi-manchester-united-sturzt",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/London_Emirates_Stadium_arsenal.jpg/960px-London_Emirates_Stadium_arsenal.jpg",
+     "author": "Arne Müseler",
+     "license": "CC BY-SA 3.0 de",
+     "file": "London_Emirates_Stadium_arsenal.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg",
+     "portrait": false,
+     "subject": "Emirates Stadium"
+    }
+   },
+   {
+    "kicker": "La Liga",
+    "title": "Mbappé-Show am Geburtstag: Real Madrid siegt souverän in Galicien",
+    "teaser": "Besser kann man seinen 28. Geburtstag nicht feiern: Kylian Mbappé führt Real Madrid mit zwei Treffern und einer Vorlage zu einem klaren 3:0 bei Deportivo La Coruña.",
+    "body": [
+     {
+      "h": "Geburtstagskind glänzt von Beginn an"
+     },
+     {
+      "p": "Kylian Mbappé hat sich an seinem 28. Geburtstag selbst das schönste Geschenk gemacht. Im Auswärtsspiel bei Deportivo La Coruña war der französische Ausnahmestürmer der überragende Mann auf dem Platz. Real Madrid reiste mit der klaren Aufgabe nach Galicien, den zweiten Tabellenplatz in La Liga abzusichern und Spitzenreiter FC Barcelona auf den Fersen zu bleiben. Mbappé stellte die Weichen frühzeitig auf Sieg, als er in der 20. Spielminute die galicische Abwehrkette mit einem dynamischen Antritt überwand und eiskalt zum 1:0 vollendete."
+     },
+     {
+      "h": "Bellingham setzt den Schlusspunkt"
+     },
+     {
+      "p": "Die Hausherren versuchten, durch aggressives Anlaufen und körperliche Präsenz im Mittelfeld dagegenzuhalten, fanden gegen die Passgenauigkeit der Königlichen jedoch kaum Zugriff. Madrid kontrollierte den Spielrhythmus und schlug im richtigen Moment erneut zu: Mbappé schnürte seinen persönlichen Doppelpack und demonstrierte seine enorme Klasse im gegnerischen [[Strafraum]]. Damit war sein Arbeitstag aber noch nicht beendet. In der 78. Minute bediente der Geburtstagskind per [[Vorlage]] seinen englischen Teamkollegen Jude Bellingham, der überlegt zum 3:0-Endstand einschob."
+     },
+     {
+      "h": "Zweikampf um die Meisterschaft bleibt heiß"
+     },
+     {
+      "p": "Mit diesem deutlichen Auswärtserfolg untermauern die Madrilenen ihren zweiten Tabellenplatz. Der Abstand zum FC Barcelona, der seine Tabellenführung am Wochenende ebenfalls behauptete, bleibt denkbar knapp. Für Real-Trainer Carlo Ancelotti lieferte die Partie wichtige Erkenntnisse: Die Offensive harmoniert prächtig, und die Balance zwischen schnellem Umschaltspiel und geduldigem Ballbesitz stimmt. Mit einem formstarken Mbappé ist Real für die zweite Saisonhälfte bestens gerüstet."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "sportschau.de"
+    ],
+    "team": "Real Madrid",
+    "ask": "Ist Kylian Mbappé für dich im Moment der beste Stürmer der Welt?",
+    "quiz": [
+     {
+      "q": "Welchen Geburtstag feierte Kylian Mbappé am Tag des Sieges gegen La Coruña?",
+      "o": [
+       "Seinen 26. Geburtstag",
+       "Seinen 27. Geburtstag",
+       "Seinen 28. Geburtstag"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Wer erzielte nach Vorlage von Mbappé in der 78. Minute das Tor zum 0:3?",
+      "o": [
+       "Jude Bellingham",
+       "Vinícius Júnior",
+       "Rodrygo"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Vorlage' in soccer?",
+      "o": [
+       "header",
+       "assist",
+       "save"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "In welcher Minute erzielte Bellingham das Tor zum 0:3, wenn Mbappé in der 20. Minute traf und der Treffer 58 Minuten später fiel?",
+      "o": [
+       "In der 78. Minute",
+       "In der 75. Minute",
+       "In der 82. Minute"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "mbappe-show-am-geburtstag-real-madrid-siegt-souveran-in-gali",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Kylian_Mbappe_-_France_v_Senegal_-_16_June_2026.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Kylian_Mbappe_-_France_v_Senegal_-_16_June_2026.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_-_France_v_Senegal_-_16_June_2026.jpg",
+     "portrait": true,
+     "subject": "Kylian Mbappé"
+    }
+   },
+   {
+    "kicker": "DFB-Team",
+    "title": "Klopps EM-Fahrplan nimmt Form an: Dortmund wird zur Festung",
+    "teaser": "Bundestrainer Jürgen Klopp bereitet die Nationalelf auf das Nations-League-Viertelfinale vor. Das Rückspiel gegen Belgien steigt im Signal Iduna Park – und entscheidet zugleich über den Startplatz in der EM-Qualifikation.",
+    "body": [
+     {
+      "h": "Viertelfinal-Kracher gegen Belgien in Dortmund"
+     },
+     {
+      "p": "Für Bundestrainer Jürgen Klopp und das DFB-Team steht das erste große Zwischenziel im neuen Kalenderjahr fest: Das Rückspiel im [[Viertelfinale]] der Nations League gegen Belgien wird am 28. März in Dortmund ausgetragen. Die stimmungsgewaltige Kulisse soll der Nationalmannschaft Rückenwind geben, um den Sprung ins Final Four perfekt zu machen. Gleichzeitig dient dieser [[Härtetest]] als Standortbestimmung gegen einen hochkarätigen europäischen Konkurrenten."
+     },
+     {
+      "h": "Verzwickte Auslosung für die Europameisterschaft 2028"
+     },
+     {
+      "p": "Die Bedeutung des Duells mit den Belgiern geht jedoch weit über den reinen Wettbewerb der Nations League hinaus. Bei der Auslosung der Qualifikationsgruppen zur Europameisterschaft 2028 in Großbritannien und Irland landete Deutschland zwar als Gruppenkopf im besten Topf mit 54 teilnehmenden Nationen, doch der genaue Qualifikationsweg ist noch an die Frühlingsergebnisse gekoppelt. Zwei konkrete Gruppenszenarien liegen vor, unter anderem winkt ein emotionales Aufeinandertreffen mit der Türkei."
+     },
+     {
+      "p": "Erst wenn Ende März feststeht, ob Deutschland das Halbfinale der Nations League erreicht, wird klar, ob der Auftakt zur EM-Qualifikation im März 2027 in Georgien oder Aserbaidschan startet. Klopp betonte bereits, dass diese sportliche Verzahnung volle Konzentration erfordert. Ein Scheitern gegen Belgien würde sofortige Klarheit über die Fünfer- oder Sechsergruppe bringen, doch die Marschroute der sportlichen Leitung ist unmissverständlich auf Sieg programmiert."
+     },
+     {
+      "h": "Taktische Feinjustierung im Frühjahr"
+     },
+     {
+      "p": "Mit einem flexiblen [[Positionsspiel]] will Klopp die Mannschaft weiterentwickeln. Besondere Aufmerksamkeit gilt dabei verletzten Leistungsträgern wie Jamal Musiala, für den der Bundestrainer öffentlich Unterstützung zusicherte. Nach Phasen des Experimentierens fordert die Teamführung nun maximale Stabilität in der [[Viererkette]] und ein schnelles [[Umschaltspiel]], um vor heimischem Publikum von Beginn an Dominanz auszustrahlen."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "Deutschland",
+    "ask": "Glaubst du, dass Deutschland unter Jürgen Klopp wieder zu den Top-Favoriten bei der EM 2028 gehört?",
+    "quiz": [
+     {
+      "q": "Wo trägt die deutsche Nationalmannschaft das Nations-League-Rückspiel gegen Belgien aus?",
+      "o": [
+       "München",
+       "Dortmund",
+       "Berlin"
+      ],
+      "a": 1
+     },
+     {
+      "q": "An welchem Datum findet die Viertelfinal-Partie gegen Belgien statt?",
+      "o": [
+       "28. März",
+       "15. April",
+       "10. Juni"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which country is the host nation alongside Ireland for EURO 2028?",
+      "o": [
+       "Germany",
+       "France",
+       "Great Britain"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Insgesamt kämpfen 54 Teams um die EM-Tickets. Wenn 24 Teams die Endrunde erreichen, wie viele scheiden in der Qualifikation aus?",
+      "o": [
+       "28",
+       "30",
+       "32"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "klopps-em-fahrplan-nimmt-form-an-dortmund-wird-zur-festung",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/J%C3%BCrgen_Klopp%2C_Liverpool_vs._Chelsea%2C_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "author": "Mehdi Bolourian",
+     "license": "CC BY 4.0",
+     "file": "Jürgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "portrait": true,
+     "subject": "Jürgen Klopp"
+    }
+   },
+   {
+    "kicker": "Bundesliga",
+    "title": "Debakel in Köpenick: Hoffenheim fegt Thorups Unioner vom Platz",
+    "teaser": "Die TSG Hoffenheim feiert einen furiosen 5:1-Kantersieg beim 1. FC Union Berlin. Bei den Eisernen verschärft sich die Krise nach der dritten Niederlage unter Trainer Jess Thorup dramatisch.",
+    "body": [
+     {
+      "h": "Hoffenheims Offensivrausch im Stadion An der Alten Försterei"
+     },
+     {
+      "p": "Die TSG Hoffenheim hat den 14. Spieltag der Bundesliga mit einem echten Paukenschlag beschlossen. Bei den kriselnden Berlinern setzten sich die Kraichgauer dominant mit 5:1 durch. Während Hoffenheim an die starke Form aus dem Europapokal anknüpfte und mit variablem [[Angriffsfußball]] glänzte, taumelt Union Berlin ungebremst tiefer in den Tabellenkeller der Liga. Die Gäste nutzten eklatante Lücken in der gegnerischen [[Defensivreihe]] konsequent aus."
+     },
+     {
+      "h": "Thorups Fehlstart bei den Eisernen"
+     },
+     {
+      "p": "Für den neuen Berliner Chefcoach Jess Thorup gerät der Einstand zum Albtraum: Drei Pflichtspiele unter seiner Leitung brachten drei Niederlagen ein. Nach dem Schlusspfiff fand der Trainer ungewohnt harte Worte für seine Mannschaft. Er appellierte schonungslos an den Charakter der Profis und stellte klar, dass in dieser prekären Lage niemand von außen helfen könne, wenn nicht jeder Einzelne auf dem Rasen sein Herz in beide Hände nehme."
+     },
+     {
+      "p": "Union fehlte es im gesamten Spiel an der nötigen [[Kompaktheit]] im Mittelfeld und an Entschlossenheit in den Zweikämpfen. Die Gäste aus dem Kraichgau bestraften Ballverluste mit geradlinigem [[Flügelspiel]] und hoher Effizienz im gegnerischen [[Sechzehner]]. Hoffenheim belohnte sich für eine couragierte Vorstellung und sendete ein klares Signal an die Konkurrenz im Kampf um die internationalen Plätze."
+     },
+     {
+      "h": "Krisenstimmung vor den Feiertagen"
+     },
+     {
+      "p": "Während Hoffenheim mit viel Selbstvertrauen in die kurze Winterpause geht, stehen den Köpenickern ungemütliche Tage bevor. Der Abstiegskampf ist für den Hauptstadtklub zur bitteren Realität geworden. Um im neuen Jahr die Wende zu schaffen, wird Thorup vor allem an der defensiven Zuteilung bei gegnerischen [[Standardsituationen]] arbeiten müssen."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "SPORT1"
+    ],
+    "team": "TSG 1899 Hoffenheim",
+    "ask": "Glaubst du, dass Union Berlin mit Jess Thorup den Klassenerhalt in der Bundesliga schaffen kann?",
+    "quiz": [
+     {
+      "q": "Wie endete die Bundesliga-Begegnung zwischen Union Berlin und der TSG Hoffenheim?",
+      "o": [
+       "1:5",
+       "0:3",
+       "2:2"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wie viele Spiele verlor Union Berlin unter dem neuen Trainer Jess Thorup bisher in Serie?",
+      "o": [
+       "Fünf",
+       "Zwei",
+       "Drei"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English word for a high-scoring victory?",
+      "o": [
+       "draw",
+       "blowout win",
+       "relegation"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "In der Partie fielen insgesamt 6 Tore. Welchen Prozentsatz dieser Tore erzielte die TSG Hoffenheim (5 Tore)?",
+      "o": [
+       "Ca. 83,3 %",
+       "Ca. 75,0 %",
+       "Ca. 66,7 %"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "debakel-in-kopenick-hoffenheim-fegt-thorups-unioner-vom-plat",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Jess_Thorup%2C_Lens_-_La_Gantoise_%2821-7-2020%29.jpg/960px-Jess_Thorup%2C_Lens_-_La_Gantoise_%2821-7-2020%29.jpg",
+     "author": "Supporterhéninois",
+     "license": "CC0",
+     "file": "Jess_Thorup,_Lens_-_La_Gantoise_(21-7-2020).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Jess_Thorup,_Lens_-_La_Gantoise_(21-7-2020).jpg",
+     "portrait": true,
+     "subject": "Jess Thorup"
+    }
+   },
+   {
+    "kicker": "Frauen-Bundesliga",
+    "title": "Bühl-Gala gegen Barça und Transferwirbel: Bayern-Frauen setzen Maßstäbe",
+    "teaser": "Der FC Bayern München begeistert international mit einem Sieg gegen Champions-League-Sieger FC Barcelona. Präsident Herbert Hainer schiebt Abwerbeversuchen um Doppeltorschützin Klara Bühl energisch den Riegel vor.",
+    "body": [
+     {
+      "h": "Machtdemonstration gegen die Königinnen Europas"
+     },
+     {
+      "p": "Die Frauen des FC Bayern München haben auf europäischer Bühne ein sportliches Ausrufezeichen gesetzt. Mit einer furiosen ersten Halbzeit überrollte der deutsche Meister den amtierenden Titelträger FC Barcelona. Allen voran Klara Bühl glänzte mit einem Doppelpack und riss die gegnerische Abwehr immer wieder mit schnellen Antritten auf. Der Coup sorgte dafür, dass die Münchnerinnen ihre Spitzenposition festigten und den Einzug in die K.-o.-Runde vorzeitig absicherten."
+     },
+     {
+      "h": "Hainer spricht Machtwort bei Bühl"
+     },
+     {
+      "p": "Die spektakuläre Leistung weckte prompt Begehrlichkeiten beim spanischen Spitzenklub, doch Bayern-Präsident Herbert Hainer reagierte in der Halbzeitpause deutlich auf die anhaltenden Transfergerüchte. Er stellte klar, dass er keinen Grund sehe, weshalb die Nationalspielerin nach Barcelona wechseln sollte. Der FC Bayern biete sportlich und strukturell die besten Voraussetzungen, um die begehrteste Trophäe im Vereinsfußball zu gewinnen."
+     },
+     {
+      "p": "Der bayerische Erfolg beruht auf einem perfekt abgestimmten [[Gegenpressing]] und schnellem [[Flankenspiel]] über die Außenbahnen. Barcelona fand in den ersten 45 Minuten überhaupt kein Mittel gegen die physische Präsenz und die aggressive [[Zweikampfführung]] der Münchnerinnen. Erst in der Schlussphase der Gruppenphase drohte durch andere Konstellationen noch ein Rutschen aus den Top 4, doch das Selbstvertrauen der Mannschaft ist riesig."
+     },
+     {
+      "h": "Schwere Hürde im Viertelfinale droht"
+     },
+     {
+      "p": "Trotz des Triumphs über die Katalaninnen wartet in den Champions-League-Playoffs eine anspruchsvolle Aufgabe auf das Team. Durch die Auslosung steht fest, dass im Viertelfinale aller Voraussicht nach der FC Arsenal oder Paris Saint-Germain als Kontrahent wartet. Von einem leichten Gang will in München niemand sprechen, doch die Leistung gegen Barça beweist, dass der FC Bayern vor keinem Gegner in Europa zurückschrecken muss."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Können die Bayern-Frauen in dieser Saison die Champions League gewinnen?",
+    "quiz": [
+     {
+      "q": "Wer erzielte beim Champions-League-Auftritt gegen den FC Barcelona zwei Tore für den FC Bayern?",
+      "o": [
+       "Alexandra Popp",
+       "Klara Bühl",
+       "Amanda Ilestedt"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher Klub zeigte laut Medienberichten konkretes Interesse an einer Verpflichtung von Klara Bühl?",
+      "o": [
+       "FC Barcelona",
+       "VfL Wolfsburg",
+       "Real Madrid"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What does a player score when she nets two goals in a single match?",
+      "o": [
+       "a penalty",
+       "a clean sheet",
+       "a brace"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Sechs Monate vor der Frauen-WM 2027 in Brasilien wurden bereits 1.000.000 Tickets verkauft. Wie viele Tickets wurden durchschnittlich pro Monat abgesetzt?",
+      "o": [
+       "Ca. 166.667",
+       "Ca. 200.000",
+       "Ca. 125.000"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "buhl-gala-gegen-barca-und-transferwirbel-bayern-frauen-setze",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/2023-07-03_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6563_by_Stepro-2.jpg/960px-2023-07-03_Fussball%2C_Frauen%2C_Deutsche_Nationalmannschaft%2C_Media_Day_1DX_6563_by_Stepro-2.jpg",
+     "author": "Steffen Prößdorf",
+     "license": "CC BY-SA 4.0",
+     "file": "2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6563_by_Stepro-2.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:2023-07-03_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6563_by_Stepro-2.jpg",
+     "portrait": false,
+     "subject": "Klara Bühl"
+    }
+   }
+  ],
+  "transfers": [
+   {
+    "status": "FIX",
+    "title": "Zinchenko wechselt nach Belgien",
+    "text": "Der viermalige englische Meister Oleksandr Zinchenko schließt sich offiziell einem neuen Klub in Belgien an.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "HEISS",
+    "title": "Vertrags-Poker um Michael Olise",
+    "text": "Der FC Bayern befindet sich in Gesprächen mit Michael Olise, während Real Madrid und PSG die Situation genau beobachten.",
+    "source": "TZ"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Englisches Interesse an El Khannouss",
+    "text": "Beim VfB Stuttgart gibt es eine sehr heiße Spur aus der Premier League bezüglich Mittelfeldspieler Bilal El Khannouss.",
+    "source": "Fussball Europa"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "BVB jagt Sturm-Riesen",
+    "text": "Borussia Dortmund hat offenbar einen neuen hochgewachsenen Angreifer für die Offensive im Visier.",
+    "source": "Sport.de"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "FC Bayern an Premier-League-Star dran?",
+    "text": "Die Münchner sollen laut Medienberichten erneut einen Anlauf bei einem Topstar von Liverpool prüfen.",
+    "source": "SPORT1"
+   }
+  ],
+  "rekorde": [
+   {
+    "big": "3 WM-Titel",
+    "title": "Der unerreichte König des Fußballs",
+    "teaser": "Der brasilianische Ausnahmespieler Pelé holte als einziger Fußballer der Historie dreimal den Weltmeisterpokal.",
+    "body": [
+     {
+      "p": "Überall auf der Welt kennt man seinen Namen: Pelé. Der Angreifer, der mit bürgerlichem Namen Edson Arantes do Nascimento hieß, schaffte ein Kunststück, das bis heute keinem anderen Fußballer gelang. Er gewann mit der brasilianischen Nationalmannschaft gleich dreimal die Weltmeisterschaft – 1958 in Schweden, 1962 in Chile und 1970 in Mexiko. Bei seinem Debüt im Nationaltrikot war das Jahrhunderttalent gerade einmal 16 Jahre alt."
+     },
+     {
+      "p": "Auch auf Vereinsebene räumte der Brasilianer alles ab: In 17 Jahren beim FC Santos feierte er 26 nationale und internationale [[Titel]], darunter zweimal die Copa Libertadores und den Weltpokal. Pelé war als unbarmherziger [[Torjäger]] gefürchtet und erzielte in seiner Laufbahn unglaubliche 1303 Tore in 1392 Einsätzen. Über fünf Jahrzehnte hielt er mit 77 Länderspieltoren für die Seleção den nationalen Torrekord, bevor Neymar die Marke im September 2023 verbesserte."
+     }
+    ],
+    "ask": "Glaubst du, dass in der modernen Zeit jemals wieder ein Spieler dreimal die Weltmeisterschaft gewinnen kann?",
+    "quiz": [
+     {
+      "q": "In welchen Jahren gewann Pelé seine drei Weltmeistertitel?",
+      "o": [
+       "1954, 1958 und 1962",
+       "1958, 1962 und 1970",
+       "1962, 1970 und 1974"
+      ],
+      "a": 1
+     },
+     {
+      "q": "How many World Cup titles did Pelé win during his career?",
+      "o": [
+       "Three",
+       "Five",
+       "One"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Rekord",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "rekord",
+    "id": "der-unerreichte-konig-des-fussballs",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Pel%C3%A9_%C3%A0_la_Coupe_du_monde_de_football_1970%2C_%27Mexico_70_-_World_Cup_Story%27%2C_Panini_figurina_n%C2%B038.jpg",
+     "author": "Panini",
+     "license": "Public domain",
+     "file": "Pelé_à_la_Coupe_du_monde_de_football_1970,_'Mexico_70_-_World_Cup_Story',_Panini_figurina_n°38.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Pel%C3%A9_%C3%A0_la_Coupe_du_monde_de_football_1970,_%27Mexico_70_-_World_Cup_Story%27,_Panini_figurina_n%C2%B038.jpg",
+     "portrait": true,
+     "subject": "Pelé"
+    }
+   },
+   {
+    "big": "183.513",
+    "title": "Der offizielle Zuschauerrekord für die Ewigkeit",
+    "teaser": "Das Maracanã in Rio de Janeiro füllte sich 1954 mit mehr als 183.000 Menschen zu einem unvergessenen Länderspiel.",
+    "body": [
+     {
+      "p": "Das Maracanã in Rio de Janeiro, offiziell Estádio Jornalista Mário Filho genannt, zählt zu den berühmtesten Sportstätten des Erdballs. Als der Betonbau 1950 zur Fußball-Weltmeisterschaft nach zweijähriger Bauzeit eröffnet wurde, bot das größte [[Stadion]] der Welt bis zu 200.000 Schaulustigen Platz. Beim legendären WM-Spiel gegen Uruguay 1950 waren mindestens 173.850 Fans anwesend, Schätzungen sprechen sogar von über 200.000 Menschen."
+     },
+     {
+      "p": "Der offizielle [[Zuschauerrekord]] wurde am 21. März 1954 aufgestellt: Exakt 183.513 Menschen drängten sich auf den Tribünen, um den Sieg Brasiliens über Paraguay live zu verfolgen. Durch mehrere Umbauten und die Umwandlung reiner Stehplätze in moderne Sitzbereiche für Großereignisse wie die Weltmeisterschaft 2014 wurde die Kapazität schrittweise verringert. Heute finden im traditionsreichen Fußballtempel 78.838 Besucher Platz."
+     }
+    ],
+    "ask": "Würdest du lieber in einem riesigen Stadion mit 180.000 Stehplätzen stehen oder bequem auf einem modernen Sitzplatz zuschauen?",
+    "quiz": [
+     {
+      "q": "Wie viele Zuschauer sahen 1954 das Länderspiel zwischen Brasilien und Paraguay im Maracanã?",
+      "o": [
+       "78.838 Zuschauer",
+       "81.000 Zuschauer",
+       "183.513 Zuschauer"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In which city is the famous Maracanã stadium located?",
+      "o": [
+       "Rio de Janeiro",
+       "São Paulo",
+       "Buenos Aires"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Rekord",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "rekord",
+    "id": "der-offizielle-zuschauerrekord-fur-die-ewigkeit",
+    "image": null
+   }
+  ],
+  "wissen": [
+   {
+    "big": "10 Stunden",
+    "title": "Der Riese dreht völlig durch",
+    "teaser": "Obwohl der Jupiter der gigantischste Planet in unserem Sonnensystem ist, dreht sich kein anderer Himmelskörper so rasant um die eigene Achse.",
+    "body": [
+     {
+      "p": "Der Jupiter ist ein echter Koloss: Mit einem Äquatordurchmesser von 142.976 Kilometern passt die Erde gleich elfmal nebeneinander in ihn hinein. Seine Masse ist 2,47-mal so groß wie die aller anderen sieben Planeten zusammen. Doch statt träge im All zu hängen, bricht der gigantische [[Gasplanet]] einen spektakulären Rekord: Für eine komplette Drehung um die eigene Achse braucht er nicht einmal zehn Stunden. Zum Vergleich: Die viel kleinere Erde benötigt dafür ganze 24 Stunden."
+     },
+     {
+      "p": "Weil der Koloss keine feste Oberfläche besitzt, rotiert er nicht überall gleich schnell. Die Gasschichten am [[Äquator]] drehen sich in 9 Stunden, 50 Minuten und 30 Sekunden um sich selbst, während die Bereiche an den Polen über fünf Minuten länger brauchen. Durch diese irre Geschwindigkeit entstehen gewaltige Fliehkräfte. Sie sorgen dafür, dass die Kugel an den Polen deutlich abgeplattet ist. In den bunten Wolkenbändern tobt zudem der Große Rote Fleck, der gewaltigste Wirbelsturm unseres Planetensystems, den Forscher schon vor 300 Jahren beobachtet haben."
+     }
+    ],
+    "ask": "Könntest du dir vorstellen, auf einem Planeten zu leben, auf dem ein Schultag nur wenige Stunden dauert?",
+    "quiz": [
+     {
+      "q": "Wie schnell dreht sich der Jupiter am Äquator etwa um seine eigene Achse?",
+      "o": [
+       "In knapp 10 Stunden",
+       "In genau 24 Stunden",
+       "In rund 12 Jahren"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which object in the solar system is the biggest planet?",
+      "o": [
+       "Jupiter",
+       "Mars",
+       "Venus"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "der-riese-dreht-vollig-durch",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Jupiter_OPAL_2024_%28cropped%29.png/960px-Jupiter_OPAL_2024_%28cropped%29.png",
+     "author": "NASA/STSCI (S.T.A.R.S)",
+     "license": "Public domain",
+     "file": "Jupiter_OPAL_2024_(cropped).png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024_(cropped).png",
+     "portrait": false,
+     "subject": "Jupiter (Planet)"
+    }
+   },
+   {
+    "big": "0,69 g/cm³",
+    "title": "Dieser Riese würde im Wasser schwimmen",
+    "teaser": "Der Planet Saturn besitzt zwar ein gewaltiges Ringsystem, hat im Schnitt aber eine geringere Dichte als normales Wasser.",
+    "body": [
+     {
+      "p": "Der Saturn ist mit einem Durchmesser von rund 120.500 Kilometern der zweitgrößte Planet unseres Sonnensystems. Seine weltberühmten [[Ringe]], die vor allem aus Wassereis und Gesteinsbrocken bestehen, machen ihn unverwechselbar. Doch der Ringplanet hält ein physikalisches Kuriosum parat: Mit einer mittleren [[Dichte]] von lediglich etwa 0,69 Gramm pro Kubikzentimeter ist sein Material im Durchschnitt leichter als Wasser unter Normalbedingungen. Gäbe es eine Badewanne, die groß genug für diesen Himmelskörper wäre, würde der Saturn tatsächlich an der Oberfläche schwimmen."
+     },
+     {
+      "p": "Obwohl sein Volumen 58 Prozent des mächtigen Jupiters erreicht, bringt er es nur auf rund 95 Erdmassen – das ist weniger als ein Drittel der Masse seines Nachbarn. Die oberen Schichten des Gasplaneten bestehen zu etwa 96 Prozent aus extrem leichtem Wasserstoff. Zudem umkreisen ihn sagenhafte 293 bekannte Monde. Der größte Begleiter heißt Titan und misst stattliche 5150 Kilometer im Durchmesser."
+     }
+    ],
+    "ask": "Warum glauben viele Menschen zuerst nicht, dass ein gigantischer Himmelskörper leichter als Wasser sein kann?",
+    "quiz": [
+     {
+      "q": "Was würde rein theoretisch passieren, wenn man den Saturn in ein gigantisches Wasserbecken setzen könnte?",
+      "o": [
+       "Er würde sofort auf den Grund sinken.",
+       "Er würde an der Wasseroberfläche schwimmen.",
+       "Er würde sich im Wasser auflösen."
+      ],
+      "a": 1
+     },
+     {
+      "q": "What are the famous rings of Saturn mainly made of?",
+      "o": [
+       "Pure gold and metal",
+       "Water ice and rock debris",
+       "Hot fire and smoke"
+      ],
+      "a": 1,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "dieser-riese-wurde-im-wasser-schwimmen",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Saturn_from_Cassini_Orbiter_%282004-10-06%29.jpg/960px-Saturn_from_Cassini_Orbiter_%282004-10-06%29.jpg",
+     "author": "NASA/JPL/Space Science Institute",
+     "license": "Public domain",
+     "file": "Saturn_from_Cassini_Orbiter_(2004-10-06).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Saturn_from_Cassini_Orbiter_(2004-10-06).jpg",
+     "portrait": false,
+     "subject": "Saturn (Planet)"
+    }
+   }
+  ],
+  "stuttgart": [
+   {
+    "kicker": "Natur & Rekorde",
+    "title": "Grün-weißer Riese: Die höchste Tanne Baden-Württembergs steht in Todtmoos",
+    "teaser": "Ein gigantisches Naturdenkmal beeindruckt den Schwarzwald: In Todtmoos ragt eine XXL-Tanne hoch in den Himmel und stellt alle anderen Bäume im Land in den Schatten.",
+    "body": [
+     {
+      "h": "Der König des Schwarzwaldes"
+     },
+     {
+      "p": "Mitten im malerischen Schwarzwald steht ein wahrer Gigant der Natur. In Todtmoos fasziniert eine gewaltige Tanne Einheimische und Ausflügler gleichermaßen. Als höchste Tanne in ganz Baden-Württemberg bricht sie alle regionalen Rekorde. Wenn man am Stamm steht und nach oben blickt, wirkt die Baumkrone fast unerreichbar. Solche Nadelbäume haben über viele Jahrzehnte ein tiefes Wurzelnetz entwickelt, das ihnen wie der [[Verteidiger|Abwehrchef]] in einem [[Fußballteam]] Stabilität verleiht."
+     },
+     {
+      "h": "Standfestigkeit bei jedem Wetter"
+     },
+     {
+      "p": "Ähnlich wie eine gut organisierte [[Defensive]] auf dem [[Spielfeld]] steht die Tanne wie ein Fels in der Brandung. Bei jedem stürmischen Wetter bleibt der Baum stabil, während unten im Tal der Fußballsport wie ein packendes [[Heimspiel]] gefeiert wird. Wenn man den Stamm umrundet, braucht man viel Ausdauer – fast wie ein [[Stürmer]] bei einem langen Sprint."
+     }
+    ],
+    "sources": [
+     "Südkurier"
+    ],
+    "team": "Todtmoos",
+    "ask": "Warst du schon einmal im Schwarzwald und hast besonders große Bäume gesehen?",
+    "quiz": [
+     {
+      "q": "In welchem Ort steht die höchste Tanne Baden-Württembergs?",
+      "o": [
+       "Todtmoos",
+       "Stuttgart",
+       "Freiburg"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In welcher Region befindet sich die XXL-Tanne?",
+      "o": [
+       "Schwarzwald",
+       "Bodensee",
+       "Schwäbische Alb"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Baum'?",
+      "o": [
+       "Grass",
+       "Tree",
+       "Flower"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Vier kleine Bäume messen je 10 Meter, die XXL-Tanne misst 50 Meter. Wie hoch sind alle 5 Bäume zusammen?",
+      "o": [
+       "90 Meter",
+       "80 Meter",
+       "100 Meter"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "grun-weisser-riese-die-hochste-tanne-baden-wurttembergs-steh",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Schwarzwald_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png/960px-Schwarzwald_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png",
+     "author": "Thoroe",
+     "license": "CC BY-SA 3.0",
+     "file": "Schwarzwald_-_Deutsche_Mittelgebirge,_Serie_A-de.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Schwarzwald_-_Deutsche_Mittelgebirge,_Serie_A-de.png",
+     "portrait": true,
+     "subject": "Schwarzwald"
+    }
+   }
+  ],
+  "games": [
+   {
+    "kicker": "Profi-Tipp",
+    "title": "Kompaktes Zentrum: So knackt ihr dichte Abwehrketten mit kontrolliertem Dribbling",
+    "teaser": "Gegen tief stehende Gegner verpuffen einfache Steilpässe oft wirkungslos. Mit kontrollierter Ballführung und Geduld entstehen die entscheidenden Lücken.",
+    "body": [
+     {
+      "h": "Tempo drosseln statt kopflos stürmen"
+     },
+     {
+      "p": "Viele Nachwuchsspieler begehen in [[EA SPORTS FC]] denselben Fehler: Sobald der Ball im [[Mittelfeld]] erobert wird, drücken sie permanent auf die Sprinttaste. Gegen gut organisierte Defensiven führt das fast immer zum Ballverlust. Ein effektiveres Mittel gegen dichte Ketten ist das [[Dribbling|kontrollierte Dribbling]]. Wer die Geschwindigkeit bewusst um 40 Prozent drosselt, hält den Ball extrem eng am Fuß und zwingt die gegnerischen [[Innenverteidiger]] zum Herausrücken."
+     },
+     {
+      "h": "Den Halbraum besetzen"
+     },
+     {
+      "p": "Sobald die Verteidiger den Raum vor dem [[Strafraum]] verdichten, lohnt sich die Verlagerung in den [[Halbraum]]. Dreht euch mit dem Angreifer um 90 Grad vom gegnerischen Abwehrspieler weg, um den Körper zwischen Ball und Gegner zu stellen. Durch diese Körpertäuschung öffnet sich meist eine Passlinie für den nachrückenden [[Achtermacher|Achter]], der freie Schussbahn aus rund 18 Metern Entfernung erhält."
+     },
+     {
+      "h": "Geduld im letzten Drittel"
+     },
+     {
+      "p": "Statt riskante Schlenzer zu erzwingen, zahlt sich eine Passquote von über 85 Prozent aus. Lasst den Ball durch die eigenen Reihen zirkulieren, bis die gegnerische Abwehrkette ihre [[Staffelung]] verliert. Erst wenn eine echte Lücke klafft, folgt der finale Schnittstellenpass in den Lauf des Stürmers."
+     }
+    ],
+    "sources": [
+     "kicker eSport"
+    ],
+    "team": "EA SPORTS FC",
+    "ask": "Nutzt ihr in euren Partien lieber schnelles Umschaltspiel über die Flügel oder geduldigen Ballbesitz im Zentrum?",
+    "quiz": [
+     {
+      "q": "Um wie viel Prozent sollte man das Tempo drosseln, um den Ball eng am Fuß zu führen?",
+      "o": [
+       "Um 40 Prozent",
+       "Um 10 Prozent",
+       "Um 75 Prozent"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Aus welcher Entfernung erhält der nachrückende Spieler laut Text oft freie Schussbahn?",
+      "o": [
+       "Aus 30 Metern",
+       "Aus rund 18 Metern",
+       "Aus 5 Metern"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English word for 'Mittelfeld'?",
+      "o": [
+       "Goal",
+       "Striker",
+       "Midfield"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Spieler spielt 20 Pässe und erreicht genau die im Text empfohlene Quote von 85 Prozent erfolgreichen Pässen. Wie viele Pässe kamen an?",
+      "o": [
+       "17 Pässe",
+       "15 Pässe",
+       "19 Pässe"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "kompaktes-zentrum-so-knackt-ihr-dichte-abwehrketten-mit-kont",
+    "image": null
+   },
+   {
+    "kicker": "Profi-Tipp",
+    "title": "Perfekte Rotation: Wie ihr im 3-gegen-3 defensiv stabil bleibt",
+    "teaser": "In Rocket League entscheiden taktische Disziplin und saubere Laufwege über Sieg oder Niederlage. Wer blind auf den Ball stürmt, öffnet dem Gegner das leere Tor.",
+    "body": [
+     {
+      "h": "Die Dreierkette auf Rädern"
+     },
+     {
+      "p": "In [[Rocket League]] basiert erfolgreicher [[E-Sport]] auf einer funktionierenden [[Rotation]]. Im klassischen Dreier-Team übernimmt jeder Spieler eine feste Aufgabe in einem dynamischen Kreislauf: Erste Position attackiert den Ballführenden, zweite Position lauert auf den Abpraller, und dritte Position sichert das eigene Tor ab."
+     },
+     {
+      "h": "Das Prinzip des letzten Mannes"
+     },
+     {
+      "p": "Die häufigste Fehlerquelle ist der sogenannte Double-Commit, wenn zwei Verteidiger gleichzeitig zum selben Flugball springen. Der letzte Mann darf die eigene Hälfte erst verlassen, wenn der vordere Mitspieler nach seinem Angriff komplett nach hinten durchrotiert ist. Wer hier 2 bis 3 Sekunden zu ungeduldig agiert, kassiert bei einem gegnerischen [[Konter]] ein leichtes Gegentor ins leere Netz."
+     },
+     {
+      "h": "Haushalten mit dem Boost"
+     },
+     {
+      "p": "Ein schneller [[Luftkampf|Luftzweikampf]] verbraucht mühelos 50 Zähler Treibstoff. Profis sammeln daher auf ihren Rückwegen gezielt die kleinen Pads ein, statt weite Umwege zu den 100er-Kapseln an den Spielfeldecken zu fahren. Mit 30 bis 40 Einheiten Boost im Tank lässt sich fast jeder Schuss auf die Torlinie noch spektakulär abwehren."
+     }
+    ],
+    "sources": [
+     "kicker eSport"
+    ],
+    "team": "Rocket League",
+    "ask": "Welche Position übernehmt ihr in Rocket League am liebsten: Stürmer oder verlässlicher Absicherer im Tor?",
+    "quiz": [
+     {
+      "q": "Was bedeutet der Begriff 'Double-Commit' im Spiel?",
+      "o": [
+       "Zwei Spieler springen gleichzeitig zum Ball",
+       "Ein Spieler wechselt den Wagen",
+       "Ein Tor zählt doppelt"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wie viele Zähler Treibstoff verbraucht ein schneller Luftzweikampf laut Artikel mühelos?",
+      "o": [
+       "10 Zähler",
+       "25 Zähler",
+       "50 Zähler"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English word for 'Tor'?",
+      "o": [
+       "Car",
+       "Goal",
+       "Ball"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Spieler startet mit 100 Einheiten Boost, verbraucht 50 Einheiten im Flug und sammelt danach 2 kleine Pads mit je 12 Einheiten auf. Wie viel Boost hat er jetzt?",
+      "o": [
+       "74 Einheiten",
+       "62 Einheiten",
+       "86 Einheiten"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "perfekte-rotation-wie-ihr-im-3-gegen-3-defensiv-stabil-bleib",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rocket_League_coverart.jpg/960px-Rocket_League_coverart.jpg",
+     "author": "jjdhd Beirnrj Psyonix Studios",
+     "license": "CC BY-SA 4.0",
+     "file": "Rocket_League_coverart.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Rocket_League_coverart.jpg",
+     "portrait": false,
+     "subject": "Rocket League"
+    }
+   },
+   {
+    "kicker": "Profi-Tipp",
+    "title": "Lane-Control: Wie ihr im 3-gegen-3 die Spielfeldmitte dominiert",
+    "teaser": "Taktische Disziplin auf den Außenbahnen schlägt wilde Hektik. Wer in Brawl Stars die Engstellen kontrolliert, entscheidet enge Matches für sich.",
+    "body": [
+     {
+      "h": "Die Aufteilung der drei Korridore"
+     },
+     {
+      "p": "In [[Brawl Stars]] wird auf jeder kompetitiven Karte mit drei festen Zonen gespielt: linke Bahn, [[Zentrum]] und rechte Bahn. Ein schwerer Fehler vieler Teams ist es, zu dritt auf denselben Gegner zu feuern. Dadurch verliert das Trio die Kontrolle über zwei Drittel des Spielfelds und wird rasch eingekesselt."
+     },
+     {
+      "h": "Rückzug zur richtigen Zeit"
+     },
+     {
+      "p": "Die eigene [[Lebensleiste]] regeneriert sich erst nach 3 Sekunden ohne erlittenen Treffer oder eigenen Schuss. Wer bei weniger als 30 Prozent Gesundheit im offenen Feld verharrt, schenkt dem Gegner wertvolle Ladung für dessen Spezialfähigkeit. Nutzt die Deckung hinter [[Wandbaustein|Wänden]], um kurz durchzuatmen und erst mit vollen Trefferpunkten wieder vorzurücken."
+     },
+     {
+      "h": "Schusswinkel schneiden"
+     },
+     {
+      "p": "Statt gegnerischen Schüssen hinterherzurennen, platziert ihr eure Angriffe vorausschauend in die Laufwege. Durch gezieltes [[Pinching]] drängt ihr feindliche Kämpfer in Engpässe, wo Ausweichmanöver unmöglich werden. Mit dieser Raumaufteilung sichert ihr euch die Map-Control und haltet den Druck konstant hoch."
+     }
+    ],
+    "sources": [
+     "kicker eSport"
+    ],
+    "team": "Brawl Stars",
+    "ask": "Welche Rolle liegt euch mehr: Die Lane auf den Außenbahnen halten oder das Geschehen in der Mitte lenken?",
+    "quiz": [
+     {
+      "q": "Nach wie vielen Sekunden ohne Treffer oder Schuss regeneriert sich die Lebensleiste?",
+      "o": [
+       "Nach 3 Sekunden",
+       "Nach 7 Sekunden",
+       "Nach 10 Sekunden"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In wie viele Bahnen wird eine klassische Karte aufgeteilt?",
+      "o": [
+       "In 2 Bahnen",
+       "In 3 Bahnen",
+       "In 5 Bahnen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English word for 'Wand'?",
+      "o": [
+       "Bush",
+       "Star",
+       "Wall"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Brawler besitzt 6.000 maximale Lebenspunkte. Wie viele Punkte verbleiben ihm bei genau 30 Prozent Gesundheit?",
+      "o": [
+       "1.800 Lebenspunkte",
+       "2.000 Lebenspunkte",
+       "1.200 Lebenspunkte"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "lane-control-wie-ihr-im-3-gegen-3-die-spielfeldmitte-dominie",
+    "image": null
+   }
+  ],
+  "satire": [
+   {
+    "id": "borsen-beben-bvb-aktie-wechselt-in-den-sdax-fans-mussen-ab-s",
+    "kind": "satire",
+    "kicker": "SATIRE",
+    "label": "Satire: alles erfunden",
+    "title": "Börsen-Beben: BVB-Aktie wechselt in den SDAX – Fans müssen ab sofort in Kleinholz bezahlen",
+    "teaser": "Borussia Dortmund kehrt in den deutschen Kleinwerteindex SDAX zurück, weshalb an der Börse nun völlig neue Rechenmethoden für den Profifußball gelten.",
+    "body": [
+     {
+      "p": "Die Finanzwelt blickt gebannt ins Ruhrgebiet, denn Borussia Dortmund hat den Sprung zurück in den SDAX geschafft. Für den Verein ist das ein historischer Meilenstein, der die Herzen höherschlagen lässt – vor allem die der Buchhalter. Wo bisher mit astronomischen Summen jongliert wurde, gilt an der Börse ab sofort die strenge Rechenschieber-Mentalität für kleinere Unternehmen."
+     },
+     {
+      "p": "\"Endlich wieder handfeste Bilanzierung statt abstrakter Fantasiemilliarden\", jubelte einonymer Börsenexperte im feinen Nadelstreifenanzug, während er hektisch an seinem Taschenrechner tippte. Kritiker hatten dem Klub zuvor vorgeworfen, sich im grauen Einheitsbrei der großen Indizes zu langweilen. Nun gehört man offiziell wieder zu den Werten, die man theoretisch im Handgepäck transportieren könnte."
+     },
+     {
+      "p": "Für die Fans auf der Tribüne hat der Aufstieg spürbare Konsequenzen. Wer künftig eine Dauerkarte erwerben will, zahlt den Eintrittspreis nicht mehr in Euro, sondern wahlweise in ungeschnittenen Aktienpaketen oder alten Briefmarken. Auch die Stadionwurst wird an den Kursverlauf der Mittagsbörse gekoppelt: Steigt das Papier, gibt es Senf gratis; knickt der Index ein, muss die Wurst geteilt werden. Experten raten Anhängern daher dringend, vor jedem Eckball einen Blick auf die aktuellen Wirtschaftsdaten zu werfen."
+     },
+     {
+      "h": "Was ist wirklich dran?"
+     },
+     {
+      "p": "Die Aktien der Borussia Dortmund GmbH & Co. KGaA kehren ab dem 23. Dezember 2026 in den SDAX zurück. Der BVB war zuvor bereits in der Vergangenheit zweimal in diesem Kleinwerteindex gelistet gewesen."
+     }
+    ],
+    "minutes": 1,
+    "words": 212,
+    "sources": [
+     "kicker"
+    ],
+    "team": null,
+    "target": "Borussia Dortmund",
+    "image": null,
+    "ask": "Woran hast du gemerkt, dass das erfunden ist?",
+    "quiz": [
+     {
+      "q": "Woran erkennst du, dass das Satire ist?",
+      "o": [
+       "Die SDAX-Rückkehr der BVB-Aktie ist real, aber die Bezahlung von Stadionwürsten mit Aktien ist frei erfunden.",
+       "Der BVB wurde soeben in die Formel 1 aufgenommen.",
+       "Borussia Dortmund spielt ab nächster Woche in der Kreisklasse."
+      ],
+      "a": 0
+     },
+     {
+      "q": "In welchen Index kehrt die BVB-Aktie laut Meldung zurück?",
+      "o": [
+       "DAX",
+       "SDAX",
+       "MDAX"
+      ],
+      "a": 1
+     }
+    ]
+   }
+  ]
+ }
+}
