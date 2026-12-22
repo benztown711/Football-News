@@ -1,0 +1,1604 @@
+{
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T17:56:56.010Z",
+ "name": "Matchday",
+ "glossary": {
+  "Qualifikation": {
+   "en": "qualifying campaign",
+   "ex": [
+    "...securing the crucial points in the group stage...",
+    "...marching toward the major tournament..."
+   ]
+  },
+  "Auslosung": {
+   "en": "draw",
+   "ex": [
+    "...waiting for the balls to open...",
+    "...a tough matchup in the pots..."
+   ]
+  },
+  "Topf": {
+   "en": "pot",
+   "ex": [
+    "...avoiding the heavyweights from pot one...",
+    "...placing the teams into the seeding pot..."
+   ]
+  },
+  "Gruppenphase": {
+   "en": "group stage",
+   "ex": [
+    "...navigating through the group phase safely...",
+    "...collecting maximum points early on..."
+   ]
+  },
+  "Elf": {
+   "en": "side",
+   "ex": [
+    "...pressing high across the pitch...",
+    "...holding the defensive line strong..."
+   ]
+  },
+  "Wettbewerb": {
+   "en": "competition",
+   "ex": [
+    "...battling for the international trophy...",
+    "...surviving in a brutal tournament..."
+   ]
+  },
+  "Abspielen": {
+   "en": "passing",
+   "ex": [
+    "...moving the ball quickly down the flank...",
+    "...finding the open man in space..."
+   ]
+  },
+  "Torwarttraining": {
+   "en": "goalkeeper training",
+   "ex": [
+    "...intense goalkeeper training ahead of the big match...",
+    "...he works hard during goalkeeper training this morning..."
+   ]
+  },
+  "Strafraum": {
+   "en": "penalty area",
+   "ex": [
+    "...he fires the ball straight into the penalty area...",
+    "...a chaotic moment inside the penalty area..."
+   ]
+  },
+  "Mitspielender Torwart": {
+   "en": "sweeper-keeper",
+   "ex": [
+    "...the sweeper-keeper comes out to clear the danger...",
+    "...incredible composure by the sweeper-keeper under pressure..."
+   ]
+  },
+  "Gegenpressing": {
+   "en": "counter-pressing",
+   "ex": [
+    "...their aggressive counter-pressing wins the ball back...",
+    "...they trigger the counter-pressing high up the pitch..."
+   ]
+  },
+  "Abwehrkette": {
+   "en": "defensive line",
+   "ex": [
+    "...the defensive line holds a very tight shape...",
+    "...a lofted pass breaks right through the defensive line..."
+   ]
+  },
+  "Stürmer": {
+   "en": "striker",
+   "ex": [
+    "...the striker turns and shoots towards the net...",
+    "...what a clinical finish by the striker..."
+   ]
+  },
+  "Außenspieler": {
+   "en": "winger",
+   "ex": [
+    "...the winger speeds down the sideline...",
+    "...a dangerous cross from the winger into the box..."
+   ]
+  },
+  "Innenverteidiger": {
+   "en": "center back",
+   "ex": [
+    "...the center back wins a powerful header...",
+    "...strong tackle by the center back to stop the attack..."
+   ]
+  },
+  "Umschaltspiel": {
+   "en": "transition play",
+   "ex": [
+    "...lightning fast transition play leads to a goal...",
+    "...they catch the defense off guard in transition play..."
+   ]
+  },
+  "Linienrichter": {
+   "en": "assistant referee",
+   "ex": [
+    "...the assistant referee raises the flag for offside...",
+    "...the call is confirmed by the assistant referee on the far side..."
+   ]
+  },
+  "Spielmacher": {
+   "en": "playmaker",
+   "ex": [
+    "...the playmaker dictates the tempo of the game...",
+    "...a brilliant touch from the playmaker to set up the attack..."
+   ]
+  },
+  "Pressinglinie": {
+   "en": "pressing line",
+   "ex": [
+    "...they bypass the first pressing line with ease...",
+    "...the pressing line steps up to force a turn-over..."
+   ]
+  },
+  "Steckpass": {
+   "en": "through ball",
+   "ex": [
+    "...what a beautiful through ball into the penalty box...",
+    "...the through ball is just a bit too heavy..."
+   ]
+  },
+  "Flügelstürmer": {
+   "en": "winger",
+   "ex": [
+    "...the winger beats his defender on the outside...",
+    "...great pace shown by the winger on the flank..."
+   ]
+  },
+  "Doppelsechs": {
+   "en": "double pivot",
+   "ex": [
+    "...the double pivot controls the central area...",
+    "...excellent defensive coverage by the double pivot..."
+   ]
+  },
+  "Kompaktheit": {
+   "en": "compactness",
+   "ex": [
+    "...their defensive compactness makes it hard to score...",
+    "...they maintain strict compactness between the lines..."
+   ]
+  },
+  "Tiefenlauf": {
+   "en": "deep run",
+   "ex": [
+    "...a smart deep run behind the defense...",
+    "...the midfielder makes a deep run into the box..."
+   ]
+  },
+  "Distanzschuss": {
+   "en": "long-range shot",
+   "ex": [
+    "...an incredible long-range shot finds the top corner...",
+    "...he tries a long-range shot from thirty yards out..."
+   ]
+  },
+  "Traumtor": {
+   "en": "wonder goal",
+   "ex": [
+    "...what an absolute wonder goal by the forward...",
+    "...that wonder goal will be replayed for years to come..."
+   ]
+  },
+  "Viererkette": {
+   "en": "back four",
+   "ex": [
+    "...the back four shifts smoothly across the field...",
+    "...a well-organized back four limits the opponent's chances..."
+   ]
+  },
+  "Restverteidigung": {
+   "en": "rest defense",
+   "ex": [
+    "...their rest defense prevents any counter-attacking threat...",
+    "...good positioning in rest defense keeps the team secure..."
+   ]
+  },
+  "Flanke": {
+   "en": "cross",
+   "ex": [
+    "...a whipped cross into the danger zone...",
+    "...he floats a soft cross toward the far post..."
+   ]
+  },
+  "Zweite Welle": {
+   "en": "second wave",
+   "ex": [
+    "...the midfielder arrives from the second wave to score...",
+    "...they attack with a dangerous second wave of runners..."
+   ]
+  },
+  "Ecke": {
+   "en": "corner kick",
+   "ex": [
+    "...she steps up to take the corner kick...",
+    "...a dangerous header off the corner kick..."
+   ]
+  },
+  "Pressing": {
+   "en": "high press",
+   "ex": [
+    "...pressing high up the pitch...",
+    "...forcing the turnover early..."
+   ]
+  },
+  "Flügelspiel": {
+   "en": "winger play",
+   "ex": [
+    "...stretching the pitch with great winger play...",
+    "...delivering crosses from the flank..."
+   ]
+  },
+  "Schnittstellenpass": {
+   "en": "through ball",
+   "ex": [
+    "...brilliant through ball behind the defense...",
+    "...splitting the center backs wide open..."
+   ]
+  },
+  "Nationalmannschaft": {
+   "en": "national team",
+   "ex": [
+    "...representing the national team with pride...",
+    "...calling up the best players in the country..."
+   ]
+  },
+  "Mittelfeldzentrum": {
+   "en": "central midfield",
+   "ex": [
+    "...dominating the central midfield area...",
+    "...dictating the tempo from deep..."
+   ]
+  },
+  "K.-o.-Phase": {
+   "en": "knockout stage",
+   "ex": [
+    "...surviving the high-stakes knockout stage...",
+    "...one step closer to the final..."
+   ]
+  },
+  "Stadion": {
+   "en": "stadium",
+   "ex": [
+    "...packed stadium under the floodlights...",
+    "...roaring crowd inside the stadium..."
+   ]
+  },
+  "Ausrichtung": {
+   "en": "tactical setup",
+   "ex": [
+    "...very aggressive tactical setup today...",
+    "...shifting the tactical setup now..."
+   ]
+  },
+  "Abwehr": {
+   "en": "defense",
+   "ex": [
+    "...holding the defensive line strong...",
+    "...under heavy pressure from the defense..."
+   ]
+  },
+  "Schnittstelle": {
+   "en": "gap",
+   "ex": [
+    "...threading the ball right through the gap...",
+    "...finding space in the defensive gap..."
+   ]
+  },
+  "Bundesliga": {
+   "en": "German top flight",
+   "ex": [
+    "...action from the top flight in Germany...",
+    "...classic matchup in the Bundesliga..."
+   ]
+  },
+  "Rang": {
+   "en": "position",
+   "ex": [
+    "...climbing up the league table position...",
+    "...fighting for a top European position..."
+   ]
+  },
+  "Nagetier": {
+   "en": "rodent",
+   "ex": [
+    "...watching the giant rodent closely...",
+    "...largest rodent in the animal kingdom..."
+   ]
+  },
+  "Check": {
+   "en": "health check",
+   "ex": [
+    "...performing a quick health check...",
+    "...routine medical check on the young animals..."
+   ]
+  },
+  "Schwimmer": {
+   "en": "swimmer",
+   "ex": [
+    "...such a natural swimmer in the water...",
+    "...powerful swimmer gliding past..."
+   ]
+  },
+  "Anlage": {
+   "en": "enclosure",
+   "ex": [
+    "...exploring their large natural enclosure...",
+    "...moving around the outdoor enclosure..."
+   ]
+  },
+  "Silhouette": {
+   "en": "skyline",
+   "ex": [
+    "...standing out against the bright skyline...",
+    "...shining glass pyramids shaping the skyline..."
+   ]
+  },
+  "Wartung": {
+   "en": "maintenance",
+   "ex": [
+    "...doing intensive mechanical maintenance...",
+    "...preparing the ride during daily maintenance..."
+   ]
+  },
+  "Kontrolle": {
+   "en": "safety check",
+   "ex": [
+    "...final safety check before launch...",
+    "...rigorous mechanical check on the tracks..."
+   ]
+  },
+  "Mega-Entwicklung": {
+   "en": "Mega Evolution",
+   "ex": [
+    "The Pokémon is transforming into its ultimate form.",
+    "This power boost is only temporary during the battle."
+   ]
+  },
+  "Shiny-Chance": {
+   "en": "Shiny rate",
+   "ex": [
+    "Look at that sparkle on the screen!",
+    "Finding a shiny is extremely rare for any trainer."
+   ]
+  },
+  "Community": {
+   "en": "Community",
+   "ex": [
+    "The fans are discussing the new patch online.",
+    "This community is very passionate about the game."
+   ]
+  },
+  "Update": {
+   "en": "Update",
+   "ex": [
+    "The servers are down for the new content.",
+    "I need to download the latest version now."
+   ]
+  },
+  "Spezialist": {
+   "en": "Specialist",
+   "ex": [
+    "The specialist is providing cover fire.",
+    "I hired a scout to find the enemies."
+   ]
+  },
+  "KI": {
+   "en": "Artificial Intelligence",
+   "ex": [
+    "The AI is getting smarter every day.",
+    "This bot moves like a real human player."
+   ]
+  },
+  "Battle Royale": {
+   "en": "Battle Royale",
+   "ex": [
+    "Only one player can survive the storm.",
+    "The map is shrinking very fast now."
+   ]
+  },
+  "Skin": {
+   "en": "Skin",
+   "ex": [
+    "That outfit looks amazing on the field.",
+    "I unlocked a rare skin in the battle pass."
+   ]
+  },
+  "Wunderkind": {
+   "en": "Wonderkid",
+   "ex": [
+    "He is only sixteen years old.",
+    "This young talent is outplaying everyone."
+   ]
+  },
+  "Ranking": {
+   "en": "Ranking",
+   "ex": [
+    "He is climbing the global ladder.",
+    "The top ten players are very close."
+   ]
+  },
+  "E-Sport": {
+   "en": "Esports",
+   "ex": [
+    "The stadium is packed for the finals.",
+    "Professional gaming requires a lot of practice."
+   ]
+  },
+  "TOTY": {
+   "en": "Team of the Year",
+   "ex": [
+    "The blue cards are finally here.",
+    "I hope I pack a legendary striker."
+   ]
+  },
+  "Ballon d'Or": {
+   "en": "Ballon d'Or",
+   "ex": [
+    "He is the best player in the world.",
+    "The golden trophy is his biggest dream."
+   ]
+  },
+  "Leistung": {
+   "en": "performance",
+   "ex": [
+    "What a great performance... he is unstoppable today!",
+    "The team shows elite performance... they dominate the field!"
+   ]
+  },
+  "Erstbesteigung": {
+   "en": "first ascent",
+   "ex": [
+    "They reached the top... it is a historic first ascent!",
+    "Nobody was here before... this is the first ascent!"
+   ]
+  },
+  "Gipfel": {
+   "en": "summit",
+   "ex": [
+    "He stands on the summit... the world is at his feet!",
+    "The climb to the summit... it is the hardest part!"
+   ]
+  },
+  "Rekord": {
+   "en": "record",
+   "ex": [
+    "He breaks the record... that is unbelievable!",
+    "A new world record... history has been written!"
+   ]
+  },
+  "Endrunde": {
+   "en": "final tournament",
+   "ex": [
+    "The final tournament begins... the best teams are here!",
+    "Every match in the final tournament... it counts now!"
+   ]
+  },
+  "Halbfinale": {
+   "en": "semifinal",
+   "ex": [
+    "Welcome to the semifinal... only one step to the final!",
+    "The semifinal is intense... both teams want the win!"
+   ]
+  },
+  "Endspiel": {
+   "en": "final",
+   "ex": [
+    "It is time for the final... the atmosphere is electric!",
+    "The winner of the final... they take the trophy home!"
+   ]
+  }
+ },
+ "sections": {
+  "top": {
+   "kicker": "FC Bayern",
+   "title": "Rückkehr auf den Rasen: Manuel Neuer schuftet fürs Comeback",
+   "teaser": "Gute Nachrichten für die Fans des FC Bayern München vor den Festtagen: Kapitän Manuel Neuer hat am Dienstag erstmals wieder torwartspezifische Übungen auf dem Trainingsplatz absolviert.",
+   "body": [
+    {
+     "h": "Spezifisches Torwarttraining nach langer Pause"
+    },
+    {
+     "p": "Nach seiner Verletzung Anfang November machte der Weltmeister von 2014 kurz vor Weihnachten einen entscheidenden Schritt auf dem Weg zurück in das Mannschaftstraining. Der 38-jährige Schlussmann stand am Dienstag wieder auf dem grünen Rasen an der Säbener Straße, um ein intensives [[Torwarttraining]] zu absolvieren. Dabei standen vor allem Übungen zur Sprungkraft, Hechtsprünge sowie das Fangen von scharfen Flanken auf dem Programm. Für das Trainerteam um Cheftrainer Vincent Kompany ist diese Rückkehr ein wichtiges Signal im Kampf um die Spitzenposition in der Bundesliga."
+    },
+    {
+     "h": "Die Taktik braucht den mitspielenden Torwart"
+    },
+    {
+     "p": "Im modernen Fußball besetzt der Keeper längst nicht mehr nur die eigenen vier Pfosten. Unter Kompany agiert der Torhüter als elfter Feldspieler, der weit vor dem eigenen [[Strafraum]] als Anspielstation dient. Neuer prägte die Rolle als [[Mitspielender Torwart|mitspielender Torwart]] über ein Jahrzehnt lang wie kein zweiter. Seine Präzision beim Passspiel ermöglicht es dem FC Bayern, das gegnerische [[Gegenpressing]] zu überspielen und den Spielaufbau sauber von der eigenen [[Abwehrkette]] aus einzuleiten. Wenn der Druck der gegnerischen [[Stürmer]] zunimmt, weicht der Torwart auf die Seiten aus oder schlägt maßgeschneiderte lange Bälle auf die aufrückenden [[Außenspieler]]."
+    },
+    {
+     "h": "Stabilität in der Defensive vor dem Re-Start"
+    },
+    {
+     "p": "Während Neuer an seiner Rückkehr arbeitet, präsentierte sich die Defensive der Münchner in den letzten Wochen stabil. Besonders [[Innenverteidiger]] Dayot Upamecano zeigte starke Leistungen und belohnte sich sogar mit eigenen Treffern. Dennoch bringt ein erfahrener Torhüter wie Neuer eine ganz besondere Ruhe in die Hintermannschaft. Seine Fähigkeit, das Spiel vor sich zu lesen, hilft den Vorderleuten enorm, die richtigen Abstände einzuhalten. Das schnelle [[Umschaltspiel]] des Gegners kann so oft schon im Keim erstickt werden, weil Neuer durch vorausschauendes Rauslaufen Steilpässe frühzeitig abfängt, noch bevor der [[Linienrichter]] eine Abseitsstellung anzeigen müsste."
+    },
+    {
+     "h": "Voller Fokus auf die Rückrunde"
+    },
+    {
+     "p": "Bis zur vollständigen Rückkehr in das reguläre Teamtraining wird es noch ein paar Tage dauern. Die Einheiten in der Winterpause bieten dem Kapitän jedoch die optimale Gelegenheit, ohne Wettkampfdruck an seiner Form zu feilen. Der FC Bayern möchte zum Auftakt des neuen Jahres sofort wieder auf Topniveau agieren, da schwere Aufgaben in der Liga und den Pokalwettbewerben warten. Mit einem fitten Neuer zwischen den Pfosten steigt das Selbstvertrauen der gesamten Mannschaft spürbar."
+    }
+   ],
+   "sources": [
+    "kicker",
+    "SPORT1"
+   ],
+   "team": "FC Bayern München",
+   "ask": "Glaubst du, dass Manuel Neuer nach seiner Verletzungspause sofort wieder an seine alte Bestform anknüpfen kann?",
+   "quiz": [
+    {
+     "q": "Seit wann konnte Manuel Neuer vor seiner Trainingsrückkehr Anfang Dezember nicht mehr torwartspezifisch trainieren?",
+     "o": [
+      "Seit Anfang November",
+      "Seit Anfang August",
+      "Seit Anfang Oktober"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Wer wurde vom kicker zur Persönlichkeit des Jahres 2026 gewählt?",
+     "o": [
+      "Manuel Neuer",
+      "Dayot Upamecano",
+      "Vincent Kompany"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is the English term for a goalkeeper who plays actively with his feet outside the penalty box?",
+     "o": [
+      "Center back",
+      "Sweeper-keeper",
+      "Winger"
+     ],
+     "a": 1,
+     "tag": "English"
+    },
+    {
+     "q": "Manuel Neuer wurde 2014 Weltmeister. Wie viele Jahre liegen zwischen diesem Triumph und dem Jahr 2026?",
+     "o": [
+      "10 Jahre",
+      "12 Jahre",
+      "14 Jahre"
+     ],
+     "a": 1,
+     "tag": "Rechnen"
+    }
+   ],
+   "kind": "football",
+   "id": "ruckkehr-auf-den-rasen-manuel-neuer-schuftet-furs-comeback",
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg/960px-Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "file": "Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg",
+    "descUrl": "https://commons.wikimedia.org/wiki/File:Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg",
+    "portrait": true,
+    "subject": "Manuel Neuer"
+   }
+  },
+  "news": [
+   {
+    "kicker": "VfB Stuttgart",
+    "title": "Neuer Taktgeber beim VfB: Bilal El Khannouss übernimmt Verantwortung",
+    "teaser": "Während der VfB Stuttgart mit schwankenden Ergebnissen in die Winterpause geht, überzeugt ein 22-jähriger Mittelfeldakteur: Bilal El Khannouss zeigt Führungsqualitäten und lenkt das Spiel der Schwaben.",
+    "body": [
+     {
+      "h": "Reifeprüfung im Mittelfeldzentrum"
+     },
+     {
+      "p": "Die Wochen vor der Winterpause verliefen für den VfB Stuttgart nicht ohne Sorgenfalten. Nach einer späten Niederlage gegen den SC Freiburg verlor das Team von Trainer Sebastian Hoeneß etwas den Anschluss an die begehrten Champions-League-Ränge. Umso erfreulicher ist aus Sicht der Stuttgarter die Entwicklung von Bilal El Khannouss. Der 22-jährige marokkanische Nationalspieler blüht in seiner Rolle auf und hat sich im Zentrum zu einem echten Taktgeber entwickelt. In einer Phase, in der mehrere Leistungsträger um ihre Form kämpfen, übernimmt der Youngster Verantwortung und fordert in fast jeder Spielsituation den Ball."
+     },
+     {
+      "h": "Ein klassischer Spielmacher mit moderner Dynamik"
+     },
+     {
+      "p": "Als geschickter [[Spielmacher]] agiert El Khannouss vorzugsweise auf der Position hinter den Spitzen. Seine größten Stärken liegen im Erkennen von freien Räumen und im präzisen Passspiel. Immer wieder hebelt er die gegnerische [[Pressinglinie]] mit einem einzigen [[Steckpass]] aus, um die schnellen [[Flügelstürmer]] in Szene zu setzen. Zudem arbeitet er diszipliniert nach hinten mit: Gemeinsam mit der [[Doppelsechs]] sorgt er im defensiven Mittelfeld für die nötige [[Kompaktheit]], damit der Gegner bei eigenen Ballverlusten nicht ungehindert kontern kann."
+     },
+     {
+      "h": "Mutige Aktionen trotz Rückschlägen"
+     },
+     {
+      "p": "Dass die Ergebnisse der Mannschaft zuletzt nicht immer stimmten, bremste den Tatendrang des Spielmachers nicht. Trainer Hoeneß schenkte dem Mittelfeldmann das Vertrauen, und El Khannouss zahlte dieses mit konstant starken Leistungen zurück. Mit klugen Ballbehauptungen zieht er gegnerische Verteidiger auf sich und schafft so Räume für den nächsten [[Tiefenlauf]] seiner Mitspieler. Auch die Einbindung der aufrückenden [[Außenspieler]] gehört zu seinen Hauptaufgaben."
+     },
+     {
+      "h": "Richtungsweisendes Halbjahr nach der Pause"
+     },
+     {
+      "p": "Für den VfB Stuttgart kommt die Winterpause nun gelegen, um die Kraftreserven aufzutanken und taktische Abläufe neu zu justieren. Abseits des Rasens stellte der Klub durch die langfristige Verlängerung der Zusammenarbeit mit dem Vermarkter Sportfive die Weichen für die finanzielle Zukunft. Auf dem Platz wird es in den kommenden Wochen maßgeblich darauf ankommen, dass El Khannouss seine Form konserviert. Wenn der Spielgestalter weiterhin so selbstbewusst auftritt, haben die Schwaben gute Chancen, in der Rückrunde wieder eine Serie zu starten."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "sportschau.de",
+     "Stuttgarter Nachrichten"
+    ],
+    "team": "VfB Stuttgart",
+    "ask": "Kann Bilal El Khannouss in der Rückrunde der entscheidende Spieler werden, um den VfB wieder in die Champions League zu führen?",
+    "quiz": [
+     {
+      "q": "Welcher VfB-Profi überzeugte vor der Winterpause trotz schwankender Teamleistungen mit Führungsqualitäten?",
+      "o": [
+       "Deniz Undav",
+       "Bilal El Khannouss",
+       "Angelo Stiller"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Mit welchem Partner hat der VfB Stuttgart seinen Vermarktungsvertrag langfristig verlängert?",
+      "o": [
+       "Sportfive",
+       "Red Bull",
+       "Adidas"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Spielmacher'?",
+      "o": [
+       "Striker",
+       "Playmaker",
+       "Defender"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Bilal El Khannouss ist 22 Jahre alt. VfB-Trainer Sebastian Hoeneß feiert 2026 seinen 44. Geburtstag. Wie viele Jahre ist der Trainer älter als der Spieler?",
+      "o": [
+       "22 Jahre",
+       "18 Jahre",
+       "24 Jahre"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "neuer-taktgeber-beim-vfb-bilal-el-khannouss-ubernimmt-verant",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg/960px-Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Bilal_El_Khannouss_France_v_Morocco_9_July_2026-006.jpg",
+     "portrait": true,
+     "subject": "Bilal El Khannouss"
+    }
+   },
+   {
+    "kicker": "Frauen-Bundesliga",
+    "title": "Tor-Gala zum Jahresabschluss: Wolfsburgs Frauen schlagen Union Berlin mit 4:1",
+    "teaser": "Mit einem deutlichen Sieg gegen den 1. FC Union Berlin verabschieden sich die Wölfinnen positiv aus dem Spieljahr 2026. Ein spektakuläres Traumtor von Nielsen krönte den Auftritt am 13. Spieltag der Frauen-Bundesliga.",
+    "body": [
+     {
+      "h": "Nielsen trifft per Traumtor zum deutlichen Sieg"
+     },
+     {
+      "p": "Der VfL Wolfsburg hat am 13. Spieltag der Frauen-Bundesliga einen überzeugenden Heimsieg gefeiert. Gegen den Aufsteiger 1. FC Union Berlin setzten sich die Wölfinnen mit 4:1 durch und schlossen das Jahr 2026 mit drei wichtigen Punkten ab. Den Höhepunkt der Partie lieferte Nielsen, die den Ball mit einem sehenswerten [[Distanzschuss]] im gegnerischen Gehäuse unterbrachte. Das spektakuläre [[Traumtor]] sorgte für riesigen Jubel auf den Rängen und stellte früh die Weichen auf Sieg."
+     },
+     {
+      "h": "Taktische Überlegenheit im Spielaufbau"
+     },
+     {
+      "p": "Von Beginn an übernahmen die Gastgeberinnen das Kommando auf dem Feld. Mit einer hoch stehenden [[Viererkette]] schnürten sie die Gäste aus Berlin in der eigenen Hälfte ein. Bei eigenen Ballverlusten griff die [[Restverteidigung]] sofort, sodass Union kaum zu gefährlichen Kontern kam. Über die Flügel initiierte Wolfsburg immer wieder gefährliche Angriffe. Eine präzise geschlagene [[Flanke]] hebelte die Berliner Hintermannschaft aus, woraufhin die stürmenden Wölfinnen aus der [[Zweite Welle|zweiten Welle]] nachrückten und den Ball im Netz versenkten. Auch nach einer eigenen [[Ecke|Ecken-Variante]] strahlte das Team stets Torgefahr aus."
+     },
+     {
+      "h": "Ehrenpreis für Zadrazil und Schasching"
+     },
+     {
+      "p": "Neben dem Geschehen auf dem Rasen gab es in den letzten Tagen vor Weihnachten noch einen Grund zum Feiern im Frauenfußball: Erstmals teilten sich zwei Spielerinnen die Auszeichnung zu Österreichs Fußballerin des Jahres 2026. Die Trainerinnen und Trainer der österreichischen Frauen-Bundesliga wählten Sarah Zadrazil vom FC Bayern München und Annabel Schasching von RB Leipzig gemeinsam auf den ersten Platz. Beide Akteurinnen überzeugten im abgelaufenen Jahr mit hervorragenden Leistungen als strategische Schnittstellen in ihren Klubs."
+     },
+     {
+      "h": "Schwung mit in die Rückrunde nehmen"
+     },
+     {
+      "p": "Durch den 4:1-Erfolg gegen Union Berlin geht der VfL Wolfsburg mit viel Selbstvertrauen in die anstehende Pause. Die Mannschaft hat bewiesen, dass sie nach Rückschlägen zurückschlagen kann und offensiv enorm flexibel ist. Nun gilt es, die Batterien aufzuladen, um im neuen Jahr sowohl in der Meisterschaft als auch in den internationalen Pokalwettbewerben wieder voll anzugreifen."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "ZDFheute",
+     "SPORT1"
+    ],
+    "team": "VfL Wolfsburg",
+    "ask": "Glaubst du, dass der VfL Wolfsburg in der Rückrunde noch die Meisterschaft in der Frauen-Bundesliga gewinnen kann?",
+    "quiz": [
+     {
+      "q": "Wie ging das Spiel der Wolfsburger Frauen am 13. Spieltag gegen den 1. FC Union Berlin aus?",
+      "o": [
+       "2:0 für Wolfsburg",
+       "4:1 für Wolfsburg",
+       "1:1 Unentschieden"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welche zwei Spielerinnen wurden gemeinsam zu Österreichs Fußballerin des Jahres 2026 gewählt?",
+      "o": [
+       "Sarah Zadrazil und Annabel Schasching",
+       "Klara Bühl und Martina Tufekovic",
+       "Sarah Zadrazil und Sina Tölzel"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English phrase for an extraordinary goal, often called 'Traumtor' in German?",
+      "o": [
+       "Own goal",
+       "Wonder goal",
+       "Corner kick"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wolfsburg gewann gegen Union Berlin mit 4:1. Wie hoch ist die Tordifferenz (Siegtore minus Gegentore) in diesem Spiel?",
+      "o": [
+       "3 Tore",
+       "4 Tore",
+       "5 Tore"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "tor-gala-zum-jahresabschluss-wolfsburgs-frauen-schlagen-unio",
+    "image": null
+   },
+   {
+    "kicker": "Bundesliga",
+    "title": "Taktischer Baumeister: Kompany zur Persönlichkeit des Jahres 2026 gekürt",
+    "teaser": "Nach Harry Kane sichert sich erneut ein Münchner die begehrte Auszeichnung: Vincent Kompany wurde vom kicker zur Persönlichkeit des Jahres 2026 gewählt. Der Belgier überzeugt beim FC Bayern mit mutigem Offensivfußball und klarer Führung.",
+    "body": [
+     {
+      "h": "Mutige Philosophie in der Allianz Arena"
+     },
+     {
+      "p": "Der FC Bayern München hat unter seinem Cheftrainer Vincent Kompany zu einer neuen Dominanz gefunden. Der Fachzeitschrift kicker ist diese rasante Entwicklung nicht entgangen: Der 40-jährige Belgier wurde zur „Persönlichkeit des Jahres 2026“ gewählt. Damit tritt Kompany die Nachfolge seines eigenen Topstürmers Harry Kane an, der die Trophäe im Vorjahr abgeräumt hatte. Kompany hat den Rekordmeister nach einer schwierigen Phase wieder in ein taktisches Kraftpaket verwandelt, das gegnerische Teams früh unter Druck setzt."
+     },
+     {
+      "h": "Taktische Umstellung auf hohes Anlaufen"
+     },
+     {
+      "p": "Das Markenzeichen von Kompanys Spielidee ist ein extrem aggressives [[Pressing]]. Die Münchner formieren sich bei gegnerischem Ballbesitz tief in der Hälfte des Kontrahenten und zwingen den gegnerischen Spielaufbau zu überhasteten Befreiungsschlägen. Dabei setzt Kompany in der Regel auf eine klassische [[Viererkette]] in der Abwehr, die bei eigenen Angriffen sehr hoch aufrückt. Das erfordert ein perfektes Timing in der [[Restverteidigung]], um Konter der Kontrahenten sofort abzufangen. Dayot Upamecano fungiert dabei als stabiler Rückhalt im Abwehrzentrum."
+     },
+     {
+      "h": "Flexibles Mittelfeld und schnelle Umschaltmomente"
+     },
+     {
+      "p": "Auch im Zentrum hat Kompany an den entscheidenden Stellschrauben gedreht. Eine flexible [[Doppelsechs]] sorgt für die nötige Balance zwischen engagierter Abwehrarbeit und strukturiertem Aufbau. Sobald der Ball erobert wird, schalten die Bayern blitzschnell um. Dieses rasante [[Umschaltspiel]] bringt schnelle Flügelstürmer und torgefährliche Mittelfeldspieler rasch in aussichtsreiche Abschlusspositionen. Kompany fordert von seinen Profis permanente Aktivität ohne Ball."
+     },
+     {
+      "h": "Anerkennung für klare Führung"
+     },
+     {
+      "p": "Neben den taktischen Kniffen loben Experten vor allem Kompanys Kommunikation. Der ehemalige Weltklasse-Verteidiger genießt bei den Stars hohes Ansehen, weil er klare Aufgaben verteilt und Disziplin einfordert. Bis zum 14. Spieltag vor der Winterpause haben sich die Bayern an der Tabellenspitze behauptet. Die Wahl zur Persönlichkeit des Jahres 2026 unterstreicht, dass Kompanys Handschrift in der Bundesliga prägend ist."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "SPORT1"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Glaubst du, dass Trainer mit eigener Weltklasse-Erfahrung als Spieler automatisch bessere Ansagen machen können?",
+    "quiz": [
+     {
+      "q": "Wer wurde vor Vincent Kompany zur kicker-Persönlichkeit des Jahres gewählt?",
+      "o": [
+       "Harry Kane",
+       "Manuel Neuer",
+       "Thomas Müller"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Welches taktische Element prägt das Spiel der Bayern unter Kompany besonders?",
+      "o": [
+       "Reines Mauern im eigenen Strafraum",
+       "Lange Bälle vom Torwart ins Zentrum",
+       "Aggressives hohes Pressing"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English word for 'Trainer' in football?",
+      "o": [
+       "Referee",
+       "Coach",
+       "Goalkeeper"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "In der kicker-Elf des 14. Spieltags standen 5 Debütanten in der 11-köpfigen Elf. Wie viele Spieler waren KEINE Debütanten?",
+      "o": [
+       "6 Spieler",
+       "5 Spieler",
+       "4 Spieler"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "taktischer-baumeister-kompany-zur-personlichkeit-des-jahres-",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_73.jpg/960px-FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_73.jpg",
+     "author": "Werner100359",
+     "license": "CC BY-SA 4.0",
+     "file": "FC_Red_Bull_Salzburg_gegen_Bayern_München_(2025-01-06_Testspiel)_73.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_73.jpg",
+     "portrait": true,
+     "subject": "Vincent Kompany"
+    }
+   },
+   {
+    "kicker": "La Liga",
+    "title": "Mbappé-Gala am Geburtstag: Real Madrid siegt souverän bei A Coruña",
+    "teaser": "Ein glanzvoller Auftritt zum 28. Geburtstag: Kylian Mbappé führt Real Madrid mit zwei Toren und einer Vorlage zu einem deutlichen 3:0-Auswärtssieg bei Deportivo A Coruña. Die Königlichen festigen damit Platz zwei in Spanien.",
+    "body": [
+     {
+      "h": "Geburtstagskind wird zum Matchwinner"
+     },
+     {
+      "p": "Besser hätte der 28. Geburtstag für Kylian Mbappé kaum laufen können. Der französische Superstar zeigte beim Auswärtsspiel von Real Madrid gegen Deportivo A Coruña eine überragende Leistung und schoss die Königlichen beinahe im Alleingang zum 3:0-Erfolg. Mit zwei eigenen Treffern und einer Vorlage war Mbappé an allen drei Toren der Hauptstädter direkt beteiligt. Durch diesen souveränen Auswärtssieg untermauert Real Madrid souverän den zweiten Tabellenplatz in der spanischen La Liga."
+     },
+     {
+      "h": "Frühe Führung durch eiskalte Chancenverwertung"
+     },
+     {
+      "p": "Von Beginn an übernahm Real Madrid die Kontrolle über das Geschehen auf dem Rasen. Die Gastgeber aus A Coruña versuchten mit einer tief stehenden Formation dagegenzuhalten, fanden aber kein Mittel gegen das präzise [[Flügelspiel]] der Madrilenen. In der 20. Spielminute brach der Bann: Nach einem feinen Zuspiel hob Mbappé den Ball gekonnt über den herausstürzenden Torwart hinweg zur 1:0-Führung ins Netz. Real nutzte immer wieder gezielt [[Schnittstellenpass|Schnittstellenpässe]], um die Abwehr des Gegners auszuhebeln."
+     },
+     {
+      "h": "Mbappé schnürt den Doppelpack und bedient Bellingham"
+     },
+     {
+      "p": "Auch im zweiten Durchgang blieb das Star-Ensemble drückend überlegen. Mbappé schlug erneut zu und erhöhte nach einer schnellen Kombination im gegnerischen [[Strafraum]] auf 2:0. Doch damit nicht genug: In der 78. Minute bewies der Jubilar viel Übersicht und legte das Leder perfekt auf Jude Bellingham ab, der mühelos zum 3:0-Endstand vollendete. Das dynamische [[Umschaltspiel]] der Gäste stellte A Coruña über 90 Minuten vor unlösbare Aufgaben."
+     },
+     {
+      "h": "Fokus auf die Jagd nach der Tabellenspitze"
+     },
+     {
+      "p": "Der souveräne Auftritt zeigt, wie gut das Zusammenspiel der Offensivstars mittlerweile funktioniert. Mit Mbappé in Bestform behalten die Madrilenen die Tabellenspitze fest im Visier. Für den Franzosen war der Auftritt in A Coruña die beste Eigenwerbung zum Ehrentag – und ein klares Signal an die Konkurrenz."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "sportschau.de"
+    ],
+    "team": "Real Madrid",
+    "ask": "Ist Kylian Mbappé aktuell der kompletteste Stürmer der Welt oder gibt es bessere Angreifer?",
+    "quiz": [
+     {
+      "q": "Wie viele Scorerpunkte (Tore und Vorlagen) sammelte Mbappé beim 3:0-Sieg?",
+      "o": [
+       "1 Scorerpunkt",
+       "2 Scorerpunkte",
+       "3 Scorerpunkte"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In welcher Minute erzielte Mbappé das erste Tor des Spiels?",
+      "o": [
+       "20. Minute",
+       "45. Minute",
+       "78. Minute"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Auswärtssieg'?",
+      "o": [
+       "Home win",
+       "Away win",
+       "Draw"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Mbappé traf in Minute 20 und Bellingham in Minute 78. Wie viele Minuten lagen zwischen den beiden Toren?",
+      "o": [
+       "58 Minuten",
+       "48 Minuten",
+       "68 Minuten"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "mbappe-gala-am-geburtstag-real-madrid-siegt-souveran-bei-a-c",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Kylian_Mbappe_-_France_v_Senegal_-_16_June_2026.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Kylian_Mbappe_-_France_v_Senegal_-_16_June_2026.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_-_France_v_Senegal_-_16_June_2026.jpg",
+     "portrait": true,
+     "subject": "Kylian Mbappé"
+    }
+   },
+   {
+    "kicker": "DFB-Team",
+    "title": "Klopps erstes DFB-Resümee: 'Sind kein Traumlos mehr' – Blick auf Belgien",
+    "teaser": "Bundestrainer Jürgen Klopp zieht kurz vor Weihnachten eine erste Bilanz seiner Amtszeit beim DFB-Team. Der 59-Jährige sieht klare Fortschritte und blickt gespannt auf das Nations-League-Viertelfinale im März 2027 in Dortmund.",
+    "body": [
+     {
+      "h": "Neue Energie unter dem 59-jährigen Bundestrainer"
+     },
+     {
+      "p": "Seit einigen Monaten steht Jürgen Klopp an der Seitenlinie der deutschen [[Nationalmannschaft]]. Kurz vor dem Weihnachtsfest hat der 59-jährige Cheftrainer ein erstes Fazit gezogen. Klopp betonte dabei selbstbewusst, dass die DFB-Auswahl auf dem internationalen Parkett wieder deutlich mehr Respekt genießt: „Wir sind jetzt schon kein Traumlos mehr“, erklärte der Bundestrainer mit Blick auf die Leistungsentwicklung seiner Mannschaft. Nach einer richtungsweisenden Phase sieht der Coach das Team auf einem guten Weg."
+     },
+     {
+      "h": "Fokus auf Gegenpressing und Spieltempo"
+     },
+     {
+      "p": "In den vergangenen Länderspielen war Klopps Handschrift bereits deutlich zu erkennen. Der Bundestrainer fordert von seinen Spielern ein intensives [[Gegenpressing]], um den Ball direkt nach Ballverlusten in der gegnerischen Hälfte zurückzuerobern. Zudem liegt der Fokus auf einer höheren taktischen [[Kompaktheit]] in der Defensive. Durch schnelles Vertikalspiel soll das [[Mittelfeldzentrum]] rascher überbrückt werden, damit gegnerische Abwehrreihen gar nicht erst geordnet zum Stehen kommen."
+     },
+     {
+      "h": "Highlights im Frühjahr: Belgien wartet in Dortmund"
+     },
+     {
+      "p": "Auf die Nationalelf warten im Jahr 2027 wegweisende Aufgaben. Im März steht das Viertelfinal-Rückspiel der UEFA Nations League an. Am 28. März empfängt Deutschland die Auswahl Belgiens im Signal Iduna Park in Dortmund. Für Klopp ist es eine emotionale Rückkehr an seine alte Wirkungsstätte. Ein Weiterkommen in dieser [[K.-o.-Phase]] wäre ein wichtiger Meilenstein, bevor im März 2027 auch die Qualifikation für die Europameisterschaft 2028 startet."
+     },
+     {
+      "h": "Unterstützung für Schlüsselspieler"
+     },
+     {
+      "p": "Klopp äußerte sich im Rahmen seiner Bilanz auch zu Einzelspielern wie Jamal Musiala. Der Bundestrainer betonte, dass der Bayern-Profi trotz der jüngsten Debatten sehr positiv gestimmt sei und man ihm vertrauen müsse. Mit einer klaren Rollenverteilung und hoher Intensität möchte Klopp die deutsche Mannschaft im Frühjahr ins Nations-League-Halbfinale führen."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "Deutschland",
+    "ask": "Kann Jürgen Klopp das DFB-Team wieder zu einem Titel bei einem großen Turnier führen?",
+    "quiz": [
+     {
+      "q": "An welchem Ort wird das Nations-League-Rückspiel gegen Belgien ausgetragen?",
+      "o": [
+       "München",
+       "Dortmund",
+       "Berlin"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welches tactical Element fordert Klopp besonders intensiv von seiner Mannschaft?",
+      "o": [
+       "Reines Verharren im eigenen Strafraum",
+       "Gegenpressing direkt nach Ballverlust",
+       "Zeitspiel ab der 1. Minute"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English word for 'Nationalmannschaft'?",
+      "o": [
+       "National team",
+       "Local club",
+       "Youth academy"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Das Spiel gegen Belgien findet am 28. März statt. Welches Datum ist genau 14 Tage (zwei Wochen) vor dem Spiel?",
+      "o": [
+       "14. März",
+       "12. März",
+       "20. März"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "klopps-erstes-dfb-resumee-sind-kein-traumlos-mehr-blick-auf-",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/J%C3%BCrgen_Klopp%2C_Liverpool_vs._Chelsea%2C_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "author": "Mehdi Bolourian",
+     "license": "CC BY 4.0",
+     "file": "Jürgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "portrait": true,
+     "subject": "Jürgen Klopp"
+    }
+   }
+  ],
+  "transfers": [
+   {
+    "status": "GERÜCHT",
+    "title": "Bayern-Jagd auf Talent Ngumoha",
+    "text": "Der FC Bayern zeigt starkes Interesse an Rio Ngumoha, allerdings droht im Poker um das Wunschtalent namhafte Konkurrenz.",
+    "source": "SPOX"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Hertha baggert an Mosrati",
+    "text": "Hertha BSC bemüht sich intensiv um die Dienste des talentierten VfB-Spielers Malik Mosrati.",
+    "source": "Sky.de"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Wechsel-Gefahr um Kobel",
+    "text": "Der BVB muss sich in Acht nehmen, da gleich drei europäische Spitzenklubs ein Auge auf Torhüter Gregor Kobel geworfen haben.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "BVB-Entscheidung zu Wechseln",
+    "text": "Borussia Dortmund hat sich zu möglichen Abgängen im Winter positioniert und klare Grenzen aufgezeigt.",
+    "source": "Sport.de"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Barcelona lehnt Angebot ab",
+    "text": "Der FC Barcelona hat Medienberichten zufolge eine erste Offerte für den Offensivspieler Ferran Torres zurückgewiesen.",
+    "source": "Kicker"
+   }
+  ],
+  "rekorde": [
+   {
+    "big": "171",
+    "title": "Tore für die Ewigkeit",
+    "teaser": "Die Weltmeisterschaft 2014 in Brasilien war ein Turnier der Superlative, bei dem Deutschland Geschichte schrieb.",
+    "body": [
+     {
+      "p": "Die 20. [[Endrunde]] der Weltmeisterschaft war ein echtes Offensiv-Spektakel. Mit insgesamt 171 Toren wurde der historische Torrekord von 1998 eingestellt. Keine Mannschaft war dabei so treffsicher wie die deutsche Nationalelf, die allein 18 Tore erzielte. Das Turnier fand zum zweiten Mal nach 1950 in Brasilien statt, wobei zwölf Städte als Spielorte ausgewählt wurden."
+     },
+     {
+      "p": "Besonders beeindruckend war der Weg zum Titel. Im [[Halbfinale]] setzte sich Deutschland deutlich gegen den Gastgeber Brasilien durch, was die Fans weltweit in Staunen versetzte. Im großen [[Endspiel]] in Rio de Janeiro besiegte das Team dann Argentinien und sicherte sich den vierten Stern. Damit gelang es zum ersten Mal einer europäischen Mannschaft, ein WM-Turnier auf dem amerikanischen Doppelkontinent zu gewinnen."
+     },
+     {
+      "p": "Der Weg dorthin war jedoch lang. Schon Jahre zuvor begann die [[Qualifikation]], für die sich weltweit Teams bewarben. Während Bosnien-Herzegowina zum ersten Mal dabei war, mussten andere Nationen wie Österreich zusehen. Am Ende krönte sich Deutschland in einem Turnier, das durch seine hohe Torquote und taktische Klasse als eines der besten der Geschichte gilt."
+     }
+    ],
+    "ask": "Welches der 18 deutschen Tore von 2014 ist dein absoluter Favorit?",
+    "quiz": [
+     {
+      "q": "Wie viele Tore erzielte die deutsche Mannschaft im gesamten Turnier?",
+      "o": [
+       "12 Tore",
+       "18 Tore",
+       "25 Tore"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In which country was the World Cup 2014 held?",
+      "o": [
+       "Brazil",
+       "Germany",
+       "Argentina"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "team": "Deutschland",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kicker": "Rekord",
+    "kind": "rekord",
+    "id": "tore-fur-die-ewigkeit",
+    "image": null
+   }
+  ],
+  "wissen": [
+   {
+    "big": "8.848",
+    "title": "Meter bis zum Dach der Welt",
+    "teaser": "Der Mount Everest ist nicht nur der höchste Punkt der Erde, sondern auch ein Ort extremer sportlicher Höchstleistungen.",
+    "body": [
+     {
+      "p": "Stell dir vor, du stehst auf dem höchsten Punkt unseres Planeten. Der Mount Everest im Himalaya ragt über 8848 Meter in den Himmel. Für Bergsteiger ist dieser Riese die ultimative [[Leistung]], vergleichbar mit dem Gewinn der Champions League. Er gehört zu den 14 Achttausendern und liegt genau an der Grenze zwischen Nepal und China. Während die Sherpas ihn als Sitz einer Gottheit verehren, ist er für Sportler ein Ort für Rekorde."
+     },
+     {
+      "p": "Die Geschichte des Berges ist voller Meilensteine. Die [[Erstbesteigung]] gelang Edmund Hillary und Tenzing Norgay im Jahr 1953. Ein echter Schocker für die damalige Medizin war das Jahr 1978: Reinhold Messner und Peter Habeler erreichten den [[Gipfel]] komplett ohne zusätzlichen Sauerstoff – etwas, das viele Experten zuvor für unmöglich hielten. Das erfordert eine unglaubliche Kondition und eiserne Disziplin."
+     },
+     {
+      "p": "Aber wusstest du, dass der Everest Konkurrenz hat? Es kommt darauf an, wie man misst. Wenn man am Fuß des Berges startet, ist der Vulkan Mauna Kea auf Hawaii größer. Und vom Erdmittelpunkt aus gesehen liegt der Chimborazo in Ecuador weiter vorne. Dennoch bleibt der Everest der unangefochtene [[Rekord]] für die Höhe über dem Meeresspiegel."
+     }
+    ],
+    "ask": "Würdest du dich trauen, einen Berg ohne Sauerstoffflasche zu besteigen?",
+    "quiz": [
+     {
+      "q": "Welchen Rekord stellten Messner und Habeler 1978 auf?",
+      "o": [
+       "Sie waren die ersten Menschen auf dem Gipfel.",
+       "Sie stiegen ohne zusätzlichen Sauerstoff auf den Gipfel.",
+       "Sie rannten den Berg in unter 24 Stunden hoch."
+      ],
+      "a": 1
+     },
+     {
+      "q": "How high is Mount Everest?",
+      "o": [
+       "Over 8,848 meters.",
+       "Exactly 5,000 meters.",
+       "About 10,000 meters."
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "team": "Himalaya",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kicker": "Wusstest du?",
+    "kind": "wissen",
+    "id": "meter-bis-zum-dach-der-welt",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg/960px-Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg",
+     "author": "Luca Galuzzi ( Lucag )",
+     "license": "CC BY-SA 2.5",
+     "file": "Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg",
+     "portrait": false,
+     "subject": "Mount Everest"
+    }
+   }
+  ],
+  "stuttgart": [
+   {
+    "kicker": "Baden-Württemberg-Sport",
+    "title": "Hoffenheim überrollt Union Berlin",
+    "teaser": "Die TSG Hoffenheim zeigte in der Fußball-Bundesliga eine dominante Leistung und schoss Union Berlin tief in den Tabellenkeller.",
+    "body": [
+     {
+      "h": "Offensiv-Power im [[Stadion|Stadion]]"
+     },
+     {
+      "p": "In der Fußball-Bundesliga hat die TSG Hoffenheim am 20. Dezember 2026 eine überzeugende Vorstellung abgeliefert und das Team von Union Berlin klar überrollt. Die offensive [[Ausrichtung|Ausrichtung]] der Kraichgauer stellte die gegnerische [[Abwehr|Abwehr]] vor unlösbare Aufgaben. Mit schnellen Kombinationen über die Außenbahn und präzisen Pässen in die [[Schnittstelle|Schnittstellen]] hebelten sie das Defensivkonzept der Berliner ein ums andere Mal aus. Für Union bedeutet dieses Resultat einen weiteren Rückschlag im Tabellenkeller, während Hoffenheim wichtige Punkte im Kampf um die europäische Platzierung sammelt."
+     },
+     {
+      "h": "Blick auf die kommenden Wochen"
+     },
+     {
+      "p": "Die [[Bundesliga|Bundesliga]] befindet sich nun in der verdienten Winterpause, in der die Trainer die Hinrunde analysieren und taktische Feinjustierungen vornehmen können. Auch für andere Klubs aus der Region wie den 1. FC Heidenheim, der auf einem beachtlichen achten Platz überwintert, gilt es, die Kräfte zu bündeln. Die Fans dürfen sich nach den Feiertagen auf eine spannende Rückrunde freuen, wenn die Jagd auf die Tabellenspitze und die internationalen [[Rang|Ränge]] in die entscheidende Phase geht."
+     }
+    ],
+    "sources": [
+     "sportschau.de",
+     "Kicker"
+    ],
+    "team": "Deutschland",
+    "ask": "Glaubst du, dass Teams aus dem Tabellenkeller in der Rückrunde noch die Wende schaffen können?",
+    "quiz": [
+     {
+      "q": "Welches Team wurde von Hoffenheim überrollt?",
+      "o": [
+       "Union Berlin",
+       "1. FC Heidenheim",
+       "SC Freiburg"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Auf welchem Tabellenplatz geht Heidenheim in die Winterpause?",
+      "o": [
+       "Platz fünf",
+       "Platz acht",
+       "Platz zehn"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Translate into English: The stadium is full.",
+      "o": [
+       "Das Stadion ist leer.",
+       "Das Stadion ist voll.",
+       "Das Stadion ist neu."
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn Hoffenheim in diesem Spiel 4 Tore geschossen hätte und Union 1, wie hoch wäre die Tordifferenz?",
+      "o": [
+       "3",
+       "4",
+       "5"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "hoffenheim-uberrollt-union-berlin",
+    "image": null
+   },
+   {
+    "kicker": "Natur und Wissen",
+    "title": "Erste Untersuchung bei kleinen Wasserschweinen",
+    "teaser": "Im SWR-Bericht gab es tierische Einblicke: Die jüngsten Wasserschweine wurden erstmals medizinisch untersucht.",
+    "body": [
+     {
+      "h": "Niedliche Einblicke im Tierreich"
+     },
+     {
+      "p": "Wasserschweine, auch bekannt als Capybaras, gelten als die größten [[Nagetier|Nagetiere]] der Welt und begeistern Tierfans rund um den Globus. In einer zoologischen Einrichtung in Baden-Württemberg stand für den Nachwuchs ein wichtiger Termin an: Die allererste Untersuchung der kleinen Wasserschweine. Dabei schauen Tierärzte ganz genau nach, ob sich alle Jungtiere gesund entwickeln und kräftig wachsen. Solche [[Check|Checks]] sind essenziell, um das Wohlbefinden der Tiere im Artenschutz und in menschlicher Obhut zu garantieren."
+     },
+     {
+      "h": "Faszination Wasserschwein"
+     },
+     {
+      "p": "Die aus Südamerika stammenden Tiere verbringen viel Zeit im Wasser und sind hervorragende [[Schwimmer|Schwimmer]]. Mit ihren leicht mit Häuten verbundenen Zehen gleiten sie geschmeidig durch Teiche. Für Zoobesucher und Tierpfleger ist der Nachwuchs immer ein absolutes Highlight. Nach der erfolgreichen medizinischen Untersuchung dürfen die kleinen Wasserschweine nun wieder ungestört mit ihrer Familie über die [[Anlage|Anlagen]] tollen und das milde Klima genießen."
+     }
+    ],
+    "sources": [
+     "SWR"
+    ],
+    "team": "Deutschland",
+    "ask": "Findest du Zoos wichtig, um seltene Tierarten zu schützen?",
+    "quiz": [
+     {
+      "q": "Um welche Tierart ging es bei der Erstuntersuchung?",
+      "o": [
+       "Wasserschweine",
+       "Robben",
+       "Kängurus"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was sind Wasserschweine laut Biologie?",
+      "o": [
+       "Raubtiere",
+       "Nagetiere",
+       "Insektenfresser"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Translate into English: The animal is small.",
+      "o": [
+       "Das Tier ist groß.",
+       "Das Tier ist klein.",
+       "Das Tier ist schnell."
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn eine Gruppe aus 4 erwachsenen Wasserschweinen und 6 Jungtieren besteht, wie viel Prozent der Gruppe sind Jungtiere?",
+      "o": [
+       "40 Prozent",
+       "50 Prozent",
+       "60 Prozent"
+      ],
+      "a": 2,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "erste-untersuchung-bei-kleinen-wasserschweinen",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bristol.zoo.capybara.arp.jpg/960px-Bristol.zoo.capybara.arp.jpg",
+     "author": "Adrian Pingstone",
+     "license": "Public domain",
+     "file": "Bristol.zoo.capybara.arp.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Bristol.zoo.capybara.arp.jpg",
+     "portrait": false,
+     "subject": "Capybara"
+    }
+   },
+   {
+    "kicker": "Freizeit und Rekorde",
+    "title": "Die letzten Wochen der Euro-Mir",
+    "teaser": "Im Europa-Park schlägt die Stunde des Abschieds: Mechaniker gewähren letzte Blicke hinter die Kulissen der legendären Achterbahn.",
+    "body": [
+     {
+      "h": "Abschied von einer Ikone"
+     },
+     {
+      "p": "Für Freizeitpark-Fans bricht eine emotionale Zeit an: Die Kult-Achterbahn „Euro-Mir“ im Europa-Park in Rust erlebt ihre letzten Betriebswochen. Seit Jahrzehnten prägt das markante Gebäude mit den verspiegelten Glaspyramiden die [[Silhouette|Silhouette]] des Parks. Mechaniker und Techniker geben aktuell exklusive Einblicke in die aufwendige [[Wartung|Wartung]] und erklären, wie das Fahrgeschäft in all den Jahren technisch betreut wurde. Viele Besucher kommen noch einmal extra vorbei, um eine letzte Runde zu drehen, denn für viele Fans tut dieser Abschied sichtlich weh."
+     },
+     {
+      "h": "Technik trifft auf Nostalgie"
+     },
+     {
+      "p": "Eine Achterbahn dieser Größe erfordert tägliche Sicherheitschecks, präzise [[Kontrolle|Kontrollen]] der Schienen und eine perfekte Abstimmung der Wagen. Während die Ära der „Euro-Mir“ sich dem Ende zuneigt, laufen im Hintergrund die Gedanken an zukünftige Attraktionen. Bis es so weit ist, genießen Tausende Adrenalinfans die rasanten Kurven und die einzigartige Musik, die den Soundtrack für unzählige Kindheitserinnerungen im Schwarzwald geliefert hat."
+     }
+    ],
+    "sources": [
+     "SWR",
+     "Südkurier"
+    ],
+    "team": "Deutschland",
+    "ask": "Bist du schon mal mit einer großen Achterbahn gefahren?",
+    "quiz": [
+     {
+      "q": "Welche Attraktion im Europa-Park schließt bald für immer?",
+      "o": [
+       "Euro-Mir",
+       "Silver Star",
+       "Wodan"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In welchem Park steht diese Achterbahn?",
+      "o": [
+       "Phantasialand",
+       "Europa-Park",
+       "Heide Park"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Translate into English: The roller coaster is fast.",
+      "o": [
+       "Die Achterbahn ist langsam.",
+       "Die Achterbahn ist alt.",
+       "Die Achterbahn ist schnell."
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn eine Fahrt mit der Achterbahn genau 5 Minuten dauert und ein Fahrgast 4 Mal hintereinander fährt, wie viele Minuten verbringt er insgesamt in der Bahn?",
+      "o": [
+       "15 Minuten",
+       "20 Minuten",
+       "25 Minuten"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "die-letzten-wochen-der-euro-mir",
+    "image": null
+   }
+  ],
+  "games": [
+   {
+    "kicker": "Games-News",
+    "title": "Mega-Entwicklungen und Community-Beben: Pokémon-Trainer unter Strom",
+    "teaser": "Während ein dreistündiges Blitz-Event die Jagd auf seltene Taschenmonster eröffnet, sorgt ein großer Publisher für Unmut in der Pokémon GO-Community.",
+    "body": [
+     {
+      "h": "Drei Stunden Hochspannung"
+     },
+     {
+      "p": "In Pokémon GO steht ein hochexplosives Kurz-Event bevor. Für ein Zeitfenster von lediglich drei Stunden wird eine neue [[Mega-Entwicklung]] im Spiel freigeschaltet. Trainer müssen in dieser kurzen Spanne besonders wachsam sein, da der Publisher gleichzeitig eine massiv erhöhte [[Shiny-Chance]] angekündigt hat. Solche Events sind in der [[Community]] heiß begehrt, da sie die seltene Gelegenheit bieten, die schillernden Varianten mächtiger Pokémon mit minimalem Zeitaufwand zu ergattern."
+     },
+     {
+      "h": "Unruhe hinter den Kulissen"
+     },
+     {
+      "p": "Trotz der Vorfreude auf das neue [[Update]] ist die Stimmung innerhalb der Spielerschaft angespannt. Berichten zufolge sorgt der Publisher EA derzeit für erhebliche Unruhe unter den Fans von Pokémon GO. In sozialen Netzwerken äußern viele Spieler ihren Unmut über die aktuelle Entwicklung, wobei Zitate wie „Ich dachte, es kann nicht schlimmer werden“ die Runde machen. Die genauen Hintergründe der strategischen Differenzen bleiben abzuwarten, doch der Druck auf die Verantwortlichen wächst."
+     },
+     {
+      "h": "Zukunftspläne für Pokémon Champions"
+     },
+     {
+      "p": "Parallel dazu gibt es Neuigkeiten für Fans der Sammelkarten-Varianten. Der Producer von Pokémon Champions hat erste Pläne für kommende Balance-Updates enthüllt. Neben technischen Anpassungen sollen mehr Boxen und neue Booster-Packs für das Jahr 2027 den Weg ins Spiel finden. Damit reagieren die Entwickler auf den anhaltenden Erfolg von Pokémon TCG Pocket, für das ebenfalls bereits Release-Daten für künftige Kartensets feststehen."
+     }
+    ],
+    "sources": [
+     "Mein-MMO",
+     "GamePro",
+     "Eurogamer.de"
+    ],
+    "team": "Pokémon GO",
+    "ask": "Würdet ihr für ein dreistündiges Event eure Pläne am Wochenende absagen?",
+    "quiz": [
+     {
+      "q": "Wie lange ist die neue Mega-Entwicklung in Pokémon GO verfügbar?",
+      "o": [
+       "24 Stunden",
+       "3 Stunden",
+       "Eine ganze Woche"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher Publisher sorgt laut Bericht für Unruhe in der Community?",
+      "o": [
+       "EA",
+       "Nintendo",
+       "Epic Games"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Karte' in a card game?",
+      "o": [
+       "Board",
+       "Card",
+       "Dice"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn ein Event um 14:00 Uhr startet und 3 Stunden dauert, wann endet es?",
+      "o": [
+       "17:00 Uhr",
+       "16:00 Uhr",
+       "18:00 Uhr"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "mega-entwicklungen-und-community-beben-pokemon-trainer-unter",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Roppongi-Mori-Tower-01.jpg/960px-Roppongi-Mori-Tower-01.jpg",
+     "author": "Rs1421",
+     "license": "CC BY-SA 3.0",
+     "file": "Roppongi-Mori-Tower-01.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Roppongi-Mori-Tower-01.jpg",
+     "portrait": true,
+     "subject": "The Pokémon Company"
+    }
+   },
+   {
+    "kicker": "Profi-Tipp",
+    "title": "Spezialisten-Taktik in Fortnite: Der Weg zum kontrollierten Sieg",
+    "teaser": "Mit der richtigen Unterstützung wird das Battle Royale zum taktischen Heimspiel – wir zeigen dir, wie du Spezialisten und Konten-Verknüpfungen optimal nutzt.",
+    "body": [
+     {
+      "h": "KI-Unterstützung auf dem Schlachtfeld"
+     },
+     {
+      "p": "In der aktuellen Phase von Fortnite gewinnen [[Spezialist|Spezialisten]] zunehmend an Bedeutung. Diese [[KI]]-gesteuerten Charaktere können auf der Karte gegen Barren angeheuert werden, um Gegner zu eliminieren oder taktische Vorteile zu verschaffen. Ein kluger Spieler nutzt diese Helfer nicht nur als zusätzliche Feuerkraft, sondern auch als Ablenkung, um sich selbst in eine bessere Schussposition zu bringen. Besonders in brenzligen Situationen kann ein angeheuerter Profi den Unterschied zwischen dem vorzeitigen Ausscheiden und dem Sieg ausmachen."
+     },
+     {
+      "h": "Sicherheit und exklusive Belohnungen"
+     },
+     {
+      "p": "Neben der Action auf dem Feld ist die Verwaltung deines Accounts entscheidend. Aktuell ist es möglich, das Fortnite-Konto mit einem MyDisney-Account zu verknüpfen. Dies dient nicht nur der Sicherheit, sondern schaltet oft exklusive [[Skin|Skins]] oder Belohnungen frei, wie sie etwa im Treasure Hunters Battle Pass zu finden sind. Wer seine Fundorte für Truhen optimieren möchte, sollte zudem die Guides zu Fortnite Infinite studieren, um Boss-Drops im Pitcher's Pit effektiv zu sichern."
+     },
+     {
+      "h": "Epic Games zieht Grenzen bei KI"
+     },
+     {
+      "p": "Interessanterweise hat Epic Games-Chef Tim Sweeney eine klare Grenze gezogen: Das Training von externer [[KI]] mit Fortnite-Daten wurde offiziell untersagt. Obwohl Sweeney als großer Fan neuer Technologien gilt, möchte er die kreativen Werke innerhalb des Spiels vor unbefugter Nutzung durch Algorithmen schützen. Für Spieler bedeutet das, dass ihre Bewegungen und Bauwerke im [[Battle Royale]] nicht ungefragt als Trainingsmaterial für fremde Software dienen dürfen."
+     }
+    ],
+    "sources": [
+     "games.gg",
+     "Mein-MMO",
+     "GameStar"
+    ],
+    "team": "Fortnite",
+    "ask": "Findet ihr es fair, wenn man im Solo-Modus eine KI zur Hilfe anheuert?",
+    "quiz": [
+     {
+      "q": "Was hat Epic Games in Bezug auf KI untersagt?",
+      "o": [
+       "Das Spielen gegen Computergegner",
+       "Das Training von KI mit Fortnite-Daten",
+       "Die Nutzung von Sprachsteuerung"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Mit welchem Konto lässt sich das Fortnite-Profil aktuell verknüpfen?",
+      "o": [
+       "MyDisney",
+       "Netflix",
+       "Spotify"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Gegner'?",
+      "o": [
+       "Friend",
+       "Enemy",
+       "Partner"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Zwei Spiele kosten im Bundle zusammen 60 Euro. Wie viel kosten sie bei 50 % Rabatt?",
+      "o": [
+       "30 Euro",
+       "45 Euro",
+       "20 Euro"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "spezialisten-taktik-in-fortnite-der-weg-zum-kontrollierten-s",
+    "image": null
+   },
+   {
+    "kicker": "Rekord",
+    "title": "Punktabzug für Vejrgang: Schockwellen im virtuellen Fußball",
+    "teaser": "Während Florian Wirtz die Auszeichnung zum Spieler des Monats feiert, verliert das dänische Wunderkind Anders Vejrgang seine gesamte Punktzahl im Ranking.",
+    "body": [
+     {
+      "h": "Harte Strafe für den Weltranglistenersten"
+     },
+     {
+      "p": "In der Welt von EA SPORTS FC herrscht Fassungslosigkeit. Der als unbesiegbar geltende Anders Vejrgang wurde von EA SPORTS hart sanktioniert. Wegen eines bisher unbekannten Regelverstoßes wurden dem dänischen [[Wunderkind]] sämtliche Punkte im offiziellen [[Ranking]] gestrichen. In der [[E-Sport]]-Szene wird die Stille seitens der Verantwortlichen kritisiert, da die genauen Details des Vergehens weiterhin im Dunkeln liegen. Für den jungen Profi ist dies ein massiver Rückschlag in einer bisher makellosen Karriere."
+     },
+     {
+      "h": "Wirtz dominiert die Bundesliga"
+     },
+     {
+      "p": "Sportlich gibt es hingegen Erfreuliches aus der realen und virtuellen Bundesliga zu berichten. Florian Wirtz wurde zum Spieler des Monats gewählt. Seine herausragende Performance spiegelt sich auch in den digitalen Karten wider. Experten haben zudem bereits ihre Predictions für das kommende [[TOTY]] (Team of the Year) veröffentlicht. Namen wie Wirtz werden hoch gehandelt, wenn es darum geht, neben Weltmeistern und [[Ballon d'Or]]-Siegern einen Platz in der prestigeträchtigsten Elf des Jahres zu finden."
+     },
+     {
+      "h": "Vorschau auf FC 27"
+     },
+     {
+      "p": "Während der aktuelle Teil die Schlagzeilen beherrscht, blicken viele Fans bereits auf FC 27. Die Community diskutiert leidenschaftlich über die potenziellen Werte der Profis. Ein Blick zurück zeigt, wie schwer Vorhersagen sind: Eine Analyse ehemaliger Schalker Talente aus FIFA 14 verdeutlicht, dass nicht jedes [[Wunderkind]] den Sprung in die absolute Weltklasse schafft. Umso beeindruckender ist die Konstanz, mit der Spieler wie Mohya derzeit im aktuellen Wettbewerb aufholen, während andere Profis wie Karl an Boden verlieren."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "EA SPORTS FC",
+    "ask": "Ist ein kompletter Punktabzug eine gerechte Strafe für unbekannte Regelverstöße?",
+    "quiz": [
+     {
+      "q": "Welchem Spieler wurden alle Punkte im Ranking gestrichen?",
+      "o": [
+       "Florian Wirtz",
+       "Anders Vejrgang",
+       "Mohya"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wer wurde aktuell zum Spieler des Monats gewählt?",
+      "o": [
+       "Karl",
+       "Gültekin",
+       "Wirtz"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What does 'TOTY' stand for in English?",
+      "o": [
+       "Team of the Year",
+       "Time of the Youth",
+       "Tournament of the Young"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn Vejrgang 300 Punkte hatte und alle verliert, wie viele Punkte hat er dann?",
+      "o": [
+       "0",
+       "100",
+       "150"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "punktabzug-fur-vejrgang-schockwellen-im-virtuellen-fussball",
+    "image": null
+   }
+  ]
+ }
+}
