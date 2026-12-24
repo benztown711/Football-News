@@ -1,0 +1,1907 @@
+{
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T11:11:54.872Z",
+ "name": "Matchday",
+ "glossary": {
+  "Winterpause": {
+   "en": "winter break",
+   "ex": [
+    "...heading into the winter break with three crucial points...",
+    "...a well-deserved rest during the winter break..."
+   ]
+  },
+  "Tabellenplatz": {
+   "en": "table position",
+   "ex": [
+    "...climbing up to a much better table position...",
+    "...worried about their dropping table position..."
+   ]
+  },
+  "Flügelspiel": {
+   "en": "wing play",
+   "ex": [
+    "...outstanding wing play down the right touchline...",
+    "...creating space with fast and dynamic wing play..."
+   ]
+  },
+  "Gegenpressing": {
+   "en": "counter-pressing",
+   "ex": [
+    "...intense counter-pressing immediately after losing the ball...",
+    "...caught off guard by that relentless counter-pressing..."
+   ]
+  },
+  "Chancenverwertung": {
+   "en": "clinical finishing",
+   "ex": [
+    "...rewarded for their clinical finishing inside the box...",
+    "...punished today for a complete lack of clinical finishing..."
+   ]
+  },
+  "Standardsituation": {
+   "en": "set piece",
+   "ex": [
+    "...dangerous opportunity from this attacking set piece...",
+    "...defending resolutely against every single set piece..."
+   ]
+  },
+  "K.-o.-Runde": {
+   "en": "knockout stage",
+   "ex": [
+    "...booking their ticket for the knockout stage...",
+    "...high stakes here in the tournament knockout stage..."
+   ]
+  },
+  "Dreierkette": {
+   "en": "back three",
+   "ex": [
+    "...shifting seamlessly into a compact back three...",
+    "...the central defender anchoring that back three..."
+   ]
+  },
+  "Pressing": {
+   "en": "pressing",
+   "ex": [
+    "...putting intense pressing on the backline...",
+    "...they break through the high pressing..."
+   ]
+  },
+  "Umschaltspiel": {
+   "en": "transition play",
+   "ex": [
+    "...deadly on the transition play...",
+    "...caught out during quick transition play..."
+   ]
+  },
+  "Ballzirkulation": {
+   "en": "ball circulation",
+   "ex": [
+    "...patient ball circulation across the back...",
+    "...speeding up their ball circulation now..."
+   ]
+  },
+  "Champions League": {
+   "en": "Champions League",
+   "ex": [
+    "...a classic Champions League night...",
+    "...competing under the Champions League lights..."
+   ]
+  },
+  "Double": {
+   "en": "domestic double",
+   "ex": [
+    "...chasing an incredible domestic double...",
+    "...securing the domestic double in style..."
+   ]
+  },
+  "Meisterschaft": {
+   "en": "championship",
+   "ex": [
+    "...lifting the championship trophy...",
+    "...crucial points in the championship race..."
+   ]
+  },
+  "Doppelsechs": {
+   "en": "double pivot",
+   "ex": [
+    "...anchoring the midfield in a double pivot...",
+    "...protecting the defense with the double pivot..."
+   ]
+  },
+  "Allrounder": {
+   "en": "utility player",
+   "ex": [
+    "...a reliable utility player across positions...",
+    "...bringing on the versatile utility player..."
+   ]
+  },
+  "Torabschluss": {
+   "en": "finish",
+   "ex": [
+    "...a clinical finish into the bottom corner...",
+    "...denied a clean finish by the goalkeeper..."
+   ]
+  },
+  "Nations League": {
+   "en": "Nations League",
+   "ex": [
+    "...crucial points in the Nations League clash...",
+    "...advancing to the Nations League quarter-finals..."
+   ]
+  },
+  "Europameisterschaft": {
+   "en": "European Championship",
+   "ex": [
+    "...dreaming of the European Championship title...",
+    "...fighting for a spot at the European Championship..."
+   ]
+  },
+  "Viererkette": {
+   "en": "back four",
+   "ex": [
+    "...keeping a disciplined line in the back four...",
+    "...breaking through the opponent's back four..."
+   ]
+  },
+  "Aufbauspiel": {
+   "en": "build-up play",
+   "ex": [
+    "...initiating the attack with patient build-up play...",
+    "...intercepted right in the middle of their build-up play..."
+   ]
+  },
+  "Abwehrreihe": {
+   "en": "defensive line",
+   "ex": [
+    "...stepping up together in the defensive line...",
+    "...a through ball splitting the defensive line..."
+   ]
+  },
+  "Schnittstelle": {
+   "en": "gap",
+   "ex": [
+    "...threading the pass perfectly through the gap...",
+    "...exploiting the wide gap between the defenders..."
+   ]
+  },
+  "Schale": {
+   "en": "championship shield",
+   "ex": [
+    "...lifting the prestigious championship shield...",
+    "...in prime position to claim the championship shield..."
+   ]
+  },
+  "Sechser": {
+   "en": "defensive midfielder",
+   "ex": [
+    "...shielding the backline as a pure defensive midfielder...",
+    "...the defensive midfielder cleans up the loose ball in midfield..."
+   ]
+  },
+  "Passspiel": {
+   "en": "passing game",
+   "ex": [
+    "...dictating the tempo with crisp passing game...",
+    "...their passing game looks razor sharp tonight..."
+   ]
+  },
+  "Spielaufbau": {
+   "en": "build-up play",
+   "ex": [
+    "...initiating the build-up play right from the box...",
+    "...patient build-up play pays off with a great shot..."
+   ]
+  },
+  "Innenverteidiger": {
+   "en": "center back",
+   "ex": [
+    "...the towering center back wins another header...",
+    "...stepping up, the center back cuts out the through ball..."
+   ]
+  },
+  "Raumaufteilung": {
+   "en": "spacing",
+   "ex": [
+    "...flawless spatial awareness and team spacing...",
+    "...punishing the opponent's poor defensive spacing..."
+   ]
+  },
+  "Angriffspressing": {
+   "en": "high pressing",
+   "ex": [
+    "...pinning them back with relentless high pressing...",
+    "...high pressing wins the ball inside the attacking third..."
+   ]
+  },
+  "Ballgewinn": {
+   "en": "turnover",
+   "ex": [
+    "...a massive turnover sparks an immediate fast break...",
+    "...forcing a costly turnover right outside the box..."
+   ]
+  },
+  "Restverteidigung": {
+   "en": "rest defense",
+   "ex": [
+    "...maintaining a solid rest defense during the attack...",
+    "...the opponent's counter exposes a disjointed rest defense..."
+   ]
+  },
+  "Auswärtsspiel": {
+   "en": "away match",
+   "ex": [
+    "...securing three crucial points in this tough away match...",
+    "...traveling supporters celebrate a famous away match win..."
+   ]
+  },
+  "K.-o.-Phase": {
+   "en": "knockout stage",
+   "ex": [
+    "...punching their ticket to the knockout stage in style...",
+    "...every mistake is fatal once you reach the knockout stage..."
+   ]
+  },
+  "Sweeper-Keeper": {
+   "en": "sweeper-keeper",
+   "ex": [
+    "...rushing twenty yards out like a true sweeper-keeper...",
+    "...that fearless sweeper-keeper snuffs out the through ball..."
+   ]
+  },
+  "Strafraum": {
+   "en": "penalty box",
+   "ex": [
+    "...commanding the air inside his penalty box...",
+    "...scramble inside the penalty box leads to a desperate clearance..."
+   ]
+  },
+  "Reflexen": {
+   "en": "reflexes",
+   "ex": [
+    "...unbelievable quick-fire reflexes deny a certain goal...",
+    "...showing feline reflexes on the goal line..."
+   ]
+  },
+  "Staffelung": {
+   "en": "defensive depth",
+   "ex": [
+    "...maintaining proper defensive depth across the pitch...",
+    "...a lack of defensive depth allows a clean run on goal..."
+   ]
+  },
+  "Paraden": {
+   "en": "saves",
+   "ex": [
+    "...pulling off a string of spectacular saves...",
+    "...those decisive saves keep his side in the contest..."
+   ]
+  },
+  "Cheftrainer": {
+   "en": "head coach",
+   "ex": [
+    "...the head coach made two crucial tactical changes at halftime...",
+    "...he is under pressure after three straight defeats..."
+   ]
+  },
+  "Abwehrblock": {
+   "en": "defensive block",
+   "ex": [
+    "...a solid defensive block denied any room inside the final third...",
+    "...struggling to break down this compact deep block..."
+   ]
+  },
+  "Flügelzange": {
+   "en": "winger duo",
+   "ex": [
+    "...the lethal winger duo created chaos down both touchlines...",
+    "...both wingers pushed extremely wide to stretch the field..."
+   ]
+  },
+  "Erhaltungszucht": {
+   "en": "conservation breeding",
+   "ex": [
+    "...successful conservation breeding keeps endangered species alive...",
+    "...part of a global breeding network..."
+   ]
+  },
+  "Landsäugetier": {
+   "en": "terrestrial mammal",
+   "ex": [
+    "...the largest terrestrial mammal ruled the snowy tundra...",
+    "...mammals adapted well to extreme conditions..."
+   ]
+  },
+  "Artenschutz": {
+   "en": "species protection",
+   "ex": [
+    "...vital species protection efforts are needed now...",
+    "...a new initiative dedicated to wildlife conservation..."
+   ]
+  },
+  "Polarregion": {
+   "en": "polar region",
+   "ex": [
+    "...extreme sub-zero cold across the polar region...",
+    "...ice sheets melting rapidly in the far north..."
+   ]
+  },
+  "Gehege": {
+   "en": "enclosure",
+   "ex": [
+    "...exploring every corner of the spacious outdoor enclosure...",
+    "...modern enclosures replicate natural habitats closely..."
+   ]
+  },
+  "Population": {
+   "en": "wildlife population",
+   "ex": [
+    "...tracking the endangered wildlife population accurately...",
+    "...a stable population ensures long-term survival..."
+   ]
+  },
+  "Grundtempo": {
+   "en": "base pace",
+   "ex": [
+    "...he maintained a blistering base pace from the gun...",
+    "...the lead pack settled into an aggressive base pace..."
+   ]
+  },
+  "Endbeschleunigung": {
+   "en": "final kick",
+   "ex": [
+    "...unleashing a devastating final kick down the home stretch...",
+    "...nobody could match his final kick in the closing mile..."
+   ]
+  },
+  "Energiebereitstellung": {
+   "en": "energy metabolism",
+   "ex": [
+    "...efficient energy metabolism keeps fatigue away in marathon runs...",
+    "...hitting the wall when glycogen stores are completely empty..."
+   ]
+  },
+  "Pacing-Strategie": {
+   "en": "pacing strategy",
+   "ex": [
+    "...a disciplined pacing strategy paid off in the final stages...",
+    "...they stuck firmly to their pre-race pacing strategy..."
+   ]
+  },
+  "Ausdauersport": {
+   "en": "endurance sports",
+   "ex": [
+    "...demanding immense stamina typical for elite endurance sports...",
+    "...training regimens designed for peak endurance..."
+   ]
+  },
+  "Streckenrekord": {
+   "en": "course record",
+   "ex": [
+    "...he shattered the previous course record by two full minutes...",
+    "...chasing a historic course record today..."
+   ]
+  },
+  "Battle Royale": {
+   "en": "battle royale",
+   "ex": [
+    "...last squad standing in this wild battle royale...",
+    "...surviving the storm in the battle royale arena..."
+   ]
+  },
+  "Gameplay": {
+   "en": "gameplay",
+   "ex": [
+    "...smooth gameplay transition on the counter...",
+    "...the core gameplay mechanics look flawless today..."
+   ]
+  },
+  "Künstliche Intelligenz": {
+   "en": "artificial intelligence",
+   "ex": [
+    "...predictive artificial intelligence tracking player movement...",
+    "...powered by advanced artificial intelligence..."
+   ]
+  },
+  "Matchmaking": {
+   "en": "matchmaking",
+   "ex": [
+    "...balanced matchmaking puts two heavyweights together...",
+    "...waiting in the competitive matchmaking queue..."
+   ]
+  },
+  "Server": {
+   "en": "server",
+   "ex": [
+    "...the server latency remains remarkably low...",
+    "...connected directly to the main server..."
+   ]
+  },
+  "Victory Royale": {
+   "en": "victory royale",
+   "ex": [
+    "...clinching that sweet victory royale...",
+    "...one elimination away from a victory royale..."
+   ]
+  },
+  "Loot": {
+   "en": "loot",
+   "ex": [
+    "...collecting all the valuable loot...",
+    "...a massive pile of loot secured..."
+   ]
+  },
+  "Mobs": {
+   "en": "mobs",
+   "ex": [
+    "...swarmed by hostile mobs in the tunnel...",
+    "...clearing out the aggressive mobs..."
+   ]
+  },
+  "Movement": {
+   "en": "movement",
+   "ex": [
+    "...incredible movement speed around the corner...",
+    "...dodging incoming attacks with sharp movement..."
+   ]
+  },
+  "Schaden": {
+   "en": "damage",
+   "ex": [
+    "...dealing massive damage from distance...",
+    "...taking heavy damage during the scramble..."
+   ]
+  },
+  "Spawner": {
+   "en": "spawner",
+   "ex": [
+    "...destroying the enemy spawner just in time...",
+    "...reinforcements rushing out of the spawner..."
+   ]
+  },
+  "Tresor": {
+   "en": "vault",
+   "ex": [
+    "...unlocking the secret vault underground...",
+    "...stepping inside the treasure vault..."
+   ]
+  },
+  "E-Sport": {
+   "en": "esports",
+   "ex": [
+    "...a historic milestone in professional esports...",
+    "...dominating the international esports circuit..."
+   ]
+  },
+  "EA Sports FC": {
+   "en": "EA Sports FC",
+   "ex": [
+    "...kicking off the new EA Sports FC campaign...",
+    "...mastering the latest EA Sports FC engine..."
+   ]
+  },
+  "Fehlerquote": {
+   "en": "error rate",
+   "ex": [
+    "...keeping a remarkably low error rate...",
+    "...an uncharacteristic rise in the error rate..."
+   ]
+  },
+  "Punktabzug": {
+   "en": "points deduction",
+   "ex": [
+    "...facing a devastating points deduction...",
+    "...recovering after the points deduction shock..."
+   ]
+  },
+  "Tabelle": {
+   "en": "standings",
+   "ex": [
+    "...climbing quickly up the standings...",
+    "...sitting comfortably atop the standings..."
+   ]
+  },
+  "Wettkampf": {
+   "en": "competition",
+   "ex": [
+    "...facing elite competition on the grand stage...",
+    "...the level of competition is exceptionally high..."
+   ]
+  },
+  "Trockenwüste": {
+   "en": "arid desert",
+   "ex": [
+    "The Sahara is known as the world's largest arid desert.",
+    "Water is extremely scarce in an arid desert."
+   ]
+  },
+  "Erg": {
+   "en": "sand sea",
+   "ex": [
+    "An erg is a broad area of desert covered with wind-swept sand.",
+    "Dunes in the erg shift with the blowing wind."
+   ]
+  },
+  "Serir": {
+   "en": "reg desert",
+   "ex": [
+    "A reg desert is covered with gravel and small pebbles.",
+    "Vehicles can often drive across a reg desert more easily than over loose dunes."
+   ]
+  },
+  "Eisschild": {
+   "en": "ice sheet",
+   "ex": [
+    "The massive ice sheet covers almost the entire continent.",
+    "Scientists drill deep into the ice sheet to study Earth's past."
+   ]
+  },
+  "Eiswüste": {
+   "en": "polar desert",
+   "ex": [
+    "Very few animals can survive in the interior polar desert.",
+    "The freezing polar desert receives hardly any precipitation."
+   ]
+  },
+  "Weltrekord": {
+   "en": "world record",
+   "ex": [
+    "He shattered the world record in the finals.",
+    "Setting a new world record requires absolute peak performance."
+   ]
+  },
+  "Wolkenkratzer": {
+   "en": "skyscraper",
+   "ex": [
+    "The skyscraper dominates the city skyline.",
+    "Modern engineering makes it possible to build such a skyscraper."
+   ]
+  },
+  "Aussichtsplattform": {
+   "en": "observation deck",
+   "ex": [
+    "Tourists crowded onto the outdoor observation deck.",
+    "The view from the high observation deck was breathtaking."
+   ]
+  }
+ },
+ "sections": {
+  "top": {
+   "kicker": "VfB Stuttgart",
+   "title": "Wehrles klares Signal: Trotz Platz 13 hält der VfB an Hoeneß fest",
+   "teaser": "Mit nur 17 Punkten aus 14 Spielen verabschiedet sich der VfB Stuttgart auf Rang 13 in die Winterpause. Vorstandsboss Alexander Wehrle spricht Trainer Sebastian Hoeneß dennoch das volle Vertrauen aus – und plant bereits Vertragsgespräche.",
+   "body": [
+    {
+     "h": "Bitterer Jahresabschluss im Südwesten"
+    },
+    {
+     "p": "Die Stimmung am Neckar war vor den Weihnachtsfeiertagen spürbar gedrückt. Mit einer späten Niederlage im Baden-Württemberg-Duell beim SC Freiburg verabschiedete sich der VfB Stuttgart in die wohlverdiente [[Winterpause]]. Ein später Gegentreffer besiegelte das 14. Saisonspiel und riss die Stuttgarter endgültig aus den vorderen Regionen der Bundesliga. Die Bilanz nach dem letzten Spieltag des Kalenderjahres 2026 liest sich für die erfolgsverwöhnten Schwaben ernüchternd: Mageren 17 Zählern steht ein enttäuschender 13. [[Tabellenplatz]] gegenüber. Der direkte Anschluss an die begehrten Qualifikationsränge für die Champions League ist vorerst abgerissen."
+    },
+    {
+     "p": "Nach dem Höhenflug der vergangenen Spielzeit läuft der Vizemeister seinen eigenen Ansprüchen hinterher. Der Rückschlag in Freiburg wirkte wie ein Spiegelbild der bisherigen Spielzeit: Stuttgart investierte viel Aufwand im Spielaufbau, kontrollierte phasenweise den Ball, belohnte sich im gegnerischen Sechzehner jedoch viel zu selten. Wenn dann in den Schlussminuten die defensive Ordnung verloren geht, stehen am Ende null Punkte auf dem Konto – ein Verlauf, den Beobachter im Umfeld des Klubs zuletzt als demoralisierend empfanden."
+    },
+    {
+     "h": "Volle Rückendeckung statt Trainerdiskussion"
+    },
+    {
+     "p": "In vielen Profivereinen beginnen bei einem derartigen Absturz in den Tabellenkeller sofort hitzige Debatten über den Chefcoach. Nicht so in Bad Cannstatt. Vorstandsvorsitzender Alexander Wehrle trat den aufkommenden Unruhen entschieden entgegen und setzte kurz vor Heiligabend ein unmissverständliches Zeichen. Für ihn zählt Sebastian Hoeneß weiterhin zu den herausragenden Taktikern der Liga. Wehrle kündigte daher öffentlich an, die Zusammenarbeit keineswegs infrage zu stellen, sondern zeitnah konkrete Vertragsgespräche mit dem Übungsleiter aufzunehmen."
+    },
+    {
+     "p": "Dieses Vorgehen zeigt die strategische Ruhe im Klub. Hoeneß hat den VfB von einem Abstiegskandidaten in die europäische Königsklasse geführt und eine Spielphilosophie etabliert, die auf Ballbesitz, vertikalen Passstafetten und extrem aggressiver Balleroberung fußt. Dass diese anspruchsvolle Ausrichtung in einer langen Saison mit Dreifachbelastung Rückschläge erleidet, gehört zur Entwicklung einer Mannschaft. Intern herrscht die Überzeugung, dass Hoeneß genau der richtige Mann ist, um die Fehlerketten der Hinrunde im Trainingslager akribisch zu korrigieren."
+    },
+    {
+     "h": "Blockaden im Angriff und unruhige Wochen"
+    },
+    {
+     "p": "Sportlich gibt es für das Trainerteam in den kommenden freien Tagen einiges aufzuarbeiten. Neben Unkonzentriertheiten in der Abwehrzentrale stotterte vor allem der Offensivmotor. Nationalstürmer Deniz Undav befindet sich in einer spürbaren Formkrise, in der ihm das gewohnte Abschlussglück fehlte. Hoeneß stellte sich vor der Pause schützend vor seinen Torjäger und forderte, die dauerhaften Diskussionen um dessen Ladehemmung endlich ruhen zu lassen. Um den Kopf freizubekommen, zeigte Undav abseits des Rasens Herz und engagierte sich kurz vor dem Fest bei einem Besuch in einem Kinderhaus mit einer Spende."
+    },
+    {
+     "p": "Taktisch fehlte dem Stuttgarter Angriffsspiel zuletzt die gewohnte Durchschlagskraft über das temporeiche [[Flügelspiel]]. Sobald gegnerische Abwehrreihen die Halbräume dicht machten und das Stuttgarter [[Gegenpressing]] mit langen Bällen überspielten, geriet die Balance ins Wanken. Oft fehlte im Angriffsdrittel die Präzision beim finalen Pass, sodass die gegnerischen Torhüter zu selten ernsthaft geprüft wurden. Wenn die [[Chancenverwertung]] derart abfällt, reicht gegnerischen Mannschaften oft ein einziger gelungener Konter oder eine unachtsam verteidigte Szene nach einer gegnerischen [[Standardsituation]], um das Spiel auf den Kopf zu stellen."
+    },
+    {
+     "h": "Die Hoffnungsträger für das neue Kalenderjahr"
+    },
+    {
+     "p": "Trotz des aktuellen Tiefs ist die Saison für den VfB Stuttgart längst nicht gelaufen. International stehen die Chancen weiterhin intakt, über die Ligaphase in die [[K.-o.-Runde]] der Champions League einzuziehen. Um auch im Ligaalltag wieder nach oben zu klettern, müssen die Schwaben ab Januar defensiv stabiler stehen. Hoeneß variierte in dieser Saison gelegentlich zwischen einer Viererkette und einer flexiblen [[Dreierkette]], muss nun aber vor allem für defensive Stabilität über die vollen 90 Minuten sorgen."
+    },
+    {
+     "p": "Die Botschaft der Vereinsführung ist eindeutig: Der VfB gerät nicht in Panik. Mit Zusammenhalt, klarer taktischer Linie und einem gestärkten Cheftrainer soll die Trendumkehr gelingen, sobald der Ball im Januar wieder rollt."
+    }
+   ],
+   "sources": [
+    "kicker",
+    "SWR"
+   ],
+   "team": "VfB Stuttgart",
+   "ask": "Glaubst du, dass es richtig ist, trotz Platz 13 langfristig am Trainer festzuhalten?",
+   "quiz": [
+    {
+     "q": "Auf welchem Tabellenplatz überwintert der VfB Stuttgart nach dem 14. Spieltag?",
+     "o": [
+      "Auf dem 8. Platz",
+      "Auf dem 13. Platz",
+      "Auf dem 16. Platz"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Welcher Klub besiegte den VfB Stuttgart im letzten Bundesligaspiel vor der Pause?",
+     "o": [
+      "SC Freiburg",
+      "FC Bayern München",
+      "TSG Hoffenheim"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the English football term for 'Winterpause'?",
+     "o": [
+      "Half-time whistle",
+      "Corner flag",
+      "Winter break"
+     ],
+     "a": 2,
+     "tag": "English"
+    },
+    {
+     "q": "Der VfB Stuttgart hat nach 14 Spielen 17 Punkte. Wie viele Punkte hätte das Team bei genau 14 Siegen maximal holen können?",
+     "o": [
+      "42 Punkte",
+      "38 Punkte",
+      "45 Punkte"
+     ],
+     "a": 0,
+     "tag": "Rechnen"
+    }
+   ],
+   "kind": "football",
+   "id": "wehrles-klares-signal-trotz-platz-13-halt-der-vfb-an-hoeness",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sebastian_hoeness.jpg",
+    "author": "Jeollo von VfB-exklusiv.de",
+    "license": "CC BY 4.0",
+    "file": "Sebastian_hoeness.jpg",
+    "descUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_hoeness.jpg",
+    "portrait": true,
+    "subject": "Sebastian Hoeneß"
+   }
+  },
+  "news": [
+   {
+    "kicker": "FC Bayern",
+    "title": "Doppelter Bayern-Jubel: Kompany und Laimer räumen Jahrespreise ab",
+    "teaser": "Große Ehre kurz vor Heiligabend: Vincent Kompany wird vom Fachmagazin kicker zur Persönlichkeit des Jahres gekürt, während Konrad Laimer in Österreich triumphiert.",
+    "body": [
+     {
+      "h": "Vom Kane-Erbe zum Taktik-Chef an der Seitenlinie"
+     },
+     {
+      "p": "Kurz vor dem Weihnachtsfest gibt es beim FC Bayern doppelten Grund zur Freude. Cheftrainer Vincent Kompany ist vom kicker als Persönlichkeit des Jahres 2026 ausgezeichnet worden. Der Belgier tritt damit an der Säbener Straße in die Fußstapfen von Ausnahmestürmer Harry Kane, der sich diese Auszeichnung im Vorjahr gesichert hatte. Kompany hat den Rekordmeister nach einer unruhigen Phase wieder auf Kurs gebracht und der Mannschaft eine klare taktische Identität mit extrem hohem [[Pressing]] und schnellem [[Umschaltspiel]] verpasst."
+     },
+     {
+      "p": "Unter seiner Leitung agieren die Münchner wieder mit dominanter [[Ballzirkulation]] und enormer Spielfreude. Auch wenn es in der [[Champions League]] zuletzt mit einer überraschenden 3:5-Niederlage gegen Slavia Prag einen empfindlichen Dämpfer gab, überzeugt Kompanys Handschrift im Liga-Alltag. Seine ruhige, aber anspruchsvolle Menschenführung kommt sowohl bei den jungen Spielern als auch bei den gestandenen Führungsfiguren gut an."
+     },
+     {
+      "h": "Laimers Krönung nach dem nationalen Double"
+     },
+     {
+      "p": "Nicht nur der Chefcoach steht im Rampenlicht, auch auf dem Rasen wird ein Münchner Dauerläufer geehrt: Konrad Laimer ist in seiner Heimat Österreich zum Fußballer des Jahres gewählt worden. Der 29-jährige Mittelfeldmotor blickt auf ein überaus erfolgreiches Kalenderjahr zurück, in dem er mit den Bayern das nationale [[Double]] aus [[Meisterschaft]] und Pokal feiern durfte."
+     },
+     {
+      "p": "Laimer selbst sprach von einem intensiven Jahr, das durch den verpassten Erfolg auf europäischer Bühne zwar einen kleinen Wermutstropfen bereithielt, ihn aber dennoch stolz macht. Als unermüdlicher Abräumer auf der [[Doppelsechs]] und verlässlicher Rechtsverteidiger gilt er für Kompany als unverzichtbarer [[Allrounder]]. Während Laimer die Auszeichnung genießt, kehrt auch auf dem Trainingsplatz Zuversicht ein: Kapitän Manuel Neuer absolvierte nach wochenlanger Pause erstmals wieder torwartspezifische Einheiten und nähert sich seinem Comeback."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Wer ist für dich die wichtigste Figur im Bayern-Kader: Taktikfuchs Kompany oder Arbeiter wie Laimer?",
+    "quiz": [
+     {
+      "q": "Wer gewann im Vorjahr vor Vincent Kompany den Titel als kicker-Persönlichkeit des Jahres?",
+      "o": [
+       "Manuel Neuer",
+       "Harry Kane",
+       "Konrad Laimer"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welchen Titel gewann Konrad Laimer mit dem FC Bayern im Jahr 2026?",
+      "o": [
+       "Champions-League-Triumph",
+       "Nur den Supercup",
+       "Das Double aus Meisterschaft und Pokal"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What position does Konrad Laimer usually play?",
+      "o": [
+       "Midfield",
+       "Goalkeeper",
+       "Striker"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Gegen Slavia Prag fielen beim 3:5 insgesamt 8 Treffer. Wie viele Tore erzielten die Bayern prozentual an diesem Spektakel?",
+      "o": [
+       "37,5 %",
+       "40,0 %",
+       "35,0 %"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "doppelter-bayern-jubel-kompany-und-laimer-raumen-jahrespreis",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_73.jpg/960px-FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_73.jpg",
+     "author": "Werner100359",
+     "license": "CC BY-SA 4.0",
+     "file": "FC_Red_Bull_Salzburg_gegen_Bayern_München_(2025-01-06_Testspiel)_73.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_73.jpg",
+     "portrait": true,
+     "subject": "Vincent Kompany"
+    }
+   },
+   {
+    "kicker": "Nationalmannschaft",
+    "title": "Klopp zieht erste DFB-Bilanz: 'Kein Traumlos mehr für andere'",
+    "teaser": "Bundestrainer Jürgen Klopp zieht kurz vor Weihnachten sein erstes Resümee und richtet den Blick kämpferisch auf den Kracher gegen Belgien im März.",
+    "body": [
+     {
+      "h": "Mutige Töne nach den ersten Amtsmonaten"
+     },
+     {
+      "p": "Seit einigen Monaten steht Jürgen Klopp als Chefcoach an der Seitenlinie der deutschen Nationalmannschaft. Kurz vor dem Weihnachtsfest hat der 59-Jährige nun eine erste Bilanz gezogen und klare Botschaften an die Konkurrenz gesendet. Deutschland sei auf dem internationalen Parkett längst wieder ein unbequemer Gegner geworden: Klopp stellte selbstbewusst fest, dass die DFB-Elf für andere Top-Nationen schon jetzt kein Traumlos mehr darstellt."
+     },
+     {
+      "p": "Nach dem bitteren Abschneiden bei der WM 2026, die viele Akteure schnellstmöglich vergessen wollten, hat Klopp eine deutliche Trendwende eingeleitet. Sein Fokus liegt auf aggressivem [[Gegenpressing]], vertikalem [[Flügelspiel]] und einem schnellen [[Torabschluss]]. Der Bundestrainer fordert Mut im Eins-gegen-eins und will das Team schrittweise an die absolute Weltspitze heranführen."
+     },
+     {
+      "h": "Härtetest in Dortmund und der Weg zur EM 2028"
+     },
+     {
+      "p": "Der erste echte Gradmesser des neuen Jahres steht bereits fest. In der [[Nations League]] trifft Deutschland im Viertelfinale auf Belgien. Das entscheidende Rückspiel wird am 28. März im Dortmunder Signal Iduna Park angepfiffen. Für Klopp wird dieser Abend eine emotionale Angelegenheit: Es ist seine offizielle Rückkehr in das Stadion, in dem er einst mit Borussia Dortmund zwei Meisterschaften und den DFB-Pokal holte."
+     },
+     {
+      "p": "Parallel wirft die [[Europameisterschaft]] 2028 in Großbritannien und Irland ihre Schatten voraus. Die DFB-Auswahl war bei der Auslosung im nordirischen Belfast in Topf 1 gesetzt, kämpft jedoch erst nach dem Belgien-Duell um die endgültige Gruppenzusammensetzung. Erst mit dem Ausgang der K.-o.-Spiele steht fest, ob es in der Qualifikation gegen Aserbaidschan, Georgien oder vielleicht sogar in ein brisantes Duell gegen die Türkei geht. Für Klopp ist das Ziel klar definiert: Die neu formierte [[Viererkette]] soll Stabilität garantieren, damit das Ticket für das Großturnier souverän gelöst wird."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "Deutschland",
+    "ask": "Glaubst du, dass Jürgen Klopp die DFB-Elf wieder zu einem Top-Favoriten auf Titel machen kann?",
+    "quiz": [
+     {
+      "q": "In welcher Stadt bestreitet das DFB-Team am 28. März das Nations-League-Rückspiel gegen Belgien?",
+      "o": [
+       "München",
+       "Berlin",
+       "Dortmund"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Wie alt ist Bundestrainer Jürgen Klopp laut kicker-Bericht?",
+      "o": [
+       "59 Jahre",
+       "55 Jahre",
+       "62 Jahre"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Where did the draw for the Euro 2028 qualifying groups take place?",
+      "o": [
+       "London",
+       "Belfast",
+       "Dublin"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "In Topf 1 befanden sich die besten Teams, insgesamt kämpfen 54 Nationen um die EM-Tickets. Wie viele Teams waren nicht in Topf 1, wenn dieser genau 10 Teams umfasste?",
+      "o": [
+       "44",
+       "42",
+       "46"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "klopp-zieht-erste-dfb-bilanz-kein-traumlos-mehr-fur-andere",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/J%C3%BCrgen_Klopp%2C_Liverpool_vs._Chelsea%2C_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "author": "Mehdi Bolourian",
+     "license": "CC BY 4.0",
+     "file": "Jürgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "portrait": true,
+     "subject": "Jürgen Klopp"
+    }
+   },
+   {
+    "kicker": "Frauenfußball",
+    "title": "13 Spiele, 13 Siege: Bayern-Frauen dominieren die Hinrunde perfekt",
+    "teaser": "Mit einer makellosen Bilanz stürmen die Bayern-Frauen durch die Bundesliga, während Sarah Zadrazil in Österreich ausgezeichnet wird.",
+    "body": [
+     {
+      "h": "Historische Serie ohne jeden Punktverlust"
+     },
+     {
+      "p": "Die Frauen des FC Bayern München haben eine Hinrunde für die Geschichtsbücher hingelegt. Mit der Maximalausbeute von 13 Siegen aus 13 Partien verabschiedet sich das Team von der Isar in die verdiente Winterpause. Während die Konkurrenz patzte, marschierte der Tabellenführer mit spielerischer Klasse, defensiver Kompaktheit und brutaler Effizienz vor dem gegnerischen Tor voran. Selbst knappe Begegnungen entschieden die Münchnerinnen dank ihrer enormen Reife in der Schlussviertelstunde für sich."
+     },
+     {
+      "p": "Das Team dominiert das Geschehen durch ein fehlerarmes [[Aufbauspiel]] und eine extrem hochstehende [[Abwehrreihe]]. Gegnerische Konter werden meist schon im Keim erstickt, da die Balleroberung im Mittelfeld fast perfekt funktioniert. Trotz des verletzungsbedingten Ausfalls von Angreiferin Klara Bühl, die mit einer Sehnenschädigung mehrere Wochen pausieren muss, zeigte der Kader seine tiefe Qualität."
+     },
+     {
+      "h": "Zadrazil glänzt als Führungsfigur"
+     },
+     {
+      "p": "Eine zentrale Säule dieses Erfolgszuges ist Sarah Zadrazil. Die Mittelfeldstrategin organisiert das Münchner Spiel mit klugen Pässen in die [[Schnittstelle]] und glänzt als lautstarke Antreiberin. Für ihre herausragenden Leistungen wurde sie kurz vor Heiligabend belohnt: Erstmals teilte sich Zadrazil mit Annabel Schasching von RB Leipzig den Titel als Österreichs Fußballerin des Jahres, gewählt von den Trainerinnen und Trainern der dortigen Liga."
+     },
+     {
+      "p": "Hinter den Bayern sorgt die Tabelle für manche Überraschung. Während sich der 1. FC Köln mit starken Auftritten unerwartet weit oben festsetzte, steckt der 1. FC Union Berlin im harten Abstiegskampf. Auch im internationalen Vergleich setzt der Frauenfußball neue Bestmarken: In Mexiko verfolgten kürzlich 74.095 Zuschauer das Finale zwischen CF America und Monterrey – ein weltweiter Rekord für ein Ligaspiel. Für die Bayern-Frauen gilt im neuen Jahr jedoch nur ein Ziel: Die perfekte Serie bis zum Gewinn der [[Schale]] verteidigen."
+     }
+    ],
+    "sources": [
+     "ZDFheute",
+     "kicker"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Glaubst du, die Bayern-Frauen schaffen es, die gesamte Bundesliga-Saison ohne einen einzigen Punktverlust zu beenden?",
+    "quiz": [
+     {
+      "q": "Wie viele Siege holten die Bayern-Frauen in den 13 Hinrundenspielen der Bundesliga?",
+      "o": [
+       "11 Siege",
+       "13 Siege",
+       "10 Siege"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Mit wem teilt sich Sarah Zadrazil die Auszeichnung als Österreichs Fußballerin des Jahres?",
+      "o": [
+       "Klara Bühl",
+       "Ann-Katrin Berger",
+       "Annabel Schasching"
+      ],
+      "a": 2
+     },
+     {
+      "q": "How many games did Bayern Munich's women team win during the first half of the season?",
+      "o": [
+       "Thirteen",
+       "Ten",
+       "Seven"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Mit 13 Siegen aus 13 Spielen holte Bayern 39 Punkte. Ein Team auf Rang 2 hat 28 Punkte. Wie groß ist der Vorsprung der Bayern?",
+      "o": [
+       "9 Punkte",
+       "11 Punkte",
+       "13 Punkte"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "13-spiele-13-siege-bayern-frauen-dominieren-die-hinrunde-per",
+    "image": null
+   },
+   {
+    "kicker": "FC Barcelona",
+    "title": "Zukunft fixiert: Barça bindet Mittelfeld-Juwel Bernal bis 2031",
+    "teaser": "Der FC Barcelona setzt ein klares Zeichen für den eigenen Nachwuchs. Das Mittelfeld-Talent Marc Bernal hat seinen Vertrag bei den Katalanen langfristig verlängert.",
+    "body": [
+     {
+      "h": "Vertrauensbeweis für Flicks ersten Debütanten"
+     },
+     {
+      "p": "Die berühmte Jugendakademie La Masia liefert dem FC Barcelona verlässlich herausragende Fußballer. Nun haben die Katalanen ein wichtiges Eigengewächs langfristig an den Klub gebunden: Mittelfeldspieler Marc Bernal unterschrieb ein neues Arbeitspapier mit einer Laufzeit bis zum Sommer 2031. Für den Klub ist dies ein strategischer Meilenstein, denn Bernal gilt vereinsintern als designierter Taktgeber im zentralen Mittelfeld. Unter Cheftrainer Hansi Flick hatte der Youngster zu Saisonbeginn sein Debüt bei den Profis gefeiert und sich prompt als intelligenter Ballverteiler präsentiert."
+     },
+     {
+      "h": "Taktische Ruhe im Spielaufbau"
+     },
+     {
+      "p": "Marc Bernal agiert primär als tiefste Anspielstation im System von Hansi Flick. Als moderner [[Sechser]] zeichnet er sich vor allem durch seine Pressingresistenz und sein präzises [[Passspiel]] aus. Im Spiel mit dem Ball lässt er sich im [[Spielaufbau]] geschickt zwischen die beiden [[Innenverteidiger]] fallen, um eine numerische Überzahl gegen das gegnerische Angriffspressing zu erzeugen. Verliert seine Mannschaft den Ball, überzeugt Bernal durch ein geschicktes Stellungsspiel und unterbindet gegnerische Konter über ein resolutes [[Gegenpressing]], noch bevor Gefahr für das eigene Gehäuse entsteht."
+     },
+     {
+      "h": "Langfristiger Plan trotz Rückschlägen"
+     },
+     {
+      "p": "Die vorzeitige Vertragsverlängerung bis 2031 verdeutlicht das uneingeschränkte Vertrauen der sportlichen Führung. Obwohl junge Profis in diesem Alter auf höchstem europäischen Niveau körperlich und taktisch enorme Reifeprozesse durchlaufen müssen, setzt Barcelona voll auf die Qualitäten des Youngsters. Mit seiner Ruhe unter Druck, seiner klugen [[Raumaufteilung]] und seiner Fähigkeit, das Tempo der Partie über kluge Verlagerungen zu bestimmen, soll Bernal in den kommenden Jahren das Gerüst der Mittelfeldzentrale im Camp Nou bilden. Der langfristige Kontrakt nimmt zudem frühzeitig Spekulationen anderer europäischer Topklubs den Wind aus den Segeln."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "Transfermarkt",
+     "n-tv.de"
+    ],
+    "team": "FC Barcelona",
+    "ask": "Glaubst du, dass es für ein Talent besser ist, früh bis 2031 zu unterschreiben, oder sollte man sich Optionen offenhalten?",
+    "quiz": [
+     {
+      "q": "Bis zu welchem Jahr hat Marc Bernal seinen Vertrag beim FC Barcelona verlängert?",
+      "o": [
+       "Bis 2028",
+       "Bis 2031",
+       "Bis 2029"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Auf welcher Position agiert Bernal vor allem im System von Trainer Hansi Flick?",
+      "o": [
+       "Als Sechser im zentralen Mittelfeld",
+       "Als Mittelstürmer im Strafraum",
+       "Als Rechtsaußen auf dem Flügel"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for a young, talented player?",
+      "o": [
+       "Referee",
+       "Spectator",
+       "Prospect"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Bernals neuer Vertrag läuft bis 2031. Wie viele Jahre bindet sich das Talent damit ab dem Jahr 2026 gerechnet an den Klub?",
+      "o": [
+       "5 Jahre",
+       "6 Jahre",
+       "4 Jahre"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "zukunft-fixiert-barca-bindet-mittelfeld-juwel-bernal-bis-203",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Marc_Bernal_%282025%29.png",
+     "author": "Unknown author Unknown author",
+     "license": "CC BY 3.0",
+     "file": "Marc_Bernal_(2025).png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Marc_Bernal_(2025).png",
+     "portrait": true,
+     "subject": "Marc Bernal"
+    }
+   },
+   {
+    "kicker": "Europa League",
+    "title": "Torgala in Brüssel: Asllani schießt Hoffenheim zum Auswärtssieg",
+    "teaser": "Mit einer Gala-Vorstellung und vier Auswärtstoren distanziert die TSG Hoffenheim den RSC Anderlecht. Matchwinner Fisnik Asllani belohnt den mutigen Offensivplan von Trainer Christian Ilzer.",
+    "body": [
+     {
+      "h": "Offensivfeuerwerk beim RSC Anderlecht"
+     },
+     {
+      "p": "Die TSG 1899 Hoffenheim hat auf internationalem Parkett ein dickes Ausrufezeichen gesetzt. Im Auswärtsspiel der Europa League beim belgischen Traditionsklub RSC Anderlecht feierten die Kraichgauer einen deutlichen 4:1-Erfolg. Ohne ihren langjährigen Führungsspieler Andrej Kramaric angetreten, überzeugte das Team von Trainer Christian Ilzer mit einem kompromisslosen Auftritt. Vor allem Stürmer Fisnik Asllani erwischte einen herausragenden Abend und stellte die gegnerische Defensive vor unlösbare Aufgaben."
+     },
+     {
+      "h": "Gieriges Pressing und eiskalte Effizienz"
+     },
+     {
+      "p": "Taktisch zahlte sich der Matchplan der Hoffenheimer von der ersten Minute an aus. Gegen den belgischen Rekordmeister setzte Ilzer auf ein extrem hohes [[Angriffspressing]]. Die Mannschaft erzwang immer wieder gegnerische Fehlpässe tief in der gegnerischen Hälfte. Asllani glänzte dabei nicht nur im Abschluss, sondern auch als erster Verteidiger. Mit einem aggressiven [[Ballgewinn]], von Beobachtern als mustergültiger Ballklau bezeichnet, leitete der Angreifer selbst Torgelegenheiten ein. Das schnelle Umschalten über die Halbräume hebelte die gegnerische [[Restverteidigung]] komplett aus."
+     },
+     {
+      "h": "Hoffenheims Perspektiven im Europapokal"
+     },
+     {
+      "p": "Trainer Ilzer verriet nach dem Schlusspfiff, dass er Asllanis Leistungsexplosion bereits vor dem Anpfiff in der Kabine gespürt habe. Durch den klaren Erfolg im [[Auswärtsspiel]] hat die TSG Hoffenheim ihre Ausgangslage im Rennen um die [[K.-o.-Phase]] der Europa League erheblich verbessert. Die Mannschaft bewies eindrucksvoll, dass sie auch ohne Routiniers offensive Durchschlagskraft und spielerische Reife auf den Platz bringen kann. Das Zusammenspiel zwischen einer stabilen [[Viererkette]] und vertikalen Steilpässen funktionierte reibungslos und stärkt das Selbstvertrauen für die kommenden Aufgaben im Europapokal."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "TSG Hoffenheim",
+    "ask": "Glaubst du, dass Teams ohne ihren Topstar manchmal schwerer auszurechnen sind, weil die Verantwortung auf mehrere Schultern verteilt wird?",
+    "quiz": [
+     {
+      "q": "Wie endete das Europa-League-Spiel der TSG Hoffenheim beim RSC Anderlecht?",
+      "o": [
+       "2:1 für Hoffenheim",
+       "4:1 für Hoffenheim",
+       "3:0 für Anderlecht"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher erfahrene Stürmer fehlte der TSG Hoffenheim bei diesem Kantersieg?",
+      "o": [
+       "Andrej Kramaric",
+       "Jamal Musiala",
+       "Deniz Undav"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English term for a match played away from home?",
+      "o": [
+       "Home match",
+       "Preseason friendly",
+       "Away match"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Hoffenheim gewann mit 4:1 gegen Anderlecht. Wie hoch ist die Tordifferenz in diesem Spiel?",
+      "o": [
+       "+3 Tore",
+       "+4 Tore",
+       "+2 Tore"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "torgala-in-brussel-asllani-schiesst-hoffenheim-zum-auswartss",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Fisnik_Asllani.jpg/960px-Fisnik_Asllani.jpg",
+     "author": "Artur Kraus",
+     "license": "CC BY-SA 4.0",
+     "file": "Fisnik_Asllani.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Fisnik_Asllani.jpg",
+     "portrait": true,
+     "subject": "Fisnik Asllani"
+    }
+   },
+   {
+    "kicker": "FC Bayern",
+    "title": "Neuer vor Comeback: Torwart-Ikone trainiert wieder spezifisch",
+    "teaser": "Wichtiger Meilenstein für den Kapitän des FC Bayern: Manuel Neuer hat erstmals seit Anfang November wieder das torwartspezifische Training an der Säbener Straße aufgenommen.",
+    "body": [
+     {
+      "h": "Rückkehr auf den Rasen"
+     },
+     {
+      "p": "Gute Nachrichten für den FC Bayern München kurz vor den Feiertagen: Torhüter Manuel Neuer nähert sich schrittweise seiner Rückkehr in den Spielbetrieb. Der Weltmeister von 2014 absolvierte an der Säbener Straße erstmals seit Anfang November wieder ein fußballspezifisches Programm mit Torwarttrainer Michael Rechner. Neuer konnte wieder Bälle fangen, Paraden auf der Linie üben und seine Bewegungsabläufe im Torraum testen. Für den Rekordmeister ist das Comeback seines Routiniers ein zentraler Faktor für die Stabilität in der entscheidenden Saisonphase."
+     },
+     {
+      "h": "Die Bedeutung des mitspielenden Keepers"
+     },
+     {
+      "p": "Manuel Neuer hat das moderne Torwartspiel revolutioniert. Als sogenannter [[Sweeper-Keeper]] agiert er im Abwehrverbund weit vor dem eigenen [[Strafraum]]. Steht die gegnerische Offensive mit schnellen Angreifern hoch, sichert Neuer den Raum hinter der hoch aufrückenden Verteidigung ab. Durch sein präzises Abfangen langer Pässe verhindert er gegnerische Durchbrüche, noch bevor die gegnerischen Stürmer Tempo aufnehmen können. Zudem verleiht seine Ballsicherheit dem Spielaufbau enorme Ruhe: Selbst unter gegnerischem Druck agiert er als zusätzlicher Feldspieler und leitet Angriffe über zielgenaue Abwürfe oder Flachpässe ein."
+     },
+     {
+      "h": "Führungskraft für die Rückrunde"
+     },
+     {
+      "p": "Seit Anfang November musste Neuer verletzungsbedingt pausieren, was Trainer Vincent Kompany zu Umstellungen im Abwehrzentrum zwang. Zwar konnte die Defensive zuletzt mit Innenverteidiger Dayot Upamecano gute Leistungen abrufen, doch die Aura und das Dirigieren von Neuer sind für die Organisation der Defensive unersetzlich. Neben starken [[Reflexen]] auf der Linie organisiert der Kapitän die [[Staffelung]] seiner Vorderleute und verhindert durch klare Kommandos Missverständnisse im Strafraum. Verläuft die Belastungssteigerung in der Winterpause planmäßig, soll der Routinier zum Start der Rückrunde wieder voll zwischen den Pfosten stehen."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Braucht eine Spitzenmannschaft zwingend einen Torwart, der weit vor dem Tor mitspielt, oder reicht ein starker Linientorwart?",
+    "quiz": [
+     {
+      "q": "Wann konnte Manuel Neuer erstmals wieder torwartspezifisch auf dem Platz trainieren?",
+      "o": [
+       "Erstmals seit Anfang November",
+       "Erstmals seit Anfang August",
+       "Erstmals seit Anfang Oktober"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wer ist der Cheftrainer des FC Bayern München?",
+      "o": [
+       "Julian Nagelsmann",
+       "Jürgen Klopp",
+       "Vincent Kompany"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What do you call the player guarding the goal in soccer?",
+      "o": [
+       "Winger",
+       "Goalkeeper",
+       "Striker"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Neuer pausierte von Anfang November bis Ende Dezember, also rund 2 Monate (8 Wochen). Wie viele Wochen Pause wären das, wenn er 3 Monate fehlen würde?",
+      "o": [
+       "10 Wochen",
+       "12 Wochen",
+       "16 Wochen"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "neuer-vor-comeback-torwart-ikone-trainiert-wieder-spezifisch",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg/960px-Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg",
+     "portrait": true,
+     "subject": "Manuel Neuer"
+    }
+   }
+  ],
+  "transfers": [
+   {
+    "status": "FIX",
+    "title": "Barça bindet Bernal bis 2031",
+    "text": "Der FC Barcelona bindet sein Eigengewächs Marc Bernal mit einem langfristigen Arbeitspapier bis ins Jahr 2031. Der Mittelfeldspieler war unter Trainer Hansi Flick zu seinem Debüt bei den Profis gekommen.",
+    "source": "Kicker"
+   },
+   {
+    "status": "FIX",
+    "title": "Fink kehrt zum Karlsruher SC zurück",
+    "text": "Rolle rückwärts nach fast 30 Jahren: Thorsten Fink übernimmt den Trainerposten beim Karlsruher SC. Zuvor trennten sich die Badener nach 16 Ligaspielen von Coach Senft.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "FIX",
+    "title": "Heidenheim verstärkt die Zentrale",
+    "text": "Der 1. FC Heidenheim verstärkt seinen Kader und holt Frank Schmidts Wunschverteidiger aus Österreich für das Mittelfeld.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "HEISS",
+    "title": "Bayern-Talent Ngumoha vor Liverpool-Entscheidung?",
+    "text": "Im Wettlauf zwischen dem FC Bayern und dem FC Liverpool spricht Offensivtalent Ngumoha vom „Anfang einer großen Reise“ an der Anfield Road. Die Münchner Bemühungen drohen vergeblich zu bleiben.",
+    "source": "Transfermarkt"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "BVB an Kobel-Verkauf interessiert?",
+    "text": "Gleich drei europäische Schwergewichte sollen nach Berichten ihre Fühler nach Dortmunds Schlussmann Gregor Kobel ausgestreckt haben. Borussia Dortmund selbst schaut sich derweil nach Offensivkräften um.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Spekulationen um Mega-Deal zwischen Bayern und Real",
+    "text": "Rund um den FC Bayern München und Real Madrid kursieren Gerüchte über ein spektakuläres Tausch- oder Transfergeschäft, das ganz Europa beschäftigen könnte.",
+    "source": "n-tv.de"
+   }
+  ],
+  "rekorde": [
+   {
+    "big": "28",
+    "title": "Michael Phelps: Der ungekrönte König der Olympischen Spiele",
+    "teaser": "Mit sagenhaften 28 olympischen Medaillen ist US-Schwimmer Michael Phelps der mit Abstand erfolgreichste Athlet aller Zeiten.",
+    "body": [
+     {
+      "p": "Michael Phelps startete bereits im Jahr 2000 als 15-Jähriger bei den Olympischen Spielen in Sydney und war damals der jüngste US-Schwimmer seit 68 Jahren. Zwar ging er damals noch leer aus, doch was danach folgte, hat die Sportwelt nie zuvor gesehen: Bis zu seinem Karriereende sammelte das Ausnahmetalent unübertroffene 28 olympische Medaillen, davon unfassbare 23-mal Gold."
+     },
+     {
+      "p": "Sein absolutes Meisterstück lieferte Phelps bei den Olympischen Spielen 2008 in Peking ab. Dort trat er in acht Wettbewerben an und gewann jedes einzelne Rennen! Bei sieben dieser acht Siege stellte er mit Fabelzeiten jeweils einen neuen [[Weltrekord]] auf. Egal ob über Schmetterling, Freistil oder die anspruchsvollen Lagenstrecken – Phelps dominierte das Becken auf allen Distanzen."
+     },
+     {
+      "p": "Dabei bewies Phelps immer wieder extremen Siegeswillen und enorme Vielseitigkeit. Bei Weltmeisterschaften räumte er ebenfalls reihenweise Titel ab: 2007 in Melbourne sicherte er sich sieben Goldmedaillen. Phelps blieb als erster Mensch überhaupt über 200 Meter Freistil unter 1:44 Minuten. Seine Dominanz im Wasser machte ihn zum vielseitigsten und erfolgreichsten Olympioniken der Geschichte."
+     }
+    ],
+    "ask": "Glaubst du, dass jemals ein Sportler mehr als 23 olympische Goldmedaillen holen wird?",
+    "quiz": [
+     {
+      "q": "Wie viele Goldmedaillen gewann Michael Phelps allein bei den Olympischen Spielen 2008 in Peking?",
+      "o": [
+       "6 Goldmedaillen",
+       "8 Goldmedaillen",
+       "10 Goldmedaillen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What sport made Michael Phelps world famous?",
+      "o": [
+       "Swimming",
+       "Running",
+       "Cycling"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Rekord",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "rekord",
+    "id": "michael-phelps-der-ungekronte-konig-der-olympischen-spiele",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Michael_Phelps_Rio_Olympics_2016.jpg/960px-Michael_Phelps_Rio_Olympics_2016.jpg",
+     "author": "Agência Brasil Fotografias",
+     "license": "CC BY 2.0",
+     "file": "Michael_Phelps_Rio_Olympics_2016.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Michael_Phelps_Rio_Olympics_2016.jpg",
+     "portrait": true,
+     "subject": "Michael Phelps"
+    }
+   },
+   {
+    "big": "828 m",
+    "title": "Burj Khalifa: Der gigantische Wolkenkratzer der Superlative",
+    "teaser": "Mit atemberaubenden 828 Metern Höhe überragt der Burj Khalifa in Dubai alle anderen Bauwerke der Menschheit deutlich.",
+    "body": [
+     {
+      "p": "Seit seiner Fertigstellung im Januar 2009 hält der Burj Khalifa in Dubai den Titel als höchstes Bauwerk der Erde. Mit einer offiziellen Gebäudehöhe von 828 Metern (inklusive Spitze sogar 829,8 Meter) deklassierte der Wolkenkratzer bisherige Rekordhalter wie den Taipei 101 mit seinen 508 Metern oder den 553 Meter hohen CN Tower in Toronto mühelos."
+     },
+     {
+      "p": "Der Gigant bricht gleich eine ganze Reihe an Weltrekorden: Er besitzt weltweit die meisten Stockwerke – mindestens 189 Geschosse, wovon 163 nutzbar sind. Die höchste bewohnte Etage liegt auf schwindelerregenden 584 Metern Höhe, während Fahrstühle sogar bis in die 189. Etage auf 638 Meter führen. Besucher können auf der Aussichtsplattform in der 148. Etage in 555 Metern Höhe den Ausblick genießen."
+     },
+     {
+      "p": "Für das Mega-Projekt waren 330.000 Kubikmeter Beton und 22 Millionen Arbeitsstunden nötig. Um den gewaltigen Kräften standzuhalten, bohrte man rund 850 Betonpfähle bis zu 70 Meter tief in den Boden. Selbst starkem Wind trotzt das Gebäude: Die Spitze lenkt bei Sturm um bis zu 1,5 Meter aus – und bei klarer Sicht kann man den Turm aus über 100 Kilometern Entfernung sehen!"
+     }
+    ],
+    "ask": "Würdest du dich trauen, auf die offene Aussichtsplattform in 555 Metern Höhe zu gehen?",
+    "quiz": [
+     {
+      "q": "Welche Gebäudeendhöhe erreicht der Burj Khalifa in Dubai?",
+      "o": [
+       "650 Meter",
+       "720 Meter",
+       "828 Meter"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the Burj Khalifa?",
+      "o": [
+       "A tall building",
+       "A big mountain",
+       "A long bridge"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Rekord",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "rekord",
+    "id": "burj-khalifa-der-gigantische-wolkenkratzer-der-superlative",
+    "image": null
+   }
+  ],
+  "wissen": [
+   {
+    "big": "20 %",
+    "title": "Nur ein Fünftel der Sahara besteht aus Sanddünen!",
+    "teaser": "Wer an die gigantische Sahara denkt, sieht meist endlose Sanddünen vor sich – doch die Realität sieht völlig anders aus.",
+    "body": [
+     {
+      "p": "Die Sahara im Norden Afrikas ist mit über neun Millionen Quadratkilometern die größte [[Trockenwüste]] unseres Planeten. Das entspricht beinahe der gesamten Landfläche der USA oder etwa der 26-fachen Größe Deutschlands! Bei solchen Ausmaßen stellt man sich riesige Sandberge vor. Doch die sogenannten Sanddünenwüsten, in der Fachsprache [[Erg]] genannt, machen nur etwa 20 Prozent der gesamten Fläche aus."
+     },
+     {
+      "p": "Der mit Abstand größte Teil der Wüste – nämlich rund 70 Prozent – besteht aus kargen Kies- und Geröllfeldern, die man als [[Serir]] bezeichnet. Den Rest bilden schroffe Stein- und Felswüsten auf Hochplateaus, sogenannte Hammada. Das gesamte Areal liegt durchschnittlich 200 bis 500 Meter über dem Meeresspiegel und wird von gewaltigen Gebirgen durchzogen. Die höchste Erhebung ist der Vulkan Emi Koussi im Tibesti mit stolzen 3415 Metern Höhe."
+     },
+     {
+      "p": "Noch erstaunlicher ist der Blick in die Tiefe: Tief unter dem trockenen Gestein liegen gigantische Grundwasserspeicher verborgen, sogenannte Aquifere. Der größte von ihnen, der Nubische-Sandstein-Aquifer, fasst gewaltige 150.000 Kubikkilometer Wasser. Unter Ägypten und Libyen ist dieses Grundwasser teilweise bis zu einer Million Jahre alt und ermöglicht an manchen Stellen blühende Oasen mitten im scheinbar endlosen Ödland."
+     }
+    ],
+    "ask": "Hättest du gedacht, dass die meisten Wüsten gar nicht aus Sand bestehen?",
+    "quiz": [
+     {
+      "q": "Wie viel Prozent der Sahara bestehen tatsächlich aus Sanddünen (Erg)?",
+      "o": [
+       "Etwa 20 Prozent",
+       "Rund 50 Prozent",
+       "Über 70 Prozent"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Wüste'?",
+      "o": [
+       "Ocean",
+       "Desert",
+       "Forest"
+      ],
+      "a": 1,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "nur-ein-funftel-der-sahara-besteht-aus-sanddunen",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Sahara_satellite_hires.jpg/960px-Sahara_satellite_hires.jpg",
+     "author": "NASA",
+     "license": "Public domain",
+     "file": "Sahara_satellite_hires.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Sahara_satellite_hires.jpg",
+     "portrait": false,
+     "subject": "Sahara"
+    }
+   },
+   {
+    "big": "-89,2 °C",
+    "title": "Der kälteste Kontinent der Erde liegt unter endlosem Eis",
+    "teaser": "Rund um den Südpol liegt ein ganzer Kontinent aus purem Eis, auf dem extremere Minustemperaturen herrschen als irgendwo sonst auf der Welt.",
+    "body": [
+     {
+      "p": "Antarktika ist der südlichste Kontinent unserer Erde und misst rund 14 Millionen Quadratkilometer. Er ist damit deutlich größer als ganz Europa. Fast die komplette Landmasse liegt unter einem gewaltigen [[Eisschild]] begraben. Geografisch wird das Land durch das riesige Transantarktische Gebirge in zwei Teile unterteilt: Westantarktika und Ostantarktika."
+     },
+     {
+      "p": "Während der westliche Teil durch Halbinseln zerklüftet ist und ein etwas milderes Meeresklima besitzt, bildet Ostantarktika einen einzigen zusammenhängenden Eispanzer. Hier herrscht extrem kontinentales Klima. Am 21. Juli 1983 wurde dort der weltweite Kälterekord von unglaublichen -89,2 Grad Celsius gemessen! Im eisigen Zentrum liegt auch der sogenannte Südpol der Unzugänglichkeit, also der am weitesten von allen Küsten entfernte Punkt des Kontinents."
+     },
+     {
+      "p": "Obwohl man meistens nur vom 'Eis' spricht, verstecken sich unter dem Schild mächtige subglaziale Gebirge, die bis zu 3500 Meter hochragen. An den Küsten schwimmen zudem gewaltige Eistafeln auf dem Südlichen Ozean, sogenannte Schelfeise. Antarktika ist eine echte polare [[Eiswüste]], die fast vollständig südlich des 60. Breitengrades isoliert am Ende der Welt liegt."
+     }
+    ],
+    "ask": "Könntest du dir vorstellen, bei fast minus 90 Grad draußen zu stehen?",
+    "quiz": [
+     {
+      "q": "Welche Rekordtemperatur wurde am 21. Juli 1983 in Ostantarktika gemessen?",
+      "o": [
+       "-75,4 °C",
+       "-89,2 °C",
+       "-102,1 °C"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the opposite of 'cold'?",
+      "o": [
+       "Hot",
+       "Ice",
+       "Dark"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "der-kalteste-kontinent-der-erde-liegt-unter-endlosem-eis",
+    "image": null
+   }
+  ],
+  "stuttgart": [
+   {
+    "kicker": "Trainerwechsel beim KSC",
+    "title": "Rückkehr nach 30 Jahren: Thorsten Fink übernimmt das Steuer im Wildpark",
+    "teaser": "Turbulente Tage beim Karlsruher SC: Nach nur 16 Ligaspielen trennen sich die Badener von Coach Christian Senft. Mit Thorsten Fink soll nun ein alter Bekannter den Zweitligisten vor dem Sturz in die Drittklassigkeit bewahren.",
+    "body": [
+     {
+      "h": "Neuanfang im Wildpark nach kurzer Senft-Ära"
+     },
+     {
+      "p": "Die Reißleine wurde im badischen Fußball-Unterhaus schnell gezogen: Nach lediglich 16 absolvierten Partien sah die KSC-Führung keine gemeinsame Perspektive mehr mit Trainer Christian Senft. Im harten Abstiegskampf soll jetzt ein erfahrener Fußballlehrer für neuen Schwung sorgen, um das drohende Abrutschen in die Drittklassigkeit abzuwenden."
+     },
+     {
+      "h": "Rückkehr nach fast drei Jahrzehnten"
+     },
+     {
+      "p": "Für Thorsten Fink schließt sich damit ein riesiger Kreis im Profifußball: Fast 30 Jahre nach seinem damaligen Abschied als aktiver Mittelfeldstratege kehrt der frühere Bundesligaspieler nun als [[Cheftrainer]] in den Wildpark zurück. Seine Hauptaufgabe besteht darin, das [[Pressing]] der Mannschaft neu abzustimmen und die defensive Stabilität im eigenen [[Abwehrblock]] wiederherzustellen."
+     },
+     {
+      "h": "Fokus auf die Defensive und schnelle Umschaltmomente"
+     },
+     {
+      "p": "In den bisherigen Ligaspielen offenbarte der KSC immer wieder Lücken bei gegnerischen Vorstößen über die [[Flügelzange]]. Fink bringt reichlich internationale Trainerstationen mit und gilt als Taktiker, der auf eine saubere [[Restverteidigung]] sowie blitzschnelles [[Umschaltspiel]] setzt. Für die Karlsruher Fans beginnt mit dieser Rückholaktion die Hoffnung auf eine erfolgreiche Aufholjagd in der Rückrunde."
+     }
+    ],
+    "sources": [
+     "n-tv.de",
+     "Kicker",
+     "tagesschau.de"
+    ],
+    "team": "Karlsruher SC",
+    "ask": "Glaubst du, dass erfahrene Trainer ein Team im Abstiegskampf schneller stabilisieren können als junge Trainer?",
+    "quiz": [
+     {
+      "q": "Wie viele Ligaspiele bestritt der KSC unter dem bisherigen Trainer Senft vor der Freistellung?",
+      "o": [
+       "20 Ligaspiele",
+       "16 Ligaspiele",
+       "10 Ligaspiele"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Vor etwa wie vielen Jahren verließ Thorsten Fink den KSC als Spieler?",
+      "o": [
+       "Vor fast 30 Jahren",
+       "Vor genau 15 Jahren",
+       "Vor fast 5 Jahren"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English term for a head coach?",
+      "o": [
+       "Referee",
+       "Goalkeeper",
+       "Head coach"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Eine Zweitligasaison hat 34 Spieltage. Wie viele Partien verbleiben nach den 16 Spielen für Thorsten Fink?",
+      "o": [
+       "18 Spiele",
+       "20 Spiele",
+       "16 Spiele"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "ruckkehr-nach-30-jahren-thorsten-fink-ubernimmt-das-steuer-i",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/20160714_EL_Austria_vs_Kukesi_1622.jpg/960px-20160714_EL_Austria_vs_Kukesi_1622.jpg",
+     "author": "Ailura",
+     "license": "CC BY-SA 3.0 at",
+     "file": "20160714_EL_Austria_vs_Kukesi_1622.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:20160714_EL_Austria_vs_Kukesi_1622.jpg",
+     "portrait": true,
+     "subject": "Thorsten Fink"
+    }
+   },
+   {
+    "kicker": "Tierwelt im Südwesten",
+    "title": "Neuer König im Eismeer: Eisbär Rasputin zieht in den Karlsruher Zoo",
+    "teaser": "Große Aufregung im Zoologischen Stadtgarten Karlsruhe: Eisbär Rasputin bezieht sein neues Revier. Die Verantwortlichen hoffen langfristig auf Nachwuchs bei der bedrohten Tierart.",
+    "body": [
+     {
+      "h": "Ein arktischer Riese für den Zoologischen Stadtgarten"
+     },
+     {
+      "p": "Im Zoo Karlsruhe herrscht vorweihnachtliche Hochspannung: Eisbär Rasputin ist offiziell in sein neues Gehege eingezogen. Der imposante Raubkandidat aus dem hohen Norden gilt als einer der spektakulärsten Neuzugänge der vergangenen Jahre und soll die Besucher im Südwesten begeistern."
+     },
+     {
+      "h": "Hoffnung auf wertvollen Eisbären-Nachwuchs"
+     },
+     {
+      "p": "Hinter dem Umzug steht ein ernster wissenschaftlicher Auftrag. Eisbären stehen weltweit unter starkem Druck durch den Klimawandel und schrumpfende Eismassen in den Polarregionen. Moderne Tiergärten arbeiten in Erhaltungszuchtprogrammen eng zusammen, um stabile Populationen zu sichern. Die Verantwortlichen in Karlsruhe setzen große Hoffnungen darauf, dass Rasputin für künftigen Nachwuchs sorgen kann."
+     },
+     {
+      "h": "Spannende Einblicke in Biologie und Kälteanpassung"
+     },
+     {
+      "p": "Für junge Natur- und Tierforscher bietet das weitläufige Gehege die perfekte Gelegenheit, das Verhalten der größten Landsäugetiere der Arktis aus nächster Nähe zu studieren. Von den mächtigen Pranken über die dicke Fettschicht bis zum dichten Fellkleid ist jeder Muskel des Bären optimal an eisige Umgebungen angepasst. Die Pfleger bereiten nun behutsam die ersten Schritte im neuen Außenbereich vor."
+     }
+    ],
+    "sources": [
+     "SWR"
+    ],
+    "team": "Baden-Württemberg",
+    "ask": "Findest du es wichtig, dass Zoos gefährdete Tierarten schützen und züchten?",
+    "quiz": [
+     {
+      "q": "Welches Tier ist als Neuzugang in den Karlsruher Zoo gezogen?",
+      "o": [
+       "Ein Roter Panda",
+       "Ein Elefant",
+       "Der Eisbär Rasputin"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Was erhoffen sich die Zoomitarbeiter durch den Neuzugang Rasputin?",
+      "o": [
+       "Erfolgreichen Eisbären-Nachwuchs",
+       "Ein größeres Aquarium",
+       "Einen Rekord im Wettschwimmen"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for a polar bear?",
+      "o": [
+       "Polar bear",
+       "Brown bear",
+       "Penguin"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Ein ausgewachsener Eisbär wiegt rund 450 Kilogramm, ein Jugendlicher etwa 45 Kilogramm. Wie viel Mal schwerer ist der Bär?",
+      "o": [
+       "10-mal so schwer",
+       "5-mal so schwer",
+       "100-mal so schwer"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "neuer-konig-im-eismeer-eisbar-rasputin-zieht-in-den-karlsruh",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Polarb%C3%A4r.jpg/960px-Polarb%C3%A4r.jpg",
+     "author": "Vinto",
+     "license": "CC BY-SA 3.0",
+     "file": "Polarbär.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Polarb%C3%A4r.jpg",
+     "portrait": false,
+     "subject": "Zoologischer Stadtgarten Karlsruhe"
+    }
+   },
+   {
+    "kicker": "Ausdauersport am Bodensee",
+    "title": "11.500 Starter trotzen den Kilometern: Rekordjagd beim Drei-Länder-Marathon",
+    "teaser": "Riesige Sportbegeisterung im Dreiländereck: Über 11.000 Läuferinnen und Läufer machten den Drei-Länder-Marathon zu einem echten Fest für Sportfans. An der Spitze purzelten historische Bestzeiten.",
+    "body": [
+     {
+      "h": "Massenstart im Dreiländereck"
+     },
+     {
+      "p": "Eine gigantische Läuferschar sorgte am Ufer des Bodensees für Gänsehaut: Exakt 11.500 Teilnehmerinnen und Teilnehmer gingen beim traditionellen Drei-Länder-Marathon an den Start. Die einmalige Kulisse entlang der Seepromenaden zwischen Deutschland, Österreich und der Schweiz zog Ausdauersportler aller Altersklassen an."
+     },
+     {
+      "h": "Historischer Triumphzug an der Spitze"
+     },
+     {
+      "p": "Das sportliche Highlight lieferte der Tagessieger im Spitzenfeld: Mit einem fabelhaften Auftritt pulverisierte der Champion bisherige Bestmarken und sicherte sich einen neuen Streckenrekord. Vom Start weg hielt er ein extrem hohes [[Grundtempo]] und ließ seinen Verfolgern bei der [[Endbeschleunigung]] nicht den Hauch einer Chance."
+     },
+     {
+      "h": "Härtetest für Muskeln und Ausdauer"
+     },
+     {
+      "p": "Ein Marathon über die klassische Distanz von 42,195 Kilometern verlangt dem Körper alles ab. Neben eisernem Training kommt es vor allem auf die richtige [[Energiebereitstellung]] und eine kluge [[Pacing-Strategie]] an. Wer zu Beginn überpaced, bezahlt das im letzten Renndrittel mit schweren Beinen. Die 11.500 Athleten am Bodensee bewiesen mit Teamgeist und Willenskraft, was im Ausdauersport möglich ist."
+     }
+    ],
+    "sources": [
+     "SWR"
+    ],
+    "team": "Baden-Württemberg",
+    "ask": "Könntest du dir vorstellen, später selbst einmal bei einem Marathon mitzulaufen?",
+    "quiz": [
+     {
+      "q": "Wie viele Sportlerinnen und Sportler starteten beim Drei-Länder-Marathon am Bodensee?",
+      "o": [
+       "5.000 Starter",
+       "11.500 Starter",
+       "20.000 Starter"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welche besondere Leistung gelang dem Sieger des Marathons?",
+      "o": [
+       "Er brach den Streckenrekord",
+       "Er lief rückwärts ins Ziel",
+       "Er trug ein Fußballtrikot"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for running a race?",
+      "o": [
+       "Sleeping",
+       "Running",
+       "Eating"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn von 11.500 Läufern genau 1.500 auf der Halbmarathondistanz unterwegs waren, wie viele absolvierten andere Strecken?",
+      "o": [
+       "10.000 Läufer",
+       "9.500 Läufer",
+       "11.000 Läufer"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "11-500-starter-trotzen-den-kilometern-rekordjagd-beim-drei-l",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Gliederung_des_Bodensees.png/960px-Gliederung_des_Bodensees.png",
+     "author": "Thoroe",
+     "license": "CC BY-SA 3.0",
+     "file": "Gliederung_des_Bodensees.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Gliederung_des_Bodensees.png",
+     "portrait": false,
+     "subject": "Bodensee"
+    }
+   }
+  ],
+  "games": [
+   {
+    "ask": "Findest du es richtig, dass Entwickler verbieten, Spieldaten für das Training von künstlicher Intelligenz zu nutzen?",
+    "body": [
+     {
+      "h": "Klare Grenze für künstliche Intelligenz"
+     },
+     {
+      "p": "Die Debatte um [[Künstliche Intelligenz|künstliche Intelligenz]] erreicht die großen Gaming-Welten. Entwickler Epic Games hat offiziell klargestellt, dass die Daten und Inhalte aus Fortnite nicht mehr für das Training externer KI-Modelle genutzt werden dürfen. Der Schritt sorgt für Aufsehen in der Szene, da die Führungsetage des Unternehmens der Technologie gegenüber sonst sehr aufgeschlossen ist."
+     },
+     {
+      "h": "Schutz für Spieler und kreative Inhalte"
+     },
+     {
+      "p": "Im Battle-Royale-Hit tummeln sich Millionen Gamer auf dem [[Server]], bauen komplexe Festungen und entwerfen im Kreativmodus eigene Spielwelten. Genau diese riesigen Datenmengen sind für externe Firmen attraktiv, um Algorithmen beizubringen, wie Menschen Entscheidungen treffen und Räume gestalten. Das neue Verbot soll verhindern, dass geistiges Eigentum und kreative Schöpfungen der Community ungefragt als Trainingsmaterial dienen. Für die Spieler ändert sich im [[Gameplay]] auf der Insel nichts: Das [[Matchmaking]] läuft gewohnt weiter und die Jagd nach dem [[Victory Royale]] bleibt unberührt von den juristischen Anpassungen im Hintergrund."
+     }
+    ],
+    "kicker": "Games-News",
+    "quiz": [
+     {
+      "a": 1,
+      "o": [
+       "Er hat das Spiel komplett eingestellt",
+       "Er verbietet das Training von KI mit Fortnite-Daten",
+       "Er zwingt alle Spieler zur Nutzung von KI"
+      ],
+      "q": "Welche neue Regelung hat Epic Games für Fortnite beschlossen?"
+     },
+     {
+      "a": 0,
+      "o": [
+       "Sie sollen vor ungefragter Nutzung durch externe Firmen geschützt werden",
+       "Sie werden automatisch gelöscht",
+       "Sie kosten ab sofort Geld"
+      ],
+      "q": "Warum schützt der Entwickler die kreativen Inhalte der Community?"
+     },
+     {
+      "a": 2,
+      "o": [
+       "Car",
+       "Ball",
+       "Game"
+      ],
+      "q": "Which word means 'Spiel' in English?",
+      "tag": "English"
+     },
+     {
+      "a": 1,
+      "o": [
+       "21 Prozent",
+       "24 Prozent",
+       "30 Prozent"
+      ],
+      "q": "Fortnite erschien 2017. Wie alt ist das Spiel im Jahr 2026? Wenn ein Spieler damals 5 Jahre alt war und jetzt 14 ist, um wie viele Jahre ist er gealtert? (Rechne: 14 minus 5)",
+      "tag": "Rechnen"
+     }
+    ],
+    "sources": [
+     "Mein-MMO"
+    ],
+    "team": "Fortnite",
+    "teaser": "Epic Games zieht die Reißleine: Fortnite-Inhalte dürfen nicht mehr für das Training von künstlicher Intelligenz verwendet werden.",
+    "title": "Stopp für Datenfischer: Epic Games untersagt KI-Training in Fortnite",
+    "kind": "games",
+    "id": "stopp-fur-datenfischer-epic-games-untersagt-ki-training-in-f",
+    "image": null
+   },
+   {
+    "ask": "Welche Taktik nutzt du am liebsten, um in Minecraft schwere Dungeons ohne Niederlage zu meistern?",
+    "body": [
+     {
+      "h": "Vorbereitung auf den Kammer-Kampf"
+     },
+     {
+      "p": "Die Prüfungskammern gehören zu den spannendsten Herausforderungen für Abenteurer in Minecraft. Wer die unterirdischen Hallen betreten will, braucht mehr als nur eine einfache Spitzhacke. Vor dem Betreten des Komplexes ist eine gut verzauberte Rüstung Pflicht. Ein hoher Schutz-Wert und eine starke Waffe verringern den erlittenen [[Schaden]] drastisch, wenn die Spawner aktiviert werden."
+     },
+     {
+      "h": "Wellen kontrollieren und Beute sichern"
+     },
+     {
+      "p": "Im Inneren der Kammern stößt man auf spezielle Spawner, die feindliche Mobs in mehreren Wellen heraufbeschwören. Der Schlüssel zum Erfolg liegt im [[Movement]]: Bleibe ständig in Bewegung, um Fernkampfangriffen auszuweichen, und nutze Blöcke, um Engpässe zu schaffen. Sobald alle Monster besiegt sind, wirft der Spawner wertvolle Belohnungen ab, darunter die begehrten Prüfungsschlüssel. Mit diesen Schlüsseln lassen sich die Tresore in der Kammer öffnen, die seltenen [[Loot]] wie seltene Rohstoffe, verzauberte Bücher oder Spezial-Gegenstände enthalten. Ein kontrollierter Rückzug zum Heilen ist dabei oft klüger, als unüberlegt in die nächste Gegnergruppe zu rennen."
+     }
+    ],
+    "kicker": "Profi-Tipp",
+    "quiz": [
+     {
+      "a": 2,
+      "o": [
+       "Holzschwert und Sand",
+       "Nur eine einfache Fackel",
+       "Verzauberte Rüstung und starke Waffen"
+      ],
+      "q": "Was ist vor dem Betreten der Minecraft-Prüfungskammern besonders wichtig?"
+     },
+     {
+      "a": 0,
+      "o": [
+       "Um Tresore mit wertvollem Loot zu öffnen",
+       "Um das Spiel sofort zu beenden",
+       "Um neue Dorfbewohner anzulocken"
+      ],
+      "q": "Wofür werden die Prüfungsschlüssel benötigt?"
+     },
+     {
+      "a": 1,
+      "o": [
+       "Stone",
+       "Key",
+       "Sword"
+      ],
+      "q": "What is the English word for 'Schlüssel'?",
+      "tag": "English"
+     },
+     {
+      "a": 0,
+      "o": [
+       "4 Schlüssel",
+       "6 Schlüssel",
+       "8 Schlüssel"
+      ],
+      "q": "Ein Spieler öffnet in einer Kammer 3 Tresore und in der nächsten 7 Tresore. Wie viele Tresore hat er in der zweiten Kammer mehr geöffnet als in der ersten?",
+      "tag": "Rechnen"
+     }
+    ],
+    "sources": [
+     "games.gg"
+    ],
+    "team": "Minecraft",
+    "teaser": "Wer die Prüfungskammern in Minecraft meistern will, braucht kluges Movement und eine starke Rüstung für wertvollen Tresor-Loot.",
+    "title": "Schlüssel zum Tresor: So knackst du die Prüfungskammern in Minecraft",
+    "kind": "games",
+    "id": "schlussel-zum-tresor-so-knackst-du-die-prufungskammern-in-mi",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Minecraft_Beta_1.8.1_Gameplay_Screenshot.png/960px-Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "author": "Xbox México",
+     "license": "CC BY 3.0",
+     "file": "Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "portrait": false,
+     "subject": "Minecraft"
+    }
+   },
+   {
+    "ask": "Sollten im virtuellen Fußball Punktabzüge bei Regelverstößen sofort öffentlich erklärt werden?",
+    "body": [
+     {
+      "h": "Schock für den Dominator"
+     },
+     {
+      "p": "Die professionelle E-Sport-Szene in [[EA Sports FC]] erlebt turbulente Wochen. Anders Vejrgang, der jahrelang als unschlagbares Wunderkind galt und unzählige Rekordserien feierte, muss einen herben Rückschlag hinnehmen. Aufgrund eines unbekannten Regelverstoßes strich EA SPORTS dem dänischen Spitzenprofi sämtliche gesammelten Wertungspunkte. Das Urteil schlägt hohe Wellen im [[E-Sport]], da die genauen Hintergründe der Strafe zunächst nicht detailliert offengelegt wurden."
+     },
+     {
+      "h": "Spannung an der Tabellenspitze"
+     },
+     {
+      "p": "Durch den drastischen [[Punktabzug]] für den Serienmeister wird das Rennen um die E-Sport-Krone völlig neu aufgerollt. Auf den vorderen Rängen tobt bereits der nächste Showdown: Während Favorit Karl in der Rangliste unter Druck gerät, holt Kontrahent Mohya in der [[Tabelle]] unaufhaltsam auf. Um auf diesem Niveau im virtuellen [[Wettkampf]] zu bestehen, entscheiden Nuancen im Passspiel, eine extrem geringe [[Fehlerquote]] in der Defensive und nervliche Stärke am Gamepad. Der Kampf um die Meisterschaft ist damit kurz vor dem Jahreswechsel so offen wie selten zuvor."
+     }
+    ],
+    "kicker": "Rekord",
+    "quiz": [
+     {
+      "a": 1,
+      "o": [
+       "Er hat die Weltmeisterschaft freiwillig beendet",
+       "Ihm wurden alle Punkte wegen eines Regelverstoßes gestrichen",
+       "Er wechselte zu einem anderen Verein"
+      ],
+      "q": "Was passierte mit E-Sportler Anders Vejrgang?"
+     },
+     {
+      "a": 0,
+      "o": [
+       "Mohya holt weiter auf Karl auf",
+       "Karl führt uneinholbar mit 100 Punkten",
+       "Das Turnier wurde komplett abgesagt"
+      ],
+      "q": "Wie entwickelt sich das Duell an der Tabellenspitze zwischen Karl und Mohya?"
+     },
+     {
+      "a": 1,
+      "o": [
+       "Goal",
+       "Points",
+       "Ball"
+      ],
+      "q": "What is the English word for 'Punkte'?",
+      "tag": "English"
+     },
+     {
+      "a": 2,
+      "o": [
+       "12 Punkte",
+       "8 Punkte",
+       "15 Punkte"
+      ],
+      "q": "Ein E-Sportler hatte 45 Wertungspunkte gesammelt, bevor ihm 30 Punkte abgezogen wurden. Wie viele Punkte bleiben ihm übrig?",
+      "tag": "Rechnen"
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "EA Sports FC",
+    "teaser": "Ein Punktabzug gegen Ausnahmespieler Vejrgang sorgt für ein Erdbeben in der virtuellen Fußball-Bundesliga von EA SPORTS FC.",
+    "title": "Punkte-Beben im E-Sport: Vejrgang bestraft – Mohya jagt die Spitze",
+    "kind": "games",
+    "id": "punkte-beben-im-e-sport-vejrgang-bestraft-mohya-jagt-die-spi",
+    "image": null
+   }
+  ],
+  "satire": [
+   {
+    "id": "maximale-globale-reichweite-fc-bayern-verlegt-komplettes-tra",
+    "kind": "satire",
+    "kicker": "SATIRE",
+    "label": "Satire: alles erfunden",
+    "title": "Maximale globale Reichweite: FC Bayern verlegt komplettes Trainingslager in Passagierflugzeug",
+    "teaser": "Um die Winterpause optimal für die weltweite Vermarktung zu nutzen, reist der Rekordmeister künftig nonstop um den Globus – und trainiert einfach zwischen den Sitzreihen.",
+    "body": [
+     {
+      "p": "München/Über den Wolken – Die Winterpause ist kurz, der Terminkalender prall gefüllt und der internationale Markt verlangt nach ständiger Präsenz. Der FC Bayern München zieht daraus nun die logische Konsequenz: Das anstehende Trainingslager zur Vorbereitung auf die Rückrunde findet vollständig an Bord eines eigens gecharterten Langstreckenfliegers statt, der die Erde in drei Tagen viermal umrunden wird."
+     },
+     {
+      "p": "„Feste Trainingsplätze auf festem Boden binden uns viel zu lange an einen einzigen Kontinent“, erklärte ein leitender Vereinssprecher für globale Expansion. „In der Luft erreichen wir eine völlig neue Flexibilität. Während wir über Grönland an der Viererkette feilen, winken wir über den Wolken gleichzeitig den Fans in Nordamerika, Asien und Ozeanien zu. Das ist effiziente Markenpflege.“"
+     },
+     {
+      "p": "Das Trainingsprogramm wurde exakt an die Kabinenmaße angepasst. Kurze Sprints finden im Mittelgang zwischen Reihe 1 und 48 statt, wobei das Kabinenpersonal als bewegliche Slalomstangen dient. Für das Kopfballtraining im Frachtraum gilt wegen der niedrigen Decke striktes Bückgebot, und Eckbälle werden kurzerhand durch gezielte Pässe in die Gepäckablage ersetzt."
+     },
+     {
+      "p": "Größte Herausforderung bleibe vorerst der Videobeweis: Da das Flugzeug schneller fliegt als das Funksignal zum Kölner Keller, entscheidet bis auf Weiteres der Copilot per Durchsage über Abseitsstellungen. Nach der Landung in München sei das Team perfekt vorbereitet – und hat nebenbei 80.000 Bonusmeilen gesammelt."
+     },
+     {
+      "h": "Was ist wirklich dran?"
+     },
+     {
+      "p": "Europäische Spitzenklubs nutzen Spielpausen und Vorbereitungsphasen immer häufiger für weite Reisen nach Nordamerika oder Asien. Auch der FC Bayern München plant neue PR- und Testspielreisen auf andere Kontinente, unter anderem einen ersten Trip nach Mexiko. Für die Klubs geht es dabei vor allem darum, neue Fans zu gewinnen, Trikots zu verkaufen und Sponsorenverträge abzuschließen, auch wenn die extrem langen Flugreisen für die Spieler oft anstrengend sind."
+     }
+    ],
+    "minutes": 2,
+    "words": 271,
+    "sources": [
+     "TZ"
+    ],
+    "team": null,
+    "target": "FC Bayern München",
+    "image": null,
+    "ask": "Woran hast du gemerkt, dass das erfunden ist?",
+    "quiz": [
+     {
+      "q": "Woran merkst du sofort, dass diese Meldung reine Satire ist?",
+      "o": [
+       "Weil eine Fußballmannschaft unmöglich im Gang eines Passagierflugzeugs trainieren kann.",
+       "Weil der FC Bayern München noch nie in ein Flugzeug gestiegen ist.",
+       "Weil Langstreckenflüge in der Bundesliga gesetzlich verboten sind."
+      ],
+      "a": 0
+     },
+     {
+      "q": "Warum reisen Fußballklubs in den Pausen tatsächlich oft auf andere Kontinente?",
+      "o": [
+       "Um weltweit neue Fans zu gewinnen und Werbeeinnahmen zu steigern.",
+       "Weil es in Europa im Winter verboten ist, draußen Fußball zu spielen.",
+       "Weil die Bundesliga-Punkte nur im Ausland gültig sind."
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ]
+ }
+}
