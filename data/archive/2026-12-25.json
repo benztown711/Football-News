@@ -1,0 +1,1965 @@
+{
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T11:15:07.202Z",
+ "name": "Matchday",
+ "glossary": {
+  "Winterpause": {
+   "en": "winter break",
+   "ex": [
+    "...heading into the winter break with three points...",
+    "...a well-deserved rest over the winter break..."
+   ]
+  },
+  "Viererkette": {
+   "en": "back four",
+   "ex": [
+    "...shifting across in that compact back four...",
+    "...a breakdown in communication across the back four..."
+   ]
+  },
+  "Positionsspiel": {
+   "en": "positional play",
+   "ex": [
+    "...masterful positional play unlocks the defense...",
+    "...breaking the lines through clever positional play..."
+   ]
+  },
+  "Chancenauswertung": {
+   "en": "clinical finishing",
+   "ex": [
+    "...lacking clinical finishing inside the box...",
+    "...punished them with ruthless, clinical finishing..."
+   ]
+  },
+  "Formkrise": {
+   "en": "slump",
+   "ex": [
+    "...trying to snap out of a frustrating slump...",
+    "...his recent slump in front of goal continues..."
+   ]
+  },
+  "Pressing": {
+   "en": "high press",
+   "ex": [
+    "...caught out by the aggressive high press...",
+    "...forcing a turnover with that relentless high press..."
+   ]
+  },
+  "Konter": {
+   "en": "counterattack",
+   "ex": [
+    "...hit on the lightning-fast counterattack...",
+    "...a textbook counterattack to seal the win..."
+   ]
+  },
+  "Standardsituation": {
+   "en": "set piece",
+   "ex": [
+    "...dangerous delivery from the attacking set piece...",
+    "...defending the set piece with everyone back..."
+   ]
+  },
+  "Gegenpressing": {
+   "en": "counter-pressing",
+   "ex": [
+    "...relentless counter-pressing right after losing the ball...",
+    "...they win it back instantly with aggressive counter-pressing..."
+   ]
+  },
+  "Umschaltspiel": {
+   "en": "transition play",
+   "ex": [
+    "...lightning fast transition play caught them off guard...",
+    "...struggling to cope with their opponents' transition play..."
+   ]
+  },
+  "Restverteidigung": {
+   "en": "rest defense",
+   "ex": [
+    "...keeping a solid rest defense while pushing forward...",
+    "...their rest defense was completely dismantled on the break..."
+   ]
+  },
+  "Doppelsechs": {
+   "en": "double pivot",
+   "ex": [
+    "...controlling the tempo from the double pivot...",
+    "...breaking up attacks right in front of the double pivot..."
+   ]
+  },
+  "Kompaktheit": {
+   "en": "compactness",
+   "ex": [
+    "...superb defensive compactness frustrates the attack...",
+    "...losing their compactness in the central zones..."
+   ]
+  },
+  "Strafraumbeherrschung": {
+   "en": "command of the penalty box",
+   "ex": [
+    "...great command of the penalty box by the veteran keeper...",
+    "...showing complete command of the penalty box on that high ball..."
+   ]
+  },
+  "Flachpass": {
+   "en": "ground pass",
+   "ex": [
+    "...a crisp ground pass cutting through the middle...",
+    "...playing a simple ground pass to recycle possession..."
+   ]
+  },
+  "Pressinglinie": {
+   "en": "pressing line",
+   "ex": [
+    "...breaking through the first pressing line with ease...",
+    "...the pressing line shifts aggressively towards the ball..."
+   ]
+  },
+  "Innenverteidiger": {
+   "en": "center back",
+   "ex": [
+    "...the center back rises high to clear the danger...",
+    "...a calm interception from the French center back..."
+   ]
+  },
+  "Zu-Null-Spiel": {
+   "en": "clean sheet",
+   "ex": [
+    "...holding on for a well-deserved clean sheet...",
+    "...another clean sheet secured thanks to that fingertip save..."
+   ]
+  },
+  "Steilpass": {
+   "en": "through ball",
+   "ex": [
+    "...a millimeter-perfect through ball into open space...",
+    "...cutting the defense open with that brilliant through ball..."
+   ]
+  },
+  "Zweikampfführung": {
+   "en": "tackling",
+   "ex": [
+    "...firm and fair tackling to stop the counter...",
+    "...setting the tone early with aggressive tackling..."
+   ]
+  },
+  "Flankenball": {
+   "en": "cross",
+   "ex": [
+    "...whipping a dangerous cross into the six-yard box...",
+    "...the goalkeeper comes off her line to claim the cross..."
+   ]
+  },
+  "Chancenverwertung": {
+   "en": "clinical finishing",
+   "ex": [
+    "...rewarded for their clinical finishing in front of goal...",
+    "...lacking clinical finishing to put this game to bed..."
+   ]
+  },
+  "Offensivdrang": {
+   "en": "attacking momentum",
+   "ex": [
+    "...sustaining strong attacking momentum down the flanks...",
+    "...their attacking momentum was halted by the whistle..."
+   ]
+  },
+  "Meisterschaft": {
+   "en": "league championship",
+   "ex": [
+    "...lifting the championship trophy...",
+    "...fighting hard for the championship..."
+   ]
+  },
+  "Achter": {
+   "en": "central midfielder",
+   "ex": [
+    "...the number eight breaks through...",
+    "...covering every blade of grass as a central midfielder..."
+   ]
+  },
+  "Verschieben": {
+   "en": "shifting",
+   "ex": [
+    "...shifting across defensively in unison...",
+    "...great lateral shifting shut down the flank..."
+   ]
+  },
+  "Tiefe": {
+   "en": "depth",
+   "ex": [
+    "...playing the through ball into depth...",
+    "...using pace to exploit the depth behind the defense..."
+   ]
+  },
+  "Sechser": {
+   "en": "holding midfielder",
+   "ex": [
+    "...anchoring the midfield as a holding midfielder...",
+    "...the holding midfielder breaks up the play..."
+   ]
+  },
+  "Passquote": {
+   "en": "passing accuracy",
+   "ex": [
+    "...maintaining a high passing accuracy...",
+    "...dominating possession with superb passing accuracy..."
+   ]
+  },
+  "Aufbauspiel": {
+   "en": "build-up play",
+   "ex": [
+    "...patient build-up play from the back...",
+    "...disrupting their fluid build-up play..."
+   ]
+  },
+  "Pressingresistenz": {
+   "en": "press resistance",
+   "ex": [
+    "...showing incredible press resistance under pressure...",
+    "...his press resistance keeps the ball safe..."
+   ]
+  },
+  "Körperfinte": {
+   "en": "body feint",
+   "ex": [
+    "...a clever body feint sends him the wrong way...",
+    "...escaping with a sharp body feint..."
+   ]
+  },
+  "Halbraum": {
+   "en": "half-space",
+   "ex": [
+    "...exploiting the half-space with a clever run...",
+    "...threading a dangerous ball through the half-space..."
+   ]
+  },
+  "Mittelfeldpressing": {
+   "en": "midfield press",
+   "ex": [
+    "...setting up an effective midfield press...",
+    "...forced into a turnover by the midfield press..."
+   ]
+  },
+  "Doppeln": {
+   "en": "double-teaming",
+   "ex": [
+    "...double-teaming the winger out wide...",
+    "...escaping the opponent's double-teaming..."
+   ]
+  },
+  "Wandspieler": {
+   "en": "target man",
+   "ex": [
+    "...holding up play like a true target man...",
+    "...laying off the ball as the target man..."
+   ]
+  },
+  "Abseitsfalle": {
+   "en": "offside trap",
+   "ex": [
+    "...springing the opponent's offside trap...",
+    "...beating the offside trap with a timed run..."
+   ]
+  },
+  "Angriffspressing": {
+   "en": "high press",
+   "ex": [
+    "...hunting the goalkeeper with an aggressive high press...",
+    "...breaking out of the opponent's high press..."
+   ]
+  },
+  "Tabelle": {
+   "en": "standings table",
+   "ex": [
+    "...climbing up the standings table...",
+    "...looking at the standings table after that win..."
+   ]
+  },
+  "Zweikampf": {
+   "en": "duel",
+   "ex": [
+    "...winning the physical duel on the flank...",
+    "...lost that crucial duel in midfield..."
+   ]
+  },
+  "Strafraum": {
+   "en": "penalty area",
+   "ex": [
+    "...chaos inside the penalty area...",
+    "...fired right outside the penalty area..."
+   ]
+  },
+  "Wölfe": {
+   "en": "wolves",
+   "ex": [
+    "...tracking the pack of wolves...",
+    "...monitoring young wolves in the forest..."
+   ]
+  },
+  "Außeneinsatz": {
+   "en": "field assignment",
+   "ex": [
+    "...heading out for a tough field assignment...",
+    "...equipment ready for the field assignment..."
+   ]
+  },
+  "Laufwege": {
+   "en": "running routes",
+   "ex": [
+    "...analyzing their typical running routes...",
+    "...cutting off their running routes effectively..."
+   ]
+  },
+  "Revier": {
+   "en": "territory",
+   "ex": [
+    "...defending their home territory...",
+    "...crossing into unfamiliar territory..."
+   ]
+  },
+  "Blickwinkel": {
+   "en": "viewing angle",
+   "ex": [
+    "...from that camera viewing angle...",
+    "...changing the viewing angle to see the ball..."
+   ]
+  },
+  "Statur": {
+   "en": "stature",
+   "ex": [
+    "...imposing physical stature in defense...",
+    "...using his stature to win the ball..."
+   ]
+  },
+  "Battle Royale": {
+   "en": "battle royale",
+   "ex": [
+    "...it is a tense battle royale showdown...",
+    "...last team standing in this battle royale..."
+   ]
+  },
+  "Season": {
+   "en": "season",
+   "ex": [
+    "...kicking off a brand-new season...",
+    "...season rankings are on the line..."
+   ]
+  },
+  "Loot": {
+   "en": "loot",
+   "ex": [
+    "...grabbing all the high-tier loot...",
+    "...scrambling for early-game loot..."
+   ]
+  },
+  "Hitbox": {
+   "en": "hitbox",
+   "ex": [
+    "...striking the exact edge of the hitbox...",
+    "...a remarkably narrow hitbox on that model..."
+   ]
+  },
+  "Spawn": {
+   "en": "spawn",
+   "ex": [
+    "...controlling the central spawn location...",
+    "...fresh enemies spawn into the arena..."
+   ]
+  },
+  "Matchmaking": {
+   "en": "matchmaking",
+   "ex": [
+    "...ranked matchmaking pairs these squads together...",
+    "...balanced matchmaking makes for close games..."
+   ]
+  },
+  "Spawner": {
+   "en": "spawner",
+   "ex": [
+    "...surrounded right next to the spawner...",
+    "...disabling the enemy spawner quickly..."
+   ]
+  },
+  "PvE": {
+   "en": "PvE",
+   "ex": [
+    "...a classic PvE dungeon crawl...",
+    "...testing their PvE survival skills..."
+   ]
+  },
+  "Aggro": {
+   "en": "aggro",
+   "ex": [
+    "...pulling all the monster aggro...",
+    "...managing aggro to protect teammates..."
+   ]
+  },
+  "Cooldown": {
+   "en": "cooldown",
+   "ex": [
+    "...waiting out the ability cooldown...",
+    "...that attack is still on cooldown..."
+   ]
+  },
+  "Gameplay": {
+   "en": "gameplay",
+   "ex": [
+    "...fluid gameplay makes the difference...",
+    "...crisp and responsive gameplay tonight..."
+   ]
+  },
+  "E-Sport": {
+   "en": "esports",
+   "ex": [
+    "...competing at the highest esports tier...",
+    "...the esports crowd is going wild..."
+   ]
+  },
+  "Simulation": {
+   "en": "simulation",
+   "ex": [
+    "...delivering a realistic football simulation...",
+    "...pure tactical depth in this simulation..."
+   ]
+  },
+  "Scouting": {
+   "en": "scouting",
+   "ex": [
+    "...world-class scouting found this talent...",
+    "...their scouting report paid off big time..."
+   ]
+  },
+  "Defensive": {
+   "en": "defense",
+   "ex": [
+    "...locking down the defense completely...",
+    "...a massive gap in the opponent's defense..."
+   ]
+  },
+  "Offensive": {
+   "en": "offense",
+   "ex": [
+    "...pushing an unstoppable offense forward...",
+    "...firing up the offense with quick passing..."
+   ]
+  },
+  "Meta": {
+   "en": "meta",
+   "ex": [
+    "...adapting to the current competitive meta...",
+    "...a surprising pick shifts the meta completely..."
+   ]
+  },
+  "Tsunami": {
+   "en": "tsunami",
+   "ex": [
+    "A huge tsunami warning was issued after the underwater quake.",
+    "...the tsunami reached the coastline in just minutes..."
+   ]
+  },
+  "Seebeben": {
+   "en": "seaquake",
+   "ex": [
+    "The seaquake shifted the oceanic crust significantly.",
+    "...triggered by a violent seaquake underwater..."
+   ]
+  },
+  "Plattentektonik": {
+   "en": "plate tectonics",
+   "ex": [
+    "Plate tectonics causes continents to move over millions of years.",
+    "...explained by the mechanics of plate tectonics..."
+   ]
+  },
+  "Flachwasserwelle": {
+   "en": "shallow-water wave",
+   "ex": [
+    "A shallow-water wave interacts with the ocean floor.",
+    "...behaving as a shallow-water wave in deep water..."
+   ]
+  },
+  "Beben": {
+   "en": "earthquake",
+   "ex": [
+    "The earthquake was registered by stations worldwide.",
+    "...after the main earthquake hit the region..."
+   ]
+  },
+  "Subduktionszone": {
+   "en": "subduction zone",
+   "ex": [
+    "Deep earthquakes frequently occur along a subduction zone.",
+    "...sinking into the mantle inside the subduction zone..."
+   ]
+  },
+  "Erdmantel": {
+   "en": "earth's mantle",
+   "ex": [
+    "The oceanic plate sinks deep into the earth's mantle.",
+    "...high pressure inside the earth's mantle..."
+   ]
+  },
+  "Shinkansen": {
+   "en": "bullet train",
+   "ex": [
+    "The Japanese bullet train set international standards for high-speed rail.",
+    "...traveling at high speed on the bullet train..."
+   ]
+  },
+  "Regelspur": {
+   "en": "standard gauge",
+   "ex": [
+    "The new tracks were built using standard gauge.",
+    "...switching from narrow track to standard gauge..."
+   ]
+  },
+  "Magnetschwebebahn": {
+   "en": "maglev train",
+   "ex": [
+    "The experimental maglev train set a new world speed record.",
+    "...floating above the track on a maglev train..."
+   ]
+  },
+  "Erdbeben": {
+   "en": "earthquake",
+   "ex": [
+    "The automatic safety system reacted instantly during the earthquake.",
+    "...no injuries were reported during the earthquake..."
+   ]
+  },
+  "Überschall-Passagierflugzeug": {
+   "en": "supersonic airliner",
+   "ex": [
+    "The Concorde was the first supersonic airliner in commercial service.",
+    "...flying passengers on a supersonic airliner..."
+   ]
+  },
+  "Überschallflugzeug": {
+   "en": "supersonic aircraft",
+   "ex": [
+    "Developing a supersonic aircraft requires advanced engineering.",
+    "...cruising at Mach 2 inside a supersonic aircraft..."
+   ]
+  },
+  "Flugzeug": {
+   "en": "airplane",
+   "ex": [
+    "The airplane climbed to an altitude of 18,000 meters.",
+    "...boarding the supersonic airplane..."
+   ]
+  },
+  "Deltaflügel": {
+   "en": "delta wing",
+   "ex": [
+    "The distinct delta wing design helped during high-speed flight.",
+    "...testing the aerodynamic stability of the delta wing..."
+   ]
+  }
+ },
+ "sections": {
+  "top": {
+   "kicker": "VfB Stuttgart",
+   "title": "Tiefschlag vor der Pause: Warum der VfB trotzdem voll auf Hoeneß setzt",
+   "teaser": "Nur 17 Punkte aus 14 Partien und Tabellenplatz 13: Der VfB Stuttgart geht mit Ernüchterung in den Jahreswechsel. Doch Vorstandsboss Alexander Wehrle spricht Trainer Sebastian Hoeneß das Vertrauen aus und plant Vertragsgespräche.",
+   "body": [
+    {
+     "h": "Ernüchternde Bilanz nach 14 Spieltagen"
+    },
+    {
+     "p": "Die Stimmung am Neckar hätte zum Fest deutlich feierlicher ausfallen können. Nach dem 14. Spieltag, der den Abschluss des Bundesliga-Jahres 2026 markierte, herrscht beim VfB Stuttgart spürbare Katerstimmung. Die Schwaben verabschiedeten sich mit einer bitteren Niederlage in die [[Winterpause]] und verharren mit mageren 17 Zählern auf dem 13. Tabellenplatz. Vor allem der Abriss des Kontakts zu den begehrten Europapokalrängen und der Champions League schmerzt Fans wie Verantwortliche gleichermaßen. Was im Vorjahr noch mit berauschendem Angriffsfußball und purer Leichtigkeit gelang, wirkt aktuell zäh und fehleranfällig."
+    },
+    {
+     "p": "In der Vorsaison mischte der Traditionsklub die Liga auf, doch der aktuelle Ertrag spiegelt die gewachsenen Ansprüche keineswegs wider. 17 Punkte nach 14 Runden bedeuten Mittelmaß statt Spitzenfeld. Auf dem Rasen offenbart das Team wiederkehrende Muster: Zwar dominiert der VfB über weite Phasen den Ballbesitz, doch die gegnerischen Abwehrreihen stellen das Zentrum geschickt zu. Wenn der finale Pass im letzten Drittel fehlt oder überhastet gespielt wird, gerät die hoch aufgerückte [[Viererkette]] immer wieder in gefährliche Umschaltmomente. Die Balance zwischen mutigem Vorwärtsdrang und defensiver Absicherung ging in den vergangenen Wochen spürbar verloren."
+    },
+    {
+     "h": "Offensivflaute und die Debatte um Deniz Undav"
+    },
+    {
+     "p": "Ein zentraler Baustein der Stuttgarter Problematik liegt im vordersten Mannschaftsteil. Das strukturierte [[Positionsspiel]], das die Mannschaft unter Sebastian Hoeneß über weite Strecken so unberechenbar gemacht hatte, generiert derzeit deutlich weniger zwingende Großchancen. Hinzu kommt eine mangelnde [[Chancenauswertung]], wenn sich doch einmal Lücken im Abwehrriegel bieten. Mehrere VfB-Akteure laufen ihrer Topform hinterher, was das Angriffsspiel oft statisch und ausrechenbar wirken lässt."
+    },
+    {
+     "p": "Sinnbildlich für diesen Trend steht Nationalstürmer Deniz Undav. Der Angreifer, der sonst mit Spielwitz, Instinkt und Kaltschnäuzigkeit glänzte, durchlebt aktuell eine handfeste [[Formkrise]]. In den Medien wurde seine Torschwäche heiß diskutiert, was auch an der Mannschaft nicht spurlos vorbeiging. Cheftrainer Hoeneß versuchte vor der Pause vehement, den Druck von den Schultern seines Stürmers zu nehmen. Das Ding müsse nun ruhen, forderte der Coach unmissverständlich. Zu viel sei zuletzt geredet worden. Für Hoeneß ist klar: Eine Krise bewältigt man nicht mit öffentlichen Schuldzuweisungen, sondern mit harter Arbeit im Training und mannschaftlicher Geschlossenheit."
+    },
+    {
+     "h": "Alexander Wehrle stärkt Hoeneß den Rücken"
+    },
+    {
+     "p": "Während im schnelllebigen Profigeschäft bei solchen Negativserien oft reflexartig Trainerdebatten aufflammen, setzt die Vereinsführung der Stuttgarter ein klares Zeichen für Stabilität. Vorstandsvorsitzender Alexander Wehrle stellte sich unmissverständlich vor seinen Übungsleiter. Für Wehrle zählt Hoeneß weiterhin zu den besten Trainern der Bundesliga. Statt Trennungsgedanken zu hegen, kündigte der Vorstandsboss sogar anstehende Vertragsgespräche mit dem 44-jährigen Fußballlehrer an."
+    },
+    {
+     "p": "Diese Rückendeckung kommt nicht von ungefähr. Hoeneß hat den VfB aus den Niederungen des Abstiegskampfs bis in die europäische Königsklasse geführt und bewiesen, dass er Talente weiterentwickeln und eine moderne Spielphilosophie mit schnellem [[Pressing]] und dominantem Ballbesitz etablieren kann. Auch wenn die Ergebnisse in der Hinrunde 2026/27 nicht den Wünschen entsprechen, sieht die Klubführung im Trainer die ideale Besetzung, um die Mannschaft aus dem Tief zu manövrieren. Die Ruhe in der Führungsetage soll das Fundament bilden, um im neuen Kalenderjahr die sportliche Wende einzuleiten."
+    },
+    {
+     "h": "Fokus auf die Trendumkehr für 2027"
+    },
+    {
+     "p": "Dass sich etwas ändern muss, ist den Profis dennoch bewusst. Zuletzt wandten sich Führungsspieler mit eindringlichen Worten an die Fans, um Zusammenhalt zu demonstrieren und eine klare Trendumkehr für das Jahr 2027 zu versprechen. Die winterliche Unterbrechung kommt für den VfB daher zur rechten Zeit. In den kommenden Trainingseinheiten gilt es, taktische Mängel im Umschaltspiel abzustellen. Zu oft fing sich die Mannschaft einfache Gegentore nach einem gegnerischen [[Konter]] oder patzte bei einer defensiven [[Standardsituation]]."
+    },
+    {
+     "p": "Gleichzeitig kann der Verein auch abseits des Platzes auf Kontinuität setzen: Die langfristige Verlängerung mit Vermarktungspartner Sportfive unterstreicht, dass der Klub wirtschaftlich stabil aufgestellt bleibt. Nun müssen die Profis auf dem Rasen nachziehen. Mit 17 Punkten aus 14 Begegnungen ist der Anschluss an das obere Tabellendrittel abgerissen, doch die Saison ist noch lang. Gelingt es Hoeneß, die Leichtigkeit im Offensivspiel wiederzubeleben und Deniz Undav zurück in die Spur zu bringen, hat Stuttgart im neuen Jahr alle Möglichkeiten für eine Aufholjagd."
+    }
+   ],
+   "sources": [
+    "kicker",
+    "Stuttgarter Nachrichten"
+   ],
+   "team": "VfB Stuttgart",
+   "ask": "Glaubst du, dass Sebastian Hoeneß den VfB Stuttgart im Jahr 2027 wieder in die Europapokal-Plätze führen kann?",
+   "quiz": [
+    {
+     "q": "Auf welchem Tabellenplatz überwintert der VfB Stuttgart nach 14 Spieltagen?",
+     "o": [
+      "Platz 13",
+      "Platz 8",
+      "Platz 16"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Was kündigte VfB-Vorstandschef Alexander Wehrle trotz der sportlichen Krise an?",
+     "o": [
+      "Eine sofortige Trennung vom Trainer",
+      "Den Verkauf mehrerer Leistungsträger",
+      "Vertragsgespräche mit Sebastian Hoeneß"
+     ],
+     "a": 2
+    },
+    {
+     "q": "Which English phrase describes the pause of the season during the cold months?",
+     "o": [
+      "Summer transfer",
+      "Winter break",
+      "Corner kick"
+     ],
+     "a": 1,
+     "tag": "English"
+    },
+    {
+     "q": "Der VfB holte in 14 Spielen 17 Punkte. Bei einem Dreier-Schnitt wären maximal 42 Punkte möglich gewesen. Wie viele Zähler ließ Stuttgart liegen?",
+     "o": [
+      "25 Punkte",
+      "28 Punkte",
+      "22 Punkte"
+     ],
+     "a": 0,
+     "tag": "Rechnen"
+    }
+   ],
+   "kind": "football",
+   "id": "tiefschlag-vor-der-pause-warum-der-vfb-trotzdem-voll-auf-hoe",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sebastian_hoeness.jpg",
+    "author": "Jeollo von VfB-exklusiv.de",
+    "license": "CC BY 4.0",
+    "file": "Sebastian_hoeness.jpg",
+    "descUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_hoeness.jpg",
+    "portrait": true,
+    "subject": "Sebastian Hoeneß"
+   }
+  },
+  "news": [
+   {
+    "kicker": "DFB-Team",
+    "title": "Kein Traumlos mehr: Wie Klopp die Nationalelf auf Kurs bringt",
+    "teaser": "Bundestrainer Jürgen Klopp zieht kurz vor dem Jahreswechsel eine erste Bilanz seiner Amtszeit. Die DFB-Auswahl gewinnt ihr Selbstverständnis zurück und blickt gespannt auf das Viertelfinale der Nations League gegen Belgien.",
+    "body": [
+     {
+      "h": "Mutige Spielidee statt Verunsicherung"
+     },
+     {
+      "p": "Nach dem ernüchternden Abschneiden bei der Weltmeisterschaft 2026 stand die deutsche Nationalmannschaft vor einem Scherbenhaufen. Mit Jürgen Klopp an der Seitenlinie weht nun jedoch ein spürbar anderer Wind durch das Teamquartier. Der 59-jährige Cheftrainer hat in seinen ersten Monaten vor allem an der mentalen Haltung und den taktischen Grundlagen gearbeitet. Seine zentrale Botschaft: Deutschland soll wieder als unbequemer, dominanter Gegner wahrgenommen werden. Klopp formulierte es treffend: Seine Mannschaft sei für keinen Konkurrenten auf dem Kontinent mehr ein Traumlos."
+     },
+     {
+      "p": "Auf dem Rasen setzt der Bundestrainer auf ein aggressives [[Gegenpressing]], bei dem die vorderste Reihe nach Ballverlusten sofort die gegnerischen Aufbauspieler attackiert. Dieses intensive [[Umschaltspiel]] fordert von den Offensivkräften enorme Laufbereitschaft, entlastet aber die eigene Hintermannschaft. Das klassische [[Positionsspiel]] wird durch vertikale Zuspiele beschleunigt, um gegnerische Linien rasch zu überspielen."
+     },
+     {
+      "h": "Fokus auf das Viertelfinale in Dortmund"
+     },
+     {
+      "p": "Die erste echte Reifeprüfung des neuen Jahres wartet Ende März 2027 auf die DFB-Auswahl. Im Viertelfinale der UEFA Nations League trifft Deutschland auf Belgien. Das entscheidende Rückspiel wird am 28. März im Signal Iduna Park in Dortmund ausgetragen – ein emotionaler Ort für Klopp, an den er mit besten Erinnerungen zurückkehrt. In der K.-o.-Phase wird es vor allem darauf ankommen, eine kompakte [[Restverteidigung]] aufzubieten, um die schnellen belgischen Konterstürmer frühzeitig zu stoppen."
+     },
+     {
+      "p": "Dabei setzt das Trainerteam im Zentrum voraussichtlich auf eine flexible [[Doppelsechs]], die als Wellenbrecher fungiert und gleichzeitig den Rhythmus mit präzisen Pässen diktiert. Auch die taktische [[Kompaktheit]] zwischen den Mannschaftsteilen wurde zuletzt spürbar verbessert: Die Abstände zwischen Abwehr und Mittelfeld betragen im Schnitt selten mehr als dreißig Meter, was dem Gegner die Räume zwischen den Zonen nimmt."
+     },
+     {
+      "h": "Blick auf die Qualifikation zur Europameisterschaft"
+     },
+     {
+      "p": "Parallel zur Nations League wirft die Qualifikation zur Europameisterschaft 2028 ihre Schatten voraus. Bei der Auslosung in Belfast wurde Deutschland als eine von 54 Nationen in Topf 1 gesetzt. Zwar stehen die finalen Gruppengegner wegen des Turniermodus erst nach den Märzkämpfen fest, doch der sportliche Anspruch ist klar formuliert: Das DFB-Team will sich souverän für die Endrunde qualifizieren. Nach einem turbulenten Jahr 2026 scheint der Grundstein für eine stabile Zukunft gelegt zu sein."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "News.de"
+    ],
+    "team": "Deutschland",
+    "ask": "Glaubst du, dass Jürgen Klopp das DFB-Team bei der EM 2028 wieder zu einem echten Titelkandidaten machen kann?",
+    "quiz": [
+     {
+      "q": "An welchem Datum findet das Viertelfinal-Rückspiel gegen Belgien in Dortmund statt?",
+      "o": [
+       "28. März",
+       "14. April",
+       "22. Dezember"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wie viele Nationalteams nehmen insgesamt an der Auslosung zur EM-Qualifikation teil?",
+      "o": [
+       "32 Teams",
+       "48 Teams",
+       "54 Teams"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English word for 'Bundestrainer'?",
+      "o": [
+       "Referee",
+       "Head coach",
+       "Goalkeeper"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Von den 54 Teams der EM-Qualifikation erreichen am Ende 24 die Endrunde. Wie viele Teams scheiden aus?",
+      "o": [
+       "30 Teams",
+       "28 Teams",
+       "32 Teams"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "kein-traumlos-mehr-wie-klopp-die-nationalelf-auf-kurs-bringt",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/J%C3%BCrgen_Klopp%2C_Liverpool_vs._Chelsea%2C_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "author": "Mehdi Bolourian",
+     "license": "CC BY 4.0",
+     "file": "Jürgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "portrait": true,
+     "subject": "Jürgen Klopp"
+    }
+   },
+   {
+    "kicker": "FC Bayern",
+    "title": "Neuer trainiert wieder: Bayerns Abwehrchef schöpft neue Hoffnung",
+    "teaser": "Kapitän Manuel Neuer steht an der Säbener Straße wieder zwischen den Pfosten. Nach wochenlanger Zwangspause arbeitet der Weltmeister von 2014 am Comeback und will der Defensive neue Stabilität verleihen.",
+    "body": [
+     {
+      "h": "Erste Einheit mit Handschuhen seit November"
+     },
+     {
+      "p": "Die Winterpause an der Säbener Straße hält für den FC Bayern München eine erfreuliche Nachricht bereit: Manuel Neuer ist zurück auf dem Trainingsrasen. Am Dienstag absolvierte der langjährige Stammtorhüter erstmals seit Anfang November wieder torwartspezifische Übungen. Fangübungen, Hechtsprünge und kurze Abstöße standen auf dem Programm – ein wichtiger Meilenstein nach seiner Zwangspause, die den Rekordmeister in den zurückliegenden Wochen vor personelle Herausforderungen stellte."
+     },
+     {
+      "p": "Gerade in knappen Begegnungen fehlte dem Münchner Spiel die gewohnte Ruhe des Kapitäns. Mit seiner ausgeprägten [[Strafraumbeherrschung]] fängt Neuer gegnerische Flanken frühzeitig ab und verhindert gefährliche zweite Bälle. Seine Präsenz im Sechzehnmeterraum gibt den Vorderleuten spürbare Sicherheit, wenn der Druck in der Schlussphase zunimmt."
+     },
+     {
+      "h": "Aufbauspiel und taktische Rolle als elfter Feldspieler"
+     },
+     {
+      "p": "Das moderne Torwartspiel bei Bayern München verlangt weit mehr als Paraden auf der Torlinie. Als sogenannter Sweeper-Keeper agiert der Schlussmann weit vor dem eigenen Gehäuse, um lange Bälle der gegnerischen Stürmer im Stile eines Liberos abzulaufen. Im Spielaufbau fungiert der Torwart als ständige Anspielstation, löst gegnerischen Druck durch einen gezielten [[Flachpass]] auf die Außenbahn auf oder hebelt die erste [[Pressinglinie]] mit einem weiten Ball aus."
+     },
+     {
+      "p": "Während Neuers Ausfallzeit glänzte vor allem Dayot Upamecano in der Abwehrzentrale. Der französische [[Innenverteidiger]] mauserte sich in der Hinrunde zum unangefochtenen Dauerbrenner und stand in allen 14 Partien der Bundesliga über die volle Spielzeit auf dem Feld. Umso mehr hofft die Viererkette darauf, im neuen Jahr wieder häufiger ein [[Zu-Null-Spiel]] feiern zu können."
+     },
+     {
+      "h": "Rückenwind für das Meisterschaftsrennen"
+     },
+     {
+      "p": "Auch abseits des Torwartthemas gab es Grund zur Freude beim Rekordmeister: Mittelfeldmotor Konrad Laimer wurde nach dem Double-Gewinn der Bayern in seiner Heimat zu Österreichs Fußballer des Jahres gewählt. Mit Laimers enormer Dynamik im Zentrum und der Rückkehr des erfahrenen Keepers will der FC Bayern im Januar voll angreifen. Ein fitter Rückhalt im Kasten soll das Fundament für die Jagd nach weiteren Trophäen bilden."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "SPORT1"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Sollte ein Verein langfristig immer auf Erfahrung im Tor setzen oder lieber früh auf ein junges Talent bauen?",
+    "quiz": [
+     {
+      "q": "Seit welchem Monat musste Manuel Neuer vor seiner Rückkehr ins Torwarttraining pausieren?",
+      "o": [
+       "Seit Anfang August",
+       "Seit Anfang November",
+       "Seit Ende September"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher Bayern-Profi wurde kürzlich zu Österreichs Fußballer des Jahres gewählt?",
+      "o": [
+       "Thomas Müller",
+       "Dayot Upamecano",
+       "Konrad Laimer"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What does a goalkeeper wear on their hands?",
+      "o": [
+       "Gloves",
+       "Boots",
+       "Shin guards"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Dayot Upamecano bestritt alle 14 Bundesliga-Spiele über die vollen 90 Minuten. Wie viele Minuten stand er auf dem Platz?",
+      "o": [
+       "1.260 Minuten",
+       "1.160 Minuten",
+       "1.350 Minuten"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "neuer-trainiert-wieder-bayerns-abwehrchef-schopft-neue-hoffn",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg/960px-Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Manuel_Neuer_Ecuador_v_Germany_25_June_2026-148.jpg",
+     "portrait": true,
+     "subject": "Manuel Neuer"
+    }
+   },
+   {
+    "kicker": "Frauenfußball",
+    "title": "74.095 Fans im Stadion: Historischer Weltrekord im Frauenfußball",
+    "teaser": "Ein mexikanisches Ligafinale bricht alle Bestmarken für Klubspiele, während der Ticketverkauf für die Weltmeisterschaft 2027 bereits sechsstellige Dimensionen erreicht. Der Frauenfußball erlebt einen weltweiten Boom.",
+    "body": [
+     {
+      "h": "Gänsehaut-Kulisse in Mexiko-Stadt"
+     },
+     {
+      "p": "Die weltweite Begeisterung für den Frauenfußball hat kurz vor Weihnachten eine neue Rekordmarke erreicht. Im Finale der mexikanischen Liga zwischen dem CF América und CF Monterrey strömten exakt 74.095 Zuschauer auf die Tribünen. Damit wurde die bisherige weltweite Bestmarke für reguläre Vereinsmeisterschaften im Frauenfußball offiziell pulverisiert. Die frenetische Atmosphäre peitschte beide Teams über die gesamte Spielzeit nach vorne und bot beste Werbung für den Sport."
+     },
+     {
+      "p": "Auf dem Rasen begegneten sich beide Klubs auf allerhöchstem technischem Niveau. Schnelle Kombinationen, ein kompromissloses Anlaufen im Mittelfeld und eine extrem hohe taktische Disziplin prägten das Endspiel. Beide Trainerinnen ließen ihre Teams mit einer hohen defensiven Linie agieren, was das Spielfeld verdichtete und für packende Duelle um den zweiten Ball sorgte."
+     },
+     {
+      "h": "Rasante Umschaltmomente und taktische Klasse"
+     },
+     {
+      "p": "Taktisch war das Duell von schnellen Vorstößen über die Außenbahnen geprägt. Monterrey versuchte immer wieder, durch einen gezielten [[Steilpass]] hinter die gegnerische Abwehr zu gelangen. América hielt mit physischer Präsenz und robuster [[Zweikampfführung]] dagegen, um die gegnerischen Flügelangreiferinnen rechtzeitig zu doppeln."
+     },
+     {
+      "p": "Immer wenn sich Räume boten, initiierte der Gastgeber einen blitzsauberen [[Konter]], der durch scharfe Flanken in den Strafraum abgeschlossen wurde. Ein präziser [[Flankenball]] sorgte mehrfach für höchste Gefahr im Fünfmeterraum. Dass am Ende Nuancen über Sieg und Niederlage entschieden, lag vor allem an der disziplinierten Ordnung beider Defensivreihen sowie der konzentrierten [[Chancenverwertung]] vor dem gegnerischen Gehäuse."
+     },
+     {
+      "h": "Globaler Trend vor der WM 2027 in Brasilien"
+     },
+     {
+      "p": "Der Zuschauerrekord in Mexiko ist kein Einzelfall, sondern spiegelt das gewaltige Wachstum des weltweiten Frauenfußballs wider. Auch der Ticketverkauf für die anstehende Frauen-Weltmeisterschaft 2027 in Brasilien bricht alle Rekorde: Bereits ein halbes Jahr vor dem Eröffnungsspiel wurden über eine Million Eintrittskarten abgesetzt. In Deutschland demonstriert der FC Bayern München derzeit eine ähnliche Vormachtstellung und führt die Frauen-Bundesliga nach 13 Spielen mit der perfekten Ausbeute von 13 Siegen an. Das Interesse der Fans an hochklassigem Fußball steigt rund um den Globus rasant an."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "ZDFheute"
+    ],
+    "team": "CF América",
+    "ask": "Glaubst du, dass Frauen-Vereinsspiele bald regelmäßig vor mehr als 70.000 Zuschauern ausgetragen werden?",
+    "quiz": [
+     {
+      "q": "Wie viele Zuschauer sahen das mexikanische Finale zwischen CF América und Monterrey?",
+      "o": [
+       "52.180 Fans",
+       "74.095 Fans",
+       "63.400 Fans"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In welchem Land wird die Frauen-Weltmeisterschaft 2027 ausgetragen?",
+      "o": [
+       "Mexiko",
+       "Deutschland",
+       "Brasilien"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English word for 'Zuschauer' in a stadium?",
+      "o": [
+       "Spectators",
+       "Trainers",
+       "Whistles"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Der FC Bayern hat in der Frauen-Bundesliga 13 von 13 Spielen gewonnen. Wie viele Punkte hat das Team bei 3 Punkten pro Sieg auf dem Konto?",
+      "o": [
+       "26 Punkte",
+       "36 Punkte",
+       "39 Punkte"
+      ],
+      "a": 2,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "74-095-fans-im-stadion-historischer-weltrekord-im-frauenfuss",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Vista_a%C3%A9rea_nocturna_del_Estadio_Azteca.jpg/960px-Vista_a%C3%A9rea_nocturna_del_Estadio_Azteca.jpg",
+     "author": "ProtoplasmaKid",
+     "license": "CC BY 4.0",
+     "file": "Vista_aérea_nocturna_del_Estadio_Azteca.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_nocturna_del_Estadio_Azteca.jpg",
+     "portrait": false,
+     "subject": "Aztekenstadion"
+    }
+   },
+   {
+    "kicker": "FC Bayern",
+    "title": "Auszeichnung für Bayerns Allrounder: Laimer ist Fußballer des Jahres",
+    "teaser": "Große Ehre für Konrad Laimer: Bayerns unermüdlicher Mittelfeldmotor ist in seiner Heimat Österreich erstmals zum Fußballer des Jahres gekürt worden.",
+    "body": [
+     {
+      "h": "Große Ehre nach dem Double-Triumph"
+     },
+     {
+      "p": "Für Konrad Laimer hält das Jahresende 2026 eine ganz besondere Auszeichnung bereit: Der 29-jährige Profi des FC Bayern München wurde in Österreich zum Fußballer des Jahres gewählt. Für den laufstarken Mittelfeldspieler ist es die Krönung von zwölf extrem intensiven Monaten. Mit dem deutschen Rekordmeister feierte Laimer im vergangenen Sommer den Gewinn des nationalen Doubles aus [[Meisterschaft]] und Pokalsieg. Die Wahl belohnt vor allem seine Zuverlässigkeit und seine Vielseitigkeit in einer anspruchsvollen Saison."
+     },
+     {
+      "h": "Taktisches Profil: Der ideale Box-to-Box-Spieler"
+     },
+     {
+      "p": "Im taktischen System des FC Bayern gilt Konrad Laimer als unverzichtbarer Baustein. Oft agiert er als klassischer [[Achter]], der unermüdlich zwischen den Strafräumen pendelt, Bälle erobert und das Umschaltspiel ankurbelt. Durch seine enorme Ausdauer und sein aggressives [[Gegenpressing]] setzt er gegnerische Spielmacher früh unter Druck. Wenn defensiv Not am Mann ist, rückt Laimer problemlos auf die Position des Rechtsverteidigers in die [[Viererkette]]. Diese Flexibilität schätzen Trainer ganz besonders, weil er ohne Qualitätsverlust mehrere Rollen auf Bundesliganiveau ausfüllen kann."
+     },
+     {
+      "h": "Laufbereitschaft und Pressingmaschine"
+     },
+     {
+      "p": "Laimer zeichnet sich vor allem durch seine Physis aus: Pro Partie spult er regelmäßig über elf Kilometer ab und führt intensive Zweikämpfe im Mittelfeldzentrum. Sein Spielstil erfordert höchste Konzentration beim [[Verschieben]], um dem Gegner im Zentrum keine offenen Passfenster zu bieten. Fängt er den Ball ab, sucht er mit schnellen Pässen die [[Tiefe]], damit Offensivkräfte Tempo aufnehmen können. Zwar bezeichnete Laimer sein Jahr selbst als intensiv mit einem kleinen Wehrmutstropfen, doch auf Vereinsebene gehört er zu den konstantesten Leistungsträgern in München."
+     },
+     {
+      "h": "Führungsfigur vor den kommenden Aufgaben"
+     },
+     {
+      "p": "Nach den Weihnachtsfeiertagen wartet auf den Nationalspieler direkt das nächste dichte Programm. Für den FC Bayern steht die Jagd nach weiteren Titeln an, während die Nationalelf im Frühjahr in die Qualifikation zur Europameisterschaft startet. Als frisch gekürter Fußballer des Jahres übernimmt Laimer auf dem Rasen noch mehr Verantwortung als Antreiber und Anführer im Münchner Spielaufbau."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Welche Rolle passt besser zu Konrad Laimer: zentraler Abräumer im Mittelfeld oder dynamischer Außenverteidiger?",
+    "quiz": [
+     {
+      "q": "Welchen Titel gewann Konrad Laimer in seiner Heimat Österreich?",
+      "o": [
+       "Bester Nachwuchsspieler",
+       "Fußballer des Jahres",
+       "Bester Torschütze der Liga"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welchen Erfolg feierte Laimer im Sommer mit dem FC Bayern München?",
+      "o": [
+       "Den Triumph in der Champions League",
+       "Den Gewinn der Klub-WM",
+       "Das Double aus Meisterschaft und Pokalsieg"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What position in defense does Laimer often play when needed?",
+      "o": [
+       "Right back",
+       "Goalkeeper",
+       "Striker"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Laimer läuft pro Spiel 11 Kilometer. Wie viele Kilometer legt er in 6 Spielen zusammen zurück?",
+      "o": [
+       "66 Kilometer",
+       "55 Kilometer",
+       "77 Kilometer"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "auszeichnung-fur-bayerns-allrounder-laimer-ist-fussballer-de",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2137_by_Stepro_%28cropped%29.jpg/960px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2137_by_Stepro_%28cropped%29.jpg",
+     "author": "Steffen Prößdorf",
+     "license": "CC BY-SA 4.0",
+     "file": "2022-07-21_Fußball,_Männer,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2137_by_Stepro_(cropped).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2137_by_Stepro_(cropped).jpg",
+     "portrait": true,
+     "subject": "Konrad Laimer"
+    }
+   },
+   {
+    "kicker": "Primera Division",
+    "title": "Treueschwur bis 2031: Barça bindet Juwel Marc Bernal langfristig",
+    "teaser": "Der FC Barcelona setzt ein klares Zeichen für die eigene Zukunft: Mittelfeld-Hoffnung Marc Bernal hat seinen Vertrag bei den Katalanen langfristig bis 2031 verlängert.",
+    "body": [
+     {
+      "h": "Vertrauensbeweis für das La-Masia-Talent"
+     },
+     {
+      "p": "Der FC Barcelona baut weiter fest auf seine legendäre Nachwuchsschmiede La Masia. Kurz vor dem Jahreswechsel machten die Katalanen Nägel mit Köpfen und verlängerten den Vertrag mit Top-Talent Marc Bernal vorzeitig bis zum Sommer 2031. Bernal war unter Cheftrainer Hansi Flick der erste Debütant im Profikader gewesen und hatte sich sofort in die Notizblöcke der europäischen Spitzenklubs gespielt. Mit dem neuen langfristigen Arbeitspapier schützt Barcelona den defensiven Mittelfeldakteur vor Abwerbeversuchen und plant fest mit ihm als Herzstück der künftigen Schaltzentrale."
+     },
+     {
+      "h": "Taktischer Taktgeber auf der Sechser-Position"
+     },
+     {
+      "p": "Im spanischen Spitzenfußball ist die Rolle des alleinigen [[Sechser|Sechsers]] vor der Abwehrkette eine der anspruchsvollsten Aufgaben überhaupt. Marc Bernal bringt für dieses Anforderungsprofil herausragende Voraussetzungen mit. Trotz seiner jungen Jahre glänzt er mit einer bestechenden [[Passquote]], verliert auch unter maximalem Gegnerdruck selten die Übersicht und leitet mit sauberen Pässen das [[Aufbauspiel]] ein. Taktisch agiert er oft als Bindeglied zwischen den Innenverteidigern und der offensiven Mittelfeldreihe."
+     },
+     {
+      "h": "Pressingresistenz und Spielintelligenz"
+     },
+     {
+      "p": "Hansi Flicks Spielidee erfordert im Mittelfeld absolute [[Pressingresistenz]]. Bernal schafft es dank seiner cleveren [[Körperfinte|Körperfinten]] und einer sauberen ersten Ballmitnahme, heranstürmende Gegenspieler ins Leere laufen zu lassen. Im Defensivverhalten überzeugt er durch kluges Stellungsspiel: Statt voreiliger Grätschen nutzt er seine Antizipation, stellt Passwege im defensiven [[Halbraum]] zu und fängt Zuspiele geschickt ab, ehe es brenzlig werden kann."
+     },
+     {
+      "h": "Barças Zukunftsstrategie nimmt Form an"
+     },
+     {
+      "p": "Mit der Verlängerung bis 2031 bindet Barça ein weiteres Eigengewächs über einen Zeitraum von rund fünf Jahren. Der Klub zeigt damit, dass der eigene Nachwuchs das stabile Fundament für den Titelkampf in Spanien und Europa bildet. Für Marc Bernal ist der neue Kontrakt die perfekte Bestätigung seiner starken Entwicklung."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "n-tv.de",
+     "Transfermarkt"
+    ],
+    "team": "FC Barcelona",
+    "ask": "Glaubst du, dass Spieler aus dem eigenen Vereinsnachwuchs für ein Team wertvoller sind als teure Neuzugänge?",
+    "quiz": [
+     {
+      "q": "Bis zu welchem Jahr hat Marc Bernal seinen Vertrag beim FC Barcelona verlängert?",
+      "o": [
+       "Bis 2028",
+       "Bis 2029",
+       "Bis 2031"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Unter welchem Trainer feierte Marc Bernal sein Pflichtspieldebüt bei den Profis?",
+      "o": [
+       "Hansi Flick",
+       "Xavi Hernandez",
+       "Pep Guardiola"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which academy is famous for producing Barcelona's young talents?",
+      "o": [
+       "La Fabrica",
+       "La Masia",
+       "The Academy"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Bernal verlängert Ende 2026 bis Mitte 2031. Über wie viele Jahre läuft der neue Kontrakt?",
+      "o": [
+       "3 Jahre",
+       "5 Jahre",
+       "8 Jahre"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "treueschwur-bis-2031-barca-bindet-juwel-marc-bernal-langfris",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Camp_Nou_aerial_%28cropped%29.jpg/960px-Camp_Nou_aerial_%28cropped%29.jpg",
+     "author": "Oh-Barcelona.com from Barcelona, Spain",
+     "license": "CC BY 2.0",
+     "file": "Camp_Nou_aerial_(cropped).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial_(cropped).jpg",
+     "portrait": false,
+     "subject": "Camp Nou"
+    }
+   },
+   {
+    "kicker": "Europa League",
+    "title": "Gala in Anderlecht: Wie Asllani Hoffenheim den Europapokal-Traum rettet",
+    "teaser": "Mit einem furiosen 4:1-Auswärtserfolg beim RSC Anderlecht hat die TSG Hoffenheim die K.-o.-Phase fest im Blick – angeführt von einem überragenden Fisnik Asllani.",
+    "body": [
+     {
+      "h": "Befreiungsschlag auf internationalem Parkett"
+     },
+     {
+      "p": "Die TSG 1899 Hoffenheim hat in der Europa League ein kraftvolles Ausrufezeichen gesetzt. Beim belgischen Traditionsverein RSC Anderlecht feierten die Kraichgauer einen dominanten 4:1-Erfolg, der ihnen im Kampf um die Spitzenplätze eine glänzende Ausgangsposition verschafft. Trainer Christian Ilzer hatte die Leistungsexplosion seiner Mannschaft bereits vor dem Anpfiff gespürt. Vor allem Stürmer Fisnik Asllani erwischte einen herausragenden Abend und belohnte den mutigen Auftritt seines Teams mit Toren und spektakulären Szenen."
+     },
+     {
+      "h": "Effektives Umschalten und druckvolles Pressing"
+     },
+     {
+      "p": "Taktisch präsentierte sich Hoffenheim exzellent auf die Belgier eingestellt. Die Kraichgauer zogen sich phasenweise in ein kompaktes [[Mittelfeldpressing]] zurück, um Anderlecht aus der Reserve zu locken. Sobald die Gastgeber den Ball in die gegnerische Hälfte spielten, schnappte die Falle zu: Mit dynamischem [[Doppeln]] an den Außenlinien eroberte die TSG den Ball und leitete blitzschnelles [[Umschaltspiel]] ein. Dabei zeigte sich die Mannschaft selbst ohne Routinier Andrej Kramaric offensiv unberechenbar und treffsicher."
+     },
+     {
+      "h": "Asllani als kompletter Zielspieler"
+     },
+     {
+      "p": "Fisnik Asllani agierte in Brüssel als moderner [[Wandspieler]]. Er sicherte weite Zuspiele geschickt mit dem Rücken zum Tor ab, behauptete den Ball gegen körperlich robuste Verteidiger und setzte nachrückende Kollegen mit Direktpässen in Szene. Zudem bewies der Angreifer ein exzellentes Gespür für den Raum: Mit klugen Tiefenläufen überwand er die gegnerische [[Abseitsfalle]] und strahlte bei jeder Aktion enorme Torgefahr aus. Sein Einsatz gipfelte in einer Szene, die für Schmunzeln sorgte: Nach Schlusspfiff sicherte er sich als Trophäe direkt den Spielball."
+     },
+     {
+      "h": "Gute Aussichten für das neue Jahr"
+     },
+     {
+      "p": "Mit diesem 4:1-Triumph beendet die TSG die internationale Gruppenphase des Kalenderjahres mit großem Selbstvertrauen. Die Hoffenheimer haben bewiesen, dass ihr aggressives Angriffspressing auch auf europäischer Bühne funktioniert. Wenn die Mannschaft diese taktische Disziplin mit ins Frühjahr 2027 nimmt, ist der direkte Einzug ins Achtelfinale ein absolut realistisches Ziel."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "TSG Hoffenheim",
+    "ask": "Kann die TSG Hoffenheim in dieser Verfassung in der Europa League bis ins Halbfinale oder Finale stürmen?",
+    "quiz": [
+     {
+      "q": "Wie endete das Europa-League-Spiel zwischen Anderlecht und Hoffenheim?",
+      "o": [
+       "1:2",
+       "1:4",
+       "0:3"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher TSG-Stürmer stand beim Auswärtssieg im Mittelpunkt des Geschehens?",
+      "o": [
+       "Andrej Kramaric",
+       "Maximilian Beier",
+       "Fisnik Asllani"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In which European country did Hoffenheim play against RSC Anderlecht?",
+      "o": [
+       "In Belgium",
+       "In France",
+       "In Germany"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Hoffenheim erzielte beim 4:1-Sieg vier Tore, Anderlecht eines. Wie groß ist die Tordifferenz?",
+      "o": [
+       "3 Tore",
+       "2 Tore",
+       "5 Tore"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "gala-in-anderlecht-wie-asllani-hoffenheim-den-europapokal-tr",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/PreZero_Arena_wiki.jpg/960px-PreZero_Arena_wiki.jpg",
+     "author": "PreZero",
+     "license": "CC BY-SA 4.0",
+     "file": "PreZero_Arena_wiki.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:PreZero_Arena_wiki.jpg",
+     "portrait": false,
+     "subject": "SNP Arena"
+    }
+   }
+  ],
+  "transfers": [
+   {
+    "status": "FIX",
+    "title": "Barça bindet Top-Talent Bernal langfristig",
+    "text": "Der FC Barcelona setzt langfristig auf sein Mittelfeldjuwel: Eigengewächs Marc Bernal hat einen neuen Vertrag bis 2031 unterzeichnet.",
+    "source": "Kicker"
+   },
+   {
+    "status": "HEISS",
+    "title": "Arsenal prüft Wintercoup bei Vinícius Júnior",
+    "text": "Der FC Arsenal erwägt offenbar einen sensationellen Vorstoß bei Real-Madrid-Superstar Vinícius Júnior. Medienberichten zufolge könnte der Offensivstar zum Rekordtransfer und Spitzenverdiener der Londoner aufsteigen.",
+    "source": "Transfermarkt"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "White im Fokus von Bayern und Barcelona",
+    "text": "Arsenal-Verteidiger Ben White soll das Interesse europäischer Spitzenklubs geweckt haben. Neben dem FC Bayern München beobachtet angeblich auch der FC Barcelona die Situation des Engländers ganz genau.",
+    "source": "Fussball Europa"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "VfB sucht Linksverteidiger-Backup",
+    "text": "Zur Absicherung der linken Abwehrseite sondiert der VfB Stuttgart den Transfermarkt nach einer passenden Entlastung für Nationalspieler Maximilian Mittelstädt.",
+    "source": "90min.de"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Havertz vor Wechsel nach München?",
+    "text": "Spekulationen um ein Bayern-Interesse an Kai Havertz sorgen für Aufsehen. Der FC Arsenal hat nun auf die Gerüchte um den deutschen Nationalspieler reagiert.",
+    "source": "fussballdaten.de"
+   }
+  ],
+  "rekorde": [
+   {
+    "big": "603 km/h",
+    "title": "Der High-Speed-Pionier auf Schienen",
+    "teaser": "Seit 1964 kombiniert das japanische Shinkansen-Netz absolute Höchstgeschwindigkeiten mit perfekter Sicherheit.",
+    "body": [
+     {
+      "p": "Der japanische [[Shinkansen]] ist eine echte Legende des Schienenverkehrs. Am 1. Oktober 1964 wurde die 515,4 Kilometer lange Strecke zwischen Tokio und Osaka eröffnet – die weltweit erste Schnellfahrstrecke für Tempo über 200 km/h. Auf der 1435 mm breiten [[Regelspur]] erreichen die Züge im regulären Betrieb Spitzen von bis zu 320 km/h."
+     },
+     {
+      "p": "Den absoluten Geschwindigkeitsrekord stellte 2015 eine [[Magnetschwebebahn]] der Baureihe L0 auf: Bei einer Testfahrt brachte sie es auf unglaubliche 603 km/h! Aber nicht nur beim Tempo punktet der Superzug. Auf dem eigenen Streckennetz gab es seit 1964 keinen einzigen tödlichen Unfall im Betrieb. Selbst als 2004 bei einem [[Erdbeben]] der Stärke 6,4 erstmals ein Zug entgleiste, wurde niemand verletzt."
+     }
+    ],
+    "ask": "Sollte der Bahnverkehr in ganz Europa komplett vom Güterverkehr getrennt werden, um Pünktlichkeit wie beim Shinkansen zu erreichen?",
+    "quiz": [
+     {
+      "q": "Welche Höchstgeschwindigkeit erreichte die Magnetschwebebahn der Baureihe L0 im Jahr 2015 bei Versuchsfahrten?",
+      "o": [
+       "320 km/h",
+       "500 km/h",
+       "603 km/h"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In which country was the famous Shinkansen high-speed railway created?",
+      "o": [
+       "Japan",
+       "France",
+       "United States"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Rekord",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "rekord",
+    "id": "der-high-speed-pionier-auf-schienen",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/JR_East_Shinkansen_lineup_at_Niigata_Depot_200910.jpg/960px-JR_East_Shinkansen_lineup_at_Niigata_Depot_200910.jpg",
+     "author": "DAMASA",
+     "license": "CC BY-SA 3.0",
+     "file": "JR_East_Shinkansen_lineup_at_Niigata_Depot_200910.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:JR_East_Shinkansen_lineup_at_Niigata_Depot_200910.jpg",
+     "portrait": false,
+     "subject": "Shinkansen"
+    }
+   },
+   {
+    "big": "Mach 2,23",
+    "title": "Passagierflug mit doppelter Schallgeschwindigkeit",
+    "teaser": "Die Concorde halbierte die Reisedauer über den Atlantik und flog in Höhen von bis zu 18.000 Metern.",
+    "body": [
+     {
+      "p": "Die Concorde war das erste [[Überschall-Passagierflugzeug]] im Liniendienst. Zwischen 1976 und 2003 flogen Air France und British Airways mit dem [[Überschallflugzeug]] vor allem Strecken über den Atlantik zwischen Paris oder London und New York. Mit einer Höchstgeschwindigkeit von Mach 2,23 (2405 km/h) schaffte das [[Flugzeug]] die Atlantiküberquerung in nur 3 bis 3,5 Stunden."
+     },
+     {
+      "p": "Das Flugzeug stieg dabei auf eine ungewöhnliche Flughöhe von bis zu 18.000 Metern auf. Entwickelt wurde der Jet ab 1962 gemeinsam von der französischen und britischen Luftfahrtindustrie. Ausgestattet mit prägnanten [[Deltaflügel|Deltaflügeln]] war der Jet technisch wegweisend. Noch höhere Geschwindigkeiten von Mach 2,7 wurden verworfen, da die Reibungshitze das Aluminium-Material überfordert hätte."
+     }
+    ],
+    "ask": "Meinst du, Passagierflugzeuge sollten in Zukunft wieder mit Überschallgeschwindigkeit fliegen?",
+    "quiz": [
+     {
+      "q": "Wie schnell flog die Concorde maximal im Liniendienst?",
+      "o": [
+       "Mach 1,0 (1200 km/h)",
+       "Mach 2,23 (2405 km/h)",
+       "Mach 5,0 (6000 km/h)"
+      ],
+      "a": 1
+     },
+     {
+      "q": "How long did the Concorde take to fly across the Atlantic Ocean?",
+      "o": [
+       "3 to 3.5 hours",
+       "7 to 8 hours",
+       "10 to 12 hours"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Rekord",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "rekord",
+    "id": "passagierflug-mit-doppelter-schallgeschwindigkeit",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/British_Airways_Concorde_G-BOAC_02.jpg/960px-British_Airways_Concorde_G-BOAC_02.jpg",
+     "author": "Eduard Marmet",
+     "license": "CC BY-SA 3.0",
+     "file": "British_Airways_Concorde_G-BOAC_02.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:British_Airways_Concorde_G-BOAC_02.jpg",
+     "portrait": false,
+     "subject": "Concorde"
+    }
+   }
+  ],
+  "wissen": [
+   {
+    "big": "800 km/h",
+    "title": "Monsterwellen aus der Meerestiefe",
+    "teaser": "Untermeerische Erschütterungen bringen ganze Ozeane in Bewegung und erzeugen rasend schnelle Flutwellen.",
+    "body": [
+     {
+      "p": "Ein [[Tsunami]] entsteht, wenn gewaltige Wassermassen im Ozean plötzlich verdrängt werden. Zu etwa 90 Prozent stecken starke [[Seebeben|unterseeische Erdbeben]] dahinter: Wenn sich tektonische [[Plattentektonik|Platten]] vertikal verschieben, wird die gesamte Wassersäule darüber schlagartig ausgelenkt. Die Rückstellkraft der Schwerkraft verteilt das Wasser daraufhin als Schwerewelle nach allen Seiten."
+     },
+     {
+      "p": "Auf offener See sind diese Wellen kaum zu spüren. Da Tsunamis physikalisch nahezu überall als [[Flachwasserwelle|Flachwasserwellen]] agieren, hängt ihr Ausbreitungstempo direkt von der Wassertiefe ab. Sie erreichen Geschwindigkeiten von bis zu 800 Kilometern pro Stunde! Erst wenn die Welle in flaches Ufergewässer trifft, bremst sie ab, staucht sich extrem auf und trifft als meterhohe Flutwelle mit zerstörerischer Wucht auf die Küste."
+     }
+    ],
+    "ask": "Warum sind Tsunamis auf dem offenen Ozean für Schiffe fast unsichtbar, an der Küste aber so gefährlich?",
+    "quiz": [
+     {
+      "q": "Wie viel Prozent aller Tsunamis entstehen schätzungsweise durch unterseeische Erdbeben?",
+      "o": [
+       "Etwa 50 %",
+       "Etwa 90 %",
+       "Genau 100 %"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English word for a huge wave caused by an earthquake in the ocean?",
+      "o": [
+       "Tsunami",
+       "Hurricane",
+       "Thunderstorm"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "monsterwellen-aus-der-meerestiefe",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/2004-tsunami.jpg/960px-2004-tsunami.jpg",
+     "author": "David Rydevik (email: david.rydevik gmail.com ), Stockholm, Sweden.",
+     "license": "Public domain",
+     "file": "2004-tsunami.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:2004-tsunami.jpg",
+     "portrait": false,
+     "subject": "Tsunami"
+    }
+   },
+   {
+    "big": "700 km",
+    "title": "Gewaltige Spannungen in der Erdkruste",
+    "teaser": "Ruckartige Plattenbewegungen im Untergrund können immense Energie freisetzen und spürbare Erschütterungen auslösen.",
+    "body": [
+     {
+      "p": "Unsere Erdoberfläche ist in ständiger Bewegung. Wenn sich tektonische Platten an ihren Rändern aneinander vorbeischieben, verhaken sie sich häufig. Überschreitet die mechanische Spannung die Scherfestigkeit des Gesteins, entlädt sich die Energie schlagartig in einem [[Beben]]. Dabei kann mehr als das Hundertfache der Energie einer Wasserstoffbombe freigesetzt werden."
+     },
+     {
+      "p": "Die meisten Erschütterungen entstehen in wenigen Kilometern Tiefe. An [[Subduktionszone|Subduktionszonen]] schiebt sich jedoch eine dichtete Platte unter eine andere direkt in den [[Erdmantel]]. Dort erwärmt sich der abtauchende Teil nur langsam. Deshalb bleibt das Material selbst in extremen Tiefen bruchfähig: Forscher konnten solche Tiefherdbeben in bis zu 700 Kilometern Tiefe in der sogenannten Wadati-Benioff-Zone nachweisen!"
+     }
+    ],
+    "ask": "Glaubst du, dass Wissenschaftler in der Zukunft Erdbeben exakt auf den Tag genau vorhersagen können?",
+    "quiz": [
+     {
+      "q": "In welcher maximalen Tiefe wurden Tiefherdbeben an Subduktionszonen nachgewiesen?",
+      "o": [
+       "Bis zu 70 km",
+       "Bis zu 700 km",
+       "Bis zu 7000 km"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which field of science focuses on studying earthquakes?",
+      "o": [
+       "Seismology",
+       "Biology",
+       "Astronomy"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "gewaltige-spannungen-in-der-erdkruste",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Seismogram20110214_BNS.png",
+     "author": "Nature",
+     "license": "Public domain",
+     "file": "Seismogram20110214_BNS.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Seismogram20110214_BNS.png",
+     "portrait": true,
+     "subject": "Erdbeben"
+    }
+   }
+  ],
+  "stuttgart": [
+   {
+    "kicker": "Trainerwechsel im Wildpark",
+    "title": "Fink übernimmt beim Karlsruher SC: Klassenerhalt als klare Mission",
+    "teaser": "Paukenschlag kurz vor Weihnachten: Der Karlsruher SC beendet die Zusammenarbeit mit Maximilian Senft nach nur 16 Partien und holt Thorsten Fink als neuen starken Mann an die Seitenlinie.",
+    "body": [
+     {
+      "h": "Konsequenzen nach schwacher Hinserie"
+     },
+     {
+      "p": "Im deutschen Profifußball zählt am Ende die [[Tabelle]], und beim Karlsruher SC schrillten kurz vor dem Jahreswechsel die Alarmglocken. Nach lediglich 16 absolvierten Ligaspielen sah sich die Führungsetage des badischen Traditionsklubs gezwungen, Cheftrainer Maximilian Senft von seinen Aufgaben zu entbinden. Die sportliche Ausbeute reichte den Verantwortlichen schlicht nicht aus, um die angestrebten Saisonziele zu erreichen."
+     },
+     {
+      "p": "In der 2. Bundesliga entscheiden oft minimale Nuancen über Wohl und Wehe. Wer im [[Zweikampf]] nicht robust dagegenhält und das defensive Umschaltspiel vernachlässigt, gerät postwendend in den Tabellenkeller. Um diesen Negativtrend zu stoppen, sollte nun ein erfahrener Trainer die Mannschaft aufrichten und die Defensive stabilisieren."
+     },
+     {
+      "h": "Thorsten Fink soll die Wende erzwingen"
+     },
+     {
+      "p": "Als Retter in der Not verpflichteten die Badener den Bundesliga-erprobten Thorsten Fink. Der neue Coach bringt reichlich Routine mit und gilt als Führungsfigur, die einer verunsicherten Mannschaft schnell ein klares taktisches Profil verleihen kann. Vor allem eine kompakte [[Viererkette]] und mehr offensive Durchschlagskraft im [[Strafraum]] stehen ganz oben auf Finks Arbeitsliste."
+     },
+     {
+      "p": "Für den KSC beginnt nun die Phase harter Trainingsarbeit in der Winterpause. Fink muss in kurzer Zeit eine funktionierende Stammformation formen, die unter Wettkampfbedingungen punktet. Gelingt der Turnaround rasch, kann sich der Traditionsverein wieder nach oben orientieren; bleibt der erhoffte Effekt aus, droht ein zäher Abstiegskampf bis zum letzten Spieltag."
+     }
+    ],
+    "sources": [
+     "SWR",
+     "tagesschau.de",
+     "Kicker",
+     "n-tv.de"
+    ],
+    "team": "Karlsruher SC",
+    "ask": "Glaubst du, dass ein neuer Trainer die Mentalität einer Mannschaft sofort komplett umkrempeln kann?",
+    "quiz": [
+     {
+      "q": "Wie viele Ligaspiele bestritt Maximilian Senft als KSC-Trainer, bevor er freigestellt wurde?",
+      "o": [
+       "12 Ligaspiele",
+       "16 Ligaspiele",
+       "22 Ligaspiele"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wer wurde als neuer Cheftrainer des Karlsruher SC vorgestellt?",
+      "o": [
+       "Thorsten Fink",
+       "Christian Streich",
+       "Maximilian Mittelstädt"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Trainer'?",
+      "o": [
+       "Referee",
+       "Spectator",
+       "Head coach"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Eine Zweitliga-Saison hat 34 Spieltage. Nach 16 Spielen übernimmt Fink. Wie viele Spiele bleiben ihm noch?",
+      "o": [
+       "18 Spiele",
+       "20 Spiele",
+       "16 Spiele"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "fink-ubernimmt-beim-karlsruher-sc-klassenerhalt-als-klare-mi",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/KSC_HSV_06082023.jpg/960px-KSC_HSV_06082023.jpg",
+     "author": "Juanzorro",
+     "license": "CC BY-SA 4.0",
+     "file": "KSC_HSV_06082023.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:KSC_HSV_06082023.jpg",
+     "portrait": false,
+     "subject": "Wildparkstadion"
+    }
+   },
+   {
+    "kicker": "Natur und Wildtiere im Südwesten",
+    "title": "Rückkehr der Raubtiere: Neue Landkarte erfasst Wolfsreviere in Baden-Württemberg",
+    "teaser": "Ob als scheuer Einzelgänger oder festes Paar: Der Wolf breitet sich in Baden-Württemberg langsam wieder aus. Eine detaillierte Erhebung zeigt nun genau, wo die Tiere im Südwesten heimisch geworden sind.",
+    "body": [
+     {
+      "h": "Spurensuche im dichten Unterholz"
+     },
+     {
+      "p": "Jahrzehntelang galten sie in den Wäldern im Südwesten als völlig verschwunden, doch die Wildbiologie vermeldet bemerkenswerte Entwicklungen: [[Wölfe]] sind nach Baden-Württemberg zurückgekehrt. Eine aktuelle Kartierung dokumentiert, in welchen Regionen des Bundeslandes die Raubtiere mittlerweile gesichtet wurden. Dabei unterscheiden die Experten genau zwischen einsamen Wanderern auf der Suche nach neuem Lebensraum, festen Paaren und territorialen Rudeln."
+     },
+     {
+      "p": "Für Biologen und Förster ist die Dokumentation der Pfadspuren ein anspruchsvoller [[Außeneinsatz]]. Mittels moderner Wildkameras, Genanalysen von Haaren und Kotproben sowie strenger Überwachung der [[Laufwege]] können Fachleute die Tiere individuell identifizieren, ohne sie in ihrer natürlichen Umgebung zu stören."
+     },
+     {
+      "h": "Balance im heimischen Ökosystem"
+     },
+     {
+      "p": "Die Anwesenheit der Spitzenprädatoren sorgt für intensive Diskussionen zwischen Tierfreunden, Landwirten und Jägern. Wölfe spielen in intakten Mischwäldern eine wichtige Rolle, weil sie Wildtierbestände regulieren und kranke Tiere erbeuten. Dies verhindert übermäßigen Verbiss an jungen Bäumen und stärkt die Pflanzengesundheit nachhaltig."
+     },
+     {
+      "p": "Gleichzeitig stellt das neue [[Revier]] der Wölfe Tierhalter vor Herausforderungen, insbesondere was den Schutz von Schafherden betrifft. Spezielle Zäune und Herdenschutzhunde sind notwendig, um ein konfliktfreies Nebeneinander von Mensch, Nutztier und Wildtier im Südwesten auf Dauer zu ermöglichen."
+     }
+    ],
+    "sources": [
+     "Stuttgarter Nachrichten",
+     "SWR"
+    ],
+    "team": "Baden-Württemberg",
+    "ask": "Findest du es gut, wenn große Raubtiere wie der Wolf in unsere Wälder zurückkehren?",
+    "quiz": [
+     {
+      "q": "Was dokumentiert die neu veröffentlichte Karte für Baden-Württemberg?",
+      "o": [
+       "Vogelzugrouten",
+       "Standorte von Bärenhöhlen",
+       "Wo Wölfe als Einzelgänger, Paare oder Rudel leben"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Welchen positiven Nutzen haben Wölfe laut Biologen für den Wald?",
+      "o": [
+       "Sie regulieren Wildbestände und schonen Jungbäume",
+       "Sie pflanzen neue Nadelbäume",
+       "Sie fressen schädliche Pilze"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Wolf'?",
+      "o": [
+       "Eagle",
+       "Wolf",
+       "Deer"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Wolfsrudel legt am Tag 25 km zurück, ein einzelner Wanderwolf 40 km. Wie viele Kilometer wandert der Einzelgänger mehr?",
+      "o": [
+       "15 km",
+       "10 km",
+       "20 km"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "ruckkehr-der-raubtiere-neue-landkarte-erfasst-wolfsreviere-i",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Eurasian_wolf_2.jpg/960px-Eurasian_wolf_2.jpg",
+     "author": "User:Mas3cf",
+     "license": "CC BY-SA 4.0",
+     "file": "Eurasian_wolf_2.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg",
+     "portrait": false,
+     "subject": "Wolf"
+    }
+   },
+   {
+    "kicker": "Rekorde im Schwarzwald",
+    "title": "XXL-Tanne in Todtmoos: Der Baum-Gigant aus dem Hochschwarzwald",
+    "teaser": "Gewaltige Ausmaße und tiefe Wurzeln: In Todtmoos steht der höchste Nadelbaum von ganz Baden-Württemberg und zieht Naturliebhaber magisch in seinen Bann.",
+    "body": [
+     {
+      "h": "Naturwunder im dichten Bergwald"
+     },
+     {
+      "p": "Der Schwarzwald ist weltweit berühmt für seine tiefen Täler, dichten Bergwälder und spektakulären Wanderrouten. Doch eine Weißtanne im südbadischen Todtmoos stellt alles andere im wahrsten Sinne des Wortes in den Schatten: Sie gilt als offiziell höchste Tanne im gesamten Bundesland Baden-Württemberg."
+     },
+     {
+      "p": "Wer vor diesem gewaltigen Baumveteran steht, benötigt einen weiten [[Blickwinkel]], um überhaupt die Nadelspitze im Kronendach ausmachen zu können. Über viele Jahrzehnte trotzte dieser Gigant heftigen Schneestürmen, extremen Witterungsumschwüngen und sommerlicher Trockenheit, ohne dabei seine Vitalität einzubüßen."
+     },
+     {
+      "h": "Meisterleistung der Botanik"
+     },
+     {
+      "p": "Um solche Rekordhöhen zu erreichen, braucht ein Nadelbaum ideale Bedingungen: einen nährstoffreichen Waldboden, ein ausgeklügeltes Wurzelsystem zur Wasseraufnahme und Schutz vor Blitzschlägen. In der Forstwirtschaft gilt eine solch imposante [[Statur]] als echtes Biosphären-Denkmal, das zudem Lebensraum für hunderte Tier- und Insektenarten bietet."
+     },
+     {
+      "p": "Für Besucher und Wanderer aus dem gesamten Südwesten ist der Baum ein beliebtes Ausflugsziel. Er führt eindrucksvoll vor Augen, welche Kraft in der regionalen Flora steckt, wenn man der Natur genügend Ruhe zur Entfaltung lässt. Ein echtes Naturmonument, auf das Todtmoos und der ganze Schwarzwald stolz sein können."
+     }
+    ],
+    "sources": [
+     "Südkurier"
+    ],
+    "team": "Baden-Württemberg",
+    "ask": "Warst du schon einmal im Schwarzwald wandern und hast einen gigantischen Baum bestaunt?",
+    "quiz": [
+     {
+      "q": "In welchem Ort im Schwarzwald steht die höchste Tanne Baden-Württembergs?",
+      "o": [
+       "Titisee",
+       "Todtmoos",
+       "Freudenstadt"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Um welche Baumart handelt es sich bei dem Rekordbaum?",
+      "o": [
+       "Eiche",
+       "Birke",
+       "Tanne"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English word for 'Baum'?",
+      "o": [
+       "Tree",
+       "Grass",
+       "Stone"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Ein normaler Nadelbaum ist 30 Meter hoch, eine XXL-Tanne misst stolze 60 Meter. Wie viel Prozent der Höhe der Riesentanne hat der normale Baum?",
+      "o": [
+       "50 Prozent",
+       "25 Prozent",
+       "75 Prozent"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "xxl-tanne-in-todtmoos-der-baum-gigant-aus-dem-hochschwarzwal",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Schwarzwald_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png/960px-Schwarzwald_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png",
+     "author": "Thoroe",
+     "license": "CC BY-SA 3.0",
+     "file": "Schwarzwald_-_Deutsche_Mittelgebirge,_Serie_A-de.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Schwarzwald_-_Deutsche_Mittelgebirge,_Serie_A-de.png",
+     "portrait": true,
+     "subject": "Schwarzwald"
+    }
+   }
+  ],
+  "games": [
+   {
+    "kicker": "Games-News",
+    "title": "Fortnite startet neu durch: Infinite Season 1 ist live",
+    "teaser": "Epic Games eröffnet das nächste Kapitel: Mit Infinite Season 1 startet der beliebte Taktik-Shooter in eine neue Ära voller frischer Spielmechaniken.",
+    "body": [
+     {
+      "h": "Startschuss für eine endlose Ära"
+     },
+     {
+      "p": "Für Millionen Gamer weltweit gibt es zum Jahresende eine riesige Überraschung: Das Battle-Royale-Phänomen endet keineswegs, sondern geht mit der Veröffentlichung von Infinite Season 1 nahtlos in die nächste Generation über. Die Entwickler von Epic Games setzen mit der neuen [[Season]] auf frischen Schwung für den weltberühmten Mehrspieler-Titel."
+     },
+     {
+      "h": "Strategiewechsel im Battle Royale"
+     },
+     {
+      "p": "In jeder Runde kämpfen 100 Spieler auf der Insel um den Sieg. Um sich im [[Battle Royale]] gegen die Konkurrenz durchzusetzen, müssen Teilnehmer nach der Landung sofort wertvollen [[Loot]] sammeln. Ob seltene Gegenstände, Ausrüstung oder Ressourcen für den Deckungsbau: Das präzise Waffen-Handling und das schnelle Ausnutzen feindlicher [[Hitbox|Hitboxen]] entscheiden über Sieg oder Niederlage. Auch die Positionierung beim ersten [[Spawn]] ist spielentscheidend, da ein kluges [[Matchmaking]] Teams mit ähnlichem Können zusammenführt."
+     },
+     {
+      "h": "Klare Kante gegen Daten-Training"
+     },
+     {
+      "p": "Abseits des Spielfelds setzt der Entwickler ebenfalls deutliche Signale: Epic Games untersagte kürzlich offiziell das Training von Künstlicher Intelligenz mit Fortnite-Inhalten. Obwohl der Unternehmenschef als bekennender Fan moderner Technologien gilt, schützt das Studio damit die eigenen Spielwelten und das geschützte Spieldesign vor externem Auslesen. Für die Spieler bedeutet das unveränderten Fokus auf faire Duelle auf dem virtuellen Rasen und in den Arenen."
+     }
+    ],
+    "sources": [
+     "Mein-MMO",
+     "games.gg"
+    ],
+    "team": "Fortnite",
+    "ask": "Gefällt euch das klassische Battle Royale oder mögt ihr Kreativ-Modi in Fortnite lieber?",
+    "quiz": [
+     {
+      "q": "Wie heißt die neue Season, die in Fortnite gestartet ist?",
+      "o": [
+       "Infinite Season 1",
+       "Mega Season 4",
+       "Omega Season 9"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was hat Epic Games kürzlich für Fortnite untersagt?",
+      "o": [
+       "Das Bauen von Mauern",
+       "Das Training von KI mit Spielinhalten",
+       "Den Einsatz von Gleitern"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What does the English word 'victory' mean in German?",
+      "o": [
+       "Niederlage",
+       "Gleichstand",
+       "Sieg"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "In einer Battle-Royale-Lobby starten 100 Spieler. Nach 5 Minuten sind noch 36 Spieler im Match. Wie viele Spieler sind bereits ausgeschieden?",
+      "o": [
+       "64",
+       "54",
+       "74"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "fortnite-startet-neu-durch-infinite-season-1-ist-live",
+    "image": null
+   },
+   {
+    "kicker": "Profi-Tipp",
+    "title": "Prüfungskammern in Minecraft: Der Guide für Schlüssel und Tresore",
+    "teaser": "In den tiefen Prüfungskammern von Minecraft warten gefährliche Fallen und reiche Belohnungen. So knackt ihr die Tresore mit der richtigen Taktik.",
+    "body": [
+     {
+      "h": "Systematisch in den Untergrund"
+     },
+     {
+      "p": "Die unterirdischen Prüfungskammern zählen zu den spannendsten Herausforderungen für erfahrene Crafter. Wer in die steinernen Hallen hinabsteigt, sucht vor allem nach wertvollem [[Loot]]. Um die metallenen Tresore zu öffnen, benötigt ihr spezielle Prüfungsschlüssel. Diese Schlüssel lassen sich nicht einfach herstellen, sondern müssen im harten Kampf gegen die Wellen der Kammern erbeutet werden."
+     },
+     {
+      "h": "Clevere Taktik am Spawner"
+     },
+     {
+      "p": "Sobald ihr euch einem [[Spawner]] nähert, startet ein fordernder [[PvE]]-Kampf. Das Modul passt die Anzahl der erscheinenden Gegner an eure Gruppengröße an. Zieht niemals planlos die [[Aggro]] aller Mobs gleichzeitig auf euch. Baut euch stattdessen kleine Barrieren aus Pflasterstein, um Distanzschützen die Sichtlinie zu nehmen. Achtet auf die [[Hitbox|Hitboxen]] der Gegner und schützt euch mit einem Schild vor überraschenden Projektilen."
+     },
+     {
+      "h": "Tresore plündern und Vorräte sichern"
+     },
+     {
+      "p": "Habt ihr alle Gegnerwellen besiegt, spuckt die Vorrichtung euren Schlüssel aus. Jetzt geht es an die Tresore: Jeder Spieler kann jeden Tresor genau ein einziges Mal öffnen. Nach dem Öffnen schaltet der Block auf einen internen [[Cooldown]], zeigt Rauchpartikel und bleibt für euch verschlossen. Teilt eure Schlüssel im Team daher fair auf, um das Maximum an seltenen Büchern, Waffen und Diamanten herauszuholen, bevor ihr euren Rückzug antretet."
+     }
+    ],
+    "sources": [
+     "games.gg"
+    ],
+    "team": "Minecraft",
+    "ask": "Kämpft ihr in den Prüfungskammern lieber allein oder im Team mit Freunden?",
+    "quiz": [
+     {
+      "q": "Womit öffnet man die Tresore in den Minecraft-Prüfungskammern?",
+      "o": [
+       "Mit einem Diamantschwert",
+       "Mit einem Prüfungsschlüssel",
+       "Mit einer Redstone-Fackel"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wie oft kann ein einzelner Spieler denselben Tresor plündern?",
+      "o": [
+       "Genau einmal",
+       "Beliebig oft",
+       "Dreimal pro Tag"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Schlüssel'?",
+      "o": [
+       "Chest",
+       "Lock",
+       "Key"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Team findet in einer Prüfungskammer 12 Schlüssel. Sie öffnen 8 Tresore. Wie viele Schlüssel bleiben übrig?",
+      "o": [
+       "6",
+       "4",
+       "5"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "prufungskammern-in-minecraft-der-guide-fur-schlussel-und-tre",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Minecraft_Beta_1.8.1_Gameplay_Screenshot.png/960px-Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "author": "Xbox México",
+     "license": "CC BY 3.0",
+     "file": "Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "portrait": false,
+     "subject": "Minecraft"
+    }
+   },
+   {
+    "kicker": "Games-News",
+    "title": "EA SPORTS FC oder Football Manager? FM-Chef liebt beide Welten",
+    "teaser": "Zwei Welten, eine Leidenschaft: Der Chef des Football Manager schwärmt öffentlich für EA SPORTS FC und erklärt den Reiz beider Fußball-Giganten.",
+    "body": [
+     {
+      "h": "Zwei Taktik-Welten im Fokus"
+     },
+     {
+      "p": "Im virtuellen Fußball tobt seit Jahren eine spannende Debatte: Bevorzugt man die direkte Controller-Action auf dem Rasen oder den tiefgründigen Blick auf das Taktikboard? Während EA SPORTS FC für temporeiches [[Gameplay]], packenden [[E-Sport]] und spektakuläre Dribblings steht, gilt der Football Manager als detailverliebte [[Simulation]], bei der jede taktische Anweisung über Meisterschaft oder Abstieg entscheidet."
+     },
+     {
+      "h": "Lob vom Chefentwickler"
+     },
+     {
+      "p": "Ausgerechnet der Studio-Chef des Football Manager hat nun klargestellt, dass echte Fußball-Fans sich gar nicht entscheiden müssen. In einem Interview betonte er: „Ich liebe beide Spiele.“ Die Begründung leuchtet jedem Kicker ein: Beide Titel bedienen völlig unterschiedliche Facetten des Lieblingssports und ergänzen sich perfekt, anstatt sich gegenseitig auszuschließen."
+     },
+     {
+      "h": "Vom Scouting zur Rasen-Action"
+     },
+     {
+      "p": "Während Manager-Fans stundenlang das weltweite [[Scouting]] studieren, Trainingspläne verfeinern und Verträge aushandeln, fordert EA SPORTS FC blitzschnelle Reaktionen an den Sticks. Dort gilt es, die gegnerische [[Defensive]] mit gezielten Pässen auszuhebeln und eine gefährliche [[Offensive]] aufzuziehen. Je nach eigener Spielphilosophie passt man sich der aktuellen [[Meta]] an. Wer taktisches Verständnis mitbringt, profitiert in beiden Fußballwelten gleichermaßen."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "EA SPORTS FC",
+    "ask": "Spielt ihr lieber selbst am Controller auf dem Rasen oder plant ihr lieber Taktik und Transfers am Reißbrett?",
+    "quiz": [
+     {
+      "q": "Was sagte der Chef des Football Manager über sein Verhältnis zu EA SPORTS FC?",
+      "o": [
+       "Er mag nur Strategiespiele",
+       "„Ich liebe beide Spiele“",
+       "Er spielt keine Konsolenspiele"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wofür ist der Football Manager im Vergleich zu EA SPORTS FC besonders bekannt?",
+      "o": [
+       "Für Arcade-Rennsport",
+       "Für schnelle Torschüsse per Controller",
+       "Für detaillierte taktische Simulation und Scouting"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What does the English word 'manager' mean in a football context?",
+      "o": [
+       "Trainer / Teamchef",
+       "Schiedsrichter",
+       "Zuschauer"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Kader in der Simulation besteht aus 25 Spielern. 11 stehen in der Startelf. Wie viele Ersatzspieler sitzen auf der Bank?",
+      "o": [
+       "14",
+       "12",
+       "15"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "ea-sports-fc-oder-football-manager-fm-chef-liebt-beide-welte",
+    "image": null
+   }
+  ],
+  "satire": [
+   {
+    "id": "burokratie-meisterleistung-uefa-will-em-qualifikationsgruppe",
+    "kind": "satire",
+    "kicker": "SATIRE",
+    "label": "Satire: alles erfunden",
+    "title": "Bürokratie-Meisterleistung: UEFA will EM-Qualifikationsgruppen künftig erst nach dem Finale auslosen",
+    "teaser": "Weil dank Nations League niemand mehr durchblickt, wer gegen wen antritt, vereinfacht der europäische Verband das Verfahren radikal.",
+    "body": [
+     {
+      "p": "Der europäische Fußballverband hat auf die wachsende Verwirrung der Fans über verschachtelte Wettbewerbe reagiert. Um komplizierte Wenn-Dann-Rechnungen künftig zu vermeiden, werden die Qualifikationsgruppen für große Turniere ab sofort erst dann ausgelost, wenn das Finale bereits gespielt und die Trophäe überreicht wurde."
+     },
+     {
+      "p": "Bislang mussten Nationalmannschaften monatelang abwarten, ob sie durch Siege oder Niederlagen in Zwischenrunden nun in Vierer- oder Fünfergruppen landen. Ein Sprecher der Turnierleitung lobte das neue Modell als Meilenstein der Transparenz: Niemand müsse sich mehr den Kopf über Tabellenkonstellationen zerbrechen. Die Mannschaften reisen stattdessen einfach auf gut Glück los und spielen im Wochentakt gegen Teams, die sie zufällig am Flughafen treffen."
+     },
+     {
+      "p": "Ganz ohne Statistik kommt die Neuerung aber nicht aus. Ein hochmoderner Computer errechnet nach Turnierende anhand von Ballbesitz, Torschüssen und verzehrten Pausen-Bananen, welche Nation sich rein rechnerisch am saubersten für das bereits beendete Turnier qualifiziert hätte."
+     },
+     {
+      "p": "Einziger Haken: Der Busfahrer der deutschen Nationalmannschaft steht seit Tagen mit Warnblinker in einem Kreisverkehr bei Frankfurt. Er wartet auf eine offizielle Mitteilung, ob er nun links abbiegen und nach Georgien fahren muss oder doch rechts nach Aserbaidschan."
+     },
+     {
+      "h": "Was ist wirklich dran?"
+     },
+     {
+      "p": "Bei der Auslosung zur Qualifikation für die Europameisterschaft 2028 stand für einige Nationalteams – darunter auch Deutschland – noch gar nicht fest, in welcher Gruppe sie antreten. Wegen der engen Verzahnung mit der Nations League entscheidet sich erst nach den K.-o.-Spielen im März, ob Deutschland in eine Vierer- oder Fünfergruppe rutscht. Das sorgte bei vielen Fans und Experten für Kopfschütteln über den unübersichtlichen Spielplan."
+     }
+    ],
+    "minutes": 1,
+    "words": 240,
+    "sources": [
+     "kicker"
+    ],
+    "team": null,
+    "target": "UEFA",
+    "image": null,
+    "ask": "Woran hast du gemerkt, dass das erfunden ist?",
+    "quiz": [
+     {
+      "q": "Woran erkennst du sofort, dass diese Meldung erfunden ist?",
+      "o": [
+       "Eine Qualifikation kann logischerweise nicht erst nach dem Finale ausgelost werden.",
+       "Die Nationalmannschaft fährt zu Länderspielen immer mit der Bahn statt mit dem Bus.",
+       "Die UEFA veranstaltet überhaupt keine Europameisterschaften."
+      ],
+      "a": 0
+     },
+     {
+      "q": "Warum stand die deutsche Qualifikationsgruppe tatsächlich noch nicht fest?",
+      "o": [
+       "Weil das Ergebnis erst von Spielen in der Nations League im März abhängt.",
+       "Weil die Lostöpfe bei der Auslosung verlegt wurden.",
+       "Weil noch kein Gastgeber für das Turnier gefunden wurde."
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ]
+ }
+}
