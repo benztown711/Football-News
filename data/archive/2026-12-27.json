@@ -1,0 +1,1465 @@
+{
+ "date": "2026-12-27",
+ "generatedAt": "2026-12-27T11:41:04.123Z",
+ "name": "Matchday",
+ "glossary": {
+  "Ballbesitzfußball": {
+   "en": "possession soccer",
+   "ex": [
+    "...controlling the pace through patient possession soccer...",
+    "...they completely dominated the midfield with crisp possession soccer..."
+   ]
+  },
+  "Positionsspiel": {
+   "en": "positional play",
+   "ex": [
+    "...dissecting the defense with disciplined positional play...",
+    "...creating wide overloads through excellent positional play..."
+   ]
+  },
+  "Gegenpressing": {
+   "en": "counter-pressing",
+   "ex": [
+    "...aggressive counter-pressing wins it back instantly...",
+    "...caught by surprise due to that relentless counter-pressing..."
+   ]
+  },
+  "Chancenverwertung": {
+   "en": "clinical finishing",
+   "ex": [
+    "...punished heavily for their lack of clinical finishing...",
+    "...turning the tide with pure clinical finishing in the box..."
+   ]
+  },
+  "Restverteidigung": {
+   "en": "rest defense",
+   "ex": [
+    "...a solid rest defense prevents the counter-attack...",
+    "...they were caught wide open without any rest defense..."
+   ]
+  },
+  "Umschaltmoment": {
+   "en": "transition moment",
+   "ex": [
+    "...striking with pure speed in the transition moment...",
+    "...punishing the backline during a crucial transition moment..."
+   ]
+  },
+  "Kompaktheit": {
+   "en": "compactness",
+   "ex": [
+    "...denying any central space with great compactness...",
+    "...staying organized to maintain defensive compactness..."
+   ]
+  },
+  "Kader": {
+   "en": "roster",
+   "ex": [
+    "...plenty of talent across the entire roster...",
+    "...making vital adjustments to the starting roster..."
+   ]
+  },
+  "Bundestrainer": {
+   "en": "national team head coach",
+   "ex": [
+    "...the head coach calls for calm on the sideline...",
+    "...a bold tactical shift by the national team coach..."
+   ]
+  },
+  "Umschaltspiel": {
+   "en": "transition play",
+   "ex": [
+    "...lightning-fast transition play caught the defense off guard...",
+    "...a clinic in offensive transition..."
+   ]
+  },
+  "Staffelung": {
+   "en": "tactical staggering",
+   "ex": [
+    "...impeccable defensive staggering across the middle third...",
+    "...their deep staggering leaves no open passing lanes..."
+   ]
+  },
+  "Flügelspiel": {
+   "en": "wing play",
+   "ex": [
+    "...relentless wing play creates problems inside the box...",
+    "...stretching the pitch through wide wing play..."
+   ]
+  },
+  "Viertelfinale": {
+   "en": "quarterfinal",
+   "ex": [
+    "...punching their ticket to the quarterfinal...",
+    "...a hard-fought quarterfinal clash on aggregate..."
+   ]
+  },
+  "Double": {
+   "en": "domestic double",
+   "ex": [
+    "...securing the domestic double in emphatic style...",
+    "...chasing back-to-back double triumphs..."
+   ]
+  },
+  "Sechser": {
+   "en": "holding midfielder",
+   "ex": [
+    "...the holding midfielder breaks up play expertly...",
+    "...anchoring the midfield in the number six role..."
+   ]
+  },
+  "Kombinationsspiel": {
+   "en": "combination play",
+   "ex": [
+    "...mesmerizing combination play around the penalty arc...",
+    "...fluid combination play slices through the low block..."
+   ]
+  },
+  "Passquote": {
+   "en": "passing accuracy",
+   "ex": [
+    "...maintaining an elite ninety percent passing accuracy...",
+    "...their crisp passing accuracy dictated the tempo..."
+   ]
+  },
+  "Comeback": {
+   "en": "comeback",
+   "ex": [
+    "...making his long-awaited comeback from injury...",
+    "...a remarkable comeback to full fitness..."
+   ]
+  },
+  "Strafraumbeherrschung": {
+   "en": "command of the penalty area",
+   "ex": [
+    "...superb command of the penalty area on high crosses...",
+    "...his authoritative command of the box calms the backline..."
+   ]
+  },
+  "Spielaufbau": {
+   "en": "buildup play",
+   "ex": [
+    "...initiating the buildup play from deep positions...",
+    "...patient buildup play patiently probing for openings..."
+   ]
+  },
+  "Boxing Day": {
+   "en": "Boxing Day fixture",
+   "ex": [
+    "...a classic Boxing Day fixture filled with drama...",
+    "...the crowded Boxing Day schedule tests team depth..."
+   ]
+  },
+  "Torwartfehler": {
+   "en": "goalkeeping blunder",
+   "ex": [
+    "...an unforgivable goalkeeping blunder gifts the lead...",
+    "...recovering mentally after that early goalkeeping blunder..."
+   ]
+  },
+  "Tabellenführer": {
+   "en": "league leaders",
+   "ex": [
+    "...keeping the pressure on the league leaders...",
+    "...a crucial win to catch up with the league leaders..."
+   ]
+  },
+  "Aufsteiger": {
+   "en": "promoted team",
+   "ex": [
+    "...the newly promoted team fights for every loose ball...",
+    "...a dream result for the plucky promoted team..."
+   ]
+  },
+  "Fünferkette": {
+   "en": "five-man backline",
+   "ex": [
+    "...bunkered in a disciplined five-man backline...",
+    "...stretching their five-man backline across the penalty box..."
+   ]
+  },
+  "Joker": {
+   "en": "super-sub",
+   "ex": [
+    "...the super-sub makes an instant impact off the bench...",
+    "...brought on as a dangerous super-sub late in the half..."
+   ]
+  },
+  "Schnittstelle": {
+   "en": "gap between lines",
+   "ex": [
+    "...threading the through ball right into the gap between lines...",
+    "...drifting cleverly into the gap between lines..."
+   ]
+  },
+  "Ergebnis": {
+   "en": "scoreline",
+   "ex": [
+    "...looking for a late winner to change the scoreline...",
+    "...defending the narrow lead until the final whistle..."
+   ]
+  },
+  "Expected Goals": {
+   "en": "expected goals",
+   "ex": [
+    "...that xG metric was off the charts tonight...",
+    "...buried a chance with a very low probability..."
+   ]
+  },
+  "Abschluss": {
+   "en": "finishing",
+   "ex": [
+    "...clinical finishing inside the penalty box...",
+    "...needs more composure in the final third..."
+   ]
+  },
+  "Pressing": {
+   "en": "pressing",
+   "ex": [
+    "...applying intense high press from the front...",
+    "...forcing the opponent into a rushed clearance..."
+   ]
+  },
+  "Strafraum": {
+   "en": "penalty area",
+   "ex": [
+    "...scramble inside the penalty area...",
+    "...cleared away from the danger zone just in time..."
+   ]
+  },
+  "Stürmer": {
+   "en": "striker",
+   "ex": [
+    "...the star striker lurking behind the last defender...",
+    "...finding space between the centre backs..."
+   ]
+  },
+  "Zuspiel": {
+   "en": "pass",
+   "ex": [
+    "...a defence-splitting through ball...",
+    "...timed the pass to perfection..."
+   ]
+  },
+  "Fünfjahreswertung": {
+   "en": "coefficient ranking",
+   "ex": [
+    "...climbing up the European coefficient ranking...",
+    "...securing vital points for the association..."
+   ]
+  },
+  "Champions League": {
+   "en": "Champions League",
+   "ex": [
+    "...under the floodlights on a magical Champions League night...",
+    "...chasing European glory once again..."
+   ]
+  },
+  "Ranking": {
+   "en": "standing",
+   "ex": [
+    "...moving past their rivals in the live table...",
+    "...defending their spot in the upper half..."
+   ]
+  },
+  "Meisterschaft": {
+   "en": "league title",
+   "ex": [
+    "...focused entirely on the domestic league title race...",
+    "...dropping crucial points in the title battle..."
+   ]
+  },
+  "Tempo": {
+   "en": "pace",
+   "ex": [
+    "...pushing the pace right from the opening whistle...",
+    "...struggling to match the relentless tempo..."
+   ]
+  },
+  "Wettkampf": {
+   "en": "competition",
+   "ex": [
+    "...surviving the toughest competition in world football...",
+    "...battling hard in every single duel..."
+   ]
+  },
+  "Auswahl": {
+   "en": "squad",
+   "ex": [
+    "...naming a very balanced national squad...",
+    "...looking for maximum commitment from every player..."
+   ]
+  },
+  "Verein": {
+   "en": "club",
+   "ex": [
+    "...returning to their respective club duties...",
+    "...putting in strong performances for their home club..."
+   ]
+  },
+  "Länderspiel": {
+   "en": "international match",
+   "ex": [
+    "...leading the country out for a crucial international match...",
+    "...wearing the national jersey with immense pride..."
+   ]
+  },
+  "Kampf": {
+   "en": "battle",
+   "ex": [
+    "...hard battle for the loose ball...",
+    "...winning the physical battle in midfield..."
+   ]
+  },
+  "U19": {
+   "en": "under-19 team",
+   "ex": [
+    "...great talent from the under-19 squad...",
+    "...pushing forward with the under-19 attack..."
+   ]
+  },
+  "Taktik": {
+   "en": "tactics",
+   "ex": [
+    "...changing tactics right before halftime...",
+    "...masterclass in defensive tactics..."
+   ]
+  },
+  "Verteidiger": {
+   "en": "defender",
+   "ex": [
+    "...solid defender clears the danger...",
+    "...great tackle by the central defender..."
+   ]
+  },
+  "Fehler": {
+   "en": "error",
+   "ex": [
+    "...costly error in the back...",
+    "...capitalizing on a defensive error..."
+   ]
+  },
+  "Spiel": {
+   "en": "match",
+   "ex": [
+    "...controlling the pace of the match...",
+    "...crucial moments in this match..."
+   ]
+  },
+  "Duell": {
+   "en": "duel",
+   "ex": [
+    "...winning the aerial duel...",
+    "...tough one-on-one duel on the wing..."
+   ]
+  },
+  "Nachwuchs": {
+   "en": "offspring",
+   "ex": [
+    "...cute little offspring in the enclosure...",
+    "...welcoming new offspring to the park..."
+   ]
+  },
+  "Tier": {
+   "en": "animal",
+   "ex": [
+    "...caring for every single animal...",
+    "...wild animal roaming free..."
+   ]
+  },
+  "Begeisterung": {
+   "en": "excitement",
+   "ex": [
+    "...huge excitement among the fans...",
+    "...pure excitement in the stadium..."
+   ]
+  },
+  "Schutz": {
+   "en": "protection",
+   "ex": [
+    "...vital protection for endangered species...",
+    "...defensive protection in the back..."
+   ]
+  },
+  "Natur": {
+   "en": "nature",
+   "ex": [
+    "...exploring the wonders of nature...",
+    "...back to nature on the pitch..."
+   ]
+  },
+  "Rekord": {
+   "en": "record",
+   "ex": [
+    "...setting a brand new club record...",
+    "...breaking the scoring record today..."
+   ]
+  },
+  "Mensch": {
+   "en": "person",
+   "ex": [
+    "...every single person in the crowd...",
+    "...passing the ball to an open person..."
+   ]
+  },
+  "Aktion": {
+   "en": "action",
+   "ex": [
+    "...quick action in the penalty box...",
+    "...great tactical action on the flank..."
+   ]
+  },
+  "Energie": {
+   "en": "energy",
+   "ex": [
+    "...playing with high energy all game...",
+    "...storing energy for the final sprint..."
+   ]
+  },
+  "Zukunft": {
+   "en": "future",
+   "ex": [
+    "...building for a bright future...",
+    "...future star of the team..."
+   ]
+  },
+  "Technik": {
+   "en": "technology",
+   "ex": [
+    "...using advanced technology on the pitch...",
+    "...brilliant technical skill with the ball..."
+   ]
+  },
+  "Idee": {
+   "en": "idea",
+   "ex": [
+    "...brilliant creative idea in attack...",
+    "...executing the coach's tactical idea..."
+   ]
+  },
+  "Entwicklung": {
+   "en": "game development",
+   "ex": [
+    "...pushing the development forward...",
+    "...great work by the development team..."
+   ]
+  },
+  "Grenze": {
+   "en": "boundary line",
+   "ex": [
+    "...holding the defensive boundary...",
+    "...crossing the tactical boundary..."
+   ]
+  },
+  "Daten": {
+   "en": "match data",
+   "ex": [
+    "...analyzing the match data...",
+    "...reviewing tracking data..."
+   ]
+  },
+  "Community": {
+   "en": "fan base",
+   "ex": [
+    "...energizing the fan base...",
+    "...playing for the home community..."
+   ]
+  },
+  "Algorithmus": {
+   "en": "tactical system",
+   "ex": [
+    "...executing the tactical system...",
+    "...breaking through the defensive system..."
+   ]
+  },
+  "Rückzahlung": {
+   "en": "repayment",
+   "ex": [
+    "...securing the financial repayment...",
+    "...processing the official repayment..."
+   ]
+  },
+  "Ausstattung": {
+   "en": "player equipment",
+   "ex": [
+    "...checking the player equipment...",
+    "...upgrading the tactical equipment..."
+   ]
+  },
+  "Erfolg": {
+   "en": "match success",
+   "ex": [
+    "...celebrating the big match success...",
+    "...building on past success..."
+   ]
+  },
+  "Spielfeld": {
+   "en": "playing field",
+   "ex": [
+    "...dominating the playing field...",
+    "...moving across the playing field..."
+   ]
+  },
+  "Konkurrenz": {
+   "en": "stiff competition",
+   "ex": [
+    "...surviving the stiff competition...",
+    "...leaving the competition behind..."
+   ]
+  },
+  "Reaktion": {
+   "en": "quick reaction",
+   "ex": [
+    "...showing a brilliant quick reaction...",
+    "...relying on pure reaction..."
+   ]
+  },
+  "Planung": {
+   "en": "tactical planning",
+   "ex": [
+    "...executing precise tactical planning...",
+    "...adjusting the match planning..."
+   ]
+  },
+  "Krone": {
+   "en": "tournament crown",
+   "ex": [
+    "...claiming the tournament crown...",
+    "...reaching for the ultimate crown..."
+   ]
+  },
+  "Schmuckstein": {
+   "en": "gemstone",
+   "ex": [
+    "The player wore a shiny gemstone on his chain.",
+    "That trophy looks like a precious gemstone."
+   ]
+  },
+  "Harz": {
+   "en": "resin",
+   "ex": [
+    "Sticky resin dropped from the old pine tree.",
+    "The ball was covered in strange resin."
+   ]
+  },
+  "Raubtier": {
+   "en": "predator",
+   "ex": [
+    "The apex predator hunted its prey across the field.",
+    "A fast predator is dangerous in open space."
+   ]
+  },
+  "Heimmannschaft": {
+   "en": "home team",
+   "ex": [
+    "The home team scored right before halftime.",
+    "Fans cheered loudly for the home team."
+   ]
+  },
+  "Arena": {
+   "en": "stadium",
+   "ex": [
+    "The huge stadium was packed with loud supporters.",
+    "Players entered the big stadium through the tunnel."
+   ]
+  },
+  "Doppelerfolg": {
+   "en": "double",
+   "ex": [
+    "The club celebrated a historic double win.",
+    "Securing the double was their main goal."
+   ]
+  },
+  "Dominanz": {
+   "en": "dominance",
+   "ex": [
+    "Their tactical dominance was clear on the pitch.",
+    "Fans admired the team's long dominance."
+   ]
+  }
+ },
+ "sections": {
+  "top": {
+   "kicker": "VfB Stuttgart",
+   "title": "Rückendeckung im Krisenwinter: Warum VfB-Boss Wehrle voll auf Sebastian Hoeneß setzt",
+   "teaser": "Mit nur 17 Punkten aus 14 Spielen überwintert der VfB Stuttgart auf einem ernüchternden 13. Tabellenplatz. Dennoch setzt Vorstandsboss Alexander Wehrle ein dickes Ausrufezeichen: Er kündigt Vertragsgespräche mit Cheftrainer Sebastian Hoeneß an.",
+   "body": [
+    {
+     "h": "Katerstimmung zur Winterpause: Die nackten Zahlen trügen nicht"
+    },
+    {
+     "p": "Die Erwartungen beim VfB Stuttgart waren vor der Saison gewaltig, doch die Realität zur Winterpause fühlt sich ernüchternd an. Nach 14 absolvierten Spieltagen stehen für die Schwaben magere 17 Punkte auf der Habenseite. In der Tabelle bedeutet das lediglich Rang 13 – viel zu wenig für einen Traditionsverein, der nach den Erfolgen der jüngeren Vergangenheit erneut in das Rennen um die Startplätze für die Champions League eingreifen wollte. Die jüngste Pleite kurz vor den Feiertagen hinterließ Spuren im Umfeld und wurde von Beobachtern als regelrecht demoralisierend eingestuft, weil der Anschluss an die europäischen Spitzenränge vorerst abgerissen ist."
+    },
+    {
+     "p": "In vielen Profiklubs würden bei einer solchen Bilanz sofort die Alarmglocken schrillen und die Mechanismen des Marktes greifen: Trainerentlassungen kurz vor oder nach Weihnachten sind im bezahlten Fußball schließlich keine Seltenheit. Nicht so am Neckar. Alexander Wehrle, Vorstandsvorsitzender der Stuttgarter, wählt mitten in der sportlichen Talsohle einen gänzlich anderen Kurs. Statt Kritik an seinem Übungsleiter zu üben, stärkt er ihm öffentlich den Rücken und bezeichnet Hoeneß als einen der besten Trainer der gesamten Bundesliga. Mehr noch: Wehrle kündigte konkrete Gespräche über eine vorzeitige Verlängerung des Kontrakts an."
+    },
+    {
+     "h": "Zwischen Spielkontrolle und Effizienz: Die taktische Zwickmühle"
+    },
+    {
+     "p": "Wer die Auftritte des VfB Stuttgart über 90 Minuten analysiert, versteht schnell, warum die Vereinsführung die Ruhe bewahrt. Taktisch setzt Sebastian Hoeneß unverändert auf einen dominanten [[Ballbesitzfußball]], der auf einem klaren, strukturierten [[Positionsspiel]] fußt. Die Schwaben versuchen in jeder Partie, das Heft des Handelns in die Hand zu nehmen und den Gegner tief in dessen eigener Zone einzuschnüren. Geht das Leder verloren, greift sofort ein aggressives [[Gegenpressing]], um gegnerische Angriffe schon im Keim zu ersticken."
+    },
+    {
+     "p": "Das Dilemma liegt in dieser Spielzeit nicht im theoretischen Matchplan, sondern in den Strafräumen. Eine mangelhafte [[Chancenverwertung]] zieht sich wie ein roter Faden durch die bisherigen Begegnungen. Gleichzeitig offenbarte die Defensive in mehreren Schlüsselmomenten Konzentrationsschwächen. Wenn das gegnerische Team die erste Pressinglinie überspielt, gerät die schwäbische [[Restverteidigung]] immer wieder unter Druck. Solche gegnerischen [[Umschaltmoment|Umschaltmomente]] führten in der Hinserie zu etlichen vermeidbaren Gegentreffern, die den VfB wertvolle Punkte kosteten."
+    },
+    {
+     "h": "Konstanz schlägt Hektik: Warum der VfB-Weg langfristig Sinn ergibt"
+    },
+    {
+     "p": "Dass die Stuttgarter Führungsetage trotz der Delle Vertrauen ausstrahlt, hat einen guten Grund: Die Entwicklung von Spielern und Kaderwert unter Hoeneß ist unbestritten. Auswertungen zum Jahresende 2026 zeigen, dass der VfB gemeinsam mit dem FC Bayern zu den Bundesligisten gehört, die im Jahresverlauf die größten deutschen Marktwertgewinner in ihren Reihen vorweisen konnten. Hoeneß versteht es nachweislich, junge Akteure fußballerisch auf das nächste Level zu heben. Ein Trainerwechsel würde nicht nur die sportliche Identität zerstören, sondern auch die mühsam aufgebaute Spielphilosophie über den Haufen werfen."
+    },
+    {
+     "p": "Für die verbleibenden Partien nach dem Jahreswechsel muss Hoeneß vor allem an zwei Stellschrauben drehen: Zum einen benötigt die Hintermannschaft eine spürbar bessere [[Kompaktheit]], um defensiv stabiler zu stehen. Zum anderen muss der [[Kader]] in den Winterwochen vor dem Tor die nötige Kaltschnäuzigkeit zurückgewinnen. Alexander Wehrle hat mit seiner klaren Botschaft den Druck vom Trainer genommen und den Fokus ganz auf die Arbeit auf dem Trainingsplatz gerichtet. Wenn die Rädchen im Stuttgarter System wieder ineinandergreifen, hat dieser VfB zweifellos die fußballerische Klasse, sich zügig aus der unteren Tabellenhälfte nach oben zu kämpfen."
+    }
+   ],
+   "sources": [
+    "kicker",
+    "SWR",
+    "Transfermarkt"
+   ],
+   "team": "VfB Stuttgart",
+   "ask": "Glaubt ihr, dass es richtig ist, in einer Ergebniskrise an einem Trainer festzuhalten, wenn der spielerische Ansatz stimmt?",
+   "quiz": [
+    {
+     "q": "Auf welchem Tabellenplatz überwintert der VfB Stuttgart nach 14 Saisonspielen?",
+     "o": [
+      "Platz 10",
+      "Platz 13",
+      "Platz 17"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Welchen konkreten Schritt hat Vorstandsboss Alexander Wehrle bezüglich Sebastian Hoeneß angekündigt?",
+     "o": [
+      "Gespräche über eine Vertragsverlängerung",
+      "Ein Ultimatum für die nächsten drei Spiele",
+      "Die Freistellung zum Jahresende"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Which English term describes the head trainer of a soccer team?",
+     "o": [
+      "Goalkeeper",
+      "Referee",
+      "Coach"
+     ],
+     "a": 2,
+     "tag": "English"
+    },
+    {
+     "q": "Der VfB Stuttgart hat in 14 Partien genau 17 Punkte gesammelt. Wie hoch ist der durchschnittliche Punkteschnitt pro Spiel (gerundet auf zwei Nachkommastellen)?",
+     "o": [
+      "1,21 Punkte",
+      "1,45 Punkte",
+      "0,82 Punkte"
+     ],
+     "a": 0,
+     "tag": "Rechnen"
+    }
+   ],
+   "kind": "football",
+   "id": "ruckendeckung-im-krisenwinter-warum-vfb-boss-wehrle-voll-auf",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sebastian_hoeness.jpg",
+    "author": "Jeollo von VfB-exklusiv.de",
+    "license": "CC BY 4.0",
+    "file": "Sebastian_hoeness.jpg",
+    "descUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_hoeness.jpg",
+    "portrait": true,
+    "subject": "Sebastian Hoeneß"
+   }
+  },
+  "news": [
+   {
+    "kicker": "DFB-Team",
+    "title": "Kein Traumlos mehr: Wie Jürgen Klopp die Nationalelf wieder scharfstellt",
+    "teaser": "Nach seinen ersten vier Monaten im Amt zieht Bundestrainer Jürgen Klopp ein erstes Fazit. Im März 2027 wartet in der Nations League der Härtetest gegen Belgien – mit klarer taktischer Handschrift.",
+    "body": [
+     {
+      "h": "Der Neustart nach turbulenten Monaten"
+     },
+     {
+      "p": "Rund vier Monate arbeitet Jürgen Klopp mittlerweile als [[Bundestrainer]] der deutschen Fußball-Nationalmannschaft. Kurz vor dem Jahreswechsel zog der 59-jährige Fußballlehrer eine erste Bilanz seiner bisherigen Amtszeit. Sein deutliches Urteil: Deutschland hat sich den Respekt auf dem internationalen Parkett schrittweise zurückgeholt. Die DFB-Auswahl sei für die europäische Konkurrenz jetzt schon absolut kein Wunschgegner mehr."
+     },
+     {
+      "p": "Die vergangenen Großturniere hatten Spuren hinterlassen. Klopp übernahm die Mannschaft in einer Phase des Umbruchs, verordnete ihr jedoch sofort eine klare Identität auf dem Rasen. Im Zentrum seiner Spielidee steht ein aggressives [[Gegenpressing]], bei dem Ballverluste unmittelbar in der gegnerischen Hälfte repariert werden sollen, um gar nicht erst in defensive Not zu geraten."
+     },
+     {
+      "h": "Klopps taktische Stellschrauben greifen"
+     },
+     {
+      "p": "Gegenüber früheren Auftritten wirkt das deutsche Spiel deutlich strukturierter. Ein schnelles, vertikales [[Umschaltspiel]] sorgt dafür, dass Lücken im Abwehrverbund der Kontrahenten konsequent ausgenutzt werden. Auch die personelle Stimmung hellt sich auf: Jamal Musiala, um den es zuletzt intensive Diskussionen gab, präsentiert sich laut Klopp im Kreis der Nationalelf mental extrem positiv und voller Tatendrang."
+     },
+     {
+      "p": "Besonderes Augenmerk legt Klopp auf eine saubere defensive [[Staffelung]]. Über die Außenbahnen soll variables [[Flügelspiel]] für permanente Torgefahr sorgen, während die Absicherung im Zentrum nicht vernachlässigt werden darf. Wenn die Flügelspieler weit aufrücken, garantiert eine disziplinierte [[Restverteidigung]] mit zwei absichernden Sechsern, dass Konterversuche im Keim erstickt werden."
+     },
+     {
+      "h": "Heimspiel in Dortmund und der Weg zur EURO"
+     },
+     {
+      "p": "Die nächste echte Bewährungsprobe steht im Frühjahr an: Am 28. März 2027 bestreitet die DFB-Elf das Rückspiel im [[Viertelfinale]] der Nations League gegen Belgien. Die Partie wird im Dortmunder Stadion angepfiffen – für Klopp eine emotionale Rückkehr an seine alte Wirkungsstätte."
+     },
+     {
+      "p": "Parallel richtet sich der Blick auf die Qualifikation zur EURO 2028. Deutschland war bei der Auslosung in Belfast in Lostopf 1 gesetzt, wo insgesamt 54 Nationen um die begehrten Turniertickets kämpfen. Welche Qualifikationsgruppe es für das DFB-Team final wird – denkbar sind Duelle mit der Türkei, Georgien oder Aserbaidschan –, entscheidet sich erst durch die Ergebnisse der K.-o.-Spiele im März."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "News zur deutschen Nationalmannschaft"
+    ],
+    "team": "Deutschland",
+    "ask": "Glaubst du, dass das DFB-Team unter Jürgen Klopp wieder ein Top-Favorit auf Titel ist?",
+    "quiz": [
+     {
+      "q": "Wie viele Monate war Jürgen Klopp vor Weihnachten als Bundestrainer im Amt?",
+      "o": [
+       "Zwei Monate",
+       "Vier Monate",
+       "Acht Monate"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In welcher Stadt trägt das DFB-Team am 28. März das Nations-League-Rückspiel gegen Belgien aus?",
+      "o": [
+       "München",
+       "Berlin",
+       "Dortmund"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What does the English term 'head coach' mean in German?",
+      "o": [
+       "Schiedsrichter",
+       "Bundestrainer bzw. Cheftrainer",
+       "Mannschaftskapitän"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Insgesamt 54 Nationalteams kämpfen um die EM-Tickets. Wenn diese genau auf 9 Gruppen gleichmäßig aufgeteilt würden, wie viele Teams wären in einer Gruppe?",
+      "o": [
+       "6 Teams",
+       "7 Teams",
+       "5 Teams"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "kein-traumlos-mehr-wie-jurgen-klopp-die-nationalelf-wieder-s",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/J%C3%BCrgen_Klopp%2C_Liverpool_vs._Chelsea%2C_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "author": "Mehdi Bolourian",
+     "license": "CC BY 4.0",
+     "file": "Jürgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "portrait": true,
+     "subject": "Jürgen Klopp"
+    }
+   },
+   {
+    "kicker": "FC Bayern",
+    "title": "Double-Sieger und Vorbild: Laimer räumt ab – Neuer-Fortschritte an der Säbener Straße",
+    "teaser": "Konrad Laimer feiert nach dem nationalen Double mit dem FC Bayern die Auszeichnung als Fußballer des Jahres in Österreich. Auf dem Trainingsplatz sendet Kapitän Manuel Neuer wichtige Comeback-Signale.",
+    "body": [
+     {
+      "h": "Verdienter Lohn für den Münchner Dauerläufer"
+     },
+     {
+      "p": "Das Fußballjahr 2026 brachte für Konrad Laimer den endgültigen Status als Führungsfigur beim FC Bayern München. Nachdem die Münchner das nationale [[Double]] aus Meisterschaft und DFB-Pokal einfahren konnten, folgte für den Mittelfeld-Allrounder kurz vor dem Jahreswechsel die persönliche Krönung: Laimer wurde in seiner Heimat Österreich zum Fußballer des Jahres gekürt."
+     },
+     {
+      "p": "Trotz kleinerer Rückschläge auf internationalem Terrain zeigte sich der Mittelfeldmotor rundum glücklich über die Wertschätzung. Als laufstarker [[Sechser]] stopft Laimer Löcher im Zentrum, glänzt mit enormer Zweikampfführung und organisiert das defensive Verschieben, sobald der Gegner ins Angriffsdrittel vordringt."
+     },
+     {
+      "h": "Bayern-Spektakel im Spiegel der Noten"
+     },
+     {
+      "p": "Dass die Mannschaft im Kalenderjahr phasenweise absoluten Spitzenfußball zelebrierte, belegt auch eine bemerkenswerte Statistik: Insgesamt 19 Begegnungen bewertete das Fachmagazin kicker 2026 mit der Bestnote 1 – in gleich sieben dieser Glanzpartien stand der FC Bayern auf dem Rasen. Die Münchner zeigten dabei regelmäßig ein temporeiches [[Kombinationsspiel]] mit enorm hoher [[Passquote]], das selbst europäische Spitzenmannschaften vor unlösbare Aufgaben stellte."
+     },
+     {
+      "p": "Dennoch gab es auch Reibungspunkte. Innenverteidiger Jonathan Tah stellte sich kürzlich öffentlich hinter Mitspieler Jamal Musiala und kritisierte Äußerungen aus der Klubführung. Der Zusammenhalt auf dem Platz litt darunter jedoch keineswegs, was die mannschaftliche Geschlossenheit in den letzten Pflichtspielen der Hinrunde untermauerte."
+     },
+     {
+      "h": "Manuel Neuer arbeitet am Comeback"
+     },
+     {
+      "p": "An der Säbener Straße sorgte unterdessen eine andere Personalie für Erleichterung: Torhüter Manuel Neuer feierte die nächste wichtige Etappe auf dem Weg zu seinem [[Comeback]]. Am Dienstag absolvierte der Weltmeister von 2014 erstmals seit Anfang November wieder torwartspezifische Einheiten auf dem Rasen."
+     },
+     {
+      "p": "Seine Rückkehr zwischen die Pfosten wird sehnsüchtig erwartet. Neuers [[Strafraumbeherrschung]] und seine Rolle als mitspielender Torwart gelten nach wie vor als Fundament für den Münchner [[Spielaufbau]], um das gegnerische Angriffspressing ruhig und kontrolliert zu überspielen."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "SPORT1"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Ist Konrad Laimer aktuell der wichtigste defensive Stratege im Mittelfeld des FC Bayern?",
+    "quiz": [
+     {
+      "q": "Zu welchem Titel wurde Konrad Laimer kurz vor Weihnachten in seiner Heimat gewählt?",
+      "o": [
+       "Sportler des Monats",
+       "Österreichs Fußballer des Jahres",
+       "Bester Newcomer"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wann konnte Manuel Neuer erstmals wieder torwartspezifisch auf dem Trainingsplatz trainieren?",
+      "o": [
+       "Mitte Oktober",
+       "Dienstag (22. Dezember)",
+       "Ende November"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is a 'goalkeeper' in German?",
+      "o": [
+       "Stürmer",
+       "Torwart",
+       "Verteidiger"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Von 19 Partien mit kicker-Note 1 im Jahr 2026 entfielen 7 auf den FC Bayern. Wie viele Partien mit Bestnote fanden ohne den FC Bayern statt?",
+      "o": [
+       "12 Partien",
+       "14 Partien",
+       "10 Partien"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "double-sieger-und-vorbild-laimer-raumt-ab-neuer-fortschritte",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2137_by_Stepro_%28cropped%29.jpg/960px-2022-07-21_Fu%C3%9Fball%2C_M%C3%A4nner%2CFreundschaftsspiel%2C_RB_Leipzig_-_FC_Liverpool_1DX_2137_by_Stepro_%28cropped%29.jpg",
+     "author": "Steffen Prößdorf",
+     "license": "CC BY-SA 4.0",
+     "file": "2022-07-21_Fußball,_Männer,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2137_by_Stepro_(cropped).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2137_by_Stepro_(cropped).jpg",
+     "portrait": true,
+     "subject": "Konrad Laimer"
+    }
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Boxing-Day-Drama: City trotzt Donnarumma-Patzer – Liverpool stolpert gegen Hull",
+    "teaser": "Manchester City gewinnt bei Jaissles Newcastle United trotz eines schweren Torwartfehlers. Weil Liverpool zeitgleich gegen Aufsteiger Hull patzt, bleibt City im englischen Titelrennen an Arsenal dran.",
+    "body": [
+     {
+      "h": "Spektakel am 17. Spieltag"
+     },
+     {
+      "p": "Der traditionelle [[Boxing Day]] in England enttäuschte die Fans auch in diesem Jahr nicht. Am 17. Spieltag der Premier League lieferte Manchester City einen packenden Abnutzungskampf ab. Die Mannschaft von Pep Guardiola gastierte bei Newcastle United, das vom deutschen Cheftrainer Matthias Jaissle trainiert wird, und sicherte sich einen enorm wichtigen Auswärtssieg."
+     },
+     {
+      "p": "Dabei gerieten die Skyblues zwischenzeitlich ins Wanken. Ein folgenschwerer [[Torwartfehler]] von Nationaltorhüter Gianluigi Donnarumma brachte City unverhofft in Bedrängnis. Der Schlussmann leistete sich einen folgenschweren Patzer, doch das Starensemble fing den Fehler mit großer Mentalität auf und bog das Spiel vor tosender Kulisse wieder um."
+     },
+     {
+      "h": "Liverpool lässt Federn gegen den Aufsteiger"
+     },
+     {
+      "p": "Dank des Erfolgs bleibt Manchester City dem [[Tabellenführer]] FC Arsenal dicht auf den Fersen. Das Titelrennen in der Premier League spitzt sich damit weiter zu – auch deshalb, weil der FC Liverpool zeitgleich unerwartet patzte."
+     },
+     {
+      "p": "Die Reds von der Anfield Road kamen gegen den krassen Außenseiter Hull City nicht über ein Unentschieden hinaus. Der mutige [[Aufsteiger]] verteidigte leidenschaftlich mit einer kompakten [[Fünferkette]] und bestrafte eine Unaufmerksamkeit der Liverpooler Hintermannschaft eiskalt mit dem Ausgleichstreffer."
+     },
+     {
+      "h": "Wirtz kommt nur von der Bank"
+     },
+     {
+      "p": "Für Aufsehen sorgte in Hull auch eine Personalentscheidung der Gäste: Florian Wirtz stand nicht in der Startformation. Der deutsche Spielmacher war kränkelnd in die Partie gegangen und saß zunächst nur draußen. Als der Druck in der Schlussphase immer größer wurde, brachte der Trainer Wirtz schließlich als [[Joker]]."
+     },
+     {
+      "p": "Trotz einiger genialer Zuspiele und torgefährlicher Aktionen in die [[Schnittstelle]] gelang es Liverpool jedoch nicht mehr, die vielbeinige Abwehr der Hausherren zu knacken. Bei den Reds herrschte nach dem Schlusspfiff großer Frust über den verpassten Pflichtsieg, während City das Momentum auf seiner Seite weiß."
+     }
+    ],
+    "sources": [
+     "FAZ",
+     "sportschau.de",
+     "SPORT1",
+     "T-Online"
+    ],
+    "team": "Manchester City",
+    "ask": "Wird Manchester City trotz Torwart-Wacklern am Ende Meister vor Arsenal und Liverpool?",
+    "quiz": [
+     {
+      "q": "Welcher deutsche Trainer stand am Boxing Day bei Newcastle United an der Seitenlinie?",
+      "o": [
+       "Jürgen Klopp",
+       "Matthias Jaissle",
+       "Julian Nagelsmann"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Gegen welchen Aufsteiger kam der FC Liverpool am 17. Spieltag nicht über ein Remis hinaus?",
+      "o": [
+       "Leeds United",
+       "Sunderland",
+       "Hull City"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What does the word 'substitute' mean in football?",
+      "o": [
+       "Eckball",
+       "Auswechselspieler bzw. Joker",
+       "Gelbe Karte"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Eine Premier-League-Saison umfasst 38 Spieltage. Wie viele Spieltage verbleiben nach dem 17. Spieltag noch?",
+      "o": [
+       "21 Spieltage",
+       "19 Spieltage",
+       "23 Spieltage"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "boxing-day-drama-city-trotzt-donnarumma-patzer-liverpool-sto",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Donnarumma_asse_psg_2425.png",
+     "author": "Paté kroute",
+     "license": "CC0",
+     "file": "Donnarumma_asse_psg_2425.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Donnarumma_asse_psg_2425.png",
+     "portrait": true,
+     "subject": "Gianluigi Donnarumma"
+    }
+   }
+  ],
+  "transfers": [
+   {
+    "status": "GERÜCHT",
+    "title": "Rashford im Anflug auf München?",
+    "text": "Der FC Bayern hat laut Medienberichten bei England-Star Marcus Rashford wegen einer möglichen Winter-Leihe angefragt. Ob der Deal klappt, hängt jedoch von hohen Gehaltsforderungen und der aktuellen Lage bei Manchester United ab.",
+    "source": "Sky.de"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Galatasaray will Boey zurück",
+    "text": "Dem FC Bayern liegt ein erneutes Angebot von Galatasaray für den Verteidiger vor. Die Verhandlungen laufen, eine Entscheidung steht noch aus.",
+    "source": "Fussball Europa"
+   },
+   {
+    "status": "FIX",
+    "title": "Wechsel von Real zur Eintracht",
+    "text": "Bennison wechselt offiziell von Real Madrid zu Eintracht Frankfurt und verstärkt ab sofort den Bundesligisten.",
+    "source": "Kicker"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Arsenal baggert an Vini Jr.",
+    "text": "Der FC Arsenal prüft offenbar einen spektakulären Wintertransfer von Real-Star Vinícius Júnior. Britische Medien spekulieren bereits über eine mögliche Rolle als Top-Verdiener.",
+    "source": "SPORT1"
+   }
+  ],
+  "rekorde": [],
+  "wissen": [],
+  "stuttgart": [
+   {
+    "kicker": "Nachwuchsliga",
+    "title": "Hartes Brot im Südwesten: TSG-Talente kämpfen in der DFB-Nachwuchsliga",
+    "teaser": "In den Leistungszentren herrscht im Winter Hochbetrieb, während die U-17- und U-19-Teams in der Meister- und Hauptrunde um jeden Punkt fighten.",
+    "body": [
+     {
+      "h": "Der [[Kampf]] um die Tabellenspitze"
+     },
+     {
+      "p": "In der [[U19|U-19]]- und U-17-DFB-Nachwuchsliga geht es für die Talente aus Baden-Württemberg knallhart zur Sache. Teams wie die TSG Hoffenheim müssen sich in der Hauptrunde gegen starke Gegner wie den SC Freiburg oder den VfL Wolfsburg beweisen. Auf diesem Niveau entscheidet oft die [[Taktik]] über Sieg oder Niederlage. Trainer fordern von ihren [[Verteidiger|Verteidigern]] höchste Konzentration, da jeder [[Fehler]] gnadenlos bestraft wird."
+     },
+     {
+      "h": "Ausbildung für die Profis"
+     },
+     {
+      "p": "Für die Jugendlichen im Verein ist die DFB-Nachwuchsliga das wichtigste Sprungbrett in den Profibereich. Hier lernen sie, mit dem Druck in einem wichtigen [[Spiel]] umzugehen. Neben den technischen Fertigkeiten steht vor allem das physische Durchsetzungsvermögen im Fokus. Nur wer sich im direkten [[Duell]] durchsetzt, hat eine Chance auf eine spätere Karriere in der Bundesliga."
+     }
+    ],
+    "sources": [
+     "Kicker",
+     "SWR"
+    ],
+    "team": "Deutschland",
+    "ask": "Glaubt ihr, dass es für junge Spieler schwerer ist, über die Nachwuchsliga oder über einen Auslandswechsel Profi zu werden?",
+    "quiz": [
+     {
+      "q": "Welche Junioren-Teams spielen in der DFB-Nachwuchsliga?",
+      "o": [
+       "U-15 und U-16",
+       "U-17 und U-19",
+       "U-21 und U-23"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Gegen welches Team punktete Hoffenheim laut Bericht in der Meister- oder Hauptrunde unter anderem?",
+      "o": [
+       "Gegen das Top-Team aus Freiburg",
+       "Gegen Bayern München",
+       "Gegen Borussia Dortmund"
+      ],
+      "a": 0
+     },
+     {
+      "q": "How do you translate 'Verteidiger' into English?",
+      "o": [
+       "Striker",
+       "Defender",
+       "Goalkeeper"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn ein Nachwuchsteam in der Hauptrunde nach 7 Spielen genau 14 Punkte geholt hat, wie viele Punkte hat es im Schnitt pro Spiel geholt?",
+      "o": [
+       "2 Punkte",
+       "3 Punkte",
+       "1 Punkt"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "hartes-brot-im-sudwesten-tsg-talente-kampfen-in-der-dfb-nach",
+    "image": null
+   },
+   {
+    "kicker": "Tierwelt in BW",
+    "title": "Nachwuchs im Südwesten: Sensationelle Tierbabys im Zoo Heidelberg und Schwarzwald",
+    "teaser": "Der Zoo Heidelberg und die Region Baden-Württemberg feiern tierische Rekorde und echten Nachwuchs bei seltenen Arten.",
+    "body": [
+     {
+      "h": "Tiger-Nachwuchs in Heidelberg"
+     },
+     {
+      "p": "Im Zoo Heidelberg gibt es großartige Nachrichten für alle Tierfreunde: Eine Sumatra-Tigerin hat gleich zwei gesunde Jungtiere zur Welt gebracht. Die kleine Tiger-Familie sorgt für riesige Begeisterung bei den Besuchenden. Sumatra-Tiger gelten in freier Wildbahn als stark gefährdet, weshalb jede Geburt in einem Tierpark einen wichtigen Beitrag zum Artenschutz leistet. Die Tierpfleger achten darauf, dass die Mutter und ihre Babys viel Ruhe bekommen."
+     },
+     {
+      "h": "Luchse und Tannen-Rekorde"
+     },
+     {
+      "p": "Nicht nur im Zoo gibt es spannende Entdeckungen, auch in der Natur von Baden-Württemberg tut sich einiges. Im Südschwarzwald wurde erstmals wieder ein Luchsbaby gesichtet. Experten rätseln noch, ob die Mutter vielleicht aus der benachbarten Schweiz eingewandert ist. Passend dazu sorgt der Schwarzwald auch im Pflanzenreich für Schlagzeilen: In Todtmoos steht die höchste Tanne des gesamten Bundeslandes als echtes XXL-Naturwunder."
+     }
+    ],
+    "sources": [
+     "SWR",
+     "Südkurier"
+    ],
+    "team": "Deutschland",
+    "ask": "Würdet ihr lieber einmal einen wilden Luchs im Wald beobachten oder seltene Tigerbabys im Zoo besuchen?",
+    "quiz": [
+     {
+      "q": "Welche Tierart hat im Zoo Heidelberg Nachwuchs bekommen?",
+      "o": [
+       "Rote Pandas",
+       "Sumatra-Tiger",
+       "Störche"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wo wurde im Schwarzwald die höchste Tanne von Baden-Württemberg entdeckt?",
+      "o": [
+       "In Todtmoos",
+       "In Freiburg",
+       "In Stuttgart"
+      ],
+      "a": 0
+     },
+     {
+      "q": "How do you say 'tiger' in English?",
+      "o": [
+       "Tiger",
+       "Lion",
+       "Leopard"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn ein Zoo an einem Tag 400 Besucher und am nächsten Tag doppelt so viele hat, wie viele Besucher waren es am zweiten Tag?",
+      "o": [
+       "600 Besucher",
+       "800 Besucher",
+       "1000 Besucher"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "nachwuchs-im-sudwesten-sensationelle-tierbabys-im-zoo-heidel",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Heidelberg_Tiergarten_Haupteingang.JPG/960px-Heidelberg_Tiergarten_Haupteingang.JPG",
+     "author": "4028mdk09",
+     "license": "CC BY-SA 3.0",
+     "file": "Heidelberg_Tiergarten_Haupteingang.JPG",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Heidelberg_Tiergarten_Haupteingang.JPG",
+     "portrait": false,
+     "subject": "Zoo Heidelberg"
+    }
+   },
+   {
+    "kicker": "Freizeit & Event",
+    "title": "Sing-Rekord und Weltraum-Träume: Was in Baden-Württemberg gerade geboten ist",
+    "teaser": "Über 10.000 Menschen beim gemeinsamen Weihnachtssingen und spannende Ideen für die Zukunft der Wirtschaft.",
+    "body": [
+     {
+      "h": "Gemeinsam singen für den Rekord"
+     },
+     {
+      "p": "In Baden-Württemberg zeigten mehr als 10.000 Menschen, wie stark gemeinschaftliche Aktionen verbinden können. Sie versammelten sich, um gemeinsam Weihnachtslieder zu singen. Trotz logistischer Herausforderungen bei einer so riesigen Menge an Teilnehmern lief die Veranstaltung friedlich und stimmungsvoll ab. Solche Events zeigen, wie viel Energie in großen Menschenmengen steckt, wenn alle an einem Strang ziehen."
+     },
+     {
+      "h": "Vom Autobau in den Weltraum"
+     },
+     {
+      "p": "Doch die Region blickt nicht nur musikalisch nach vorne, sondern auch technologisch. Die klugen Köpfe im Ländle überlegen derzeit, wie sich die Stärken aus dem traditionellen Autobau für die Raumfahrt und den Weltraum nutzen lassen. Ingenieure tüfteln an neuen Konzepten, um den Sprung von der Straße in den Orbit zu schaffen. Mit innovativen Ideen und technischem Know-how könnte Baden-Württemberg damit zum Vorreiter für zukünftige Weltraum-Projekte werden."
+     }
+    ],
+    "sources": [
+     "SWR",
+     "Südkurier"
+    ],
+    "team": "Deutschland",
+    "ask": "Könnt ihr euch vorstellen, dass Autos irgendwann fliegen und wie Raumschiffe funktionieren?",
+    "quiz": [
+     {
+      "q": "Wie viele Menschen sangen beim großen Event gemeinsam Weihnachtslieder?",
+      "o": [
+       "Über 5.000 Menschen",
+       "Über 10.000 Menschen",
+       "Über 50.000 Menschen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher Industriezweig soll laut den Überlegungen für den Weltraum genutzt werden?",
+      "o": [
+       "Der Autobau",
+       "Die Textilindustrie",
+       "Die Möbelindustrie"
+      ],
+      "a": 0
+     },
+     {
+      "q": "How do you translate 'Weltraum' into English?",
+      "o": [
+       "Ocean",
+       "Space",
+       "Forest"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn 10.000 Menschen anwesend sind und die Hälfte davon Kinder sind, wie viele erwachsene Personen sind dann da?",
+      "o": [
+       "3.000 Erwachsene",
+       "5.000 Erwachsene",
+       "7.000 Erwachsene"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "sing-rekord-und-weltraum-traume-was-in-baden-wurttemberg-ger",
+    "image": null
+   }
+  ],
+  "games": [
+   {
+    "kicker": "Games-News",
+    "title": "Epic Games verbietet KI-Training in Fortnite",
+    "teaser": "Obwohl der Technologiekonzern selbst stark auf künstliche Intelligenz setzt, zieht Epic Games eine harte Grenze bei seinen eigenen Spielwelten.",
+    "body": [
+     {
+      "h": "Klare Regeln gegen Datennutzung"
+     },
+     {
+      "p": "In der Welt des digitalen Sports und der [[Entwicklung|Entwickler]] gibt es derzeit kaum ein größeres Thema als den Einsatz von Künstlicher Intelligenz. Doch während viele Software-Studios auf automatisierte Prozesse setzen, hat der Schöpfer von Fortnite eine wichtige [[Grenze|Grenzen]] gezogen. Das Unternehmen untersagt ausdrücklich das Training von KI-Modellen mit Inhalten aus Spielen wie Fortnite und Fall Guys. Damit schützt das Studio die kreativen [[Daten|Daten]] seiner [[Community|Community]] vor dem unautorisierten Abgreifen durch fremde [[Algorithmus|Algorithmen]]."
+     },
+     {
+      "h": "Rechtliche Folgen und Rückzahlungen"
+     },
+     {
+      "p": "Die Diskussion um faire Regeln im digitalen Raum wird seit Jahren auch vor Gericht geführt. So sorgt nach einer historischen Strafe gegen den Konzern in Höhe von 520 Millionen Euro derzeit die Frage für Schlagzeilen, wie betroffene Spieler ihr Geld zurückbekommen. Nicht jeder Account ist für diese [[Rückzahlung|Rückzahlungen]] berechtigt, was bei vielen Fans für Gesprächsstoff sorgt."
+     }
+    ],
+    "sources": [
+     "Eurogamer.de"
+    ],
+    "team": "Deutschland",
+    "ask": "Findet ihr es richtig, dass Spielinhalte vor dem Training von Künstlicher Intelligenz geschützt werden?",
+    "quiz": [
+     {
+      "q": "Welches Spiel verboten das KI-Training neben Fortnite noch?",
+      "o": [
+       "Fall Guys",
+       "Minecraft",
+       "Pokémon GO"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wie hoch war die in den News genannte Geldstrafe gegen Epic Games?",
+      "o": [
+       "100 Millionen",
+       "520 Millionen",
+       "1 Milliarde"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English term for player data?",
+      "o": [
+       "Player match",
+       "Player data",
+       "Player score"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wie hoch ist die Millionenstrafe gegen Epic Games, wenn man sie halbiert?",
+      "o": [
+       "260 Millionen",
+       "250 Millionen",
+       "300 Millionen"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "epic-games-verbietet-ki-training-in-fortnite",
+    "image": null
+   },
+   {
+    "kicker": "Profi-Tipp",
+    "title": "Weihnachtscapes und Bau-Tipps in Minecraft",
+    "teaser": "Die Feiertage bringen frische Inhalte in die Klötzchenwelt. Mit den richtigen Guides sichern sich Spieler exklusive Gegenstände.",
+    "body": [
+     {
+      "h": "Spezielle Items und Outfits freischalten"
+     },
+     {
+      "p": "In der bunten Welt von Minecraft dreht sich rund um die Feiertage alles um sammelbare Extras und kosmetische Anpassungen. Die [[Ausstattung|Ausstattung]] des eigenen Charakters lässt sich mit speziellen Weihnachtscapes deutlich aufwerten. Wer genau weiß, welche Schritte nötig sind, kann diese digitalen [[Erfolg|Erfolge]] im Inventar freischalten und auf dem virtuellen [[Spielfeld|Spielfeld]] präsentieren."
+     },
+     {
+      "h": "Günstige Angebote für Fans"
+     },
+     {
+      "p": "Neben den digitalen Inhalten im Spiel selbst blicken Fans auch auf Veröffentlichungen rund um das Franchise. So sorgt etwa ein spezieller Film in der 4K-Collector’s Edition für Aufmerksamkeit, der zu einem reduzierten Preis von 13,56 Euro bei Online-Händlern angeboten wird. Für Sammler eine gute Gelegenheit, die eigene Medien-Sammlung zu erweitern."
+     }
+    ],
+    "sources": [
+     "DVD-Forum.at",
+     "games.gg"
+    ],
+    "team": "Deutschland",
+    "ask": "Welches Gebäude aus Minecraft würdet ihr am liebsten einmal in echt nachbauen?",
+    "quiz": [
+     {
+      "q": "Was lässt sich in Minecraft laut Guide freischalten?",
+      "o": [
+       "Weihnachtscapes",
+       "Einen goldenen Fußball",
+       "Unendliche Diamanten"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wie viel kostet die in den Tipps genannte Film-Edition?",
+      "o": [
+       "10,50 Euro",
+       "13,56 Euro",
+       "19,99 Euro"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English word for building block?",
+      "o": [
+       "Building block",
+       "Running pass",
+       "Goal post"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wie viel Geld bleibt von 20 Euro übrig, wenn man den Film für 13,56 Euro kauft?",
+      "o": [
+       "6,44 Euro",
+       "7,44 Euro",
+       "5,54 Euro"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "weihnachtscapes-und-bau-tipps-in-minecraft",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Minecraft_Beta_1.8.1_Gameplay_Screenshot.png/960px-Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "author": "Xbox México",
+     "license": "CC BY 3.0",
+     "file": "Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "portrait": false,
+     "subject": "Minecraft"
+    }
+   },
+   {
+    "kicker": "Rekord",
+    "title": "Taktik-Duelle und virtuelle Trainer im eSport",
+    "teaser": "Wenn Computerspiele auf echten Sport treffen, diskutieren Experten über Taktiken, Lizenzen und die Zukunft des digitalen Wettbewerbs.",
+    "body": [
+     {
+      "h": "Der ewige Vergleich der Simulationen"
+     },
+     {
+      "p": "Im Bereich der virtuellen Sportspiele stehen sich seit Jahren die großen Titel wie EA SPORTS FC und der Football Manager gegenüber. Die [[Konkurrenz|Konkurrenz]] schläft nie, und selbst leitende Personen betonen oft, wie faszinierend die unterschiedlichen Ansätze sind. Während es im einen Titel auf schnelle [[Reaktion|Reaktionen]] an der Konsole ankommt, verlangt der Manager-Modus tiefes taktisches Verständnis und strategische [[Planung|Planung]] über eine gesamte Saison hinweg."
+     },
+     {
+      "h": "Nationale Teams und eSport-Strukturen"
+     },
+     {
+      "p": "Große Turniere wie der Esports Nations Cup bringen das echte WM-Gefühl zurück auf den Bildschirm. Mit Nationalhymnen und offiziellen Auswahlteams kämpfen die besten Spieler um die [[Krone|Krone]] im internationalen Vergleich. Dabei diskutieren Verbände und Experten über gerechte Qualifikationswege und die richtige Einbindung in den klassischen Sportbetrieb."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "Deutschland",
+    "ask": "Spielt ihr lieber selbst auf dem Platz in EA SPORTS FC oder leitet ihr als Trainer ein Team im Manager-Modus?",
+    "quiz": [
+     {
+      "q": "Welche zwei Spiele-Reihen werden im eSport-Bereich oft verglichen?",
+      "o": [
+       "Football Manager und EA SPORTS FC",
+       "Minecraft und Fortnite",
+       "Pokémon und Mario Kart"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Welches Gefühl soll beim Esports Nations Cup laut Artikel erzeugt werden?",
+      "o": [
+       "Das große WM-Gefühl",
+       "Sommer-Ferien-Stimmung",
+       "Eine Trainingslager-Atmosphäre"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English term for national anthem?",
+      "o": [
+       "National anthem",
+       "Team banner",
+       "Victory song"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Ein eSport-Turnier dauert 4 Stunden. Wie viele Minuten sind das insgesamt?",
+      "o": [
+       "180 Minuten",
+       "240 Minuten",
+       "300 Minuten"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "taktik-duelle-und-virtuelle-trainer-im-esport",
+    "image": null
+   }
+  ],
+  "satire": [
+   {
+    "id": "wegen-starker-xg-statistik-vfb-stuttgart-beantragt-wertung-v",
+    "kind": "satire",
+    "kicker": "SATIRE",
+    "label": "Satire: alles erfunden",
+    "title": "Wegen starker xG-Statistik: VfB Stuttgart beantragt Wertung von „theoretisch erzielten Toren“",
+    "teaser": "Weil die echte Tabelle den tatsächlichen Chancenwucher nicht belohnt, will der schwäbische Bundesligist Treffer künftig durch mathematische Wahrscheinlichkeiten ersetzen lassen.",
+    "body": [
+     {
+      "p": "Der VfB Stuttgart zieht drastische Konsequenzen aus der Kluft zwischen sportlicher Realität und moderner Datenanalyse. Wie der Verein mitteilte, habe man beim Ligaverband einen Eilantrag eingereicht, um den aktuellen Tabellenplatz durch den sogenannten „Expected Goals“-Wert (xG) zu ersetzen. Nach Berechnungen der Stuttgarter Videoanalysten stünde die Mannschaft bei einer gerechten statistischen Würdigung aller vergebenen Großchancen uneinholbar an der Tabellenspitze."
+     },
+     {
+      "p": "„Es ist schlicht unzeitgemäß, dass im modernen Spitzenfußball immer noch gezählt wird, wo dieser mit Luft gefüllte Lederball am Ende zufällig hinrollt“, erklärte ein Vereinssprecher auf einer Pressekonferenz samt 40-seitiger Computergrafik. Ein freier Schuss aus fünf Metern Entfernung besitze schließlich eine statistische Torwahrscheinlichkeit von über 80 Prozent. Dass der Ball dann an den Außenpfosten pralle oder in den Fangzaun fliege, sei ein rein mechanischer Fehler der Wirklichkeit, den man den Profis unmöglich ankreiden könne."
+     },
+     {
+      "p": "Um den Unparteiischen auf dem Rasen die Arbeit zu erleichtern, schlägt der Klub ein vereinfachtes Verfahren vor: Künftig sollen Stürmer bei einem aussichtsreichen Gegenangriff lediglich laut „Der wäre eigentlich drin gewesen!“ rufen dürfen. Eine neutrale Kommission am Spielfeldrand addiert daraufhin blitzschnell den Dezimalwert der Torchance auf der Anzeigetafel."
+     },
+     {
+      "p": "Der revolutionäre Plan stößt vereinsintern allerdings auf erste Probleme: Die Finanzabteilung verweigerte den Profis zuletzt die Auszahlung vertraglicher Torprämien mit der Begründung, das Geld auf den Konten der Spieler sei bisher ja ebenfalls nur „statistisch hochwahrscheinlich“ vorhanden."
+     },
+     {
+      "h": "Was ist wirklich dran?"
+     },
+     {
+      "p": "In der Fußball-Statistik gibt es den Messwert 'Expected Goals' (erwartete Tore), abgekürzt xG. Computer berechnen dabei anhand unzähliger Daten aus vergangenen Spielen, wie hoch die Wahrscheinlichkeit eines Treffers bei einem Torschuss aus einer bestimmten Position ist. Sportmagazine wie der kicker berechnen daraus regelmäßig theoretische Tabellen: Wie sähe die Liga aus, wenn nur die Qualität der Torchancen gezählt hätte? Das hilft Experten zu beurteilen, ob Mannschaften viel Pech hatten oder schlicht schwach spielten."
+     }
+    ],
+    "minutes": 2,
+    "words": 289,
+    "sources": [
+     "kicker"
+    ],
+    "team": null,
+    "target": "VfB Stuttgart",
+    "image": null,
+    "ask": "Woran hast du gemerkt, dass das erfunden ist?",
+    "quiz": [
+     {
+      "q": "Woran erkennst du, dass dieser Text eine Satire ist?",
+      "o": [
+       "Im echten Fußball zählen immer nur echte Tore, und Vereine können keine Punkte für vergebene Chancen am Computer beantragen.",
+       "Den Statistikwert 'Expected Goals' gibt es im modernen Profifußball überhaupt nicht.",
+       "Der VfB Stuttgart spielt in Wahrheit gar nicht in der Bundesliga."
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was bedeutet der Begriff 'Expected Goals' (xG) im echten Fußball?",
+      "o": [
+       "Eine Strafe für Stürmer, die zu selten auf das gegnerische Tor schießen.",
+       "Ein berechneter Wert dafür, wie wahrscheinlich ein Torschuss zu einem Treffer führt.",
+       "Die Anzahl an Toren, die sich die Fans vor dem Anpfiff im Stadion wünschen."
+      ],
+      "a": 1
+     }
+    ]
+   }
+  ]
+ }
+}
