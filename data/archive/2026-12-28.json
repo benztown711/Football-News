@@ -1,0 +1,1672 @@
+{
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T12:51:35.386Z",
+ "name": "Matchday",
+ "glossary": {
+  "Cheftrainer": {
+   "en": "head coach",
+   "ex": [
+    "...the head coach makes a tactical change...",
+    "...a big statement from the head coach..."
+   ]
+  },
+  "Restverteidigung": {
+   "en": "rest defense",
+   "ex": [
+    "...they must maintain a compact rest defense...",
+    "...caught out due to poor rest defense..."
+   ]
+  },
+  "Expected Goals": {
+   "en": "expected goals",
+   "ex": [
+    "...their expected goals count is much higher tonight...",
+    "...a quality chance with high expected goals..."
+   ]
+  },
+  "Flügelspiel": {
+   "en": "wing play",
+   "ex": [
+    "...stretching the opponent with fast wing play...",
+    "...dangerous wing play from the visitors..."
+   ]
+  },
+  "Tiefenlauf": {
+   "en": "deep run",
+   "ex": [
+    "...a brilliant deep run into the penalty box...",
+    "...timing his deep run to beat the offside trap..."
+   ]
+  },
+  "Viererkette": {
+   "en": "back four",
+   "ex": [
+    "...holding a solid back four under pressure...",
+    "...a swift pass right through the back four..."
+   ]
+  },
+  "Gegenpressing": {
+   "en": "counter-pressing",
+   "ex": [
+    "...instant counter-pressing right after losing possession...",
+    "...winning the ball back with aggressive counter-pressing..."
+   ]
+  },
+  "Transfer": {
+   "en": "transfer",
+   "ex": [
+    "...what a massive transfer for the club...",
+    "...looking to secure the transfer before midnight..."
+   ]
+  },
+  "Gerücht": {
+   "en": "rumor",
+   "ex": [
+    "...trade rumors are heating up this week...",
+    "...ignore the rumor and focus on the pitch..."
+   ]
+  },
+  "Trainer": {
+   "en": "head coach",
+   "ex": [
+    "...the head coach calls for a tactical shift...",
+    "...great decision by the head coach today..."
+   ]
+  },
+  "Stürmer": {
+   "en": "striker",
+   "ex": [
+    "...the striker breaks free on the counter...",
+    "...a ruthless finish by the young striker..."
+   ]
+  },
+  "Saison": {
+   "en": "season",
+   "ex": [
+    "...what a remarkable start to the season...",
+    "...they are pushing hard late in the season..."
+   ]
+  },
+  "Kader": {
+   "en": "roster",
+   "ex": [
+    "...they have deep quality across the entire roster...",
+    "...injuries are testing this roster depth..."
+   ]
+  },
+  "Profi": {
+   "en": "pro",
+   "ex": [
+    "...he plays like a seasoned pro out there...",
+    "...a dream moment for the young pro..."
+   ]
+  },
+  "Offensive": {
+   "en": "offense",
+   "ex": [
+    "...an explosive attack from the offense...",
+    "...they need more creativity in the offense..."
+   ]
+  },
+  "Bundestrainer": {
+   "en": "national team head coach",
+   "ex": [
+    "...the national team head coach watches from the stands...",
+    "...big pressure on the national team head coach..."
+   ]
+  },
+  "Nationalmannschaft": {
+   "en": "national team",
+   "ex": [
+    "...representing the national team with pride...",
+    "...a huge victory for the national team..."
+   ]
+  },
+  "Viertelfinale": {
+   "en": "quarterfinal",
+   "ex": [
+    "...advancing straight into the quarterfinal...",
+    "...a thrilling matchup in the quarterfinal..."
+   ]
+  },
+  "Sieg": {
+   "en": "victory",
+   "ex": [
+    "...sealing a dramatic victory in stoppage time...",
+    "...a hard-earned victory on the road..."
+   ]
+  },
+  "Qualifikation": {
+   "en": "qualifying",
+   "ex": [
+    "...crucial points up for grabs in qualifying...",
+    "...they march on through the qualifying round..."
+   ]
+  },
+  "Auslosung": {
+   "en": "draw",
+   "ex": [
+    "...all eyes are on the tournament draw...",
+    "...a tough group following today's draw..."
+   ]
+  },
+  "Konter": {
+   "en": "counterattack",
+   "ex": [
+    "...they launch a lightning-fast counterattack...",
+    "...caught off guard by the counterattack..."
+   ]
+  },
+  "Titel": {
+   "en": "title",
+   "ex": [
+    "...they remain in the hunt for the title...",
+    "...lifting the trophy and taking the title..."
+   ]
+  },
+  "Spieltag": {
+   "en": "matchday",
+   "ex": [
+    "...another action-packed matchday in the league...",
+    "...key results across this matchday..."
+   ]
+  },
+  "Unentschieden": {
+   "en": "draw",
+   "ex": [
+    "...both teams settle for a hard-fought draw...",
+    "...a dramatic draw at the final whistle..."
+   ]
+  },
+  "Jubiläumstor": {
+   "en": "milestone goal",
+   "ex": [
+    "...he celebrates a major milestone goal today...",
+    "...what a strike for his milestone goal..."
+   ]
+  },
+  "Gegentor": {
+   "en": "goal conceded",
+   "ex": [
+    "...unable to prevent the goal conceded...",
+    "...a costly goal conceded late in the game..."
+   ]
+  },
+  "Ecke": {
+   "en": "corner kick",
+   "ex": [
+    "...swung in dangerously from the corner kick...",
+    "...heading it clear from the corner kick..."
+   ]
+  },
+  "Abwehr": {
+   "en": "defense",
+   "ex": [
+    "...an ironclad performance by the defense...",
+    "...cracks starting to show in the defense..."
+   ]
+  },
+  "Strafraum": {
+   "en": "penalty box",
+   "ex": [
+    "...scramble inside the penalty box...",
+    "...lofted deep into the penalty box..."
+   ]
+  },
+  "Spitzenreiter": {
+   "en": "league leader",
+   "ex": [
+    "...the league leader drops crucial points today...",
+    "...still holding top spot as league leader..."
+   ]
+  },
+  "Nations League": {
+   "en": "Nations League",
+   "ex": [
+    "...a crucial Nations League fixture...",
+    "...big stakes in the Nations League..."
+   ]
+  },
+  "EM-Qualifikation": {
+   "en": "European Championship qualification",
+   "ex": [
+    "...points needed in Euro qualification...",
+    "...a tough match in qualification..."
+   ]
+  },
+  "Topf": {
+   "en": "seeding pot",
+   "ex": [
+    "...drawn from the top pot...",
+    "...placed in pot one for the draw..."
+   ]
+  },
+  "Pressing": {
+   "en": "high pressing",
+   "ex": [
+    "...intense pressing high up the pitch...",
+    "...they force the turnover with pressing..."
+   ]
+  },
+  "Kompaktheit": {
+   "en": "defensive compactness",
+   "ex": [
+    "...great compactness in the backline...",
+    "...maintaining compactness under pressure..."
+   ]
+  },
+  "Umschaltspiel": {
+   "en": "transition play",
+   "ex": [
+    "...lightning fast transition play...",
+    "...caught out during the transition..."
+   ]
+  },
+  "Dreierkette": {
+   "en": "back three",
+   "ex": [
+    "...switching to a back three...",
+    "...solid defensive work in a back three..."
+   ]
+  },
+  "Europa League": {
+   "en": "Europa League",
+   "ex": [
+    "...a big night in the Europa League...",
+    "...crucial points in the Europa League..."
+   ]
+  },
+  "Abwehrreihe": {
+   "en": "defensive line",
+   "ex": [
+    "...a tight defensive line...",
+    "...breaking through the defensive line..."
+   ]
+  },
+  "Anspielstation": {
+   "en": "target man / passing option",
+   "ex": [
+    "...offering a good passing option...",
+    "...used as the main target man up front..."
+   ]
+  },
+  "Kapitän": {
+   "en": "team captain",
+   "ex": [
+    "...led onto the pitch by their captain...",
+    "...the captain taking charge..."
+   ]
+  },
+  "Standard": {
+   "en": "set piece",
+   "ex": [
+    "...dangerous from a set piece...",
+    "...defending the set piece well..."
+   ]
+  },
+  "Europapokal": {
+   "en": "European competition",
+   "ex": [
+    "...European nights are always special...",
+    "...they qualified for the European competition..."
+   ]
+  },
+  "Finale": {
+   "en": "final",
+   "ex": [
+    "...reaching the final is a dream...",
+    "...the final whistle ends the match..."
+   ]
+  },
+  "Außenseiter": {
+   "en": "underdog",
+   "ex": [
+    "...the underdog scores a shock goal...",
+    "...never underestimate the underdog..."
+   ]
+  },
+  "Stadion": {
+   "en": "stadium",
+   "ex": [
+    "...the stadium is completely sold out...",
+    "...incredible noise inside the stadium..."
+   ]
+  },
+  "Raubkatze": {
+   "en": "big cat",
+   "ex": [
+    "...the big cat stalks its prey...",
+    "...a majestic wild big cat..."
+   ]
+  },
+  "Revier": {
+   "en": "territory",
+   "ex": [
+    "...defending their home territory...",
+    "...marking out the territory..."
+   ]
+  },
+  "Taktik": {
+   "en": "tactics",
+   "ex": [
+    "...clever tactics pay off...",
+    "...a change in tactics at half time..."
+   ]
+  },
+  "Sprint": {
+   "en": "sprint",
+   "ex": [
+    "...an explosive sprint down the wing...",
+    "...winning the ball with a full sprint..."
+   ]
+  },
+  "Ökosystem": {
+   "en": "ecosystem",
+   "ex": [
+    "...protecting the local ecosystem...",
+    "...a vital part of the ecosystem..."
+   ]
+  },
+  "Wildnis": {
+   "en": "wilderness",
+   "ex": [
+    "...exploring the deep wilderness...",
+    "...wild animals thriving in the wilderness..."
+   ]
+  },
+  "Beobachtung": {
+   "en": "observation",
+   "ex": [
+    "...kept under close observation...",
+    "...data collected through observation..."
+   ]
+  },
+  "Ausdauer": {
+   "en": "endurance",
+   "ex": [
+    "...showing incredible physical endurance...",
+    "...stamina and endurance in extra time..."
+   ]
+  },
+  "Rekord": {
+   "en": "record",
+   "ex": [
+    "...breaking the all-time record...",
+    "...setting a new world record..."
+   ]
+  },
+  "Natur": {
+   "en": "nature",
+   "ex": [
+    "...enjoying the beauty of nature...",
+    "...protecting nature for future generations..."
+   ]
+  },
+  "Vergleich": {
+   "en": "comparison",
+   "ex": [
+    "...in comparison to last season...",
+    "...drawing a fair comparison..."
+   ]
+  },
+  "Stabilität": {
+   "en": "stability",
+   "ex": [
+    "...bringing stability to the defense...",
+    "...maintaining tactical stability..."
+   ]
+  },
+  "Innenverteidiger": {
+   "en": "center back",
+   "ex": [
+    "...the center back wins the header...",
+    "...a strong tackle by the center back..."
+   ]
+  },
+  "Wanderung": {
+   "en": "hike",
+   "ex": [
+    "...going on a long mountain hike...",
+    "...a refreshing hike through the woods..."
+   ]
+  },
+  "Perspektive": {
+   "en": "perspective",
+   "ex": [
+    "...viewed from a fresh perspective...",
+    "...changing perspective during the game..."
+   ]
+  },
+  "Entwicklung": {
+   "en": "development",
+   "ex": [
+    "...massive development in the midfield...",
+    "...great development of the young player..."
+   ]
+  },
+  "Synergie": {
+   "en": "synergy",
+   "ex": [
+    "...perfect tactical synergy...",
+    "...showing incredible synergy on the pitch..."
+   ]
+  },
+  "Rasen": {
+   "en": "pitch",
+   "ex": [
+    "...rolling smoothly across the pitch...",
+    "...mastering the green pitch..."
+   ]
+  },
+  "Millisekunde": {
+   "en": "millisecond",
+   "ex": [
+    "...decided in a split millisecond...",
+    "...reacting within a millisecond..."
+   ]
+  },
+  "Engine": {
+   "en": "engine",
+   "ex": [
+    "...running the engine at top speed...",
+    "...powerful engine behind the play..."
+   ]
+  },
+  "Open-World": {
+   "en": "open world",
+   "ex": [
+    "...exploring the open world...",
+    "...pacing through the open world..."
+   ]
+  },
+  "Abstimmung": {
+   "en": "coordination",
+   "ex": [
+    "...precise coordination in defense...",
+    "...flawless defensive coordination..."
+   ]
+  },
+  "Erfolg": {
+   "en": "success",
+   "ex": [
+    "...driving forward to ultimate success...",
+    "...claiming a massive success..."
+   ]
+  },
+  "Rüstung": {
+   "en": "armor",
+   "ex": [
+    "...locking down in tight armor...",
+    "...solid defensive armor..."
+   ]
+  },
+  "Inventar": {
+   "en": "inventory",
+   "ex": [
+    "...managing the inventory under pressure...",
+    "...quick look into the inventory..."
+   ]
+  },
+  "Steinplatte": {
+   "en": "stone slab",
+   "ex": [
+    "...standing firm on the stone slab...",
+    "...stepping over the stone slab..."
+   ]
+  },
+  "Holzstock": {
+   "en": "wooden stick",
+   "ex": [
+    "...holding the wooden stick tight...",
+    "...fast as a wooden stick..."
+   ]
+  },
+  "Rezept": {
+   "en": "recipe",
+   "ex": [
+    "...following the tactical recipe...",
+    "...executing the winning recipe..."
+   ]
+  },
+  "Sammlung": {
+   "en": "collection",
+   "ex": [
+    "...building a solid collection of wins...",
+    "...impressive trophy collection..."
+   ]
+  },
+  "Ausrüstung": {
+   "en": "equipment",
+   "ex": [
+    "...checking the proper equipment...",
+    "...top-class equipment on the field..."
+   ]
+  },
+  "Nervensystem": {
+   "en": "nervous system",
+   "ex": [
+    "The nervous system controls muscle movement.",
+    "Signals travel fast through the nervous system."
+   ]
+  },
+  "Piloerektion": {
+   "en": "piloerection",
+   "ex": [
+    "Piloerection happens when you get goosebumps.",
+    "Cold temperatures can trigger piloerection."
+   ]
+  },
+  "Haarfollikel": {
+   "en": "hair follicle",
+   "ex": [
+    "Each hair grows out of a hair follicle.",
+    "The hair follicle contracts during goosebumps."
+   ]
+  },
+  "Reflex": {
+   "en": "reflex",
+   "ex": [
+    "This automatic reaction is a pure reflex.",
+    "His fast reflex saved the ball."
+   ]
+  },
+  "Europapokal der Landesmeister": {
+   "en": "European Champions Cup",
+   "ex": [
+    "The tournament was called European Champions Cup back then.",
+    "He won the European Champions Cup twice."
+   ]
+  },
+  "Vereinsmeisterschaft": {
+   "en": "club championship",
+   "ex": [
+    "This is the biggest club championship in Europe.",
+    "Winning the club championship requires great skill."
+   ]
+  },
+  "K.-o.-System": {
+   "en": "knockout system",
+   "ex": [
+    "The tournament uses a strict knockout system.",
+    "One loss means elimination in the knockout system."
+   ]
+  },
+  "Triumph": {
+   "en": "triumph",
+   "ex": [
+    "The team celebrated a massive triumph.",
+    "It was their sixth triumph in the competition."
+   ]
+  },
+  "La Liga": {
+   "en": "La Liga",
+   "ex": [
+    "La Liga is the top division in Spain.",
+    "Many star players compete in La Liga."
+   ]
+  },
+  "Titelverteidigung": {
+   "en": "title defense",
+   "ex": [
+    "Their title defense was successful.",
+    "A title defense requires immense concentration."
+   ]
+  },
+  "Champions-League": {
+   "en": "Champions League",
+   "ex": [
+    "The Champions League features Europe's top clubs.",
+    "He scored a hat-trick in the Champions League."
+   ]
+  },
+  "Kapitalgesellschaft": {
+   "en": "corporation",
+   "ex": [
+    "The club is not owned as a corporation.",
+    "A corporation seeks private financial investors."
+   ]
+  }
+ },
+ "sections": {
+  "top": {
+   "kicker": "VfB Stuttgart",
+   "title": "Rückendeckung für Hoeneß: Wie der VfB Stuttgart die Wende schaffen will",
+   "teaser": "Nach einer zähen Hinrunde überwintert der VfB Stuttgart auf Tabellenplatz 13. Vorstandschef Alexander Wehrle baut dennoch voll auf Sebastian Hoeneß und kündigt Vertragsgespräche an.",
+   "body": [
+    {
+     "p": "Das Kalenderjahr 2026 hielt für den VfB Stuttgart eine Achterbahnfahrt der Gefühle bereit. Auf der einen Seite feierten die Fans das Erreichen des DFB-Pokalfinals und magische Nächte auf der europäischen Bühne. Auf der anderen Seite verlief die erste Hälfte der Bundesliga-Saison 2026/27 spürbar zäher als von den Verantwortlichen und Anhängern erhofft. Nach 14 absolvierten Spieltagen stehen für die Schwaben lediglich 17 Punkte zu Buche, was derzeit den 13. Tabellenplatz bedeutet. Für ein Team mit den Qualitätsansprüchen des VfB ist dieses Zwischenergebnis eine Enttäuschung. Dennoch verfällt die Vereinsführung keineswegs in Hektik: Vorstandsvorsitzender Alexander Wehrle stellte sich kurz vor den Feiertagen demonstrativ vor [[Cheftrainer]] Sebastian Hoeneß. Wehrle lobte Hoeneß öffentlich als einen der besten Trainer der gesamten Bundesliga und kündigte zudem an, bald konkrete Vertragsgespräche über eine längerfristige Zusammenarbeit führen zu wollen."
+    },
+    {
+     "h": "Vertrauensbeweis und taktische Prinzipien"
+    },
+    {
+     "p": "Dieses deutliche Votum der Führungsetage unterstreicht das Vertrauen in die spielerische Idee, die Sebastian Hoeneß seit seinem Amtsantritt verkörpert. Der VfB Stuttgart steht für einen gepflegten Ballbesitzfußball, der auf geordnetem Spielaufbau aus dem ersten Drittel heraus basiert. Über flexible Rotationen im Mittelfeld versuchen die Schwaben, Anspielstationen zwischen den gegnerischen Linien zu kreieren und das Spiel schnell zu verlagern. In der laufenden Spielzeit zeigte sich das Team allerdings anfällig, sobald gegnerische Mannschaften mit extrem aggressivem Anlaufverhalten agierten. Wenn das gewohnte Aufbauspiel ins Stocken gerät, leidet auch die sogenannte [[Restverteidigung]]. Bei eigenen Ballverlusten im Vorwärtsgang fehlte es den Stuttgartern in etlichen Partien an der nötigen Absicherung im Rückraum, sodass Konter der Gegner zu oft zu gefährlichen Torszenen führten."
+    },
+    {
+     "h": "Effizienz im Sechzehner und die xG-Bilanz"
+    },
+    {
+     "p": "Dass der VfB Stuttgart unter seinem Wert geschlagen wurde, lässt sich auch anhand der erweiterten Statistiken ablesen. In den [[Expected Goals]] – dem Modell der erwartbaren Tore – steht der VfB statistisch spürbar besser da als in der realen Bundesliga-Tabelle. Das bedeutet: Die Mannschaft erarbeitet sich nach wie vor ein hohes Maß an Torgefahr. Das variable [[Flügelspiel]] über die Außenbahnen sowie zielgerichtete [[Tiefenlauf|Tiefenläufe]] der Mittelfeldakteure hebeln die gegnerischen Abwehrreihen regelmäßig aus. Vor dem Tor fehlte jedoch in vielen Schlüsselmomenten die nötige Präzision und Entschlossenheit. Gleichzeitig stören kleine Abstimmungsfehler in der defensiven [[Viererkette]] die Balance. Wenn die Abstände zwischen den Innen- und Außenverteidigern nicht optimal stimmen, entstehen Lücken, die gegnerische Stürmer eiskalt ausnutzten. Auch das mannschaftsweisende [[Gegenpressing]], das in der erfolgreichen Vorsaison der Schlüssel zu schnellen Ballrückeroberungen war, griff in den letzten Wochen vor der Pause nicht immer greifbar."
+    },
+    {
+     "h": "Weichenstellung für ein voll gepacktes Jahr"
+    },
+    {
+     "p": "Abseits des Platzes schuf der Verein bereits Fakten für die Zukunft: Die langfristige Verlängerung der Partnerschaft mit der Sportbusiness-Agentur Sportfive sichert dem Bundesligisten wichtige Einnahmen im Marketingbereich. Sportlich richtet sich der Blick nun voll auf den Auftakt nach der kurzen Winterpause. Auf den VfB wartet ein anspruchsvolles Programm: Neben der schweren Auswärtsaufgabe bei Borussia Dortmund, zu der ein eigener Fansonderzug rollen wird, wirft auch das internationale Duell in der Champions League gegen Club Brügge seine Schatten voraus. Für Hoeneß und seinen Kader geht es im Januar darum, im Training an den Stellschrauben zu drehen: Mehr Kompaktheit gegen den Ball, eine wachsamere Umschaltbewegung und mehr Konsequenz bei der Chancenauswertung. Das Ziel für die Rückrunde ist klar formuliert: Der VfB Stuttgart will die spielerische Dominanz wieder konstant auf die Anzeigetafel bringen und den Weg zurück nach oben antreten."
+    }
+   ],
+   "sources": [
+    "kicker",
+    "Sportschau"
+   ],
+   "team": "VfB Stuttgart",
+   "ask": "Glaubst du, dass der VfB Stuttgart in der Rückrunde wieder um die europäischen Plätze mitspielen kann?",
+   "quiz": [
+    {
+     "q": "Auf welchem Tabellenplatz überwintert der VfB Stuttgart mit 17 Punkten aus 14 Spielen?",
+     "o": [
+      "13. Platz",
+      "8. Platz",
+      "17. Platz"
+     ],
+     "a": 0
+    },
+    {
+     "q": "Wer kündigte als Vorstandsvorsitzender des VfB Stuttgart Vertragsgespräche mit Sebastian Hoeneß an?",
+     "o": [
+      "Sami Khedira",
+      "Thomas Hitzlsperger",
+      "Alexander Wehrle"
+     ],
+     "a": 2
+    },
+    {
+     "q": "What is the English term for 'Cheftrainer'?",
+     "o": [
+      "Goalkeeper coach",
+      "Head coach",
+      "Team manager"
+     ],
+     "a": 1,
+     "tag": "English"
+    },
+    {
+     "q": "Der VfB Stuttgart holte aus 14 Spielen 17 Punkte. Wie viele Punkte hätte das Team bei 14 Siegen maximal erreichen können (3 Punkte pro Sieg)?",
+     "o": [
+      "42 Punkte",
+      "28 Punkte",
+      "35 Punkte"
+     ],
+     "a": 0,
+     "tag": "Rechnen"
+    }
+   ],
+   "kind": "football",
+   "id": "ruckendeckung-fur-hoeness-wie-der-vfb-stuttgart-die-wende-sc",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sebastian_hoeness.jpg",
+    "author": "Jeollo von VfB-exklusiv.de",
+    "license": "CC BY 4.0",
+    "file": "Sebastian_hoeness.jpg",
+    "descUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_hoeness.jpg",
+    "portrait": true,
+    "subject": "Sebastian Hoeneß"
+   }
+  },
+  "news": [
+   {
+    "kicker": "FC Bayern München",
+    "title": "Spekulationen um Marcus Rashford: Was steckt hinter den Gerüchten um den FC Bayern?",
+    "teaser": "Manchester Uniteds Angreifer Marcus Rashford sorgt auf dem Transfermarkt für Gesprächsstoff. Nun äußert sich sein Trainer Mauricio Pochettino zu den Spekulationen.",
+    "body": [
+     {
+      "h": "Wirbel um Marcus Rashford: Passt der Engländer nach München?"
+     },
+     {
+      "p": "Rund um die Säbener Straße spekulieren Fans und Medien zur Winterpause intensiv über mögliche Verstärkungen. Besonders ein prominenter Name sorgt auf dem europäischen [[Transfer]] derzeit für Aufsehen: Marcus Rashford. Der englische Angreifer von Manchester United spielte sich zuletzt wieder in den Fokus, nachdem er seinem Klub mit starken Leistungen aus dem Tabellenkeller verhalf. Sofort machten Spekulationen die Runde, ob der Flügelstürmer womöglich ein Thema für den FC Bayern München werden könnte. Solche heißen [[Gerücht|Gerüchte]] begleiten die spielfreie Zeit im Winter regelmäßig."
+     },
+     {
+      "h": "Mauricio Pochettino bezieht Stellung"
+     },
+     {
+      "p": "Nun hat sich allerdings sein [[Trainer]] Mauricio Pochettino klar zu den Gerüchten geäußert. Der erfahrene Coach machte deutlich, dass Spekulationen im modernen Fußballgeschäft zwar alltäglich seien, aber nicht jede Schlagzeile der Realität entspreche. Pochettino betonte, wie wichtig Rashford als [[Stürmer]] für das eigene Spielsystem sei und dass man fest mit dem vielseitigen Offensivspieler plane. Ein vorschneller Wechsel stehe keineswegs fest. Dennoch beobachten viele Experten die Situation ganz genau, denn auf dem internationalen Markt können sich Dynamiken schnell verändern."
+     },
+     {
+      "h": "Bayerns Bilanz und der Blick auf die Rückrunde"
+     },
+     {
+      "p": "Für den FC Bayern verlief das Kalenderjahr 2026 sportlich ereignisreich. Die Münchner zeigten in zahlreichen Partien echtes Spektakel. Das spiegelte sich auch in der Fachpresse wider: Gleich siebenmal vergab der kicker im Jahr 2026 die Traumnote 1 an Partien mit Beteiligung der Bayern – bei insgesamt 19-maliger Vergabe der Bestnote im gesamten deutschen Fußball. Dass der Rekordmeister nach Verstärkungen Ausschau hält, gehört zur festen Philosophie, um in der [[Saison]] an der Spitze der Bundesliga und Champions League konkurrenzfähig zu bleiben."
+     },
+     {
+      "h": "Fokus auf Entwicklung und Ruhe im Kader"
+     },
+     {
+      "p": "Neben namhaften Stars legen die Verantwortlichen in München großen Wert auf die kontinuierliche Weiterentwicklung des eigenen [[Kader|Kaders]]. Nachwuchstalente wie Lennart Karl stehen stellvertretend für den Weg, junge Akteure Schritt für Schritt an das Top-Niveau heranzuführen. Dass auf ein überragendes erstes Jahr bei einem Profi auch einmal eine etwas schwierigere Phase folgt, bewerten die Trainer als völlig normalen Reifeprozess. Statt übereilter Einkäufe setzt der Klub auf eine ausgewogene Mischung aus internationalen Top-Spielern und hochtalentierten Eigengewächsen in der [[Offensive]]. Die Fans dürfen gespannt sein, wie die Münchner nach dem Jahreswechsel aus der Winterpause starten."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "Sport Bild",
+     "SPORT1"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Würde Marcus Rashford eurer Meinung nach taktisch gut ins Angriffsspiel des FC Bayern passen?",
+    "quiz": [
+     {
+      "q": "Welcher Trainer nahm öffentlich Stellung zu den Wechselgerüchten um Marcus Rashford?",
+      "o": [
+       "Mauricio Pochettino",
+       "Thomas Tuchel",
+       "Sebastian Hoeneß"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wie oft erhielt eine Partie mit Bayern-Beteiligung im Jahr 2026 die kicker-Spielnote 1?",
+      "o": [
+       "Dreimal",
+       "Fünfmal",
+       "Siebenmal"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which English club did Marcus Rashford help move away from the bottom of the table?",
+      "o": [
+       "Arsenal FC",
+       "Manchester United",
+       "Liverpool FC"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Im Jahr 2026 gab es insgesamt 19-mal die kicker-Note 1, davon 7-mal für Bayern-Spiele. Wie viele Note-1-Partien gab es ohne Bayern-Beteiligung?",
+      "o": [
+       "12 Partien",
+       "10 Partien",
+       "14 Partien"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "spekulationen-um-marcus-rashford-was-steckt-hinter-den-geruc",
+    "image": null
+   },
+   {
+    "kicker": "DFB-Team",
+    "title": "Klopps erstes Zwischenfazit: Wie der Bundestrainer die DFB-Elf neu ausrichtet",
+    "teaser": "Jürgen Klopp blickt auf seine ersten Monate als Bundestrainer zurück und richtet den Fokus auf das wichtige Nations-League-Viertelfinale im März.",
+    "body": [
+     {
+      "h": "Klopps Zwischenbilanz als Bundestrainer"
+     },
+     {
+      "p": "Kurz vor dem Jahreswechsel hat Jürgen Klopp ein erstes Fazit seiner bisherigen Amtszeit gezogen. Seit einigen Monaten steht der 59-Jährige als [[Bundestrainer]] an der Seitenlinie der deutschen [[Nationalmannschaft]]. Mit Blick auf die bisherigen Leistungen und die kommenden Aufgaben zeigt sich der Chefcoach realistisch, aber optimistisch. Klopp erklärte klar, dass die DFB-Auswahl auf internationalem Parkett längst kein bequemes Traumlos mehr für die Konkurrenz sei. Die Mannschaft habe sich taktisch stabilisiert und zeige wieder mehr Selbstbewusstsein im Aufbauspiel und Pressing."
+     },
+     {
+      "h": "Highlights im März: Nations League im Signal Iduna Park"
+     },
+     {
+      "p": "Ein besonderer Höhepunkt wirft für den Frühling bereits seine Schatten voraus: Das [[Viertelfinale]] der UEFA Nations League gegen Belgien steht auf dem Programm. Das entscheidende Rückspiel wird am 28. März in Dortmund ausgetragen. Für Jürgen Klopp ist die Partie im Signal Iduna Park eine emotionale Rückkehr an seine alte Wirkungsstätte, in der er einst große Erfolge feierte. Der Bundestrainer fordert von seinem Team vollste Konzentration, um vor heimischem Publikum den Einzug in die Finalrunde perfekt zu machen. Ein [[Sieg]] gegen die spielstarken Belgier wäre ein wichtiges Ausrufezeichen."
+     },
+     {
+      "h": "EM-Qualifikation 2028 wirft die Schatten voraus"
+     },
+     {
+      "p": "Auch die Vorbereitungen auf die [[Qualifikation]] zur Europameisterschaft 2028 laufen im Hintergrund auf Hochtouren. Bei der [[Auslosung]] im nordirischen Belfast wurde das DFB-Team in Topf 1 eingeteilt. Insgesamt kämpfen 54 europäische Nationen um die begehrten Tickets für das Turnier in Großbritannien und Irland. Gegen welche Gruppengegner Deutschland ab Frühjahr 2027 konkret antreten muss, steht allerdings erst nach den Nations-League-Duellen im März endgültig fest. Klopp sieht dieser Konstellation gelassen entgegen und legt den Fokus auf die Weiterentwicklung nach Ballgewinn und im schnellen [[Konter]]."
+     },
+     {
+      "h": "Stütze für die Superstars von morgen"
+     },
+     {
+      "p": "Ein zentrales Anliegen des Bundestrainers bleibt die optimale Betreuung der Schlüsselspieler im Kader, um in Zukunft um jeden großen [[Titel]] mitzuspielen. In der Debatte um Ausnahmetalent Jamal Musiala betonte Klopp kürzlich, wie wichtig mentale Unterstützung und Rückendeckung in intensiven Saisonphasen sind. Musiala präsentiere sich im Training hochmotiviert und positiv. Der Bundestrainer möchte dem DFB-Team ein klares taktisches Gerüst verleihen, in dem sich kreative Einzellöser voll entfalten können."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "Merkur.de",
+     "n-tv.de"
+    ],
+    "team": "Deutschland",
+    "ask": "Traut ihr Jürgen Klopp zu, mit der Nationalmannschaft den nächsten großen Titel zu gewinnen?",
+    "quiz": [
+     {
+      "q": "An welchem Ort wird das Nations-League-Viertelfinale gegen Belgien im März ausgetragen?",
+      "o": [
+       "In München",
+       "In Dortmund",
+       "In Berlin"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wie viele europäische Nationen kämpfen insgesamt um die Tickets für die EM 2028?",
+      "o": [
+       "32 Teams",
+       "48 Teams",
+       "54 Teams"
+      ],
+      "a": 2
+     },
+     {
+      "q": "How old is national team head coach Jürgen Klopp at the end of 2026?",
+      "o": [
+       "59 years old",
+       "55 years old",
+       "62 years old"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Jürgen Klopp ist Ende 2026 genau 59 Jahre alt. Wie alt war er 6 Jahre zuvor im Jahr 2020?",
+      "o": [
+       "53 Jahre",
+       "51 Jahre",
+       "55 Jahre"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "klopps-erstes-zwischenfazit-wie-der-bundestrainer-die-dfb-el",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/J%C3%BCrgen_Klopp%2C_Liverpool_vs._Chelsea%2C_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "author": "Mehdi Bolourian",
+     "license": "CC BY 4.0",
+     "file": "Jürgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "portrait": true,
+     "subject": "Jürgen Klopp"
+    }
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Jubiläumstor mit Frustfaktor: Kai Havertz und Arsenal patzen bei Crystal Palace",
+    "teaser": "Trotz eines persönlichen Jubiläumstreffers von Kai Havertz kommt der FC Arsenal bei Crystal Palace nicht über ein Remis hinaus.",
+    "body": [
+     {
+      "h": "Rückschlag im London-Derby trotz Havertz-Treffer"
+     },
+     {
+      "p": "Der FC Arsenal hat im Kampf um die Tabellenspitze der englischen Premier League einen spürbaren Dämpfer erlitten. Am 17. [[Spieltag]] kamen die Gunners im Auswärtsspiel bei Crystal Palace nicht über ein [[Unentschieden]] hinaus. Dabei erwischte die Mannschaft um den deutschen Nationalspieler Kai Havertz eigentlich einen gelungenen Auftakt. Havertz brachte sein Team mit einem sehenswerten Treffer in Führung. Das Tor war für den vielseitigen Offensivspieler zugleich ein persönliches [[Jubiläumstor]] im Trikot der Londoner. Dennoch reichte die Führung am Ende nicht für die erhofften drei Punkte."
+     },
+     {
+      "h": "Verpasste Gelegenheiten und Defensive unkonzentriert"
+     },
+     {
+      "p": "Nach dem Führungstreffer verpasste es die Mannschaft von Trainer Mikel Arteta, den Sack vorzeitig zuzumachen. Im Offensivspiel fehlte in einigen entscheidenden Szenen die gewohnte Präzision, während die Gastgeber aus Crystal Palace mit viel Physis dagegenhielten. Ein vermeidbares [[Gegentor|Gegentores]] nach einer gegnerischen [[Ecke]] brachte den Außenseiter zurück ins Spiel. Arsenals [[Abwehr]] wirkte in dieser Szene unsortiert und konnte den Ball im eigenen [[Strafraum]] nicht klären. Trotz einer Schlussoffensive gelang den Gästen kein weiterer Treffer mehr."
+     },
+     {
+      "h": "Ärger nach dem Schlusspfiff und enge Tabellensituation"
+     },
+     {
+      "p": "Die Punkteteilung sorgte im Lager des Teams für große Enttäuschung und sichtbaren Ärger. Neben dem verpassten Sieg sorgten auch einige knifflige Schiedsrichterentscheidungen rund um das Tor für Diskussionen unter den Akteuren. In der eng umkämpften Premier League bedeutet das Remis einen Rückschlag, da die direkte Konkurrenz an der Spitze jeden Ausrutscher eiskalt bestraft. Für den eigentlichen [[Spitzenreiter]] gilt es nun, die Partie schnell abzuhaken und im engen Spielplan umgehend die richtige Reaktion zu zeigen."
+     },
+     {
+      "h": "Kai Havertz überzeugt als verlässlicher Scorer"
+     },
+     {
+      "p": "Trotz des enttäuschenden Endergebnisses unterstrich Kai Havertz einmal mehr seine hohe Bedeutung für das Offensivspiel der Gunners. Der gebürtige Aachener glänzt seit Wochen mit intelligenter Raumaufteilung, starker Laufarbeit und Torgefahr. Sein Jubiläumstor zeigt, wie fest er im System verankert ist. Für Arsenal stehen in den kommenden Tagen richtungsweisende Aufgaben auf dem Programm, bei denen der deutsche Nationalspieler erneut im Mittelpunkt stehen dürfte."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "WELT",
+     "sportschau.de"
+    ],
+    "team": "FC Arsenal",
+    "ask": "Können kleine Punktverluste gegen Außenseiter am Ende den Meistertitel kosten?",
+    "quiz": [
+     {
+      "q": "An welchem Spieltag der Premier League fand das Derby zwischen Crystal Palace und Arsenal statt?",
+      "o": [
+       "15. Spieltag",
+       "17. Spieltag",
+       "20. Spieltag"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Durch welche Spielsituation gelang Crystal Palace der Ausgleichstreffer?",
+      "o": [
+       "Nach einer Ecke",
+       "Durch einen Elfmeter",
+       "Durch ein Eigentor"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What was the final outcome of Arsenal's match against Crystal Palace?",
+      "o": [
+       "A win for Arsenal",
+       "A draw",
+       "A loss for Arsenal"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Eine Premier-League-Saison hat 38 Spieltage. Wie viele Spieltage verbleiben nach dem 17. Spieltag noch?",
+      "o": [
+       "21 Spieltage",
+       "19 Spieltage",
+       "22 Spieltage"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "jubilaumstor-mit-frustfaktor-kai-havertz-und-arsenal-patzen-",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Kai_Havertz_Ecuador_v_Germany_25_June_2026-118.jpg/960px-Kai_Havertz_Ecuador_v_Germany_25_June_2026-118.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Kai_Havertz_Ecuador_v_Germany_25_June_2026-118.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Kai_Havertz_Ecuador_v_Germany_25_June_2026-118.jpg",
+     "portrait": true,
+     "subject": "Kai Havertz"
+    }
+   },
+   {
+    "kicker": "DFB-Team",
+    "title": "Nations League und EM-Qualifikation: Der ungewöhnliche Fahrplan der DFB-Elf für 2027",
+    "teaser": "Für die deutsche Nationalmannschaft unter Bundestrainer Jürgen Klopp bringt das neue Jahr ein echtes Termin-Rätsel mit sich. Zwischen dem Nations-League-Kracher gegen Belgien und der EM-Qualifikation für 2028 stehen entscheidende Wochen bevor.",
+    "body": [
+     {
+      "h": "Der Dortmund-Faktor im März"
+     },
+     {
+      "p": "Für den neuen [[Bundestrainer]] Jürgen Klopp wird der Frühling 2027 zu einer ganz besonderen Reifeprüfung. Am 28. März steht für die deutsche Nationalmannschaft ein echtes Highlight auf dem Programm: Das Viertelfinal-Rückspiel in der [[Nations League]] gegen Belgien wird im Signal Iduna Park in Dortmund ausgetragen. Für Klopp ist es eine emotionale Rückkehr an seine alte Wirkungsstätte, in der er einst große Erfolge feierte. Doch sportlich geht es um extrem viel: Mit einem Erfolg gegen die stark besetzten Belgier will die DFB-Auswahl das Ticket für das Final-Turnier lösen und Selbstvertrauen für die kommenden Aufgaben tanken."
+     },
+     {
+      "h": "Verwirrung um die EM-Qualifikation"
+     },
+     {
+      "p": "Ungewöhnlich kompliziert gestaltet sich die Lage bei den [[EM-Qualifikation|EM-Qualifikationsgruppen]] für die EURO 2028 in Großbritannien und Irland. Obwohl im nordirischen Belfast bereits die Gruppen aus gelost wurden und insgesamt 54 Mannschaften um die begehrten Endrunden-Tickets kämpfen, kennt Deutschland seine genauen Gegnerspieltage noch gar nicht. Die Nationalmannschaft ist zwar in [[Topf|Topf 1]] gesetzt, doch der genaue Weg hängt direkt vom Abschneiden im [[Viertelfinale]] der Nations League ab. Zwei verschiedene Gruppen-Szenarien sind derzeit denkbar. Steht der genaue Fahrplan erst nach den März-Spielen fest, könnte die Qualifikationsreise für das DFB-Team im ungünstigsten Fall mit einem schweren Auswärtsspiel in Georgien oder Aserbaidschan beginnen."
+     },
+     {
+      "h": "Klopps Resümee und die neue Rolle"
+     },
+     {
+      "p": "Nach seinen ersten Monaten im Amt zog der 59-jährige Bundestrainer kurz vor dem Jahreswechsel ein erstes sachliches Zwischenfazit. Klopp machte deutlich, dass sich die deutsche Mannschaft nach den Rückschlägen der Vergangenheit wieder Respekt erarbeitet habe. Auf internationalem Parkett gelte die DFB-Elf keineswegs mehr als einfaches Los. Taktisch setzt das Trainerteam verstärkt auf ein aggressives [[Pressing]] und ein zielstrebiges Umschalten nach Ballgewinnen. Wenn der defensive [[Kader]] stabil bleibt und die schnellen Spitzen nach Balleroberungen mit Tempo in die Tiefe stoßen, soll die Mannschaft wieder zu alter Dominanz zurückfinden. Der Termindruck im Frühjahr lässt wenig Raum für Experimente."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "Deutschland",
+    "ask": "Glaubst du, dass Deutschland mit Jürgen Klopp wieder ein echtes Turnier-Team wird?",
+    "quiz": [
+     {
+      "q": "Wo findet das Viertelfinal-Rückspiel der Nations League gegen Belgien statt?",
+      "o": [
+       "München",
+       "Dortmund",
+       "Berlin"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wie viele Teams nehmen insgesamt an der Auslosung zur EM-Qualifikation teil?",
+      "o": [
+       "32 Mannschaften",
+       "48 Mannschaften",
+       "54 Mannschaften"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English term for 'Nationalmannschaft'?",
+      "o": [
+       "National club",
+       "National team",
+       "National league"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn von 54 Qualifikations-Teams genau 24 die EM-Endrunde erreichen, wie viele Teams scheiden aus?",
+      "o": [
+       "30 Teams",
+       "20 Teams",
+       "34 Teams"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "nations-league-und-em-qualifikation-der-ungewohnliche-fahrpl",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/J%C3%BCrgen_Klopp%2C_Liverpool_vs._Chelsea%2C_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "author": "Mehdi Bolourian",
+     "license": "CC BY 4.0",
+     "file": "Jürgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "portrait": true,
+     "subject": "Jürgen Klopp"
+    }
+   },
+   {
+    "kicker": "International",
+    "title": "Kulturwandel im Baskenland: Wie Edin Terzić Athletic Bilbao neu ausrichtet",
+    "body": [
+     {
+      "h": "Die besondere DNA im Baskenland"
+     },
+     {
+      "p": "Seit gut einem halben Jahr steht Edin Terzić bei Athletic Bilbao an der Seitenlinie. Für den ehemaligen [[Cheftrainer]] von Borussia Dortmund ist das Engagement im Norden Spaniens eine ganz besondere Erfahrung. Bilbao verfolgt seit jeher die strikte Philosophie, ausschließlich Spieler aus der eigenen Region oder aus der eigenen Jugendakademie einzusetzen. Diese enorme Identifikation prägt die gesamte Vereinskultur und stellt auch den Trainerstab vor spezielle Aufgaben. Statt teure Stars auf dem Transfermarkt einzukaufen, muss Terzić die vorhandenen Talente taktisch weiterentwickeln und eine geschlossene Einheit formen."
+     },
+     {
+      "h": "Fokus statt Ablenkung"
+     },
+     {
+      "p": "Im Alltag der Mannschaft fielen Terzić schnell bemerkenswerte Details auf, die sich deutlich vom gewohnten Bundesliga-Profil unterscheiden. Besonders im Kabinentrakt und auf gemeinsamen Reisen herrscht eine erstaunliche Selbstdisziplin: Smartphones spielen im Kreis der Mannschaft fast keine Rolle. Statt sich digital abzulenken, suchen die Profis das direkte Gespräch und stärken so den Teamgeist. Sportlich setzt Terzić auf eine extrem disziplinierte [[Kompaktheit]] gegen den Ball. Das offensive [[Umschaltspiel]] basiert auf schnellem [[Flügelspiel]], bei dem die Außenbahnspieler nach Ballgewinn rigoros das Tempo anziehen."
+     },
+     {
+      "h": "Austausch mit Hansi Flick"
+     },
+     {
+      "p": "In der spanischen La Liga trifft Terzić nicht nur auf taktisch hochstehende Gegner, sondern pflegt auch den Austausch mit Trainerkollegen. So steht er unter anderem mit Barcelona-Coach Hansi Flick in regelmäßigem Kontakt. Taktisch experimentierte Terzić zuletzt verstärkt mit variablen Systemen, etwa beim Übergang von einer Viererkette auf eine [[Dreierkette]] im eigenen Ballbesitz. Ob er in Zukunft wieder in die Bundesliga zurückkehren wird, lässt der Übungsleiter offen. Derzeit gilt seine volle Aufmerksamkeit der anspruchsvollen Aufgabe im Baskenland, wo die Fans leistungsorientierten und leidenschaftlichen Fußball sehen wollen."
+     }
+    ],
+    "teaser": "Ex-BVB-Coach Edin Terzić arbeitet seit einem halben Jahr bei Athletic Bilbao. Im spanischen Baskenland trifft er auf eine einzigartige Klubkultur – und setzt auf starke Disziplin und taktische Variabilität.",
+    "sources": [
+     "kicker"
+    ],
+    "team": "Athletic Bilbao",
+    "ask": "Könntest du dir vorstellen, in einem Team zu spielen, in dem während der Spiele Handys verboten sind?",
+    "quiz": [
+     {
+      "q": "Seit welchem Zeitraum trainiert Edin Terzić den Klub Athletic Bilbao?",
+      "o": [
+       "Seit zwei Jahren",
+       "Seit einem halben Jahr",
+       "Seit drei Wochen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welche Besonderheit prägt die Transferpolitik von Athletic Bilbao?",
+      "o": [
+       "Es werden nur Spieler aus der eigenen Region eingesetzt",
+       "Es werden nur englische Stars gekauft",
+       "Es spielen nur Spieler über 30 Jahre"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English expression for 'Cheftrainer'?",
+      "o": [
+       "Head coach",
+       "Main player",
+       "Team captain"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Edin Terzić ist seit 6 Monaten im Amt. Ein Jahr hat 12 Monate. Wie viel Prozent des Jahres ist das?",
+      "o": [
+       "25 Prozent",
+       "50 Prozent",
+       "75 Prozent"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "kulturwandel-im-baskenland-wie-edin-terzic-athletic-bilbao-n",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93076.jpg/960px-2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_%28DFB-Pokal_2023-24%29_by_Sandro_Halank%E2%80%93076.jpg",
+     "author": "Sandro Halank, Wikimedia Commons",
+     "license": "CC BY-SA 4.0",
+     "file": "2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank–076.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:2023-08-12_TSV_Schott_Mainz_gegen_Borussia_Dortmund_(DFB-Pokal_2023-24)_by_Sandro_Halank%E2%80%93076.jpg",
+     "portrait": true,
+     "subject": "Edin Terzić"
+    }
+   },
+   {
+    "kicker": "Europa League",
+    "title": "Befreiungsschlag in Anderlecht: Wie die TSG Hoffenheim die Europa League aufmischt",
+    "body": [
+     {
+      "h": "Knotenplatzer beim Auswärtsauftritt"
+     },
+     {
+      "p": "Mit einem eindrucksvollen 4:1-Erfolg beim belgischen Traditionsklub RSC Anderlecht hat die TSG Hoffenheim in der [[Europa League]] ein deutliches Ausrufezeichen gesetzt. Unter der Regie von Cheftrainer Christian Ilzer präsentierten sich die Kraichgauer von der ersten Minute an extrem griffig. Das zielgerichtete Angriffsspiel stellte die gegnerische [[Abwehrreihe]] vor unlösbare Aufgaben. Durch den deutlichen Auswärtssieg hat die TSG ihre Ausgangslage im Kampf um die K.o.-Runde spürbar verbessert und neues Selbstvertrauen für die anstehenden Aufgaben in den nationalen und internationalen Wettbewerben getankt."
+     },
+     {
+      "h": "Asllanis Sahnetag ohne Kramarić"
+     },
+     {
+      "p": "Mann des Tages auf dem Platz war Offensivakteur Fisnik Asllani. Der junge [[Stürmer]] erwischte eine herausragende Partie und glänzte nicht nur als eiskalter Vollstrecker, sondern auch als unermüdliche [[Anspielstation]] im Zentrum. Mit seinen intelligenten [[Tiefenlauf|Tiefenläufen]] riss er immer wieder Lücken in die gegnerische Formation. Besonderes Lob verdiente sich das Team auch deshalb, weil der gewohnte Leistungsträger und [[Kapitän]] Andrej Kramarić verletzungsbedingt fehlte. Asllani übernahm die Verantwortung im Angriffszentrum mühelos und krönte seine Leistung mit entscheidenden Aktionen vor dem gegnerischen Gehäuse."
+     },
+     {
+      "h": "Aufwind für die Tabelle"
+     },
+     {
+      "p": "Taktisch überzeugte Hoffenheim vor allem durch ein hohes Pressing und eine starke Ausbeute bei eigenen [[Standard|Standards]]. Trainer Christian Ilzer hatte die richtungsweisende Leistung seiner Mannschaft bereits vor dem Anpfiff geahnt und lobte nach dem Spiel die herausragende Einstellung in der Kabine. Durch die drei gewonnenen Punkte hat die TSG bewiesen, welches Potenzial im Kader steckt, wenn die Rädchen im Offensivspiel ineinandergreifen. In dieser Verfassung ist den Kraichgauern auch in den kommenden internationalen Spielen einiges zuzutrauen."
+     }
+    ],
+    "teaser": "Glanzauftritt auf europäischer Bühne: Die TSG Hoffenheim gewinnt mit 4:1 bei Anderlecht. Matchwinner Fisnik Asllani sorgt dafür, dass das Fehlen von Kapitän Kramarić nicht ins Gewicht fällt.",
+    "sources": [
+     "kicker"
+    ],
+    "team": "TSG 1899 Hoffenheim",
+    "ask": "Kann Hoffenheim in dieser Form weit in der Europa League kommen?",
+    "quiz": [
+     {
+      "q": "Wie ging das Europa-League-Spiel der TSG Hoffenheim in Anderlecht aus?",
+      "o": [
+       "2:1 für Anderlecht",
+       "4:1 für Hoffenheim",
+       "0:0 Unentschieden"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher Spieler glänzte als herausragender Offensivakteur bei der TSG?",
+      "o": [
+       "Fisnik Asllani",
+       "Andrej Kramarić",
+       "Oliver Baumann"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Stürmer'?",
+      "o": [
+       "Goalkeeper",
+       "Striker",
+       "Defender"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Hoffenheim gewann mit 4:1. Welcher Anteil (in Prozent) aller 5 Tore im Spiel entfiel auf Hoffenheim?",
+      "o": [
+       "60 Prozent",
+       "80 Prozent",
+       "100 Prozent"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "befreiungsschlag-in-anderlecht-wie-die-tsg-hoffenheim-die-eu",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Fisnik_Asllani.jpg/960px-Fisnik_Asllani.jpg",
+     "author": "Artur Kraus",
+     "license": "CC BY-SA 4.0",
+     "file": "Fisnik_Asllani.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Fisnik_Asllani.jpg",
+     "portrait": true,
+     "subject": "Fisnik Asllani"
+    }
+   }
+  ],
+  "transfers": [
+   {
+    "status": "HEISS",
+    "title": "Rashford auf dem Bayern-Radar?",
+    "text": "Der FC Bayern München soll sich laut Medienberichten nach Marcus Rashford von Manchester United erkundigt haben, um die Offensive zu verstärken. Ein hohes Gehalt erschwert eine mögliche Winter-Leihe jedoch erheblich.",
+    "source": "SPORT1"
+   },
+   {
+    "status": "FIX",
+    "title": "Barça verlängert mit Brugts",
+    "text": "Der FC Barcelona bindet Esmee Brugts langfristig an den Verein. Die Niederländerin wechselt dabei von der Flügelposition fest in die Viererkette.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "FIX",
+    "title": "Bennison wechselt zur Eintracht",
+    "text": "Mittelfeldspielerin Hanna Bennison verlässt Real Madrid und schließt sich mit sofortiger Wirkung Eintracht Frankfurt an.",
+    "source": "Kicker"
+   },
+   {
+    "status": "FIX",
+    "title": "Eichner übernimmt in Basel",
+    "text": "Der bisherige KSC-Coach Christian Eichner hat einen neuen Cheftrainer-Posten angetreten und heuert beim Schweizer Traditionsklub FC Basel an.",
+    "source": "SWR"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Tottenham jagt Liverpool-Star",
+    "text": "Tottenham Hotspur plant wohl einen großen Transfercoup und soll ein Auge auf einen Leistungsträger des FC Liverpool geworfen haben.",
+    "source": "Goal.com"
+   }
+  ],
+  "rekorde": [
+   {
+    "big": "15",
+    "title": "Europas Königsklasse und der Madrider Titelrekord",
+    "teaser": "Der Gewinner der UEFA Champions League erklimmt den Olymp des europäischen Vereinsfußballs – doch eine Mannschaft ragt in der Historie heraus.",
+    "body": [
+     {
+      "p": "### Von der Pionieridee zum Riesen-Wettbewerb\nDer wichtigste europäische Vereinspokal wurde zur Saison 1992/93 neu strukturiert. Von 1955 bis 1992 lief das Turnier unter dem Namen [[Europapokal der Landesmeister|Europapokal der Landesmeister]]. Die Grundidee stammte vom französischen Journalisten Gabriel Hanot, der im Dezember 1954 nach Erfolgen britischer Klubs einen Entwurf für eine europäische [[Vereinsmeisterschaft]] vorlegte. Bereits im ersten Turnier 1955/56 traten 16 Mannschaften im [[K.-o.-System]] gegeneinander an. Das historische erste Finale am 13. Juni 1956 entschied Real Madrid mit 4:3 gegen Stade Reims für sich."
+     },
+     {
+      "p": "### Spanische Dominanz und deutsche Erfolge\nBis heute unerreicht ist der Rekord von Real Madrid: Die Spanier gewannen die ersten fünf Austragungen in Folge und stehen aktuell bei unglaublichen 15 Titeln. Dahinter folgen die AC Mailand mit sieben sowie der FC Liverpool und der FC Bayern München mit jeweils sechs Triumphzügen. Aus Deutschland konnten sich zudem der Hamburger SV im Jahr 1983 und Borussia Dortmund je einmal den begehrten Pokal sichern."
+     }
+    ],
+    "ask": "Glaubst du, dass jemals ein anderer Verein die 15 Champions-League-Titel von Real Madrid einholen kann?",
+    "quiz": [
+     {
+      "q": "Wie oft hat Real Madrid den Europapokal der Landesmeister beziehungsweise die Champions League bisher gewonnen?",
+      "o": [
+       "7 Mal",
+       "15 Mal",
+       "6 Mal"
+      ],
+      "a": 1
+     },
+     {
+      "q": "How many titles did FC Bayern München win in this competition?",
+      "o": [
+       "Six",
+       "Fifteen",
+       "One"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Rekord",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "rekord",
+    "id": "europas-konigsklasse-und-der-madrider-titelrekord",
+    "image": null
+   },
+   {
+    "big": "1902",
+    "title": "Der unbesiegte Königsklub aus Spanien",
+    "teaser": "Real Madrid ist nicht nur der erfolgreichste Klub der Welt, sondern gehört im Gegenteil zu den modernsten Klubs auch vollständig seinen Mitgliedern.",
+    "body": [
+     {
+      "p": "### Königlicher Name und weiße Trikots\nAm 6. März 1902 wurde der Madrid Foot Ball Club offiziell als Verein registriert. Schon 1905 feierte das Team den ersten großen Pokalsieg in der Copa del Rey gegen Athletic Bilbao. Am 29. Juni 1920 verlieh König Alfons XIII. dem Klub den Ehrentitel „Real“, was auf Spanisch „Königlich“ bedeutet. Seit der Gründung stieg der Klub nie aus der spanischen [[La Liga]] ab – ein Kunststück, das in Spanien sonst nur dem FC Barcelona und Athletic Bilbao gelang."
+     },
+     {
+      "p": "### Rekorde für die Ewigkeit\nDie Madrilenen wurden von der FIFA als bester Klub des 20. Jahrhunderts ausgezeichnet. Neben den 15 Erfolgen im Europapokal der Landesmeister bzw. der Champions League gelang Real als einzigem Verein die [[Titelverteidigung]] im modernen [[Champions-League]]-Format in den Jahren 2017 und 2018. Eine Besonderheit: Der Klub ist keine [[Kapitalgesellschaft]], sondern gehört noch vollständig seinen 98.272 eingetragenen Vereinsmitgliedern (Socios)."
+     }
+    ],
+    "ask": "Findest du es gut, dass ein Profiklub seinen Mitgliedern gehört anstatt einer Einzelperson?",
+    "quiz": [
+     {
+      "q": "In welchem Jahr wurde der Madrid Foot Ball Club offiziell als Verein registriert?",
+      "o": [
+       "1902",
+       "1920",
+       "1905"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What color is the traditional home shirt of Real Madrid?",
+      "o": [
+       "White",
+       "Red",
+       "Blue"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Rekord",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "rekord",
+    "id": "der-unbesiegte-konigsklub-aus-spanien",
+    "image": null
+   }
+  ],
+  "wissen": [
+   {
+    "big": "Piloerektion",
+    "title": "Warum uns bei Jubel die Haare zu Berge stehen",
+    "teaser": "Wenn im Stadion das entscheidende Tor fällt, spüren viele Fans am ganzen Körper ein Kribbeln – doch was steckt biologisch hinter dieser Hühnerhaut?",
+    "body": [
+     {
+      "p": "### Ein Muskel zieht an den Haaren\nWenn eine jubelnde Menschenmenge im Stadion brüllt oder ein emotionales Musikstück läuft, reagiert unser [[Nervensystem]]. Der medizinische Fachbegriff für dieses Phänomen lautet [[Piloerektion]]. Dabei zieht sich ein winziger Haarbalgmuskel (lateinisch Musculus arrector pili) zusammen. Die [[Haarfollikel|Haarfollikel]] erheben sich über die Hautoberfläche und richten das Haarkleid auf. Ursprünglich dient diese körperliche Reaktion dazu, bei Kälte mehr Luft zwischen den Haaren einzuschließen. Bei Angst, Erregung oder positiven Gefühlen passiert jedoch genau derselbe automatische [[Reflex]]."
+     },
+     {
+      "p": "### Keine Chance an Fuß und Hand\nSpannend ist: An Handflächen und Fußsohlen kann niemals eine Gänsehaut entstehen, weil diese Körperstellen komplett unbehaart sind. Auf Arealen mit auch nur minimaler Behaarung wie Armen oder Beinen funktioniert die Reaktion hingegen sofort. Medizinisch ist die Ursache für das Entstehen beim Menschen bis heute nicht vollständig geklärt. Sogar im Rahmen der Totenstarre kann das Phänomen noch auftreten, weil die kleinen Muskeln an den Haaren ihre Erregbarkeit eine Zeit lang behalten."
+     }
+    ],
+    "ask": "Hattest du schon einmal Gänsehaut im Stadion oder beim Fußballspielen? Welcher Moment hat das ausgelöst?",
+    "quiz": [
+     {
+      "q": "Welcher Muskel zieht sich zusammen, wenn eine Gänsehaut entsteht?",
+      "o": [
+       "Musculus arrector pili",
+       "Musculus biceps brachii",
+       "Musculus pectoralis major"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for Gänsehaut?",
+      "o": [
+       "Goose bumps",
+       "Chicken skin",
+       "Duck hair"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "warum-uns-bei-jubel-die-haare-zu-berge-stehen",
+    "image": null
+   }
+  ],
+  "stuttgart": [
+   {
+    "kicker": "SC Freiburg",
+    "title": "Breisgauer Höhenflug: Ein historisches Jahr für den Sportclub",
+    "teaser": "Der SC Freiburg blickt auf ein hochgradig erfolgreiches Jahr zurück. Ein Highlight der Vereinsgeschichte war dabei das Erreichen des Europa-League-Finals.",
+    "body": [
+     {
+      "h": "Unvergessliche Nächte im Europapokal"
+     },
+     {
+      "p": "Für die Fans des SC Freiburg war das abgelaufene Jahr ein absolutes Rauschfest. Mit leidenschaftlichem Fußball kämpfte sich die Mannschaft bis in das [[Finale]] im [[Europapokal]]. Unter der Führung der sportlichen Leitung zeigte das Team, dass Disziplin und Zusammenhalt selbst große internationale Spitzenmannschaften ins Wanken bringen können."
+     },
+     {
+      "h": "Konstanz durch kluge Taktik"
+     },
+     {
+      "p": "Der Schlüssel zum Freiburg-Erfolg liegt im perfekt eingespielten [[Kader]]. Obwohl der Klub auf dem Papier oft als [[Außenseiter]] in Duell geht, überzeugt die Elf durch ihr variables [[Flügelspiel]] und eine extrem kompakte Defensive. Auch der [[Trainer]] setzte konsequent auf junge Talente, die sich nahtlos in das System einfügten."
+     },
+     {
+      "h": "Begeisterung im gesamten Breisgau"
+     },
+     {
+      "p": "Wenn im heimischen [[Stadion]] die Hymne ertönt, herrscht Ausnahmezustand. Die Spieler belohnten die Unterstützung der Anhänger mit intensivem [[Pressing]] und schnellem Umschaltspiel. Nach dieser historischen Saison blicken alle Beteiligten voller Optimismus auf die kommenden Aufgaben im neuen Jahr."
+     }
+    ],
+    "sources": [
+     "SWR"
+    ],
+    "team": "SC Freiburg",
+    "ask": "Glaubst du, dass der SC Freiburg in den nächsten Jahren wieder ein europäisches Finale erreichen kann?",
+    "quiz": [
+     {
+      "q": "Welches große Endspiel erreichte der SC Freiburg in seinem erfolgreichen Jahr?",
+      "o": [
+       "Champions-League-Finale",
+       "Europa-League-Finale",
+       "DFB-Pokal-Finale"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Was zeichnet das Spiel des SC Freiburg laut Artikel besonders aus?",
+      "o": [
+       "Flügelspiel und kompakte Defensive",
+       "Lange Bälle und nur Abwehrarbeit",
+       "Ein reines Harakiri-Offensivspiel"
+      ],
+      "a": 0
+     },
+     {
+      "q": "How do you say 'Erfolg' in English?",
+      "o": [
+       "Defeat",
+       "Success",
+       "Draw"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn der SC Freiburg 34 Bundesliga-Spiele und 12 Europapokal-Spiele bestritten hat, wie viele Pflichtspiele waren das zusammen?",
+      "o": [
+       "46 Spiele",
+       "44 Spiele",
+       "48 Spiele"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "breisgauer-hohenflug-ein-historisches-jahr-fur-den-sportclub",
+    "image": null
+   },
+   {
+    "kicker": "Artenvielfalt im Schwarzwald",
+    "title": "Verstärkung auf vier Pfoten: Die Luchs-Sensation im Schwarzwald",
+    "teaser": "Tolle Nachrichten aus der Natur: Gleich vier junge Luchse wurden im Schwarzwald entdeckt. Die eleganten Raubkatzen erobern Schritt für Schritt ihren alten Lebensraum zurück.",
+    "body": [
+     {
+      "h": "Nachwuchs im dichten Forst"
+     },
+     {
+      "p": "Umweltschützer und Biologen sprechen von einem sensationellen Erfolg: Vier kleine Luchse streifen aktuell durch die Wälder von Baden-Württemberg. Die heimische [[Raubkatze]] war in der Region lange Zeit komplett verschwunden. Nun zeigt sich, dass sich die Tiere in ihrem angepassten [[Revier]] wieder pudelwohl fühlen."
+     },
+     {
+      "h": "Jäger mit cleverer Taktik"
+     },
+     {
+      "p": "Luchse sind extrem scheu und Meister der Tarnung. Bei der Jagd nutzen sie eine ausgeklügelte [[Taktik]]: Sie schleichen sich lautlos an ihre Beute heran und schlagen mit einem schnellen [[Sprint]] zu. Für das heimische [[Ökosystem]] sind die Raubtiere extrem wichtig, da sie den Wildbestand natürlich regulieren."
+     },
+     {
+      "h": "Schutz für die Wildnis"
+     },
+     {
+      "p": "Damit die Jungtiere ungestört aufwachsen können, benötigt die [[Wildnis]] ausreichend Schutzräume. Experten halten die Entwicklungen über eine sorgfältige [[Beobachtung]] mit Fotofallen fest. Die Auswertung bestätigt: Den vier Luchskindern geht es prächtig und sie legen mit ihrer [[Ausdauer]] bereits große Strecken zurück."
+     }
+    ],
+    "sources": [
+     "SWR"
+    ],
+    "team": "Schwarzwald",
+    "ask": "Findest du es gut, dass sich wild lebende Raubtiere wie der Luchs im Schwarzwald wieder ausbreiten?",
+    "quiz": [
+     {
+      "q": "Wie viele Luchs-Jungtiere wurden im Schwarzwald entdeckt?",
+      "o": [
+       "Zwei",
+       "Vier",
+       "Sechs"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Warum sind Luchse wichtig für die Natur?",
+      "o": [
+       "Sie regulieren als Raubtiere das Ökosystem",
+       "Sie pflanzen neue Bäume im Wald",
+       "Sie vertreiben die Vögel"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'forest'?",
+      "o": [
+       "River",
+       "Forest",
+       "City"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn zu den 4 Jungtieren noch 8 ausgewachsene Luchse im Gebiet leben, wie viele Luchse sind das insgesamt?",
+      "o": [
+       "12 Luchse",
+       "10 Luchse",
+       "14 Luchse"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "verstarkung-auf-vier-pfoten-die-luchs-sensation-im-schwarzwa",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Schwarzwald_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png/960px-Schwarzwald_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png",
+     "author": "Thoroe",
+     "license": "CC BY-SA 3.0",
+     "file": "Schwarzwald_-_Deutsche_Mittelgebirge,_Serie_A-de.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Schwarzwald_-_Deutsche_Mittelgebirge,_Serie_A-de.png",
+     "portrait": true,
+     "subject": "Schwarzwald"
+    }
+   },
+   {
+    "kicker": "Rekorde in Baden-Württemberg",
+    "title": "Der Riese von Todtmoos: Schwarzwald stellt neuen Baum-Rekord auf",
+    "teaser": "In Todtmoos steht der höchste Baum in ganz Baden-Württemberg. Die beeindruckende XXL-Tanne überragt alle anderen Bäume der Region und zieht viele Besucher an.",
+    "body": [
+     {
+      "h": "Ein echter Naturgigant"
+     },
+     {
+      "p": "Im Schwarzwald wurde ein neuer [[Rekord]] aufgestellt: Die XXL-Tanne in Todtmoos gilt offiziell als die höchste Tanne im gesamten Bundesland. Mitten in der malerischen [[Natur]] ragt die Baumkrone hoch in den Himmel und lässt die umliegenden Bäume im direkten [[Vergleich]] winzig aussehen."
+     },
+     {
+      "h": "Der Spitzenreiter im Wald"
+     },
+     {
+      "p": "Als absoluter [[Spitzenreiter]] unter den Bäumen profitiert der Gigant von optimalen Wachstumsbedingungen. Ein tiefes Wurzelsystem sorgt für die nötige [[Stabilität]], damit selbst starke Herbststürme dem Riesen nichts anhaben können. Ähnlich wie ein kräftiger [[Innenverteidiger]] steht der Baum felsenfest im Boden."
+     },
+     {
+      "h": "Ein Ziel für Ausflügler"
+     },
+     {
+      "p": "Für Naturfans lohnt sich eine [[Wanderung]] durch das Revier in Todtmoos besonders. Wer den Rekordbaum aus nächster Nähe betrachtet, erlebt eine ganz besondere [[Perspektive]]. Das Naturdenkmal zeigt eindrucksvoll, welche spektakulären Schätze die heimischen Wälder zu bieten haben."
+     }
+    ],
+    "sources": [
+     "Südkurier"
+    ],
+    "team": "Todtmoos",
+    "ask": "Würdest du gerne mal den höchsten Baum von Baden-Württemberg aus der Nähe betrachten?",
+    "quiz": [
+     {
+      "q": "In welchem Ort steht die höchste Tanne Baden-Württembergs?",
+      "o": [
+       "Todtmoos",
+       "Stuttgart",
+       "Karlsruhe"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was zeichnet den Rekordbaum in Todtmoos besonders aus?",
+      "o": [
+       "Er ist die höchste Tanne in Baden-Württemberg",
+       "Er hat bunte Blätter im Winter",
+       "Er wächst in einem Gewächshaus"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'tree'?",
+      "o": [
+       "Flower",
+       "Tree",
+       "Grass"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn eine normale Tanne 25 Meter hoch ist und der Rekordbaum 60 Meter misst, wie viel Meter ist die XXL-Tanne höher?",
+      "o": [
+       "35 Meter",
+       "25 Meter",
+       "40 Meter"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "der-riese-von-todtmoos-schwarzwald-stellt-neuen-baum-rekord-",
+    "image": null
+   }
+  ],
+  "games": [],
+  "satire": [
+   {
+    "id": "neue-xg-tabelle-bundesliga-verein-beantragt-meistertitel-fur",
+    "kind": "satire",
+    "kicker": "SATIRE",
+    "label": "Satire: alles erfunden",
+    "title": "Neue 'xG-Tabelle': Bundesliga-Verein beantragt Meistertitel für hypothetische Tore",
+    "teaser": "Weil die Statistik so schön aussieht, fordert ein Klub die Meisterschaft für vergebene Chancen.",
+    "body": [
+     {
+      "p": "Nachdem Datenanalysten berechnet haben, dass der Verein in der sogenannten \"Expected Goals\"-Tabelle deutlich besser dasteht als in der echten Bundesliga, fordert die Vereinsführung nun handfeste Konsequenzen. In einem offiziellen Antrag verlangt der Klub, dass die Meisterschale ab sofort an jenes Team verliehen wird, das die statistisch schönsten Chancen herausgespielt hat – völlig unabhängig vom eigentlichen Endstand."
+     },
+     {
+      "p": "„Es ist schlicht ungerecht, dass echte Tore mehr zählen als die mathematische Wahrscheinlichkeit eines Treffers“, erklärte ein Sprecher der Daten-Abteilung auf einer eilig einberufenen Pressekonferenz. „Unsere Stürmer haben dieses Jahr aus zwei Metern Entfernung fünfmal den Pfosten getroffen. Theoretisch waren das fünf sichere Tore. Dass der Ball am Ende ins Seitenaus flog, ist reine Glückssache und sollte sportlich nicht bestraft werden.“"
+     },
+     {
+      "p": "Um die neue Denkweise zu unterstreichen, hat der Klub die Trophäenvitrine in der Geschäftsstelle bereits umgestaltet. Neben den echten Pokalen steht nun eine gläserne Urkunde für den „Gefühlten Sieg gegen den Tabellenführer“. Auch das Fan-Radio passt sich an: Statt Zwischenständen werden in der zweiten Halbzeit nur noch die hochgerechneten Chancen-Wahrscheinlichkeiten in Prozent durchgegeben."
+     },
+     {
+      "p": "Einzig die Fans zeigen sich noch skeptisch. Auf dem Trainingsgelände hängten Anhänger ein Transparent auf mit der Aufschrift: „Wir wollen Tore sehen, keine Formeln!“ Die Vereinsführung wiegelte jedoch ab: In der Expectation-Tabelle der Fan-Zufriedenheit liege man mit diesem Entschluss bereits auf einem hervorragenden dritten Platz."
+     },
+     {
+      "h": "Was ist wirklich dran?"
+     },
+     {
+      "p": "Die 'xG-Tabelle' (Expected Goals) berechnet im Fußball, wie viele Tore eine Mannschaft basierend auf der Qualität ihrer Torchancen statistisch hätte erzielen müssen. Verfehlt ein Stürmer beispielsweise freistehend aus drei Metern das Tor, fließt die hohe Chance trotzdem positiv in die xG-Statistik ein. Medien nutzen diese Daten regelmäßig für Analysen, um zu zeigen, welche Klubs Pech oder Glück im Abschluss hatten."
+     }
+    ],
+    "minutes": 2,
+    "words": 275,
+    "sources": [
+     "kicker"
+    ],
+    "team": null,
+    "target": "Vereinsführungen und Daten-Analysten",
+    "image": null,
+    "ask": "Woran hast du gemerkt, dass das erfunden ist?",
+    "quiz": [
+     {
+      "q": "Woran erkennst du, dass diese Meldung Satire ist?",
+      "o": [
+       "Vereine bekommen Pokale nur für echte Punkte und Tore, nicht für statistische Berechnungen.",
+       "Im Profifußball werden überhaupt keine Daten oder Statistiken erhoben.",
+       "Pfostenschüsse zählen im echten Fußball automatisch als halbes Tor."
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was beschreibt der Begriff 'Expected Goals' (xG) im echten Fußball?",
+      "o": [
+       "Die statistische Wahrscheinlichkeit, mit der aus einer Chance ein Tor entsteht.",
+       "Die Anzahl der Tore, die sich der Trainer vor der Saison gewünscht hat.",
+       "Die Gesamtzahl der Eckbälle in einem Bundesliga-Spiel."
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ]
+ }
+}
