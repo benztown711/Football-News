@@ -1,0 +1,1835 @@
+{
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-28T23:41:32.381Z",
+ "name": "Matchday",
+ "glossary": {
+  "Rückendeckung": {
+   "en": "backing",
+   "ex": [
+    "...the manager receives full backing from the board...",
+    "...solid backing despite a difficult run of results..."
+   ]
+  },
+  "Positionsspiel": {
+   "en": "positional play",
+   "ex": [
+    "...their positional play creates passing lanes across the pitch...",
+    "...flawless positional play dismantles the opposing block..."
+   ]
+  },
+  "Chancenerarbeitung": {
+   "en": "chance creation",
+   "ex": [
+    "...struggling with chance creation in the final third...",
+    "...clinical chance creation makes the difference tonight..."
+   ]
+  },
+  "Gegenpressing": {
+   "en": "counterpressing",
+   "ex": [
+    "...aggressive counterpressing forces an immediate turnover...",
+    "...caught off balance when their counterpressing failed..."
+   ]
+  },
+  "Restabsicherung": {
+   "en": "rest defense",
+   "ex": [
+    "...solid rest defense prevents the counterattack...",
+    "...poor rest defense leaves the backline exposed..."
+   ]
+  },
+  "Halbraum": {
+   "en": "half-space",
+   "ex": [
+    "...attacking aggressively through the right half-space...",
+    "...finding pocket space in the left half-space..."
+   ]
+  },
+  "Doppelsechs": {
+   "en": "double pivot",
+   "ex": [
+    "...anchoring the midfield in a sturdy double pivot...",
+    "...the double pivot shields the back line effectively..."
+   ]
+  },
+  "Umschaltmomente": {
+   "en": "transition moments",
+   "ex": [
+    "...dangerous in transition moments after regaining possession...",
+    "...punished instantly during quick transition moments..."
+   ]
+  },
+  "Standardsituation": {
+   "en": "set piece",
+   "ex": [
+    "...defending another dangerous set piece into the box...",
+    "...a decisive goal right from a set piece..."
+   ]
+  },
+  "Außenverteidiger": {
+   "en": "fullback",
+   "ex": [
+    "...the fullback pushes high up the pitch...",
+    "...great recovery run by the fullback..."
+   ]
+  },
+  "Schienenspieler": {
+   "en": "wing back",
+   "ex": [
+    "...the wing back covers the entire flank...",
+    "...dangerous service from the wing back..."
+   ]
+  },
+  "Doppelpass": {
+   "en": "one-two",
+   "ex": [
+    "...a slick one-two cuts through the defense...",
+    "...he tries the one-two on the edge of the box..."
+   ]
+  },
+  "Flanke": {
+   "en": "cross",
+   "ex": [
+    "...whips in a dangerous cross...",
+    "...the cross finds the target at the far post..."
+   ]
+  },
+  "Flügelzange": {
+   "en": "wing pairing",
+   "ex": [
+    "...this dynamic wing pairing causes real trouble...",
+    "...heavy pressure from both sides by the wing pairing..."
+   ]
+  },
+  "Umschaltmoment": {
+   "en": "transition phase",
+   "ex": [
+    "...deadly in the attacking transition phase...",
+    "...caught out during the transition phase..."
+   ]
+  },
+  "Bundestrainer": {
+   "en": "national team manager",
+   "ex": [
+    "...the national team manager watches closely from the bench...",
+    "...bold tactical changes by the national team manager..."
+   ]
+  },
+  "Zweikampfführung": {
+   "en": "tackling",
+   "ex": [
+    "...robust tackling wins back possession cleanly...",
+    "...aggressive tackling in the midfield third..."
+   ]
+  },
+  "Halbfeld": {
+   "en": "half-space",
+   "ex": [
+    "...operating smoothly in the dangerous half-space...",
+    "...he curls a wicked ball from the half-space..."
+   ]
+  },
+  "Staffelung": {
+   "en": "staggering",
+   "ex": [
+    "...flawless defensive staggering denies any opening...",
+    "...poor staggering leaves gaps between the lines..."
+   ]
+  },
+  "Restverteidigung": {
+   "en": "rest defense",
+   "ex": [
+    "...solid rest defense prevents the counterattack...",
+    "...the center backs maintain a disciplined rest defense..."
+   ]
+  },
+  "Viertelfinale": {
+   "en": "quarterfinal",
+   "ex": [
+    "...a massive clash in the quarterfinal...",
+    "...they punch their ticket to the quarterfinal..."
+   ]
+  },
+  "Länderspiel": {
+   "en": "international match",
+   "ex": [
+    "...earning his fiftieth cap in this international match...",
+    "...high stakes in this competitive international match..."
+   ]
+  },
+  "Remis": {
+   "en": "draw",
+   "ex": [
+    "...it ends in a hard-fought draw...",
+    "...settling for a frustrating draw..."
+   ]
+  },
+  "Spannstoß": {
+   "en": "instep shot",
+   "ex": [
+    "...unleashes a vicious instep shot...",
+    "...pure power behind that instep shot..."
+   ]
+  },
+  "Tiefenlauf": {
+   "en": "deep run",
+   "ex": [
+    "...spotted the clever deep run...",
+    "...a deep run behind the backline breaks the press..."
+   ]
+  },
+  "Strafraum": {
+   "en": "penalty area",
+   "ex": [
+    "...danger looms inside the penalty area...",
+    "...chaos breaks out in the crowded penalty area..."
+   ]
+  },
+  "Abschluss": {
+   "en": "strike on goal",
+   "ex": [
+    "...a thunderous strike on goal...",
+    "...the keeper blocks the low strike on goal..."
+   ]
+  },
+  "Abseits": {
+   "en": "offside",
+   "ex": [
+    "...the flag goes up for offside...",
+    "...narrowly caught in an offside position..."
+   ]
+  },
+  "Titelrennen": {
+   "en": "title race",
+   "ex": [
+    "...another massive twist in the title race...",
+    "...tightening their grip on the title race..."
+   ]
+  },
+  "Spielgestalter": {
+   "en": "playmaker",
+   "ex": [
+    "...the playmaker finds a pocket of space...",
+    "...orchestrated brilliantly by their playmaker..."
+   ]
+  },
+  "Umschaltspiel": {
+   "en": "transition play",
+   "ex": [
+    "...lightning quick transition play...",
+    "...devastating on the transition play..."
+   ]
+  },
+  "Pressingresistenz": {
+   "en": "press resistance",
+   "ex": [
+    "...showing incredible press resistance in midfield...",
+    "...that press resistance relieves the pressure..."
+   ]
+  },
+  "Zwischenlinienraum": {
+   "en": "space between the lines",
+   "ex": [
+    "...exploiting the space between the lines...",
+    "...drifting cleverly into the space between the lines..."
+   ]
+  },
+  "Kompaktheit": {
+   "en": "compactness",
+   "ex": [
+    "...disciplined defensive compactness...",
+    "...breaking down that rigid compactness..."
+   ]
+  },
+  "Pressing": {
+   "en": "pressing",
+   "ex": [
+    "...high pressing forces a turnover...",
+    "...caught off guard by that relentless pressing..."
+   ]
+  },
+  "Passweg": {
+   "en": "passing lane",
+   "ex": [
+    "...cutting off the passing lane...",
+    "...sliding into the open passing lane..."
+   ]
+  },
+  "Tiefenstaffelung": {
+   "en": "depth in defense",
+   "ex": [
+    "...maintaining proper depth in defense...",
+    "...caught flat without sufficient depth in defense..."
+   ]
+  },
+  "Doppeln": {
+   "en": "double-teaming",
+   "ex": [
+    "...double-teaming the winger out wide...",
+    "...effective double-teaming on the flank..."
+   ]
+  },
+  "Eins-gegen-Eins": {
+   "en": "one-on-one",
+   "ex": [
+    "...taking on his man in a one-on-one...",
+    "...dominant in that decisive one-on-one duel..."
+   ]
+  },
+  "Passspiel": {
+   "en": "passing game",
+   "ex": [
+    "...crisp and fluid passing game...",
+    "...tearing them apart with rapid passing game..."
+   ]
+  },
+  "Abwehrkette": {
+   "en": "back line",
+   "ex": [
+    "...stepping up to catch them offside...",
+    "...piercing right through the back line..."
+   ]
+  },
+  "Revier": {
+   "en": "pitch area",
+   "ex": [
+    "...he is controlling his entire territory on the pitch...",
+    "...dominating the middle of the field..."
+   ]
+  },
+  "Defensivreihe": {
+   "en": "defensive line",
+   "ex": [
+    "...the defensive line holds strong once again...",
+    "...stepping up together to catch him offside..."
+   ]
+  },
+  "Topform": {
+   "en": "peak condition",
+   "ex": [
+    "...he is in peak condition tonight...",
+    "...showing incredible match fitness..."
+   ]
+  },
+  "Teamwork": {
+   "en": "teamwork",
+   "ex": [
+    "...outstanding teamwork leads directly to the goal...",
+    "...they play together so smoothly..."
+   ]
+  },
+  "Höhepunkt": {
+   "en": "highlight",
+   "ex": [
+    "...what a highlight reel play...",
+    "...the absolute climax of this match..."
+   ]
+  },
+  "Spitzenreiter": {
+   "en": "league leaders",
+   "ex": [
+    "...the league leaders expand their lead...",
+    "...staying right at the top of the table..."
+   ]
+  },
+  "Messlatte": {
+   "en": "benchmark",
+   "ex": [
+    "...setting the benchmark for the whole league...",
+    "...raising the bar with that strike..."
+   ]
+  },
+  "Rekord": {
+   "en": "record",
+   "ex": [
+    "...that breaks the all-time scoring record...",
+    "...setting a brand new record today..."
+   ]
+  },
+  "Strategie": {
+   "en": "game plan",
+   "ex": [
+    "...sticking to the manager's game plan...",
+    "...a brilliant tactical strategy..."
+   ]
+  },
+  "Präzision": {
+   "en": "precision",
+   "ex": [
+    "...placed with absolute precision into the top corner...",
+    "...incredible accuracy on that pass..."
+   ]
+  },
+  "Offensive": {
+   "en": "attack",
+   "ex": [
+    "...pushing forward in a relentless attack...",
+    "...the offensive line creates another chance..."
+   ]
+  },
+  "Zukunft": {
+   "en": "future prospect",
+   "ex": [
+    "...he is a bright prospect for the future...",
+    "...building for the future of the club..."
+   ]
+  },
+  "Battle Royale": {
+   "en": "battle royale",
+   "ex": [
+    "...last player standing in this battle royale...",
+    "...the storm circle is shrinking fast..."
+   ]
+  },
+  "Matchmaking": {
+   "en": "matchmaking",
+   "ex": [
+    "...finding a lobby with skill-based matchmaking...",
+    "...queued up for the next rank..."
+   ]
+  },
+  "Cooldown": {
+   "en": "cooldown",
+   "ex": [
+    "...his ability is still on cooldown...",
+    "...waiting for the item to reset..."
+   ]
+  },
+  "Server": {
+   "en": "server",
+   "ex": [
+    "...the server connection is rock solid...",
+    "...maintenance is starting shortly..."
+   ]
+  },
+  "Live-Event": {
+   "en": "live event",
+   "ex": [
+    "...millions of players tuning in for the live event...",
+    "...the map is changing right now..."
+   ]
+  },
+  "Skin": {
+   "en": "skin",
+   "ex": [
+    "...showing off that rare outfit skin...",
+    "...unlocked through the seasonal battle pass..."
+   ]
+  },
+  "Crafting": {
+   "en": "crafting",
+   "ex": [
+    "...combining items on the crafting table...",
+    "...crafting a brand new set of armor..."
+   ]
+  },
+  "Hitbox": {
+   "en": "hitbox",
+   "ex": [
+    "...the attack missed the target's hitbox...",
+    "...precise alignment on the block grid..."
+   ]
+  },
+  "Spawn": {
+   "en": "spawn",
+   "ex": [
+    "...monsters spawn in the dark areas...",
+    "...setting the respawn point at the bed..."
+   ]
+  },
+  "Redstone": {
+   "en": "redstone",
+   "ex": [
+    "...powering the circuit with redstone dust...",
+    "...a complex automated contraption..."
+   ]
+  },
+  "Textur": {
+   "en": "texture",
+   "ex": [
+    "...custom textures make the world pop...",
+    "...checking out the high-res block design..."
+   ]
+  },
+  "Mob": {
+   "en": "mob",
+   "ex": [
+    "...hostile mobs approaching from the shadows...",
+    "...clearing out the dungeon monsters..."
+   ]
+  },
+  "Rotation": {
+   "en": "rotation",
+   "ex": [
+    "...making a smart rotation into the safe zone...",
+    "...the squad is moving across the valley..."
+   ]
+  },
+  "Inventar": {
+   "en": "inventory",
+   "ex": [
+    "...managing shield potions in the inventory...",
+    "...full inventory slots leave no room for ammo..."
+   ]
+  },
+  "Loot": {
+   "en": "loot",
+   "ex": [
+    "...snatching legendary loot from the chest...",
+    "...upgrading weapons at the upgrade bench..."
+   ]
+  },
+  "Playmaker": {
+   "en": "playmaker",
+   "ex": [
+    "...acting as the team playmaker...",
+    "...setting up great opportunities for teammates..."
+   ]
+  },
+  "Zweikampf": {
+   "en": "duel",
+   "ex": [
+    "...winning the one-on-one duel...",
+    "...a tense engagement in close quarters..."
+   ]
+  },
+  "Hotspot": {
+   "en": "hotspot",
+   "ex": [
+    "...dropping right into a dangerous hotspot...",
+    "...multiple squads landing at the same location..."
+   ]
+  },
+  "Schlaf": {
+   "en": "sleep",
+   "ex": [
+    "Sleep is essential for recovery.",
+    "Athletes need enough sleep."
+   ]
+  },
+  "Halbhirnschlaf": {
+   "en": "unihemispheric sleep",
+   "ex": [
+    "Dolphins use unihemispheric sleep in water.",
+    "Unihemispheric sleep helps birds stay safe."
+   ]
+  },
+  "Sehne": {
+   "en": "tendon",
+   "ex": [
+    "The tendon connects muscle to bone.",
+    "A strong tendon prevents injuries."
+   ]
+  },
+  "Fingerabdruck": {
+   "en": "fingerprint",
+   "ex": [
+    "The police found a clear fingerprint.",
+    "Every fingerprint is unique."
+   ]
+  },
+  "Daumenabdruck": {
+   "en": "thumbprint",
+   "ex": [
+    "He left a thumbprint on the glass.",
+    "The scanner checks the thumbprint."
+   ]
+  },
+  "Datenbank": {
+   "en": "database",
+   "ex": [
+    "The database holds millions of files.",
+    "Investigators search the database quickly."
+   ]
+  },
+  "Klub": {
+   "en": "club",
+   "ex": [
+    "The club has many passionate fans.",
+    "He joined the club at a young age."
+   ]
+  },
+  "Rekordmeister": {
+   "en": "record champion",
+   "ex": [
+    "The record champion won the match.",
+    "They celebrated another trophy."
+   ]
+  },
+  "Doppelerfolg": {
+   "en": "double success",
+   "ex": [
+    "Winning both leagues was a double success.",
+    "The team celebrated their double success."
+   ]
+  },
+  "Traditionsverein": {
+   "en": "traditional club",
+   "ex": [
+    "It is a traditional club with great history.",
+    "Fans stand behind their traditional club."
+   ]
+  },
+  "Meisterschaft": {
+   "en": "championship",
+   "ex": [
+    "The team won the championship.",
+    "They worked hard for the championship."
+   ]
+  },
+  "Jugendmannschaft": {
+   "en": "youth team",
+   "ex": [
+    "He plays in the youth team.",
+    "The youth team won the trophy."
+   ]
+  }
+ },
+ "sections": {
+  "top": {
+   "kicker": "VfB Stuttgart",
+   "title": "Volles Vertrauen trotz Platz 13: Warum der VfB mit Sebastian Hoeneß verlängern will",
+   "teaser": "Mit nur 17 Punkten aus 14 Partien überwintert der VfB Stuttgart im unteren Tabellendrittel. Vorstandsboss Alexander Wehrle stärkt Trainer Sebastian Hoeneß dennoch demonstrativ den Rücken und kündigt Vertragsgespräche an.",
+   "body": [
+    {
+     "h": "Ernüchternde Zahlen vor der Winterpause"
+    },
+    {
+     "p": "Der Jahreswechsel bringt beim VfB Stuttgart eine ungewohnte und unbequeme Realität mit sich. Standen die Schwaben in der jüngeren Vergangenheit für mitreißenden Angriffsfußball und Höhenflüge Richtung Champions League, liest sich die sportliche Zwischenbilanz des Kalenderjahres 2026 ernüchternd: Lediglich 17 Punkte sammelte die Mannschaft aus den ersten 14 Bundesliga-Spielen. Das bedeutet Rang 13 – viel zu wenig für die gewachsenen Ansprüche am Wasen. In der Vorsaison noch das Überraschungsteam der Liga, steckt der Vizemeister nun in einer zähen Phase des Umbruchs fest. Viele enge Duelle kippten nicht mehr zugunsten der Stuttgarter, und die Balance zwischen offensiver Spielfreude und defensiver Stabilität ging über weite Strecken verloren."
+    },
+    {
+     "h": "Wehrles Bekenntnis zum Chefcoach"
+    },
+    {
+     "p": "In der Bundesliga führt ein solcher Absturz auf Rang 13 nicht selten zu nervösen Mechanismen und hitzigen Debatten auf der Führungsebene. Beim VfB Stuttgart wählt man jedoch ganz bewusst den entgegengesetzten Weg. Alexander Wehrle, Vorstandsvorsitzender der Stuttgarter, sendete kurz vor dem Jahreswechsel ein unmissverständliches Signal der Geschlossenheit an das gesamte Umfeld: Hoeneß sei für ihn weiterhin „einer der besten Trainer der Bundesliga“. Wehrle beließ es nicht nur bei lobenden Worten, sondern kündigte zugleich konkrete Vertragsgespräche an, um die Zusammenarbeit mit dem Chefcoach langfristig auszubauen. Diese bedingungslose [[Rückendeckung]] soll Ruhe in den Verein bringen und dem Trainerteam ermöglichen, die taktischen Schwachstellen im Januar ohne störende Nebengeräusche anzugehen."
+    },
+    {
+     "h": "Taktische Baustellen: Vom Ballbesitz zur Konteranfälligkeit"
+    },
+    {
+     "p": "Dass die Stuttgarter spielerisch nicht komplett eingebrochen sind, zeigt ein Blick auf die Spielanlage. Hoeneß lässt unverändert ein anspruchsvolles [[Positionsspiel]] praktizieren, bei dem das Team den Gegner tief in dessen Hälfte einschnüren will. Doch genau hier lag in den ersten 14 Ligaspielen das Problem: Während die Mannschaft weiterhin viel Ballbesitz verzeichnete, fehlte es im letzten Angriffsdrittel oft an der nötigen Durchschlagskraft und Konsequenz bei der [[Chancenerarbeitung]]. Noch gravierender wirkten sich die Ballverluste aus. Wenn das gegnerische Team den Ball eroberte, griff das Stuttgarter [[Gegenpressing]] seltener mit der gewohnten Intensität. Die notwendige [[Restabsicherung]] durch die Innenverteidiger und die defensiven Mittelfeldspieler stand nicht kompakt genug, sodass Konkurrenten mit simplen langen Pässen in den freien [[Halbraum]] vorstießen und zu gefährlichen Abschlüssen kamen."
+    },
+    {
+     "h": "Stiller als Taktgeber im Zentrum"
+    },
+    {
+     "p": "Ein zentraler Baustein in diesem System bleibt Angelo Stiller. Als Taktgeber auf der [[Doppelsechs]] verteilt der deutsche Nationalspieler die Bälle, diktiert das Tempo und löst Pressingsituationen mit hoher technischer Präzision auf. Doch auch an Stiller ging die fordernde Hinrunde nicht spurlos vorbei. Neben dem Rasen sorgte er zuletzt mit einer Trennung von seinem bisherigen Berater und dem Wechsel zu einer neuen Agentur für Schlagzeilen. Für Trainer Hoeneß wird es in den kommenden Wochen entscheidend sein, Stiller wieder als unumstrittenen Ruhepol im Mittelfeld zu stabilisieren. Nur wenn der Spielaufbau aus dem Zentrum heraus fehlerfrei funktioniert, können die schnellen Außenstürmer effektiv eingesetzt werden und gefährliche [[Umschaltmomente]] der gegnerischen Mannschaft verhindert werden."
+    },
+    {
+     "h": "Heißer Start ins neue Kalenderjahr"
+    },
+    {
+     "p": "Viel Vorbereitungszeit bleibt dem VfB allerdings nicht. Anders als in früheren Jahren verzichten fast alle Bundesligisten im Winter auf aufwendige Auslandsreisen; die Schwaben bereiten sich auf dem heimischen Klubgelände auf den Wiederbeginn vor. Dort gilt es, vor allem die Anfälligkeit bei gegnerischen Kontern und bei eigener Defensivarbeit nach einer gegnerischen [[Standardsituation]] abzustellen. Der Terminkalender im Januar und Februar hat es in sich: Neben dem Überlebenskampf und der Aufholjagd in der Bundesliga wartet auf internationalem Parkett unter anderem das prestigeträchtige Champions-League-Duell gegen den FC Brügge. Für Sebastian Hoeneß und seinen Kader bietet das dichte Programm die Chance auf die schnelle Trendwende. Das Vertrauen der Führungsetage ist da – nun müssen auf dem Rasen die nötigen Punkte folgen."
+    }
+   ],
+   "sources": [
+    "kicker",
+    "sportschau.de",
+    "SPORT1"
+   ],
+   "team": "VfB Stuttgart",
+   "ask": "Glaubst du, dass es richtig ist, in einer sportlichen Krise den Vertrag des Trainers vorzeitig zu verlängern?",
+   "quiz": [
+    {
+     "q": "Auf welchem Tabellenplatz überwintert der VfB Stuttgart nach 14 Spielen?",
+     "o": [
+      "Platz 8",
+      "Platz 13",
+      "Platz 16"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Was kündigte VfB-Vorstandsboss Alexander Wehrle bezüglich Sebastian Hoeneß an?",
+     "o": [
+      "Vertragsgespräche zur langfristigen Verlängerung",
+      "Ein Ultimatum von drei Spielen",
+      "Die Freistellung zum Jahresende"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the English term for the head coach of a soccer team?",
+     "o": [
+      "Referee",
+      "Goalkeeper",
+      "Head coach"
+     ],
+     "a": 2,
+     "tag": "English"
+    },
+    {
+     "q": "Der VfB holte in 14 Spielen 17 Punkte. Bei 14 Siegen wären maximal 42 Punkte möglich gewesen. Wie viele Punkte fehlen Stuttgart zur Maximalausbeute?",
+     "o": [
+      "21 Punkte",
+      "25 Punkte",
+      "27 Punkte"
+     ],
+     "a": 1,
+     "tag": "Rechnen"
+    }
+   ],
+   "kind": "football",
+   "id": "volles-vertrauen-trotz-platz-13-warum-der-vfb-mit-sebastian-",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sebastian_hoeness.jpg",
+    "author": "Jeollo von VfB-exklusiv.de",
+    "license": "CC BY 4.0",
+    "file": "Sebastian_hoeness.jpg",
+    "descUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_hoeness.jpg",
+    "portrait": true,
+    "subject": "Sebastian Hoeneß"
+   }
+  },
+  "news": [
+   {
+    "kicker": "FC Bayern München",
+    "title": "Der 50-Millionen-Allrounder: Wie Nathaniel Brown die Bayern-Statik verändert",
+    "teaser": "Im Sommer überwies der FC Bayern rund 50 Millionen Euro für Nathaniel Brown nach Frankfurt. Trotz taktischer Positionswechsel und kleiner Schwankungen ist der Defensivspezialist zur festen Säule gereift.",
+    "body": [
+     {
+      "h": "Flexibilität als Trumpfkarte an der Isar"
+     },
+     {
+      "p": "Als der FC Bayern München im Sommer rund 50 Millionen Euro an Eintracht Frankfurt überwies, rieben sich viele Beobachter verwundert die Augen. Eine derart hohe Summe für einen Profi, der vor wenigen Jahren noch in der zweiten Liga auflief? Doch nach den ersten Monaten der Saison 2026/27 erweist sich der Transfer als strategischer Schachzug. Nathaniel Brown agiert beim Rekordmeister keineswegs nur als klassischer [[Außenverteidiger]], sondern füllt gleich mehrere Rollen mit erstaunlicher Reife aus."
+     },
+     {
+      "p": "Weil die Münchner in der Hinrunde immer wieder Ausfälle auf den Außenbahnen kompensieren mussten, stellte Trainer Vincent Kompany den Neuzugang flexibel auf. Brown fand sich häufiger auf der ungeliebten rechten Abwehrseite oder hoch vorgeschoben als offensiver [[Schienenspieler]] wieder, statt wie gewohnt die linke Flanke zu beackern. Seine größte Stärke liegt dabei im defensiven Einrücken: Statt stur an der Seitenlinie zu kleben, unterstützt er im modernen [[Positionsspiel]] das Zentrum und sichert gegen gegnerische Konter ab."
+     },
+     {
+      "h": "Starke Scorerpunkte und offensive Wucht"
+     },
+     {
+      "p": "Dass Brown nicht nur verteidigen kann, belegen seine Offensivdaten. Mit präzisem Timing schaltet sich der 23-Jährige immer wieder in den Angriff ein. Wenn die gegnerische Abwehrkette tief steht, sucht er den schnellen [[Doppelpass]] am Strafraumeck oder schlägt scharfe [[Flanke|Flanken]] mit Schnitt zum Tor. Brown erzielte bereits wichtige Treffer selbst und glänzte als zuverlässiger Vorbereiter. Zusammen mit schnellen Flügelstürmern bildet er immer wieder eine variable [[Flügelzange]], die extrem schwer auszurechnen ist."
+     },
+     {
+      "p": "Besonders beeindruckend ist seine Handlungsschnelligkeit im aggressiven [[Gegenpressing]]: Verliert der FC Bayern den Ball in der gegnerischen Hälfte, setzt Brown sofort nach und verhindert so den direkten gegnerischen [[Umschaltmoment]]. Seine enorme Grundschnelligkeit erlaubt es der gesamten Mannschaft, fünf bis zehn Meter höher zu verteidigen."
+     },
+     {
+      "h": "Der kleine Makel im Stellungsspiel"
+     },
+     {
+      "p": "Trotz dieser rasanten Entwicklung blieb ein kleines Zwischentief nicht aus. Der kicker attestiert dem Jungstar zwar Top-Noten in puncto Einsatz und Torgefahr, moniert jedoch einen kleinen Makel: Wenn der Gegner mit schnellen Diagonalbällen die Seite wechselt, gerät Browns Orientierung im Rücken bisweilen ins Wanken. Gelegentliche Unkonzentriertheiten beim Verteidigen des langen Pfostens führten in der Hinrunde zu vermeidbaren Großchancen."
+     },
+     {
+      "p": "Dennoch überwiegt an der Säbener Straße die Zufriedenheit. Mit 50 Millionen Euro Ablöse war das Risiko beträchtlich, doch Brown zahlt das Vertrauen mit taktischer Disziplin zurück. Wenn er in der Rückrunde noch an seiner defensiven Balance feilt, ist er aus der bayerischen Startelf kaum mehr wegzudenken."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Sollte ein Außenverteidiger lieber stur defensiv absichern oder sich wie Brown ständig ins Angriffsspiel einschalten?",
+    "quiz": [
+     {
+      "q": "Wie viel Ablöse zahlte der FC Bayern laut kicker im Sommer für Nathaniel Brown?",
+      "o": [
+       "Rund 25 Millionen Euro",
+       "Rund 50 Millionen Euro",
+       "Rund 75 Millionen Euro"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welchen Makel offenbart Brown laut sportlicher Analyse gelegentlich?",
+      "o": [
+       "Schwächen beim Umschalten nach Ballverlust",
+       "Mangelnde Ausdauer im zweiten Durchgang",
+       "Orientierungsprobleme im Rücken bei weiten Seitenwechseln"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which position did Brown often play before moving to Munich?",
+      "o": [
+       "Left back",
+       "Goalkeeper",
+       "Striker"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn die Bayern für Brown 50 Millionen Euro zahlten und Eintracht Frankfurt 10 Prozent davon an einen Ausbildungsverein weiterleiten müsste: Wie viel Euro wären das?",
+      "o": [
+       "5 Millionen Euro",
+       "1 Million Euro",
+       "10 Millionen Euro"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "der-50-millionen-allrounder-wie-nathaniel-brown-die-bayern-s",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Nathaniel_Brown_Ecuador_v_Germany_25_June_2026-160.jpg/960px-Nathaniel_Brown_Ecuador_v_Germany_25_June_2026-160.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Nathaniel_Brown_Ecuador_v_Germany_25_June_2026-160.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Nathaniel_Brown_Ecuador_v_Germany_25_June_2026-160.jpg",
+     "portrait": true,
+     "subject": "Nathaniel Brown (Fußballspieler)"
+    }
+   },
+   {
+    "kicker": "DFB-Team",
+    "title": "Klopps erstes DFB-Resümee: Warum Deutschland kein Traumlos mehr ist",
+    "teaser": "Kurz vor dem Jahreswechsel blickt Bundestrainer Jürgen Klopp auf seine ersten Monate im Amt zurück. Vor dem Nations-League-Kracher gegen Belgien lobt er Jamal Musiala und formt ein neues Selbstverständnis.",
+    "body": [
+     {
+      "h": "Der Neustart nach den schwierigen Monaten"
+     },
+     {
+      "p": "Ein halbes Jahr nach der Weltmeisterschaft 2026 weht ein spürbar anderer Wind beim Deutschen Fußball-Bund. Jürgen Klopp, inzwischen 59 Jahre alt, zog zum Jahresende 2026 ein erstes ausführliches Fazit seiner Amtszeit als [[Bundestrainer]]. Seine Botschaft an die europäische Konkurrenz ist unmissverständlich: Deutschland ist fußballerisch wieder ein extrem unangenehmer Gegner geworden. 'Wir sind jetzt schon kein Traumlos mehr', betonte der frühere Erfolgscoach des FC Liverpool."
+     },
+     {
+      "p": "Klopp übernahm das DFB-Team nach einer ernüchternden Endrunde und setzte sofort den Hebel bei der mannschaftlichen Geschlossenheit an. Statt komplizierter taktischer Schablonen verlangt er kompromissloses [[Gegenpressing]], schnelle vertikale Zuspiele und eine deutlich giftigere [[Zweikampfführung]]. Die Spieler wirken befreit, das Tempo im Ballbesitz ist messbar gestiegen."
+     },
+     {
+      "h": "Der Schlüsselspieler: Musiala blüht auf"
+     },
+     {
+      "p": "Im Mittelpunkt der Wiederbelebung steht Ausnahmetalent Jamal Musiala. Während in den Medien monatelang debattiert wurde, auf welcher Position der Bayern-Star am effektivsten eingesetzt werden soll, stärkte Klopp ihm konsequent den Rücken. Der Bundestrainer erklärte, warum Musiala derzeit 'sehr positiv drauf' ist: Man gebe ihm schlicht die spielerische Freiheit, im offensiven [[Halbfeld]] ins Dribbling zu gehen, ohne ihn mit taktischen Zwängen zu überfrachten."
+     },
+     {
+      "p": "Damit Musiala seine Stärken ausspielen kann, hat Klopp die defensive [[Staffelung]] dahinter stabilisiert. Zwei tief stehende Sechser sorgen für die nötige Absicherung, während die Außenverteidiger als verlässliche Anspielstationen dienen. Diese klare [[Restverteidigung]] gibt den Kreativspielern den nötigen Mut für riskante Schnittstellenpässe."
+     },
+     {
+      "h": "Viertelfinal-Showdown im Westfalenstadion"
+     },
+     {
+      "p": "Die erste echte Reifeprüfung des neuen Klopp-Jahres wartet am 28. März 2027. Im [[Viertelfinale]] der UEFA Nations League trifft die DFB-Auswahl auf Belgien. Das Rückspiel wird im Dortmunder Westfalenstadion ausgetragen – für Klopp eine emotionale Rückkehr an jenen Ort, an dem er einst Meisterschaften und Pokalsiege feierte."
+     },
+     {
+      "p": "Das Duell mit den 'Roten Teufeln' ist richtungsweisend: Ein Einzug ins Final-Four-Turnier würde das wiedergewonnene Selbstvertrauen zementieren. Zudem entscheidet das Abschneiden gegen Belgien darüber, wie der finale Spielplan für die anstehende Qualifikation zur Europameisterschaft 2028 aussehen wird. Klopp will jedes einzelne [[Länderspiel]] nutzen, um den Siegergeist früherer Tage dauerhaft zurückzuholen."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "n-tv.de",
+     "General-Anzeiger Bonn"
+    ],
+    "team": "Deutschland",
+    "ask": "Glaubt ihr, dass Jürgen Klopp die Nationalelf wieder zu einem echten Titelkandidaten für die EM 2028 machen kann?",
+    "quiz": [
+     {
+      "q": "Wie lautet Jürgen Klopps prägnante Aussage über die aktuelle Stellung des DFB-Teams?",
+      "o": [
+       "Wir sind wieder die beste Mannschaft der Welt",
+       "Wir sind jetzt schon kein Traumlos mehr",
+       "Wir müssen noch einmal ganz von vorne anfangen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Gegen welches Land bestreitet Deutschland am 28. März in Dortmund das Nations-League-Viertelfinale?",
+      "o": [
+       "Frankreich",
+       "Niederlande",
+       "Belgien"
+      ],
+      "a": 2
+     },
+     {
+      "q": "How old is national coach Jürgen Klopp at the end of 2026?",
+      "o": [
+       "He is 59 years old",
+       "He is 49 years old",
+       "He is 65 years old"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Klopp feierte große Erfolge in Liverpool und Dortmund. Wenn das Nations-League-Spiel am 28. März stattfindet, wie viele Tage vergehen vom 29. Dezember bis zu diesem Datum (kein Schaltjahr)?",
+      "o": [
+       "89 Tage",
+       "95 Tage",
+       "80 Tage"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "klopps-erstes-dfb-resumee-warum-deutschland-kein-traumlos-me",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/J%C3%BCrgen_Klopp%2C_Liverpool_vs._Chelsea%2C_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "author": "Mehdi Bolourian",
+     "license": "CC BY 4.0",
+     "file": "Jürgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "portrait": true,
+     "subject": "Jürgen Klopp"
+    }
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Jubiläumstor mit Frust: Havertz trifft, doch Arsenal lässt Federn",
+    "teaser": "Kai Havertz krönt seinen nächsten Meilenstein für die Gunners, doch der FC Arsenal stolpert im Londoner Derby bei Kellerkind Crystal Palace. Das 1:1 sorgt für heftige Diskussionen im englischen Titelrennen.",
+    "body": [
+     {
+      "h": "Derby-Dämpfer im Selhurst Park"
+     },
+     {
+      "p": "In der englischen Premier League geht es rund um die Weihnachtsfeiertage traditionell Schlag auf Schlag. Für den FC Arsenal endete das Londoner Stadtduell am 17. Spieltag bei Kellerkind Crystal Palace jedoch mit einer bitteren Enttäuschung. Die Mannschaft von Trainer Mikel Arteta kam trotz spielerischer Überlegenheit nicht über ein 1:1-[[Remis]] hinaus und verpasste damit den erhofften Befreiungsschlag an der Tabellenspitze."
+     },
+     {
+      "p": "Dabei hatte der Nachmittag für die 'Gunners' nach Plan begonnen. Nationalstürmer Kai Havertz brachte Arsenal mit einem sehenswerten Jubiläumstreffer in Führung. Nach einer schnellen Passstafette durchs Mittelfeld lauerte der deutsche Angreifer am kurzen Pfosten und versenkte das Leder per platziertem [[Spannstoß]] unhaltbar im Netz. Für Havertz war es ein bedeutender persönlicher Meilenstein im Trikot des Traditionsklubs aus dem Norden Londons."
+     },
+     {
+      "h": "Hektik und Wut nach dem Führungstreffer"
+     },
+     {
+      "p": "Doch die Freude über das Tor währte nur kurz, denn die Szene sorgte für reichlich Zündstoff auf den Rängen. Die Palace-Akteure protestierten vehement: Vor dem Treffer soll es in der Entstehung zu einem umstrittenen Zweikampf an der Mittellinie gekommen sein. Der Schiedsrichter entschied jedoch nach kurzer Rücksprache auf Weiterspielen – sehr zum Unmut der heimischen Fans, die Arsenal fortan mit gellenden Pfiffen bedachten."
+     },
+     {
+      "p": "Die Hausherren zeigten eine leidenschaftliche Reaktion. Statt sich in die eigene Hälfte zurückzuziehen, störte Palace den Arsenal-Aufbau früh. Die sonst so dominante Schaltzentrale der Gunners verlor zunehmend die Kontrolle. Wenn Havertz im Sturmzentrum mit einem klugen [[Tiefenlauf]] in die Schnittstelle startete, fehlte diesmal die Präzision im letzten Pass. Crystal Palace lauerte auf Fehler und bestrafte eine Unaufmerksamkeit der Abwehr eiskalt mit dem Ausgleich."
+     },
+     {
+      "h": "Schlagabtausch im Titelrennen"
+     },
+     {
+      "p": "In der Schlussphase drängte Arsenal auf den Siegtreffer. Die Mannschaft verlagerte das Spielgeschehen komplett in den gegnerischen [[Strafraum]]. Doch die tapfer verteidigenden Gastgeber warfen sich in jeden [[Abschluss]] und machten die Räume extrem eng. Auch ein vermeintlicher Treffer von Arsenal wurde wegen knapper [[Abseits]]-Stellung vom Video-Assistenten aberkannt."
+     },
+     {
+      "p": "Für Arsenal fühlt sich der Punktgewinn wie eine Niederlage an. Im gnadenlosen [[Titelrennen]] der Premier League wiegen Punktverluste gegen Abstiegskandidaten doppelt schwer. Für Mikel Arteta und Kai Havertz bleibt wenig Zeit zum Grübeln: Bereits am 18. Spieltag wartet mit dem Gastspiel beim FC Fulham das nächste anspruchsvolle Derby."
+     }
+    ],
+    "sources": [
+     "WELT",
+     "SPORT1",
+     "sportschau.de",
+     "kicker"
+    ],
+    "team": "FC Arsenal",
+    "ask": "War der Punktverlust bei Crystal Palace nur ein Ausrutscher oder fehlt Arsenal die Konstanz für den Meistertitel?",
+    "quiz": [
+     {
+      "q": "Gegen welchen Londoner Klub spielte der FC Arsenal am 17. Spieltag unentschieden?",
+      "o": [
+       "Chelsea FC",
+       "Crystal Palace",
+       "Tottenham Hotspur"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wer erzielte das Jubiläumstor für die Gunners im Derby?",
+      "o": [
+       "Bukayo Saka",
+       "Martin Ödegaard",
+       "Kai Havertz"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which result did Arsenal get at Crystal Palace?",
+      "o": [
+       "A 2-0 victory",
+       "A 1-1 draw",
+       "A 0-1 defeat"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Arsenal holte aus dem Spiel nur 1 Punkt statt der erhofften 3 Punkte für einen Sieg. Wie viele Punkte hat das Team dadurch im Titelrennen liegen gelassen?",
+      "o": [
+       "2 Punkte",
+       "1 Punkt",
+       "3 Punkte"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "jubilaumstor-mit-frust-havertz-trifft-doch-arsenal-lasst-fed",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Kai_Havertz_Ecuador_v_Germany_25_June_2026-118.jpg/960px-Kai_Havertz_Ecuador_v_Germany_25_June_2026-118.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Kai_Havertz_Ecuador_v_Germany_25_June_2026-118.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Kai_Havertz_Ecuador_v_Germany_25_June_2026-118.jpg",
+     "portrait": true,
+     "subject": "Kai Havertz"
+    }
+   },
+   {
+    "kicker": "DFB-Team",
+    "title": "Klopps Masterplan: Warum Jamal Musiala der DFB-Schlüssel wird",
+    "teaser": "Bundestrainer Jürgen Klopp stärkt Jamal Musiala vor den richtungsweisenden Aufgaben im neuen Jahr den Rücken. Vor dem Nations-League-Kracher gegen Belgien in Dortmund stellt sich die deutsche Nationalelf taktisch neu auf.",
+    "body": [
+     {
+      "h": "Rückhalt vom Bundestrainer in unruhigen Zeiten"
+     },
+     {
+      "p": "Zum Jahresausklang hat Bundestrainer Jürgen Klopp ein erstes Fazit seiner bisherigen Amtszeit gezogen und dabei besonders einem Spieler Mut zugesprochen: Jamal Musiala. Während rund um den Offensivstar des FC Bayern in den vergangenen Wochen lebhafte Debatten über Formschwankungen und Effizienz geführt wurden, stellte Klopp unmissverständlich klar, wie wichtig der Techniker für seine Spielidee ist. Musiala sei im Kreis der Nationalmannschaft „sehr positiv drauf“, betonte der 59-jährige DFB-Chefcoach. Klopp erklärte, er wolle dem Ausnahmetalent vor allem die Freiheit und den Rückhalt geben, die ein kreativer [[Spielgestalter]] benötigt, um in engen Räumen den Unterschied auszumachen."
+     },
+     {
+      "h": "Taktische Fixpunkte im Zwischenlinienraum"
+     },
+     {
+      "p": "Unter Klopp setzt die deutsche Auswahl auf ein intensives [[Gegenpressing]] und ein explosives [[Umschaltspiel]]. Genau hier kommt Musiala eine Schlüsselrolle zu. Seine enorme [[Pressingresistenz]] erlaubt es der Mannschaft, gegnerischen Druck im Mittelfeld aufzulösen und Angriffe durch die torgefährlichen [[Zwischenlinienraum|Zwischenlinienräume]] einzuleiten. Wenn der Gegner eine tiefstehende [[Kompaktheit]] wählt, sind es oft Musialas Dribblings, die Überzahlsituationen kreieren und Lücken für nachrückende Mitspieler reißen. Klopp will diesen Instinktfußball nicht mit zu vielen taktischen Fesseln einschränken, sondern durch eine stabile Absicherung im Rücken stützen."
+     },
+     {
+      "h": "Heimspiel in Dortmund und der Weg zur EURO 2028"
+     },
+     {
+      "p": "Die nächste sportliche Bewährungsprobe lässt nicht lange auf sich warten. Am 28. März 2027 tritt das DFB-Team im Viertelfinal-Rückspiel der Nations League gegen Belgien an. Für Klopp wird dieser Abend eine emotionale Rückkehr an seine alte Dortmunder Wirkungsstätte. Erst nach diesen K.-o.-Duellen im März wird endgültig feststehen, gegen welche Nationen Deutschland in der Qualifikation für die Europameisterschaft 2028 antritt. Bei der Auslosung in Belfast wurde das DFB-Team als gesetzter Gruppenkopf in Topf 1 unter 54 europäischen Verbänden platziert. Abhängig vom Abschneiden in der Nations League sind noch zwei Gruppenszenarien möglich. Bis dahin gilt Klopps voller Fokus der Feinabstimmung im Kader – mit Musiala als zentralem Dreh- und Angelpunkt."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "Merkur.de",
+     "n-tv.de"
+    ],
+    "team": "Deutschland",
+    "ask": "Sollte ein Trainer kreativen Spielern wie Musiala völlige Freiheit auf dem Platz geben oder sie fest an ein taktisches System binden?",
+    "quiz": [
+     {
+      "q": "Wann und wo bestreitet die DFB-Elf das Nations-League-Rückspiel gegen Belgien?",
+      "o": [
+       "Am 28. März in Dortmund",
+       "Am 28. März in München",
+       "Am 11. Dezember in Berlin"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Aus welchem Topf wurde Deutschland für die EM-Qualifikation 2028 gezogen?",
+      "o": [
+       "Topf 3",
+       "Topf 2",
+       "Topf 1"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English term for a player who creates scoring opportunities?",
+      "o": [
+       "Goalkeeper",
+       "Playmaker",
+       "Referee"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "54 europäische Teams spielen um die EM-Tickets. Wenn diese gleichmäßig in 6er-Gruppen aufgeteilt würden: Wie viele Gruppen gäbe es dann?",
+      "o": [
+       "9 Gruppen",
+       "8 Gruppen",
+       "10 Gruppen"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "klopps-masterplan-warum-jamal-musiala-der-dfb-schlussel-wird",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_%28cropped%29.jpg/960px-Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_%28cropped%29.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_(cropped).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_(cropped).jpg",
+     "portrait": true,
+     "subject": "Jamal Musiala"
+    }
+   },
+   {
+    "kicker": "Europa League",
+    "title": "Gala in Brüssel: Wie Asllani Hoffenheim durch Europa schießt",
+    "teaser": "Mit einem furiosen 4:1-Erfolg beim RSC Anderlecht sorgt die TSG Hoffenheim auf der internationalen Bühne für Furore. Im Mittelpunkt des Geschehens steht Angreifer Fisnik Asllani, der das Angriffsspiel der Kraichgauer auf ein neues Niveau hebt.",
+    "body": [
+     {
+      "h": "Explosion auf belgischem Rasen"
+     },
+     {
+      "p": "Die TSG 1899 Hoffenheim hat das Jahr 2026 im Europapokal mit einem echten Paukenschlag beendet. Durch einen überzeugenden 4:1-Auswärtssieg beim belgischen Traditionsverein RSC Anderlecht machten die Kraichgauer einen gewaltigen Schritt in Richtung K.-o.-Runde der Europa League. Zur prägenden Figur des Abends avancierte Fisnik Asllani. Der Mittelstürmer glänzte nicht nur als eiskalter Vollstrecker, sondern riss mit seiner Dynamik immer wieder die gegnerischen Abwehrketten auseinander. TSG-Trainer Christian Ilzer verriet nach dem Schlusspfiff, dass er diesen Leistungssprung bereits vor dem Anpfiff gespürt habe: Die Entschlossenheit und Energie des Angreifers seien schon in den Katakomben greifbar gewesen."
+     },
+     {
+      "h": "Aggressives Anlaufen als taktische Waffe"
+     },
+     {
+      "p": "Was Asllanis Auftritt so besonders machte, war seine Arbeit gegen den Ball. Sinnbildlich dafür stand eine Szene, die Mannschaftskollegen und Trainer scherzhaft als perfekten „Ballklau“ bezeichneten: Durch unermüdliches Anlaufen im hohen [[Pressing]] erzwang der Angreifer einen fatalen Fehler im belgischen Spielaufbau und bediente blitzschnell den freien Nebenmann. Hoffenheim bewies in dieser Partie eine bemerkenswerte Reife. Obwohl der langjährige Taktgeber und Rekordtorschütze Andrej Kramaric verletzungsbedingt fehlte, brach das Offensivgefüge keineswegs ein. Stattdessen nutzte das Team von Ilzer schnelle [[Umschaltmoment|Umschaltmomente]] und besetzte konsequent den gegnerischen [[Strafraum]]."
+     },
+     {
+      "h": "Kompakte Absicherung im Auswärtsspiel"
+     },
+     {
+      "p": "Neben der Offensivpower überzeugte die TSG auch taktisch in der Rückwärtsbewegung. Die Mittelfeldzentrale stellte geschickt die gegnerischen [[Passweg|Passwege]] zu, während die Viererkette mit sauberer [[Tiefenstaffelung]] dafür sorgte, dass Anderlecht nach Ballverlusten kaum Raum für Konter fand. Das konsequente [[Doppeln]] der belgischen Flügelspieler nahm dem Gastgeber früh den Schwung. Nach einem turbulenten Herbst hat Hoffenheim damit bewiesen, dass die Mannschaft auch internationale Härtetests dominant bestreiten kann. Mit diesem Auswärtssieg verschafft sich der Bundesligist eine glänzende Ausgangsposition für die verbleibenden Gruppenspiele im neuen Jahr."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "TSG 1899 Hoffenheim",
+    "ask": "Was ist für einen Stürmer wichtiger: Tore im Strafraum zu erzielen oder wie Asllani vorne Bälle durch aggressives Pressing zu erobern?",
+    "quiz": [
+     {
+      "q": "Wie endete das Europa-League-Spiel zwischen Hoffenheim und dem RSC Anderlecht?",
+      "o": [
+       "1:2 aus Sicht der TSG",
+       "4:1 für Hoffenheim",
+       "0:0 Unentschieden"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher wichtige Hoffenheimer Führungsspieler fehlte der TSG bei der Auswärtspartie in Belgien?",
+      "o": [
+       "Andrej Kramaric",
+       "Christian Ilzer",
+       "Fisnik Asllani"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which word describes the rectangular area in front of the goal?",
+      "o": [
+       "Corner flag",
+       "Penalty box",
+       "Center circle"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Im Spiel fielen beim 4:1-Erfolg insgesamt 5 Tore. Wie viel Prozent aller Tore in dieser Partie erzielte Hoffenheim?",
+      "o": [
+       "75 Prozent",
+       "90 Prozent",
+       "80 Prozent"
+      ],
+      "a": 2,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "gala-in-brussel-wie-asllani-hoffenheim-durch-europa-schiesst",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Fisnik_Asllani.jpg/960px-Fisnik_Asllani.jpg",
+     "author": "Artur Kraus",
+     "license": "CC BY-SA 4.0",
+     "file": "Fisnik_Asllani.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Fisnik_Asllani.jpg",
+     "portrait": true,
+     "subject": "Fisnik Asllani"
+    }
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Frust auf der Nobelbank: Zieht Cherki bei Manchester City die Reißleine?",
+    "teaser": "Bei Manchester City kommt Ausnahmekönner Rayan Cherki nicht über die Reservistenrolle hinaus. Nach auffälligen Szenen an der Seitenlinie wachsen die Gerüchte über einen vorzeitigen Abschied des französischen Technikers im Winter.",
+    "body": [
+     {
+      "h": "Edelreservist im Star-Ensemble"
+     },
+     {
+      "p": "Als Rayan Cherki im vergangenen Transferfenster zu Manchester City wechselte, waren die Erwartungen auf beiden Seiten riesig. Der französische Edeltechniker sollte dem Offensivspiel der Skyblues noch mehr Unberechenbarkeit verleihen. Doch die Realität zum Jahresende sieht ernüchternd aus: Der 23-Jährige findet sich regelmäßig auf der Auswechselbank wieder. Zuletzt sorgte eine vielsagende Inszenierung an der Seitenlinie für Aufsehen in englischen Medien, als der Offensivmann seinen Unmut über die geringe Einsatzzeit kaum mehr verbergen konnte. Hinter den Kulissen verdichten sich nun die Anzeichen, dass Cherki und sein Umfeld bereits über einen Vereinswechsel im bevorstehenden Wintertransferfenster nachdenken."
+     },
+     {
+      "h": "Taktisches Dilemma im Pep-System"
+     },
+     {
+      "p": "Der Frust des Technikers hat handfeste taktische Gründe. Das komplexe [[Positionsspiel]] von City-Trainer Pep Guardiola verlangt von jedem Akteur absolute Disziplin in der Raumaufteilung und bedingungslose Defensivarbeit. Cherki gilt als klassischer Instinktfußballer, der die spielerische Freiheit sucht und seine Stärken vor allem im direkten [[Eins-gegen-Eins]] ausspielt. Wenn der Gegner tief steht, benötigt City präzises [[Passspiel]] und geduldiges Verlagern über die [[Halbraum|Halbräume]], um Lücken in der gegnerischen [[Abwehrkette]] zu finden. Verliert ein Offensivakteur in diesen sensiblen Zonen leichtfertig den Ball, gerät die gesamte defensive [[Restverteidigung]] in akute Gefahr."
+     },
+     {
+      "h": "Kommen die Angebote im Januar?"
+     },
+     {
+      "p": "Ob es tatsächlich zu einer schnellen Trennung kommt, hängt maßgeblich von den Optionen auf dem Transfermarkt ab. Manchester City hat in der Vergangenheit selten Spieler gehalten, die unzufrieden waren und einen Wechsel forcierten – vorausgesetzt, die finanzielle Entschädigung stimmt. Für Cherki steht viel auf dem Spiel: Mit 23 Jahren befindet er sich in einer entscheidenden Entwicklungsphase seiner Karriere, in der er regelmäßige Spielpraxis auf absolutem Top-Niveau benötigt. Zahlreiche europäische Spitzenklubs dürften die Situation genau beobachten. Sollte ein Verein bereit sein, Cherki die gewünschte Führungsrolle im Mittelfeld anzuvertrauen, könnte das Kapitel Manchester City schon nach wenigen Monaten wieder beendet sein."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "Manchester City",
+    "ask": "Sollte ein junger Spieler bei einem Weltklasse-Klub um seinen Platz kämpfen oder lieber zu einem Verein wechseln, bei dem er garantiert jedes Spiel macht?",
+    "quiz": [
+     {
+      "q": "Wie alt ist der offensive Mittelfeldspieler Rayan Cherki?",
+      "o": [
+       "21 Jahre",
+       "25 Jahre",
+       "23 Jahre"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Warum ist Cherki bei Manchester City laut Text unzufrieden?",
+      "o": [
+       "Weil er meist nur auf der Ersatzbank sitzt",
+       "Weil er auf einer falschen Position spielt",
+       "Weil er das Training verpasst hat"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for the line of defensive players protecting the goal?",
+      "o": [
+       "Back line",
+       "Corner kick",
+       "Throw-in"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn ein Fußballspiel 90 Minuten dauert und ein Einwechselspieler erst in der 74. Minute auf den Platz kommt: Wie viele reguläre Minuten spielt er?",
+      "o": [
+       "16 Minuten",
+       "26 Minuten",
+       "14 Minuten"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "frust-auf-der-nobelbank-zieht-cherki-bei-manchester-city-die",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Rayan_Cherki_France_v_Norway_26_June_26-114.jpg/960px-Rayan_Cherki_France_v_Norway_26_June_26-114.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Rayan_Cherki_France_v_Norway_26_June_26-114.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Rayan_Cherki_France_v_Norway_26_June_26-114.jpg",
+     "portrait": true,
+     "subject": "Rayan Cherki"
+    }
+   }
+  ],
+  "transfers": [
+   {
+    "status": "FIX",
+    "title": "Barça bindet Toptalent Bernal langfristig",
+    "text": "Der FC Barcelona setzt ein klares Zeichen für die Zukunft: Mittelfeld-Eigengewächs Marc Bernal hat seinen Vertrag bei den Katalanen vorzeitig bis 2031 verlängert.",
+    "source": "Kicker"
+   },
+   {
+    "status": "FIX",
+    "title": "Brugts verlängert langfristig bei FC Barcelona",
+    "text": "Die niederländische Nationalspielerin Esmee Brugts bleibt dem FC Barcelona treu und hat ihr Arbeitspapier bei den Katalanen langfristig ausgedehnt.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Bayern prüft Optionen bei Ngumoha und Rashford",
+    "text": "Der FC Bayern München beobachtet den Markt intensiv. Bei den Personalien Rio Ngumoha und Marcus Rashford sondieren die Münchner aktuell die Lage.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Tottenham jagt Liverpool-Star nach Marmoush-Ansage",
+    "text": "Tottenham Hotspur plant wohl einen großen Transfercoup und hat angeblich ein Auge auf einen Leistungsträger des FC Liverpool geworfen.",
+    "source": "Goal.com"
+   }
+  ],
+  "rekorde": [],
+  "wissen": [
+   {
+    "big": "10 Monate",
+    "title": "Fliegen im Schlaf: Das Gehirn schläft nur halb",
+    "teaser": "Manche Tiere können monatelang schlafen, während sie weiter durch die Luft fliegen.",
+    "body": [
+     {
+      "p": "Der [[Schlaf]] ist für Menschen und Tiere überlebenswichtig, doch die Natur hat erstaunliche Tricks auf Lager. Eine besondere Fähigkeit ist der sogenannte [[Halbhirnschlaf]]. Dabei ruht nur eine einzige Gehirnhälfte, während die andere Seite völlig aktiv bleibt. So bleibt ein Auge geöffnet, um Gefahren wahrzunehmen."
+     },
+     {
+      "p": "Mauersegler nutzen diesen Zustand perfekt: Außerhalb der Brutzeit verbringen sie rund zehn Monate nahezu ohne Unterbrechung schlafend und fliegend in der Luft. Auch Delfine schlafen so, um nicht zu ertrinken. Vögel im Baum haben wiederum einen praktischen Mechanismus: Durch das eigene Körpergewicht verhaken sich ihre [[Sehne|Sehnen]] in den Zehen ganz ohne Muskelkraft am Ast."
+     }
+    ],
+    "ask": "Könntest du dir vorstellen, im Gehen oder Laufen zu schlafen?",
+    "quiz": [
+     {
+      "q": "Wie lange bleiben Mauersegler außerhalb der Brutzeit nahezu ununterbrochen in der Luft?",
+      "o": [
+       "Zehn Tage",
+       "Zehn Wochen",
+       "Zehn Monate"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English word for 'Schlaf'?",
+      "o": [
+       "Sleep",
+       "Run",
+       "Jump"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "fliegen-im-schlaf-das-gehirn-schlaft-nur-halb",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/A_child_sleeping.jpg/960px-A_child_sleeping.jpg",
+     "author": "Alessandro Zangrilli",
+     "license": "Public domain",
+     "file": "A_child_sleeping.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:A_child_sleeping.jpg",
+     "portrait": false,
+     "subject": "Schlaf"
+    }
+   },
+   {
+    "big": "100%",
+    "title": "Einzigartige Spuren: Kein Abdruck gleicht dem anderen",
+    "teaser": "Selbst bei eineiigen Zwillingen bilden sich völlig unterschiedliche Muster auf den Fingerkuppen.",
+    "body": [
+     {
+      "p": "Jeder menschliche [[Fingerabdruck]] besteht aus winzigen Papillarleisten auf der Haut. Das Erstaunliche: Bislang sind keine zwei Menschen mit identischem Muster bekannt. Selbst bei eineiigen Zwillingen unterscheidet sich das Hautbild, weil die Entwicklung im Mutterleib von vielen zufälligen Faktoren beeinflusst wird."
+     },
+     {
+      "p": "In der Forensik sucht man nach feinen Details, den sogenannten Minuzien wie Gabelungen oder Endungen. Bereits im Jahr 1892 wurde in Argentinien erstmals ein Mordfall rein mithilfe eines Fingerabdrucks gelöst. Auch beim berühmten Raub der Mona Lisa im Jahr 1911 war ein [[Daumenabdruck]] gesichert worden. Das deutsche Bundeskriminalamt nutzt heute eine AFIS-[[Datenbank]] mit Millionen von Datensätzen."
+     }
+    ],
+    "ask": "Glaubst du, dass digitale Fingerabdrücke in Zukunft Hausschlüssel ersetzen werden?",
+    "quiz": [
+     {
+      "q": "Wann wurde in Argentinien erstmals ein Mordfall rein durch einen Fingerabdruck aufgeklärt?",
+      "o": [
+       "1892",
+       "1911",
+       "1960"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Finger'?",
+      "o": [
+       "Finger",
+       "Toe",
+       "Arm"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "einzigartige-spuren-kein-abdruck-gleicht-dem-anderen",
+    "image": null
+   }
+  ],
+  "stuttgart": [
+   {
+    "kicker": "Tiere & Natur",
+    "title": "Sensation im Schwarzwald: Die Rückkehr der wilden Luchse!",
+    "teaser": "Große Freude für Naturschützer im Schwarzwald: Vier kleine Luchs-Welpen wurden gesichtet. Das markiert einen meilensteinartigen Erfolg für die Tierwelt der Region.",
+    "body": [
+     {
+      "h": "Vier Pfoten auf neuem Terrain"
+     },
+     {
+      "p": "Im Schwarzwald gibt es spektakuläre Neuigkeiten für alle Naturfans: Gleich vier junge Luchse sorgen im Dickicht für Aufsehen. Der Nachwuchs gilt als sensationeller Erfolg, da sich die Raubkatzen in Baden-Württemberg schrittweise ihr angestammtes [[Revier]] zurückerobern. Für Experten ist der Fund das Ergebnis jahrelanger Schutzmaßnahmen."
+     },
+     {
+      "h": "Perfekte Ausdauer im Dickicht"
+     },
+     {
+      "p": "Die Vierbeiner benötigen ein riesiges Jagdgebiet und absolute Ruhe. Dass sich die Tiere nun erfolgreich fortgepflanzt haben, zeigt die hohe Qualität des Lebensraums. Ähnlich wie eine gut eingestellte [[Defensivreihe]] im Fußball agieren die Muttertiere extrem wachsam, um ihren Nachwuchs vor Gefahren zu schützen."
+     },
+     {
+      "h": "Starkes Teamwork für den Artenschutz"
+     },
+     {
+      "p": "Damit die kleine Luchs-Familie in [[Topform]] bleibt und ungestört aufwachsen kann, beobachten Förster die Entwicklung ganz genau. Durch das richtige [[Teamwork]] von Natur- und Forstschützern wird der Schwarzwald Stück für Stück wieder zum echten Luchswald. Die Rückkehr der Raubkatzen ist damit ein echter [[Höhepunkt]] des Jahres 2026."
+     }
+    ],
+    "sources": [
+     "SWR"
+    ],
+    "team": "Baden-Württemberg",
+    "ask": "Glaubst du, dass Wildtiere wie Luchse oder Wölfe in unseren Wäldern wieder mehr Platz bekommen sollten?",
+    "quiz": [
+     {
+      "q": "Wie viele Luchs-Jungtiere wurden im Schwarzwald gesichtet?",
+      "o": [
+       "Zwei",
+       "Vier",
+       "Sechs"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welche Region in Baden-Württemberg wird im Artikel als Heimat der Luchse genannt?",
+      "o": [
+       "Allgäu",
+       "Odenwald",
+       "Schwarzwald"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English word for 'lynx'?",
+      "o": [
+       "Fox",
+       "Lynx",
+       "Bear"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn im Schwarzwald 4 Jungtiere und 6 ausgewachsene Luchse leben, wie viele Luchse sind das insgesamt?",
+      "o": [
+       "10 Luchse",
+       "8 Luchse",
+       "12 Luchse"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "sensation-im-schwarzwald-die-ruckkehr-der-wilden-luchse",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Lynx_lynx_1_%28Martin_Mecnarowski%29.jpg",
+     "author": "Martin Mecnarowski ( http://www.photomecan.eu/ )",
+     "license": "CC BY-SA 3.0",
+     "file": "Lynx_lynx_1_(Martin_Mecnarowski).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Lynx_lynx_1_(Martin_Mecnarowski).jpg",
+     "portrait": false,
+     "subject": "Eurasischer Luchs"
+    }
+   },
+   {
+    "kicker": "Rekorde im Ländle",
+    "title": "XXL-Rekordbaum: Die höchste Tanne steht in Todtmoos!",
+    "teaser": "Ein gigantischer Baum im Schwarzwald bricht alle Marken: In Todtmoos steht offiziell die höchste Tanne in ganz Baden-Württemberg.",
+    "body": [
+     {
+      "h": "Der grüne Gigant im Wald"
+     },
+     {
+      "p": "Im Schwarzwald gibt es einen beeindruckenden Natur-Rekord zu vermelden. Die gigantische XXL-Tanne in der Gemeinde Todtmoos hat sich die Krone gesichert: Sie ist offiziell der höchste Baum ihrer Art in ganz Baden-Württemberg. Wie ein echter [[Spitzenreiter]] ragt die Tanne weit über die Kronen der anderen Bäume hinaus."
+     },
+     {
+      "h": "Hohe Messlatte für die Konkurrenz"
+     },
+     {
+      "p": "Im dicht bewaldeten Mittelgebirge ist das Wachstum strengen Bedingungen unterworfen. Nur mit besten Nährstoffen und viel Licht konnte der Baum diese gewaltige Höhe erreichen. Damit setzt die Tanne die [[Messlatte]] für alle anderen Bäume im Bundesland extrem hoch und zieht viele Naturbegeisterte an."
+     },
+     {
+      "h": "Ein Symbol für die Schwarzwald-Natur"
+     },
+     {
+      "p": "Der Rekordbaum zeigt, wie beeindruckend sich die Natur über viele Jahrzehnte entwickeln kann. Wer den Schwarzwald besucht, erlebt hier einen echten [[Rekord]] aus nächster Nähe. Wenn man von der Natur-Tribüne nach oben blickt, wirkt die Tanne schier unendlich hoch."
+     }
+    ],
+    "sources": [
+     "Südkurier"
+    ],
+    "team": "Baden-Württemberg",
+    "ask": "Warst du schon einmal im Schwarzwald und hast riesige Bäume aus der Nähe gesehen?",
+    "quiz": [
+     {
+      "q": "In welchem Ort im Schwarzwald steht die höchste Tanne Baden-Württembergs?",
+      "o": [
+       "Todtmoos",
+       "Stuttgart",
+       "Freiburg"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Welchen Rekord hält der Baum in Todtmoos?",
+      "o": [
+       "Dickster Baum Europas",
+       "Höchste Tanne in Baden-Württemberg",
+       "Ältester Laubbaum Deutschlands"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English word for 'tree'?",
+      "o": [
+       "Flower",
+       "Tree",
+       "Grass"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Eine normale Tanne ist 25 Meter hoch, die Rekord-Tanne ist 30 Meter höher. Wie hoch ist die Rekord-Tanne?",
+      "o": [
+       "50 Meter",
+       "55 Meter",
+       "60 Meter"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "xxl-rekordbaum-die-hochste-tanne-steht-in-todtmoos",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Schwarzwald_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png/960px-Schwarzwald_-_Deutsche_Mittelgebirge%2C_Serie_A-de.png",
+     "author": "Thoroe",
+     "license": "CC BY-SA 3.0",
+     "file": "Schwarzwald_-_Deutsche_Mittelgebirge,_Serie_A-de.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Schwarzwald_-_Deutsche_Mittelgebirge,_Serie_A-de.png",
+     "portrait": true,
+     "subject": "Schwarzwald"
+    }
+   },
+   {
+    "kicker": "Wissenschaft & Technik",
+    "title": "Vom Autobau in den Weltraum: High-Tech-Zukunft in Baden-Württemberg",
+    "teaser": "Baden-Württemberg nutzt sein Know-how aus der Autoindustrie für ein neues Zeitalter. Ingenieure entwickeln Spitzentechnologie für den Weltraum.",
+    "body": [
+     {
+      "h": "Vom Fließband zu den Sternen"
+     },
+     {
+      "p": "Baden-Württemberg ist weltweit bekannt für seinen starken Automobilbau. Doch die Unternehmen im Ländle blicken bereits weiter nach vorne: Die bewährten Stärken in der Fahrzeugentwicklung sollen künftig vermehrt in der Luft- und Raumfahrt eingesetzt werden. Die [[Strategie]] dahinter lautet: Mit vorhandenem Wissen neue Märkte erobern."
+     },
+     {
+      "h": "Höchste Präzision gefordert"
+     },
+     {
+      "p": "Egal ob Elektromotoren, Leichtbau oder Sensortechnik – Bauteile für den Weltraum verlangen extreme [[Präzision]]. Ähnlich wie bei einer perfekt abgestimmten [[Offensive]] im Fußball muss bei der Herstellung jedes Detail sitzen, damit die Technik den harten Bedingungen im All standhält."
+     },
+     {
+      "h": "Spitzentechnologie sichert die Zukunft"
+     },
+     {
+      "p": "Der Schritt in die Raumfahrt gilt als wichtiges Signal für den Wirtschaftsstandort. Mit schnellem [[Umschaltspiel]] stellen sich Ingenieure und Betriebe auf die Anforderungen von morgen ein. Damit stellt das Bundesland die Weichen für eine erfolgreiche [[Zukunft]] in der Hightech-Branche."
+     }
+    ],
+    "sources": [
+     "Südkurier"
+    ],
+    "team": "Baden-Württemberg",
+    "ask": "Würdest du später gerne an Raumfahrt-Technologien oder lieber an modernen Autos arbeiten?",
+    "quiz": [
+     {
+      "q": "Aus welcher Industrie nutzt Baden-Württemberg seine Erfahrungen für die Raumfahrt?",
+      "o": [
+       "Schiffbau",
+       "Autobau",
+       "Textilindustrie"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In welchen Bereich expandieren Unternehmen aus Baden-Württemberg laut Artikel?",
+      "o": [
+       "Tiefsee-Forschung",
+       "Weltraum und Raumfahrt",
+       "Bergbau"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English word for 'car'?",
+      "o": [
+       "Plane",
+       "Bike",
+       "Car"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn 30 von 100 Zulieferbetrieben Bauteile für die Raumfahrt testen, wie viel Prozent sind das?",
+      "o": [
+       "30 Prozent",
+       "50 Prozent",
+       "15 Prozent"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "vom-autobau-in-den-weltraum-high-tech-zukunft-in-baden-wurtt",
+    "image": null
+   }
+  ],
+  "games": [
+   {
+    "kicker": "Games-News",
+    "title": "Showdown auf den Servern: Was hinter dem neuen Infinite-Modus in Fortnite steckt",
+    "teaser": "Epic Games fordert die Gaming-Welt mit frischen Event-Formaten heraus. Wir analysieren die Regeln des Infinite Showdown und zeigen, worauf es taktisch ankommt.",
+    "body": [
+     {
+      "h": "Taktischer Kampf um Punkte"
+     },
+     {
+      "p": "Im beliebten [[Battle Royale]] geht es längst nicht mehr nur um das reine Überleben bis zum Schluss. Das Format 'Infinite Showdown' bringt eine neue Dynamik in das [[Matchmaking]]. Spieler treten unter spezifischen Regeln gegeneinander an, um innerhalb eines festgelegten Zeitfensters Punkte durch Eliminierungen und Spitzenplatzierungen zu sammeln. Ähnlich wie bei einer taktischen Ausrichtung im Fußball erfordert dieses Format eine genaue Abstimmung zwischen Angriffslust und Absicherung."
+     },
+     {
+      "h": "Timing und Bewegung entscheiden"
+     },
+     {
+      "p": "Besonders wichtig bei diesen Turnieren ist das Management der eigenen Ressourcen. Wer Gegenstände mit hohem [[Cooldown]] zu früh einsetzt, steht im entscheidenden Endkampf ohne Fluchtmöglichkeit da. Vor großen Updates werden die [[Server|Server]] meist für etwa 3 Stunden offline geschaltet, ehe neue Inhalte freigeschaltet werden. Bei vergangenen [[Live-Event|Live-Events]] zeigte sich, dass Spieler mit der besten Streckenkenntnis auf der Karte die besten Chancen auf exklusive [[Skin|Skins]] und Trophäen haben."
+     }
+    ],
+    "sources": [
+     "games.gg"
+    ],
+    "team": "Fortnite",
+    "ask": "Sollten Turnier-Events in Videospielen lieber nur auf Skill oder auch auf Glück beim Beute-Sammeln basieren?",
+    "quiz": [
+     {
+      "q": "Worum geht es beim Infinite Showdown hauptsächlich?",
+      "o": [
+       "Um das reine Bauen von Häusern",
+       "Um das Sammeln von Punkten durch Platzierungen und Eliminierungen",
+       "Um ein reines Formel-1-Rennen"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Was ist laut Artikel wichtig für den Erfolg in Turnieren?",
+      "o": [
+       "Gutes Management der eigenen Ressourcen und Cooldowns",
+       "Dauerhaftes Verstecken im Wasser",
+       "Nur mit der Startpistole zu kämpfen"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Server'?",
+      "o": [
+       "Computer",
+       "Player",
+       "Server"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Server-Update dauert 3 Stunden. Wie viele Stunden bleibt der Server an einem Tag (24 Stunden) online?",
+      "o": [
+       "21 Stunden",
+       "18 Stunden",
+       "20 Stunden"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "showdown-auf-den-servern-was-hinter-dem-neuen-infinite-modus",
+    "image": null
+   },
+   {
+    "kicker": "Profi-Tipp",
+    "title": "Präzision in der Basis: So nutzt du den Rüstungsständer in Minecraft perfekt",
+    "teaser": "Ein Rüstungsständer ist in Minecraft weit mehr als ein stummer Kleiderhaken. Mit den richtigen Griffen wird er zum taktischen Dekorationselement.",
+    "body": [
+     {
+      "h": "Grundbau und Rezeptur"
+     },
+     {
+      "p": "Wer seine Rüstungen geordnet aufbewahren möchte, greift in Minecraft zum Rüstungsständer. Das [[Crafting]] ist denkbar einfach: Du benötigst sechs Holzstöcke und eine glatte Steinstufe (insgesamt 7 Zutaten). Durch die schmale [[Hitbox]] lässt sich der Ständer auch auf engem Raum platzieren, ohne den Bewegungspfad im Gebäude zu blockieren."
+     },
+     {
+      "h": "Erweiterte Mechaniken"
+     },
+     {
+      "p": "In vielen Spielversionen lässt sich der Ständer durch ein Signal aus [[Redstone]] in verschiedene Posen bringen. Damit kannst du eine kleine Armee zur Verteidigung deiner Basis nachstellen oder Wachen simulieren. Wenn gegnerische [[Mob|Mobs]] beim [[Spawn]] in deine Nähe gelangen, kann eine gut beleuchtete Rüstungsausstellung zudem verhindern, dass unbemerkt Schattenzonen entstehen. Wer zusätzlich die [[Textur|Texturen]] seiner Ausrüstung abstimmt, verleiht seiner Festung ein professionelles Design."
+     }
+    ],
+    "sources": [
+     "games.gg"
+    ],
+    "team": "Minecraft",
+    "ask": "Baut ihr in Minecraft lieber riesige automatische Farmen oder detaillierte Häuser?",
+    "quiz": [
+     {
+      "q": "Aus wie vielen Zutaten (Stöcke und Steinstufe) wird ein Rüstungsständer gebaut?",
+      "o": [
+       "5 Zutaten",
+       "7 Zutaten",
+       "10 Zutaten"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wie kann man die Pose des Rüstungsständers in manchen Versionen verändern?",
+      "o": [
+       "Durch ein Redstone-Signal",
+       "Indem man ihn mit Wasser bewerft",
+       "Gar nicht, er bleibt immer gleich"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Holzstock'?",
+      "o": [
+       "Stone",
+       "Block",
+       "Stick"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Du möchtest 4 Rüstungsständer bauen. Wie viele Holzstöcke brauchst du (6 Stöcke pro Ständer)?",
+      "o": [
+       "24 Stöcke",
+       "18 Stöcke",
+       "30 Stöcke"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "prazision-in-der-basis-so-nutzt-du-den-rustungsstander-in-mi",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Minecraft_Beta_1.8.1_Gameplay_Screenshot.png/960px-Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "author": "Xbox México",
+     "license": "CC BY 3.0",
+     "file": "Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "portrait": false,
+     "subject": "Minecraft"
+    }
+   },
+   {
+    "kicker": "Profi-Tipp",
+    "title": "Schnelle Flucht im Gefecht: So nutzt du Bewegungs-Items im Flucht-Slot",
+    "teaser": "In temporeichen Matches entscheidet oft nicht nur die Zielgenauigkeit, sondern die Beweglichkeit. Wir erklären die Taktik hinter spezialisierten Flucht-Gegenständen.",
+    "body": [
+     {
+      "h": "Raumgewinn durch kluge Rotation"
+     },
+     {
+      "p": "Wenn du im Gefecht unter Druck gerätst, ist eine geplante [[Rotation]] auf eine sicherere Position überlebenswichtig. Spezialisierte Fortbewegungsmittel im [[Inventar]] ermöglichen es dir, Hänge schnell zu überwinden oder aus engen Räumen zu entkommen. Ähnlich wie ein moderner [[Playmaker]] im Mittelfeld musst du das Spielgeschehen lesen und vorausschauen, wo die freie Zone liegt."
+     },
+     {
+      "h": "Richtige Verteilung der Beute"
+     },
+     {
+      "p": "Wer wertvollen [[Loot]] sammelt, sollte mindestens einen Platz ausschließlich für Mobilitäts-Items reservieren. In umkämpften Bereichen, sogenannten [[Hotspot|Hotspots]], bringen dich direkte [[Zweikampf|Zweikämpfe]] ohne Ausweichoption oft in Bedrängnis. Nutze Greifhaken, Sprungpads oder Teleport-Tools, um dich nach einem Treffer neu zu positionieren und dem Gegner den Winkel zu nehmen."
+     }
+    ],
+    "sources": [
+     "games.gg"
+    ],
+    "team": "Fortnite",
+    "ask": "Bevorzugt ihr in Spielen Waffen für maximale Kraft oder Items für maximale Schnelligkeit?",
+    "quiz": [
+     {
+      "q": "Wofür sollte man laut Tipp mindestens einen Inventarplatz reservieren?",
+      "o": [
+       "Für Mobilitäts- und Flucht-Items",
+       "Nur für Baumaterial",
+       "Für Angelruten"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was bedeuten 'Hotspots' im Spielgeschehen?",
+      "o": [
+       "Sehr kalte Zonen auf der Karte",
+       "Stark umkämpfte Bereiche mit vielen Gegnern",
+       "Bereiche, in denen man nicht bauen kann"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English word for 'Schnelligkeit'?",
+      "o": [
+       "Speed",
+       "Power",
+       "Shield"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Flucht-Item hat 30 Sekunden Abklingzeit, ein anderes nur 10 Sekunden. Wie viel schneller ist das zweite Item wieder einsatzbereit?",
+      "o": [
+       "15 Sekunden",
+       "20 Sekunden",
+       "25 Sekunden"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "schnelle-flucht-im-gefecht-so-nutzt-du-bewegungs-items-im-fl",
+    "image": null
+   }
+  ],
+  "satire": [
+   {
+    "id": "zu-kurze-winterpause-bundesligist-verlegt-trainingslager-ins",
+    "kind": "satire",
+    "kicker": "SATIRE",
+    "label": "Satire: alles erfunden",
+    "title": "Zu kurze Winterpause: Bundesligist verlegt Trainingslager ins Tropenhaus des Stadtzoos",
+    "teaser": "Weil sich ein Flug in den Süden bei nur wenigen Tagen Pause nicht lohnt, schwitzen die Profis nun zwischen Papageien und Schildkröten.",
+    "body": [
+     {
+      "p": "Die diesjährige Winterpause stellt das deutsche Fußball-Oberhaus vor ungekannte logistische Probleme: Da der Spielbetrieb bereits Anfang Januar wieder startet, verzichten fast alle 18 Bundesligisten auf die traditionellen Luxusreisen nach Spanien, Portugal oder an den Persischen Golf. Ein namentlich nicht genannter Erstligist hat nun eine kostensparende Alternative präsentiert und seine Vorbereitung kurzfristig in das Tropenhaus des heimischen Zoos verlegt."
+     },
+     {
+      "p": "„Die Bedingungen im Reptiliensaal sind weltklasse“, erklärte der Chef der Reiseabteilung. „Wir haben konstante 28 Grad, eine extrem hohe Luftfeuchtigkeit und sparen uns stressige Sicherheitskontrollen am Flughafen. Taktische Besprechungen halten wir direkt am Kaiman-Becken ab. Das schärft die Aufmerksamkeit der Abwehrspieler ungemein, wenn man ihnen erklärt, was bei einem Fehlpass im Spielaufbau droht.“"
+     },
+     {
+      "p": "Auch für das Teambuilding soll das ungewöhnliche Trainingsgelände bereits Früchte tragen. Nach Vereinsangaben trainieren die Stürmer ihr Kopfballspiel aktuell mit herabfallenden Kokosnüssen, während die Torhüter im feuchten Schlamm des Schildkrötengeheges an ihrer Sprungkraft feilen. Einzige Bedingung der Zooleitung: Nach 17 Uhr müssen alle Flankenläufe eingestellt werden, um die Nachtruhe der Faultiere nicht zu gefährden."
+     },
+     {
+      "p": "Am kommenden Wochenende plant der Verein zum Abschluss der viertägigen Vorbereitung ein Testspiel gegen eine Schimpansengruppe. Bei einer Niederlage drohe den Spielern laut Management allerdings eine harte Strafe: Die Rückreise zum Vereinsgelände müsste dann komplett mit der zimmereigenen Parkeisenbahn angetreten werden."
+     },
+     {
+      "h": "Was ist wirklich dran?"
+     },
+     {
+      "p": "Die Winterpause der Fußball-Bundesliga fällt in der Saison 2026/27 extrem kurz aus, da die Liga nach den Weihnachtsfeiertagen schon am zweiten Januar-Wochenende wieder startet. Aus diesem Grund verzichten fast alle 18 Klubs auf die sonst üblichen, teuren Reisen in warme Trainingslager im Süden. Stattdessen bereiten sich die meisten Teams bei Kälte auf den heimischen Klubanlagen auf die restliche Saison vor."
+     }
+    ],
+    "minutes": 2,
+    "words": 266,
+    "sources": [
+     "kicker"
+    ],
+    "team": null,
+    "target": "Bundesliga-Klubs",
+    "image": null,
+    "ask": "Woran hast du gemerkt, dass das erfunden ist?",
+    "quiz": [
+     {
+      "q": "Woran erkennt man sofort, dass diese Meldung frei erfunden ist?",
+      "o": [
+       "Fußballprofis trainieren niemals zwischen echten Zootieren im Tropenhaus.",
+       "Bundesliga-Klubs haben im Winter überhaupt keine Pause.",
+       "Kaimane und Schildkröten spielen lieber Handball als Fußball."
+      ],
+      "a": 0
+     },
+     {
+      "q": "Warum verzichten die meisten Bundesligisten in diesem Winter auf ein Trainingslager im Süden?",
+      "o": [
+       "Weil die Winterpause extrem kurz ist und die Liga früh wieder startet.",
+       "Weil alle Stadien in Spanien wegen Renovierung geschlossen sind.",
+       "Weil Flüge für Fußballmannschaften gesetzlich verboten wurden."
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ]
+ }
+}
