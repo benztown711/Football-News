@@ -1,0 +1,1464 @@
+{
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T18:32:58.186Z",
+ "name": "Matchday",
+ "glossary": {
+  "Aufbauspiel": {
+   "en": "build-up play",
+   "ex": [
+    "...patient build-up play from the back line...",
+    "...intercepting the build-up play early..."
+   ]
+  },
+  "Viererkette": {
+   "en": "back four",
+   "ex": [
+    "...the back four holds a rigid defensive line...",
+    "...stepping out of the back four to intercept..."
+   ]
+  },
+  "Doppelsechs": {
+   "en": "double pivot",
+   "ex": [
+    "...controlling the tempo from the double pivot...",
+    "...shielding the defense in a solid double pivot..."
+   ]
+  },
+  "Restverteidigung": {
+   "en": "rest defense",
+   "ex": [
+    "...maintaining a strict rest defense during the attack...",
+    "...caught out due to lack of rest defense..."
+   ]
+  },
+  "Konter": {
+   "en": "counter-attack",
+   "ex": [
+    "...launching a lightning quick counter-attack...",
+    "...vulnerable to a swift counter-attack..."
+   ]
+  },
+  "Gegenpressing": {
+   "en": "counter-pressing",
+   "ex": [
+    "...relentless counter-pressing wins the ball straight back...",
+    "...aggressive counter-pressing deep in opponent territory..."
+   ]
+  },
+  "Pressing": {
+   "en": "pressing",
+   "ex": [
+    "...high pressing forces a heavy touch...",
+    "...breaking through the opponent's pressing..."
+   ]
+  },
+  "Flügelspiel": {
+   "en": "wing play",
+   "ex": [
+    "...stretching the defense with dynamic wing play...",
+    "...crossing the ball after excellent wing play..."
+   ]
+  },
+  "Umschaltspiel": {
+   "en": "transition play",
+   "ex": [
+    "...deadly transition play caught them off guard...",
+    "...quick transition play from defense to attack..."
+   ]
+  },
+  "Abwehrkette": {
+   "en": "defensive line",
+   "ex": [
+    "...the defensive line pushes up field...",
+    "...breaking down a stubborn defensive line..."
+   ]
+  },
+  "Steilpass": {
+   "en": "through ball",
+   "ex": [
+    "...splitting the defense...",
+    "...right into the path of the runner..."
+   ]
+  },
+  "Zweikampf": {
+   "en": "duel",
+   "ex": [
+    "...hard fought on the turf...",
+    "...winning the fifty-fifty ball..."
+   ]
+  },
+  "Strafraum": {
+   "en": "penalty area",
+   "ex": [
+    "...danger looming inside the box...",
+    "...cleared out of the penalty area..."
+   ]
+  },
+  "Innenverteidigung": {
+   "en": "center back",
+   "ex": [
+    "...holding the line firm...",
+    "...intercepting the cross..."
+   ]
+  },
+  "Stürmer": {
+   "en": "forward",
+   "ex": [
+    "...breaks through the backline...",
+    "...firing it home!"
+   ]
+  },
+  "Abseits": {
+   "en": "offside",
+   "ex": [
+    "...the flag stays down...",
+    "...timed the run to perfection..."
+   ]
+  },
+  "Mittelfeld": {
+   "en": "midfield",
+   "ex": [
+    "...orchestrating the attack from the middle...",
+    "...switching the play wide..."
+   ]
+  },
+  "Doppeln": {
+   "en": "double-teaming",
+   "ex": [
+    "...two defenders close down the winger...",
+    "...no space left to turn..."
+   ]
+  },
+  "Spielaufbau": {
+   "en": "build-up play",
+   "ex": [
+    "...building from the back...",
+    "...patient passing between the center backs..."
+   ]
+  },
+  "Umschaltspieler": {
+   "en": "transition player",
+   "ex": [
+    "...driving forward after the turnover...",
+    "...quick turn to launch the counter-attack..."
+   ]
+  },
+  "Torgefahr": {
+   "en": "goal threat",
+   "ex": [
+    "...constantly threatening the opponent's goal...",
+    "...always dangerous inside the box..."
+   ]
+  },
+  "Abwehrblock": {
+   "en": "defensive block",
+   "ex": [
+    "...standing deep and compact...",
+    "...hard to break down their low block..."
+   ]
+  },
+  "Kette": {
+   "en": "defensive line",
+   "ex": [
+    "...holding a rigid back line...",
+    "...stepping up in sync..."
+   ]
+  },
+  "Flanke": {
+   "en": "cross",
+   "ex": [
+    "...whipping a cross into the box...",
+    "...perfect ball towards the back post..."
+   ]
+  },
+  "Sechs": {
+   "en": "defensive midfield position",
+   "ex": [
+    "...protecting the back four...",
+    "...breaking up play right in front of the defense..."
+   ]
+  },
+  "Außenbahn": {
+   "en": "wing channel",
+   "ex": [
+    "...speeding down the wing channel...",
+    "...stretching the defense out wide..."
+   ]
+  },
+  "Einrücken": {
+   "en": "tucking inside",
+   "ex": [
+    "...the full-back tucks inside to overload midfield...",
+    "...moving off the flank into central space..."
+   ]
+  },
+  "Halbraum": {
+   "en": "half-space",
+   "ex": [
+    "...finding space in the half-space...",
+    "...threading the ball through the inner corridor..."
+   ]
+  },
+  "Überzahl": {
+   "en": "numerical superiority",
+   "ex": [
+    "...creating an overload on the left...",
+    "...three against two in the box..."
+   ]
+  },
+  "Flügelstürmer": {
+   "en": "winger",
+   "ex": [
+    "...taking on the full-back one-on-one...",
+    "...cutting inside from the wing..."
+   ]
+  },
+  "Passspiel": {
+   "en": "passing game",
+   "ex": [
+    "...precise passing under pressure...",
+    "...crisp one-touch passing sequence..."
+   ]
+  },
+  "Drittel": {
+   "en": "third of the pitch",
+   "ex": [
+    "...playing out from the defensive third...",
+    "...penetrating the final third..."
+   ]
+  },
+  "Pressingnetz": {
+   "en": "pressing trap",
+   "ex": [
+    "...luring the opponent into the pressing trap...",
+    "...closing down all passing lanes at once..."
+   ]
+  },
+  "Innenverteidiger": {
+   "en": "center back",
+   "ex": [
+    "...solid defending by the center back...",
+    "...heading the ball clear out of the box..."
+   ]
+  },
+  "Anlaufen": {
+   "en": "pressing the ball carrier",
+   "ex": [
+    "...pressing high up the pitch...",
+    "...forcing the keeper to kick it long..."
+   ]
+  },
+  "Spielfelddrittel": {
+   "en": "third of the pitch",
+   "ex": [
+    "...winning possession in the middle third...",
+    "...moving smoothly into the attacking third..."
+   ]
+  },
+  "Steckpass": {
+   "en": "through ball",
+   "ex": [
+    "...playing a deadly through ball...",
+    "...splitting the defense wide open..."
+   ]
+  },
+  "Zweikampfverhalten": {
+   "en": "dueling ability",
+   "ex": [
+    "...strong dueling on the ground...",
+    "...winning key tackles in midfield..."
+   ]
+  },
+  "Kader": {
+   "en": "squad",
+   "ex": [
+    "...the manager has a deep squad to choose from...",
+    "...several key players are missing from the matchday squad..."
+   ]
+  },
+  "System": {
+   "en": "formation",
+   "ex": [
+    "...they are switching their formation to a back three...",
+    "...the coach sticks to his tactical system..."
+   ]
+  },
+  "Verschieben": {
+   "en": "shifting",
+   "ex": [
+    "...perfect defensive shifting by the back line...",
+    "...the team is shifting quickly to close the gaps..."
+   ]
+  },
+  "Remis": {
+   "en": "draw",
+   "ex": [
+    "...the match ends in a hard-fought draw...",
+    "...both teams settle for a point after a goalless draw..."
+   ]
+  },
+  "Defensive": {
+   "en": "defense",
+   "ex": [
+    "...a rock-solid performance by the defense...",
+    "...they need to strengthen their defense in the winter..."
+   ]
+  },
+  "Habitat": {
+   "en": "habitat",
+   "ex": [
+    "...protecting the natural habitat of the species...",
+    "...the animal is struggling due to habitat loss..."
+   ]
+  },
+  "Population": {
+   "en": "population",
+   "ex": [
+    "...the local population is slowly recovering...",
+    "...scientists are monitoring the bird population..."
+   ]
+  },
+  "Nachwuchs": {
+   "en": "offspring",
+   "ex": [
+    "...the zoo is celebrating the birth of new offspring...",
+    "...protecting the young offspring from predators..."
+   ]
+  },
+  "Wildnis": {
+   "en": "wilderness",
+   "ex": [
+    "...exploring the vast mountain wilderness...",
+    "...preserving the last areas of untouched wilderness..."
+   ]
+  },
+  "Skyline": {
+   "en": "skyline",
+   "ex": [
+    "...the stadium dominates the city skyline...",
+    "...a beautiful view of the skyline at sunset..."
+   ]
+  },
+  "Attraktionen": {
+   "en": "attractions",
+   "ex": [
+    "...the park offers many thrilling attractions...",
+    "...the main attraction is the new roller coaster..."
+   ]
+  },
+  "Wahrzeichen": {
+   "en": "landmark",
+   "ex": [
+    "...the clock tower is a famous local landmark...",
+    "...the stadium has become a modern landmark..."
+   ]
+  },
+  "Infrastruktur": {
+   "en": "infrastructure",
+   "ex": [
+    "...investing in the club's training infrastructure...",
+    "...the city needs better transport infrastructure..."
+   ]
+  },
+  "Leak": {
+   "en": "leak",
+   "ex": [
+    "...unconfirmed footage leaked overnight...",
+    "...addressing the recent leaks during the broadcast..."
+   ]
+  },
+  "Kampfsystem": {
+   "en": "combat system",
+   "ex": [
+    "...a complete overhaul of the combat system...",
+    "...mastering this complex combat system takes hours..."
+   ]
+  },
+  "Gameplay": {
+   "en": "gameplay",
+   "ex": [
+    "...spectacular gameplay shown on screen...",
+    "...smooth gameplay at sixty frames per second..."
+   ]
+  },
+  "Timing": {
+   "en": "timing",
+   "ex": [
+    "...flawless timing on that counter-attack...",
+    "...his timing was just a fraction off..."
+   ]
+  },
+  "Release": {
+   "en": "release",
+   "ex": [
+    "...hyped for the upcoming release...",
+    "...delayed ahead of its scheduled release..."
+   ]
+  },
+  "Patch": {
+   "en": "patch",
+   "ex": [
+    "...fixing minor glitches with the latest patch...",
+    "...a crucial balance patch just went live..."
+   ]
+  },
+  "Werkbank": {
+   "en": "crafting table",
+   "ex": [
+    "...opening up the crafting table to build tools...",
+    "...placing down a crafting table in a hurry..."
+   ]
+  },
+  "Crafting": {
+   "en": "crafting",
+   "ex": [
+    "...deep into crafting his endgame gear...",
+    "...crafting recipes require strict placement..."
+   ]
+  },
+  "Redstone": {
+   "en": "redstone",
+   "ex": [
+    "...triggering the redstone circuit perfectly...",
+    "...an ingenious redstone contraption running below..."
+   ]
+  },
+  "Mod": {
+   "en": "mod",
+   "ex": [
+    "...installing a popular graphics mod...",
+    "...the tournament forbids any external mod..."
+   ]
+  },
+  "Hitbox": {
+   "en": "hitbox",
+   "ex": [
+    "...grazing the edge of the hitbox...",
+    "...a remarkably small hitbox makes targeting tough..."
+   ]
+  },
+  "Spawn": {
+   "en": "spawn",
+   "ex": [
+    "...guarding the enemy spawn area...",
+    "...waiting for the item to spawn back in..."
+   ]
+  },
+  "E-Sport": {
+   "en": "esports",
+   "ex": [
+    "...a milestone achievement in global esports...",
+    "...young esports talents competing on the main stage..."
+   ]
+  },
+  "Preisgeld": {
+   "en": "prize pool",
+   "ex": [
+    "...competing for a record-breaking prize pool...",
+    "...the lion's share of the prize pool goes to the champions..."
+   ]
+  },
+  "Turnier": {
+   "en": "tournament",
+   "ex": [
+    "...advancing smoothly through the tournament...",
+    "...knocked out in the first round of the tournament..."
+   ]
+  },
+  "Meta": {
+   "en": "meta",
+   "ex": [
+    "...adapting quickly to the shifting meta...",
+    "...a bold pick that completely defies the current meta..."
+   ]
+  },
+  "Ping": {
+   "en": "ping",
+   "ex": [
+    "...playing on a remarkably low ping...",
+    "...struggling with ping spikes during the match..."
+   ]
+  },
+  "Bracket": {
+   "en": "bracket",
+   "ex": [
+    "...fighting through the lower bracket...",
+    "...a brutal matchup in the upper bracket..."
+   ]
+  },
+  "Skelettmuskulatur": {
+   "en": "skeletal muscle",
+   "ex": [
+    "His skeletal muscles are firing on all cylinders.",
+    "Look at the definition in his legs."
+   ]
+  },
+  "Kontraktion": {
+   "en": "contraction",
+   "ex": [
+    "A powerful contraction of the quad.",
+    "He's putting maximum force into the kick."
+   ]
+  },
+  "Großhirnrinde": {
+   "en": "cerebral cortex",
+   "ex": [
+    "The cortex is processing the tactical play.",
+    "High-level decision making happens right there."
+   ]
+  },
+  "Nervensystem": {
+   "en": "nervous system",
+   "ex": [
+    "His nervous system reacts in milliseconds.",
+    "A lightning-fast response from the central nervous system."
+   ]
+  },
+  "Torwart": {
+   "en": "goalkeeper",
+   "ex": [
+    "The goalkeeper makes a diving save.",
+    "What a reaction by the man in the net."
+   ]
+  },
+  "Elfmeterschießen": {
+   "en": "penalty shootout",
+   "ex": [
+    "We are heading to a penalty shootout.",
+    "The tension is rising at the spot."
+   ]
+  },
+  "Champions League": {
+   "en": "Champions League",
+   "ex": [
+    "The anthem is playing for the big stage.",
+    "It is a magical night in European football."
+   ]
+  }
+ },
+ "sections": {
+  "top": {
+   "kicker": "VfB Stuttgart",
+   "title": "Vertrauensbeweis in der Krise: Warum der VfB Stuttgart trotz Platz 13 an Sebastian Hoeneß festhält",
+   "teaser": "Der VfB Stuttgart überwintert mit mageren 17 Punkten aus 14 Spielen auf dem 13. Tabellenplatz. Dennoch kündigt Vorstandsvorsitzender Alexander Wehrle Vertragsgespräche mit Cheftrainer Sebastian Hoeneß an.",
+   "body": [
+    {
+     "h": "Magerbeute nach 14 Spielen: Zwischen Anspruch und Realität"
+    },
+    {
+     "p": "Der Jahresschluss verlief für den VfB Stuttgart alles andere als nach Plan. Nach einer späten Niederlage gegen den SC Freiburg überwintern die Schwaben auf dem 13. Tabellenplatz der Bundesliga. Nur 17 Punkte aus 14 Partien stehen auf dem Konto des ambitionierten Klubs – eine Ausbeute, die deutlich unter den Erwartungen von Fans und Verantwortlichen liegt. Besonders bitter: Das späte Gegentor gegen die Breisgauer besiegelte einen Stimmungsdämpfer kurz vor den Feiertagen und legte die Schwächen offen, die den Verein durch den Spätherbst begleiteten."
+    },
+    {
+     "p": "Analysiert man die taktischen Abläufe der Hoeneß-Elf, zeigt sich ein zwiespältiges Bild. Im eigenen [[Aufbauspiel]] agieren die Stuttgarter weiterhin mutig aus einer getakteten [[Viererkette]] heraus. Sie versuchen, das Zentrum über eine spielstarke [[Doppelsechs]] zu überbrücken und den Ball kontrolliert ins letzte Drittel zu tragen. Allerdings fehlte in den vergangenen Wochen oft die Absicherung bei Ballverlust. Eine ungeordnete [[Restverteidigung]] bot gegnerischen Mannschaften immer wieder große Räume für gefährliche [[Konter]]. Wenn das aggressive [[Gegenpressing]] in der ersten Linie überspielt wurde, geriet die komplette Hintermannschaft ins Schwimmen."
+    },
+    {
+     "h": "Die Jahrestabelle als Mutmacher: 2026 war ein starkes VfB-Jahr"
+    },
+    {
+     "p": "Trotz der aktuellen Delle lohnt sich der Blick auf die gesamte Bilanz des Kalenderjahres 2026. In der Bundesliga-Jahrestabelle belegt der VfB Stuttgart einen hervorragenden Spitzenplatz: Hinter dem Dominator FC Bayern sortierte sich lediglich der SC Freiburg knapp vor den Schwaben ein. Über das gesamte Jahr betrachtet gehörte Stuttgart damit zu den konstantesten und spielstärksten Formationen Deutschlands."
+    },
+    {
+     "p": "Diese Statistik unterstreicht, dass das gewählte Spielsystem von Sebastian Hoeneß grundsätzlich funktioniert. Wenn das hohe [[Pressing]] greift und das dynamische [[Flügelspiel]] über die Außenbahnen aufgeht, dominieren die Stuttgarter ihre Gegner regelrecht. Die Schwächephase am Ende der Hinrunde beruht daher eher auf fehlender Effizienz im Torabschluss und defensiven Unkonzentriertheiten als auf einem strukturellen Problem des Kaders."
+    },
+    {
+     "h": "Klares Bekenntnis: Wehrle kündigt Vertragsgespräche an"
+    },
+    {
+     "p": "Wer in der aktuellen Situation mit Unruhe im Verein gerechnet hatte, wird von den Club-Bossen eines Besseren belehrt. Alexander Wehrle, der Vorstandsvorsitzende des VfB Stuttgart, stellte sich vor den Feiertagen demonstrativ vor seinen Cheftrainer. Wehrle bezeichnete Hoeneß öffentlich als einen der besten Trainer der Bundesliga und kündigte an, die Zusammenarbeit baldmöglichst verlängern zu wollen. Gemeinsam mit Sportvorstand Fabian Wohlgemuth soll in der Winterpause die strategistische Ausrichtung besprochen werden."
+    },
+    {
+     "p": "Dieses deutliche Signal sorgt für Ruhe im Umfeld. Statt hektischer Aktionen auf dem Transfermarkt setzt die Führungsetage auf Kontinuität und Vertrauen in den eingeschlagenen Weg. Dennoch steht fest, dass das Trainerteam in den kommenden Wochen an den Stellschrauben drehen muss. Im Bereich [[Umschaltspiel]] muss die Rückwärtsbewegung kompakter organisiert werden, damit die Mannschaft nach der Pause wieder die nötige Stabilität findet."
+    },
+    {
+     "h": "Vorbereitung auf den Restart im Januar"
+    },
+    {
+     "p": "Die Winterpause fällt in dieser Saison extrem kurz aus. Während kaum ein Bundesligist in ein klassisches Trainingslager im Ausland reist, nutzen die Stuttgarter die Tage auf dem heimischen Clubgelände für intensive Einheiten. Der Fokus liegt dabei auf der defensiven Abstimmung der [[Abwehrkette]] und der Verwertung eigener Torchancen."
+    },
+    {
+     "p": "Für den VfB Stuttgart geht es beim Neustart darum, den Anschluss an das Tabellenmittelfeld schnell wiederherzustellen. Wenn die Mannschaft die Leichtigkeit aus der ersten Jahreshälfte 2026 zurückgewinnt, ist der Ausrutscher auf Platz 13 schnell vergessen."
+    }
+   ],
+   "sources": [
+    "kicker",
+    "SWR",
+    "BILD"
+   ],
+   "team": "VfB Stuttgart",
+   "ask": "Glaubst du, dass der VfB Stuttgart in der Rückrunde wieder in die obere Tabellenhälfte klettern kann?",
+   "quiz": [
+    {
+     "q": "Auf welchem Tabellenplatz überwintert der VfB Stuttgart?",
+     "o": [
+      "10. Platz",
+      "13. Platz",
+      "16. Platz"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Welcher Verein liegt in der Jahrestabelle 2026 knapp vor dem VfB Stuttgart auf Platz zwei?",
+     "o": [
+      "SC Freiburg",
+      "Borussia Dortmund",
+      "Bayer 04 Leverkusen"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the English word for 'head coach'?",
+     "o": [
+      "Referee",
+      "Head coach",
+      "Goalkeeper"
+     ],
+     "a": 1,
+     "tag": "English"
+    },
+    {
+     "q": "Der VfB Stuttgart überwintert mit 17 Punkten aus 14 Spielen. Wie viele Punkte fehlen dem Klubs noch bis zur magischen 40-Punkte-Marke?",
+     "o": [
+      "23 Punkte",
+      "27 Punkte",
+      "33 Punkte"
+     ],
+     "a": 0,
+     "tag": "Rechnen"
+    }
+   ],
+   "kind": "football",
+   "id": "vertrauensbeweis-in-der-krise-warum-der-vfb-stuttgart-trotz-",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sebastian_hoeness.jpg",
+    "author": "Jeollo von VfB-exklusiv.de",
+    "license": "CC BY 4.0",
+    "file": "Sebastian_hoeness.jpg",
+    "descUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_hoeness.jpg",
+    "portrait": true,
+    "subject": "Sebastian Hoeneß"
+   }
+  },
+  "news": [
+   {
+    "kicker": "DFB-Team",
+    "title": "Großes Jahr für Klopp und Co.: Wie das DFB-Team 2027 den nächsten Schritt machen will",
+    "teaser": "Nach den ersten sechs Länderspielen unter Bundestrainer Jürgen Klopp richtet sich der Blick der deutschen Nationalmannschaft voll auf das Jahr 2027. Mit dem Nations-League-Kracher gegen Belgien und dem Start der EM-Qualifikation stehen richtungweisende Duelle bevor.",
+    "body": [
+     {
+      "h": "Auftakt mit Kracher-Duell im Signal Iduna Park"
+     },
+     {
+      "p": "Die ersten sechs Begegnungen unter der Regie von Jürgen Klopp gehören der Vergangenheit an, nun steht der konkrete Fahrplan für das Länderspieljahr 2027 fest. Der Bundestrainer zog vor dem Jahreswechsel ein erstes positives Resümee seiner bisherigen Amtszeit und erklärte selbstbewusst, dass die DFB-Elf international kein bequemes Los mehr darstellt. Das sportliche Highlight des Frühjahrs ist bereits rot im Kalender angestrichen: Am 28. März 2027 empfängt Deutschland die Auswahl von Belgien in Dortmund zum Viertelfinal-Rückspiel der UEFA Nations League. In der heimischen Arena will die Mannschaft das Ticket für das Final-Turnier lösen. Sollte der Einzug ins Halbfinale gelingen, hätte dies spürbare Auswirkungen auf den gesamten Terminplan des Jahres, da die Endrunde im Frühsommer zusätzliche Spitzenbegegnungen mit sich bringt."
+     },
+     {
+      "h": "Taktische Feinjustierung im Umschaltspiel"
+     },
+     {
+      "p": "Taktisch fordert Klopp von seiner Mannschaft eine extrem hohe Intuitivität im Gegenpressing. Das klare Ziel lautet, nach Ballverlusten innerhalb von Sekundenbruchteilen ins aggressive [[Doppeln]] zu gehen und dem Gegner jeglichen geordneten [[Spielaufbau]] zu unterbinden. Während Jamal Musiala im offensiven [[Mittelfeld]] als kreativer [[Umschaltspieler]] für ständige [[Torgefahr]] sorgt, setzt der Bundestrainer in den Qualifikationsspielen auf eine kompakte [[Restverteidigung]]. Denn direkt nach der Nations League beginnt die Qualifikation für die Europameisterschaft 2028. Die ersten Auswärtsaufgaben führen das Team entweder nach Georgien oder Aserbaidschan, wo physisch robuste Teams im tiefen [[Abwehrblock]] auf die deutsche Auswahl warten."
+     },
+     {
+      "h": "Kaderbreite und der Weg zur EM-Endrunde"
+     },
+     {
+      "p": "Neben etablierten Kräften blicken auch Herausforderer wie Maximilian Beier auf ihre Chance, sich im Nationalteam festzusetzen. Klopp betont regelmäßig, wie wichtig eine hohe Variabilität auf den Flügelpositionen ist, um gegnerische [[Kette|Ketten]] auseinanderzuziehen. Ein flexibles Spielsystem über die Außenbahnen soll verhindern, dass sich tief stehende Gegner rein auf das Zentrum konzentrieren können. Mit klaren Abläufen im Ballbesitzspiel und schnellen [[Flanke|Flanken]] will das DFB-Team im Länderspieljahr 2027 die nötigen Punkte einfahren, um das Ticket für die EURO 2028 ohne Umwege zu sichern."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "Deutschland",
+    "ask": "Traust du dem DFB-Team unter Jürgen Klopp 2027 den Titel in der Nations League zu?",
+    "quiz": [
+     {
+      "q": "Wann trägt die deutsche Nationalmannschaft das Viertelfinal-Rückspiel der Nations League gegen Belgien in Dortmund aus?",
+      "o": [
+       "Am 28. März 2027",
+       "Am 15. April 2027",
+       "Am 10. Mai 2027"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Gegen welche potenziellen Auswärtsgegner startet die deutsche EM-Qualifikation im März 2027?",
+      "o": [
+       "Spanien oder Italien",
+       "Georgien oder Aserbaidschan",
+       "Frankreich oder England"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which German city will host the Nations League quarter-final second leg match against Belgium?",
+      "o": [
+       "Munich",
+       "Berlin",
+       "Dortmund"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Das Spiel gegen Belgien findet am 28. März statt. Wie viele Tage liegen nach dem 30. Dezember 2026 genau bis zu diesem Spieltag im März (kein Schaltjahr)?",
+      "o": [
+       "88 Tage",
+       "78 Tage",
+       "98 Tage"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "grosses-jahr-fur-klopp-und-co-wie-das-dfb-team-2027-den-nach",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/J%C3%BCrgen_Klopp%2C_Liverpool_vs._Chelsea%2C_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "author": "Mehdi Bolourian",
+     "license": "CC BY 4.0",
+     "file": "Jürgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "portrait": true,
+     "subject": "Jürgen Klopp"
+    }
+   },
+   {
+    "kicker": "FC Bayern München",
+    "title": "Allrounder mit Zug zum Tor: Wie Nathaniel Brown beim FC Bayern überzeugt",
+    "teaser": "Für rund 50 Millionen Euro kam Nathaniel Brown im Sommer von Eintracht Frankfurt zum FC Bayern München. Trotz ungewohnter Positionen überzeugte der Allrounder auf Anhieb – während die Münchner in der Bundesliga-Jahrestabelle 2026 erneut die klare Nummer eins blieben.",
+    "body": [
+     {
+      "h": "Vielseitiger Neuzugang überzeugt auf Anhieb"
+     },
+     {
+      "p": "Als der FC Bayern München im Sommer rund 50 Millionen Euro an Eintracht Frankfurt überwies, waren die Erwartungen an Nathaniel Brown gewaltig. Der U-21-Nationalspieler bewies in seinen ersten Monaten an der Säbener Straße jedoch eine erstaunliche Anpassungsfähigkeit. Obwohl der gelernte Linksverteidiger vom Trainerteam häufig auf artfremden Positionen eingesetzt wurde – unter anderem auf der [[Sechs|Sechserposition]] oder auf der schmalen [[Außenbahn]] –, entwickelte sich der Neuzugang schnell zu einer verlässlichen Stütze im System des Rekordmeisters. Trotz eines kleineren Zwischentiefs im Herbst steuerte Brown nicht nur wichtige Vorlagen bei, sondern setzte auch eigene Akzente im Torekonto."
+     },
+     {
+      "h": "Taktische Flexibilität als Trumpf"
+     },
+     {
+      "p": "Dass Brown so schnell zu einer prägenden Figur im Bayern-Spiel wurde, liegt vor allem an seinem taktischen Verständnis. Im modernen Ballbesitzfußball fordert der Rekordmeister ein ständiges [[Einrücken]] der Außenverteidiger in den zentralen [[Halbraum]]. Brown besetzt diese Zonen hervorragend, schafft dadurch [[Überzahl]] im Zentrum und ermöglicht es den gegnerischen [[Flügelstürmer|Flügelstürmern]] gar nicht erst, ins freie Laufduell zu kommen. Sein starkes [[Passspiel]] unter Druck löst brenzlige Situationen im ersten [[Drittel]] auf, auch wenn Beobachter bei seiner kompromisslosen Zweikampfführung noch kleine Makel in der Rückwärtsbewegung ausmachen."
+     },
+     {
+      "h": "Dreistellige Ausbeute in der Jahrestabelle 2026"
+     },
+     {
+      "p": "Browns starke Premierensaison fügt sich nahtlos in die eindrucksvolle Gesamtbilanz des Klubs ein. In der Bundesliga-Jahrestabelle des Kalenderjahres 2026 war der FC Bayern einmal mehr das Maß aller Dinge und schloss das Jahr als Tabellenerster ab. Mit einer dreistelligen Ausbeute bei erzielten Treffern unterstrich die Münchner Offensive ihre Vormachtstellung im deutschen Oberhaus. Zwar stellte der FCB in diesem Jahr nicht den Torschützenkönig der Liga, glänzte dafür aber mit enormer Variabilität im Torabschluss. Auch mit Blick auf das europäische Ranking überwintert der Rekordmeister an der Spitze und geht mit viel Selbstbewusstsein ins neue Jahr."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "SPORT1"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Welche Position im Mittelfeld oder in der Abwehr passt deiner Meinung nach am besten zu Nathaniel Brown?",
+    "quiz": [
+     {
+      "q": "Welche Ablösesumme überwies der FC Bayern im Sommer für Nathaniel Brown an Eintracht Frankfurt?",
+      "o": [
+       "Rund 30 Millionen Euro",
+       "Rund 50 Millionen Euro",
+       "Rund 70 Millionen Euro"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welche Besonderheit wies die Trefferbilanz des FC Bayern in der Bundesliga-Jahrestabelle 2026 auf?",
+      "o": [
+       "Sie erzielten weniger als 50 Tore",
+       "Sie erzielten eine dreistellige Anzahl an Toren",
+       "Sie blieben in zehn Spielen ohne eigenen Treffer"
+      ],
+      "a": 1
+     },
+     {
+      "q": "On which position does Nathaniel Brown naturally play as a defender?",
+      "o": [
+       "Right back",
+       "Left back",
+       "Goalkeeper"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Eintracht Frankfurt kassierte 50 Millionen Euro Ablöse. Wenn Frankfurt 20 Prozent dieser Summe direkt in ein neues Nachwuchszentrum investiert, wie viele Millionen Euro sind das?",
+      "o": [
+       "10 Millionen Euro",
+       "5 Millionen Euro",
+       "15 Millionen Euro"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "allrounder-mit-zug-zum-tor-wie-nathaniel-brown-beim-fc-bayer",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Nathaniel_Brown_Ecuador_v_Germany_25_June_2026-160.jpg/960px-Nathaniel_Brown_Ecuador_v_Germany_25_June_2026-160.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Nathaniel_Brown_Ecuador_v_Germany_25_June_2026-160.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Nathaniel_Brown_Ecuador_v_Germany_25_June_2026-160.jpg",
+     "portrait": true,
+     "subject": "Nathaniel Brown (Fußballspieler)"
+    }
+   },
+   {
+    "kicker": "Europa League",
+    "title": "Gala in Belgien: Hoffenheim stürmt mit Asllani zum 4:1-Erfolg in Anderlecht",
+    "teaser": "Dank einer berauschenden Vorstellung und eines überragenden Fisnik Asllani besiegte die TSG Hoffenheim den RSC Anderlecht im Europapokal mit 4:1. Trainer Christian Ilzer hatte die Leistungsexplosion seines Angreifers bereits vor dem Anpfiff geahnt.",
+    "body": [
+     {
+      "h": "Kantersieg im Europapokal ohne Kramaric"
+     },
+     {
+      "p": "Die Reise zum RSC Anderlecht verwandelte sich für die TSG 1899 Hoffenheim in eine echte Demonstration der eigenen Stärke. Mit einem deutlichen 4:1-Auswärtserfolg setzten die Kraichgauer ein Ausreißer-Ausrufezeichen in der Europa League und machten in der Tabelle einen gewaltigen Satz nach vorne. Die Besonderheit an diesem Erfolg: Hoffenheim musste in Belgien auf Routinier und Rekordtorschütze Andrej Kramaric verzichten. Doch anstatt in Ineffizienz zu verfallen, sprang Fisnik Asllani in die Bresche. Der Stürmer erwischte einen Sahnetag, glänzte mit unnachahmlichem Zug zum Tor und belohnte sich für eine furchtlose Leistung. Hoffenheims Trainer Christian Ilzer verriet nach dem Schlusspfiff schmunzelnd, dass er Asllanis Explosion bereits in der Kabine vor dem Spiel erahnt habe."
+     },
+     {
+      "h": "Taktisches Anlaufen knipst Anderlecht aus"
+     },
+     {
+      "p": "Taktisch präsentierten sich die Kraichgauer extrem diszipliniert. Aus einem kompakten [[Pressingnetz]] heraus attackierte die Ilzer-Elf die gegnerischen [[Innenverteidiger]] genau im Moment des Passanspiels. Durch dieses gezielte [[Anlaufen]] erzwang Hoffenheim immer wieder Ballgewinne im zweiten [[Spielfelddrittel]]. Die Mannschaft schaltete blitzschnell um, nutzte den freien [[Steckpass]] in den Rücken der belgischen Abwehr und strahlte bei jedem Angriff maximale Torgefahr aus. Auch im defensiven [[Zweikampfverhalten]] ließ die TSG kaum Chancen zu und kontrollierte das Zentrum mit hoher Physis."
+     },
+     {
+      "h": "Befreiungsschlag für das Jahresende"
+     },
+     {
+      "p": "Der deutliche Sieg gegen Anderlecht gibt der Mannschaft vor dem Jahreswechsel gewaltigen Auftrieb. Mit dem zielstrebig erarbeiteten Ballgewinn und der kaltschnäuzigen Torausbeute demonstrierte das Team, welches Potenzial im Kraichgauer Kader steckt, wenn die Rädchen ineinandergreifen. Dieser internationale Gala-Auftritt hat nicht nur die Chancen auf das Überwintern in der Europa League erheblich verbessert, sondern zeigt auch, dass Hoffenheim auf europäischem Parkett selbst Ausfallwellen kompensieren kann."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "TSG 1899 Hoffenheim",
+    "ask": "Glaubst du, dass Hoffenheim auch ohne Andrej Kramaric dauerhaft in der Europa League erfolgreich sein kann?",
+    "quiz": [
+     {
+      "q": "Wie endete das Europa-League-Auswärtsspiel der TSG Hoffenheim beim RSC Anderlecht?",
+      "o": [
+       "2:0 für Anderlecht",
+       "4:1 für Hoffenheim",
+       "3:3 Unentschieden"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welcher wichtige Offensivspieler fehlte den Hoffenheimern in Anderlecht im Kader?",
+      "o": [
+       "Fisnik Asllani",
+       "Andrej Kramaric",
+       "Maximilian Beier"
+      ],
+      "a": 1
+     },
+     {
+      "q": "How many goals did TSG Hoffenheim score in their victory against RSC Anderlecht?",
+      "o": [
+       "Two goals",
+       "Three goals",
+       "Four goals"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Hoffenheim gewann mit 4:1. Welchen Prozentanteil an allen 5 im Spiel erzielten Toren machten die Treffer der Hoffenheimer aus?",
+      "o": [
+       "80 Prozent",
+       "75 Prozent",
+       "60 Prozent"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "gala-in-belgien-hoffenheim-sturmt-mit-asllani-zum-4-1-erfolg",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Fisnik_Asllani.jpg/960px-Fisnik_Asllani.jpg",
+     "author": "Artur Kraus",
+     "license": "CC BY-SA 4.0",
+     "file": "Fisnik_Asllani.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Fisnik_Asllani.jpg",
+     "portrait": true,
+     "subject": "Fisnik Asllani"
+    }
+   }
+  ],
+  "transfers": [
+   {
+    "status": "FIX",
+    "title": "Stiller wechselt die Seiten – zumindest beim Berater",
+    "text": "VfB-Mittelfeldmotor Angelo Stiller verlässt seinen bisherigen Agenten und schließt sich der Agentur an, die auch Malick Thiaw vertritt.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "FIX",
+    "title": "Barça bindet Allrounderin Brugts",
+    "text": "Esmee Brugts hat ihren Vertrag beim FC Barcelona langfristig verlängert und rückt taktisch vom Flügel fest in die Viererkette.",
+    "source": "kicker"
+   },
+   {
+    "status": "FIX",
+    "title": "Real-Talent Pitarch flüchtet nach Santander",
+    "text": "Nachdem er unter Trainer Mourinho kaum noch eine Rolle spielte, wird das Mittelfeldtalent Pitarch für den Rest der Saison verliehen.",
+    "source": "Transfermarkt"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Premier-League-Trio jagt Schade",
+    "text": "Gleich drei englische Schwergewichte sollen ein Auge auf DFB-Nationalspieler Kevin Schade geworfen haben.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "HEISS",
+    "title": "Bayern-Poker um Rashford und Ngumoha",
+    "text": "An der Säbener Straße wird intensiv über die Personalien Marcus Rashford und das Talent Ngumoha diskutiert.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "BVB hofft auf Millionen-Segen",
+    "text": "Durch mögliche Weiterverkäufe ehemaliger Spieler könnte Borussia Dortmund in diesem Winter eine hohe Bonuszahlung winken.",
+    "source": "SPORT1"
+   }
+  ],
+  "rekorde": [],
+  "wissen": [],
+  "stuttgart": [
+   {
+    "kicker": "SC Freiburg",
+    "title": "Krönung im Breisgau: Freiburg ist die Mannschaft des Jahres",
+    "teaser": "Der SC Freiburg blickt auf ein historisches Jahr 2026 zurück und wird für seine Beständigkeit und taktische Finesse belohnt.",
+    "body": [
+     {
+      "h": "Ein Kollektiv der Extraklasse"
+     },
+     {
+      "p": "In der Bundesliga-Saison 2026 hat sich der SC Freiburg endgültig in der deutschen Elite festgesetzt. Experten sind sich einig: Die Mannschaft von der Dreisam ist das Team des Jahres. Besonders beeindruckend ist die Art und Weise, wie der Verein Abgänge kompensiert und junge Talente in den [[Kader]] integriert. Während andere Clubs auf teure Stars setzen, vertraut Freiburg auf ein eingespieltes [[System]], das auf hoher Laufbereitschaft und einem extrem disziplinierten [[Verschieben]] der Ketten basiert."
+     },
+     {
+      "h": "Punktgewinn gegen Hoffenheim und Darts-Spaß"
+     },
+     {
+      "p": "Auch kurz vor dem Jahreswechsel zeigt die Formkurve nach oben. Im prestigeträchtigen Südwestduell gegen die TSG Hoffenheim erkämpfte sich der Sport-Club ein wichtiges [[Remis]]. Obwohl die TSG unter Trainer Christian Ilzer defensiv sehr stabil stand, fand Freiburg immer wieder Lücken im [[Mittelfeld]]. Abseits des Rasens sorgte eine Vereinslegende für Lacher: Nils Petersen, der ehemalige Torjäger, besuchte die Darts-WM in London in einem skurrilen Baby-Kostüm. Solche Aktionen unterstreichen den besonderen Zusammenhalt und die Lockerheit, die diesen Verein seit Jahren auszeichnen."
+     },
+     {
+      "h": "Taktische Reife als Schlüssel"
+     },
+     {
+      "p": "Die sportliche Leitung hat es geschafft, die [[Defensive]] so zu stabilisieren, dass man gegen Top-Teams kaum Großchancen zulässt. Das Umschaltspiel über die Außenbahnen bleibt eine gefährliche Waffe. Für 2027 ist das Ziel klar: Die Qualifikation für das internationale Geschäft soll erneut gelingen, um die Erfolgsgeschichte des badischen Vorzeigeclubs weiterzuschreiben."
+     }
+    ],
+    "sources": [
+     "sportschau.de",
+     "Badische Zeitung",
+     "SWR"
+    ],
+    "team": "SC Freiburg",
+    "ask": "Ist der SC Freiburg für dich ein Vorbild für andere Vereine in der Bundesliga?",
+    "quiz": [
+     {
+      "q": "Welche Mannschaft wurde zum Team des Jahres 2026 gekürt?",
+      "o": [
+       "VfB Stuttgart",
+       "SC Freiburg",
+       "TSG Hoffenheim"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In welchem Kostüm besuchte Nils Petersen die Darts-WM?",
+      "o": [
+       "Superheld",
+       "Dinosaurier",
+       "Baby"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English word for 'Mannschaft'?",
+      "o": [
+       "Team",
+       "Group",
+       "Club"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn Freiburg 12 Spiele gewinnt und 8 Unentschieden spielt, wie viele Punkte haben sie? (3 Punkte pro Sieg, 1 pro Remis)",
+      "o": [
+       "44",
+       "40",
+       "36"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "kronung-im-breisgau-freiburg-ist-die-mannschaft-des-jahres",
+    "image": null
+   },
+   {
+    "kicker": "Wissenschaft & Natur",
+    "title": "Sensation im Schwarzwald: Die Luchse kehren zurück",
+    "teaser": "Ein riesiger Erfolg für den Artenschutz in Baden-Württemberg: Vier junge Luchse wurden im Schwarzwald gesichtet.",
+    "body": [
+     {
+      "h": "Vier fitte Jungtiere entdeckt"
+     },
+     {
+      "p": "Lange Zeit galt der Luchs in deutschen Wäldern als nahezu ausgerottet. Doch das Jahr 2026 bringt eine Nachricht, die Naturschützer jubeln lässt. Im Schwarzwald wurden vier Jungtiere nachgewiesen, was als sensationeller Erfolg gewertet wird. Diese Entdeckung zeigt, dass die Bemühungen, den Schwarzwald wieder als [[Habitat]] für große Raubkatzen zu etablieren, Früchte tragen. Die Tiere scheinen gesund zu sein und sich in der Region wohlzufühlen."
+     },
+     {
+      "h": "Der Weg zum Luchswald"
+     },
+     {
+      "p": "Die Rückkehr dieser scheuen Jäger ist kein Zufall. Durch gezielte Schutzmaßnahmen und die Vernetzung von Waldgebieten wurde eine Umgebung geschaffen, in der die [[Population]] stabil wachsen kann. Der Luchs benötigt große, ungestörte Reviere, um erfolgreich jagen zu können. Dass nun gleich vier Jungtiere gleichzeitig gesichtet wurden, spricht für ein ausreichendes Nahrungsangebot und eine hohe Qualität des Lebensraums. Experten sprechen bereits davon, dass der Schwarzwald offiziell wieder ein echter „Luchswald“ ist."
+     },
+     {
+      "h": "Zuwachs auch im Karlsruher Zoo"
+     },
+     {
+      "p": "Nicht nur in der freien Wildbahn gibt es tierische Neuigkeiten. Im Zoo Karlsruhe bereitet man sich auf möglichen [[Nachwuchs]] bei den Eisbären vor. Der Eisbär-Mann Rasputin ist in sein neues Gehege eingezogen. Die Hoffnung der Tierpfleger ist groß, dass es bald kleine Eisbären zu bestaunen gibt. Solche Zuchterfolge in Zoos sind wichtig, um das Bewusstsein für bedrohte Tierarten weltweit zu stärken, während die Erfolge im Schwarzwald zeigen, wie wichtig der Erhalt der heimischen [[Wildnis]] ist."
+     }
+    ],
+    "sources": [
+     "SWR"
+    ],
+    "team": "Baden-Württemberg",
+    "ask": "Findest du es gut, dass Raubtiere wie Luchse wieder in unseren Wäldern leben?",
+    "quiz": [
+     {
+      "q": "Wie viele Luchswelpen wurden im Schwarzwald entdeckt?",
+      "o": [
+       "Zwei",
+       "Drei",
+       "Vier"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Welcher Eisbär ist neu in den Zoo Karlsruhe eingezogen?",
+      "o": [
+       "Rasputin",
+       "Knut",
+       "Lars"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'forest'?",
+      "o": [
+       "Field",
+       "Forest",
+       "Mountain"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn es im Schwarzwald bisher 12 Luchse gab und nun 4 Jungtiere dazukommen, wie viele sind es insgesamt?",
+      "o": [
+       "16",
+       "14",
+       "18"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "sensation-im-schwarzwald-die-luchse-kehren-zuruck",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Lynx_lynx_poing.jpg",
+     "author": "Bernard Landgraf ( User:Baerni )",
+     "license": "CC BY-SA 3.0",
+     "file": "Lynx_lynx_poing.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Lynx_lynx_poing.jpg",
+     "portrait": true,
+     "subject": "Luchse"
+    }
+   },
+   {
+    "kicker": "Freizeit & Events",
+    "title": "Abschied von einer Legende: Europa-Park schickt Euro-Mir in Rente",
+    "teaser": "Eine Ära geht zu Ende: Die markante Achterbahn Euro-Mir im Europa-Park Rust wird außer Betrieb genommen.",
+    "body": [
+     {
+      "h": "Das Ende der gläsernen Türme"
+     },
+     {
+      "p": "Für viele Freizeitpark-Fans ist es eine Schocknachricht zum Jahresende 2026: Der Europa-Park in Rust verabschiedet sich von der „Euro-Mir“. Die Achterbahn mit ihren charakteristischen verspiegelten Türmen prägte über Jahrzehnte die [[Skyline]] des Parks. Bekannt für ihren markanten Soundtrack und die drehbaren Gondeln, war sie eine der beliebtesten [[Attraktionen]] im russischen Themenbereich. Doch nach vielen Jahren im Dienst entspricht die Technik nicht mehr den modernsten Standards."
+     },
+     {
+      "h": "Ein Wahrzeichen verschwindet"
+     },
+     {
+      "p": "Die Euro-Mir war mehr als nur eine Fahrgeschäft; sie war ein [[Wahrzeichen]]. Die Entscheidung, die Bahn zu schließen, fiel im Rahmen einer umfassenden Modernisierung des Parks. Die Verantwortlichen planen bereits ein neues Highlight für diesen Standort, doch Details dazu bleiben vorerst geheim. In den sozialen Medien teilen Tausende Fans ihre Erinnerungen an die erste Fahrt und den unverkennbaren Techno-Beat, der in der Warteschlange für Stimmung sorgte."
+     },
+     {
+      "h": "Rückblick auf ein turbulentes Jahr"
+     },
+     {
+      "p": "Der Abschied von der Euro-Mir passt in ein Jahr voller Veränderungen in Baden-Württemberg. Während der Europa-Park seine [[Infrastruktur]] erneuert, blicken auch Unternehmen wie Mercedes oder SAP auf ein bewegtes Börsenjahr zurück. Für die Besucher des Parks bedeutet dies jedoch vor allem Vorfreude auf das, was 2027 kommen mag. Bis dahin bleibt die Euro-Mir in den Köpfen der Fans als eine der ikonischsten Bahnen Europas verankert."
+     }
+    ],
+    "sources": [
+     "n-tv.de",
+     "SWR"
+    ],
+    "team": "Baden-Württemberg",
+    "ask": "Welche neue Attraktion würdest du dir als Ersatz für die Euro-Mir wünschen?",
+    "quiz": [
+     {
+      "q": "Welche Achterbahn wird im Europa-Park geschlossen?",
+      "o": [
+       "Silver Star",
+       "Euro-Mir",
+       "Blue Fire"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In welchem Themenbereich des Parks steht die Euro-Mir?",
+      "o": [
+       "Russland",
+       "Frankreich",
+       "Island"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'theme park'?",
+      "o": [
+       "Playground",
+       "Amusement park",
+       "Leisure center"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn die Euro-Mir seit 1997 in Betrieb war, wie viele Jahre war sie bis Ende 2026 im Dienst?",
+      "o": [
+       "29",
+       "27",
+       "31"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "abschied-von-einer-legende-europa-park-schickt-euro-mir-in-r",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Zeppelin_NT_N07_%28D-LZFN%29%2C_Friedrichshafen.jpg/960px-Zeppelin_NT_N07_%28D-LZFN%29%2C_Friedrichshafen.jpg",
+     "author": "Olga Ernst",
+     "license": "CC BY-SA 4.0",
+     "file": "Zeppelin_NT_N07_(D-LZFN),_Friedrichshafen.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Zeppelin_NT_N07_(D-LZFN),_Friedrichshafen.jpg",
+     "portrait": false,
+     "subject": "Europa-Park"
+    }
+   }
+  ],
+  "games": [
+   {
+    "kicker": "Games-News",
+    "title": "Neuer Ausblick auf Pokémon: Game Freak kündigt Update für 2027 an",
+    "teaser": "Entwickler Game Freak blickt weit voraus: Zu Pokémon Wind und Welle gibt es Neuigkeiten für 2027, während durchgesickerte Szenen bereits die Kampfanimationen andeuten.",
+    "body": [
+     {
+      "h": "Frühe Einblicke und offizielle Pläne"
+     },
+     {
+      "p": "In der Welt der Taschenmonster herrscht derzeit enorme Bewegung. Während Entwicklerstudio Game Freak ein offizielles Update für das Jahr 2027 rund um den kommenden Titel Pokémon Wind und Welle angekündigt hat, kursieren im Netz bereits erste [[Leak|Leaks]]. Diese vorab aufgetauchten Clips zeigen Ausschnitte aus dem [[Kampfsystem]] und sorgen in der Community für hitzige Diskussionen über die grafische Ausrichtung und Kampfdynamik."
+     },
+     {
+      "h": "Taktische Tiefe und Balance"
+     },
+     {
+      "p": "Für kompetitive Trainer zählt vor allem das [[Gameplay]]. Ein gutes Kampfsystem erfordert präzises [[Timing]], damit Statuswerte, Typenvorteile und Attacken perfekt ineinandergreifen. Vor einem offiziellen [[Release]] testen die Studios verschiedene Mechaniken, um sicherzustellen, dass keine Figur übermächtig wird. Oft folgen nach solchen Testphasen gezielte [[Patch|Patches]], um das Balancing zu optimieren."
+     },
+     {
+      "h": "Vorfreude auf das nächste Kapitel"
+     },
+     {
+      "p": "Die offizielle Roadmap bis 2027 zeigt, wie viel Entwicklungszeit moderne Rollenspiele benötigen. Fans analysieren derweil jedes Detail der geleakten Kampfszenen, um Rückschlüsse auf strategische Neuerungen zu ziehen. Ob sich die gezeigten Animationen im fertigen Spiel wiederfinden, bleibt bis zur offiziellen Vorstellung spannend."
+     }
+    ],
+    "sources": [
+     "Eurogamer.de"
+    ],
+    "team": "Pokémon",
+    "ask": "Guckst du dir Leaks vor dem Erscheinen eines Spiels an oder möchtest du dich lieber komplett überraschen lassen?",
+    "quiz": [
+     {
+      "q": "Für welches Jahr hat Game Freak ein Update zu Pokémon Wind und Welle angekündigt?",
+      "o": [
+       "2026",
+       "2027",
+       "2028"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Was zeigen die frühen Leaks laut den aktuellen Berichten?",
+      "o": [
+       "Kämpfe",
+       "Den Abspann",
+       "Den Menü-Soundtrack"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Kämpfe' in video games?",
+      "o": [
+       "battles",
+       "houses",
+       "potions"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wir schreiben das Jahr 2026. Wie viele Jahre vergehen noch bis zum angekündigten Update im Jahr 2027?",
+      "o": [
+       "2 Jahre",
+       "1 Jahr",
+       "3 Jahre"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "neuer-ausblick-auf-pokemon-game-freak-kundigt-update-fur-202",
+    "image": null
+   },
+   {
+    "kicker": "Profi-Tipp",
+    "title": "Minecraft-Werkstatt: Rüstungsständer perfekt in Szene setzen",
+    "teaser": "Rüstungsständer sind weit mehr als einfache Kleiderhalter. Mit dem richtigen Rezept, veränderten Posen und cleveren Tricks bringst du Leben in deine Festung.",
+    "body": [
+     {
+      "h": "Das Basis-Rezept an der Werkbank"
+     },
+     {
+      "p": "Um einen Rüstungsständer herzustellen, benötigst du an der [[Werkbank]] genau sechs Stöcke und eine glatte Steinstufe. Die Platzierung beim [[Crafting]] ist denkbar einfach: Drei Stöcke in die oberste Reihe, ein Stock in die Mitte, und in der untersten Reihe platzierst du zwei Stöcke links und rechts neben der Steinstufe. Sofort erhältst du deinen Ständer, den du auf fast jedem soliden Block platzieren kannst."
+     },
+     {
+      "h": "Posen und Ausrüstung anpassen"
+     },
+     {
+      "p": "In der Bedrock-Edition von Minecraft besitzt der Rüstungsständer von Haus aus Arme. Wenn du dich vor ihn hockst (schleichst) und die Interaktionstaste drückst, ändert er seine Pose. Insgesamt 13 verschiedene Haltungen sind möglich – von einer feierlichen Wachstellung bis hin zu einer dynamischen Angriffsgeste. Du kannst ihm nicht nur Helme und Brustpanzer anziehen, sondern auch Schwerter, Schilder oder Dreizacke in die Hand drücken."
+     },
+     {
+      "h": "Dynamik durch Schaltungen"
+     },
+     {
+      "p": "Besonders lebendig wirken Rüstungsständer durch den Einsatz von [[Redstone]]. Wenn du ein Signal an den Ständer leitest, wechselt er automatisch seine Position. Verbindest du mehrere Ständer mit einer Taktgeberschaltung (Clock), entsteht eine durchgehende Tanz- oder Marsch-Bewegung. In der Java-Edition kannst du Arme und zusätzliche Posen über Befehle freischalten, um detaillierte Szenen ohne [[Mod|Mods]] zu gestalten."
+     }
+    ],
+    "sources": [
+     "games.gg"
+    ],
+    "team": "Minecraft",
+    "ask": "Nutzt du Rüstungsständer in deiner Minecraft-Welt nur zur Aufbewahrung oder baust du damit richtige Szenen?",
+    "quiz": [
+     {
+      "q": "Wie viele Stöcke benötigt man, um einen Rüstungsständer herzustellen?",
+      "o": [
+       "4",
+       "6",
+       "8"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wie viele verschiedene Posen kann ein Rüstungsständer in der Bedrock-Edition einnehmen?",
+      "o": [
+       "5",
+       "10",
+       "13"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English word for 'Schwert' in Minecraft?",
+      "o": [
+       "sword",
+       "shield",
+       "bow"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Rüstungsständer braucht 6 Stöcke. Wie viele Stöcke benötigst du, um 4 Rüstungsständer zu bauen?",
+      "o": [
+       "24 Stöcke",
+       "20 Stöcke",
+       "18 Stöcke"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "minecraft-werkstatt-rustungsstander-perfekt-in-szene-setzen",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Minecraft_Beta_1.8.1_Gameplay_Screenshot.png/960px-Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "author": "Xbox México",
+     "license": "CC BY 3.0",
+     "file": "Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "portrait": false,
+     "subject": "Minecraft"
+    }
+   },
+   {
+    "kicker": "Rekord",
+    "title": "100 Millionen Dollar: E-Sport erreicht neuen Preisgeld-Meilenstein",
+    "teaser": "Im Jahr 2026 knackten die lukrativsten E-Sport-Titel die gigantische Marke von 100 Millionen Dollar an Preisgeldern. Der Wettkampf an Maus und Controller ist ein globales Milliardengeschäft.",
+    "body": [
+     {
+      "h": "Astronomische Summen im globalen Wettbewerb"
+     },
+     {
+      "p": "Der digitale Wettkampf hat 2026 alle bisherigen Dimensionen gesprengt: Mehr als 100 Millionen Dollar schütteten die weltweit größten [[E-Sport]]-Titel in diesem Jahr an [[Preisgeld|Preisgeldern]] aus. Was einst als Hobby in Kellern begann, füllt heute riesige Arenen auf der ganzen Welt. Bei den großen Events spielen Profis vor Zehntausenden Fans vor Ort und Millionen Zuschauern im Livestream."
+     },
+     {
+      "h": "Taktik, Trainingsfleiß und Nervenstärke"
+     },
+     {
+      "p": "Hinter diesen Rekordsummen steckt knallharte Vorbereitung. Wer in einem großen [[Turnier|Turnieren]] bestehen will, muss täglich viele Stunden trainieren. Neben einer extrem niedrigen Reaktionszeit entscheidet das Verständnis für das aktuelle [[Meta]]: Welche Charaktere, Strategien und Team-Kombinationen sind im aktuellen Spielupdate die stärksten? Wer den gegnerischen Spielplan blitzschnell liest, verschafft sich den entscheidenden Vorteil."
+     },
+     {
+      "h": "Entscheidungen im Millisekundenbereich"
+     },
+     {
+      "p": "Auf höchstem Niveau trennen oft Millisekunden die Gewinner von den Verlierern. Neben einer stabilen Internetverbindung mit minimalem [[Ping]] benötigen E-Sportler mentale Gelassenheit. In engen Finalspielen entscheidet oft der allerletzte Spielzug darüber, wer die begehrte Trophäe und den Hauptteil der Rekordprämien mit nach Hause nimmt."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "E-Sport",
+    "ask": "Glaubst du, dass E-Sport genauso anstrengend ist wie echter Vereinssport auf dem Rasen?",
+    "quiz": [
+     {
+      "q": "Welche Preisgeldmarke erreichten die lukrativsten E-Sport-Titel im Jahr 2026?",
+      "o": [
+       "10 Millionen Dollar",
+       "50 Millionen Dollar",
+       "100 Millionen Dollar"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Was bezeichnet der Begriff 'Meta' im kompetitiven Gaming?",
+      "o": [
+       "Die aktuell stärksten Strategien und Taktiken",
+       "Einen schweren Spielfehler",
+       "Den offiziellen Schiedsrichter"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Preisgeld'?",
+      "o": [
+       "ticket",
+       "prize money",
+       "stadium"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn von 100 Millionen Dollar Preisgeld genau 40 Millionen Dollar an die fünf besten Teams gehen, wie viel bleibt für die restlichen Teams übrig?",
+      "o": [
+       "60 Millionen Dollar",
+       "50 Millionen Dollar",
+       "70 Millionen Dollar"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "100-millionen-dollar-e-sport-erreicht-neuen-preisgeld-meilen",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Flash_Wolves_vs_Origen%2C_15_October_2015_0190.jpg/960px-Flash_Wolves_vs_Origen%2C_15_October_2015_0190.jpg",
+     "author": "Bruce Liu",
+     "license": "CC BY-SA 3.0",
+     "file": "Flash_Wolves_vs_Origen,_15_October_2015_0190.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Flash_Wolves_vs_Origen,_15_October_2015_0190.jpg",
+     "portrait": false,
+     "subject": "E-Sport"
+    }
+   }
+  ],
+  "satire": [
+   {
+    "id": "tv-chaos-gelost-ab-2027-zeigt-jeder-streaming-dienst-genau-e",
+    "kind": "satire",
+    "kicker": "SATIRE",
+    "label": "Satire: alles erfunden",
+    "title": "TV-Chaos gelöst: Ab 2027 zeigt jeder Streaming-Dienst genau eine Spielminute",
+    "teaser": "Um den Fans die Wahl des richtigen Abos zu erleichtern, haben Medienkonzerne die Übertragungsrechte völlig neu und gerecht aufgeteilt.",
+    "body": [
+     {
+      "p": "Die langwierige Suche nach der richtigen Fußball-Übertragung im Fernsehen hat bald ein Ende. Wie Vertreter der TV-Branche am Mittwoch mitteilten, wurden die Übertragungsrechte für ein einzelnes Bundesliga-Spiel ab dem kommenden Jahr exakt minutengenau unter den Anbietern aufgeteilt. Demnach zeigt Dienst A künftig die Anpfiff-Phase von Minute 1 bis 15, während Dienst B nahtlos für die Minuten 16 bis 30 übernimmt."
+     },
+     {
+      "p": "„Früher mussten sich Fans mühsam merken, welcher Sender am Freitag oder Samstag überträgt. Das war extrem unübersichtlich“, erklärte ein ungenannter Sprecher des Rechte-Bündnisses. „Mit unserem neuen Minuten-Modell ist es ganz einfach: Fällt in der 44. Minute ein Tor, müssen die Zuschauer lediglich innerhalb von drei Sekunden die App auf ihrem Smart-TV wechseln. Das hält auch auf der Couch fit.“"
+     },
+     {
+      "p": "Für die Nachspielzeit wird es ein spontanes Buchungssystem geben. Fällt der Schiedsrichter-Assistent die Entscheidung auf vier Minuten Extrazeit, können Fans diese per Klick für 1,99 Euro pro Minute freischalten. Wer nicht zahlt, hört ab Minute 90:00 automatisch Meeresrauschen."
+     },
+     {
+      "p": "Auch für die Halbzeitpause steht der Rechteinhaber bereits fest: Die 15 Minuten Verschnaufpause wurden exklusiv an einen Pizzalieferdienst verkauft. Einziger Wermutstropfen für Dauerkartenbesitzer im Stadion: Sie müssen sich beim Einlass entscheiden, für welchen Streaming-Anbieter sie im Block mitjubeln möchten."
+     },
+     {
+      "h": "Was ist wirklich dran?"
+     },
+     {
+      "p": "Ab dem Jahr 2027 wird die Verteilung der Fußball-Übertragungsrechte in Deutschland noch unübersichtlicher. Durch die Vergabe verschiedener Rechtepakete für Bundesliga, Champions League und Länderspiele benötigen Fans künftig bis zu vier verschiedene kostenpflichtige Streaming-Dienste beziehungsweise TV-Abos, um alle Partien live verfolgen zu können."
+     }
+    ],
+    "minutes": 1,
+    "words": 238,
+    "sources": [
+     "CHIP"
+    ],
+    "team": null,
+    "target": "TV-Streaming-Anbieter und Medienkonzerne",
+    "image": null,
+    "ask": "Woran hast du gemerkt, dass das erfunden ist?",
+    "quiz": [
+     {
+      "q": "Woran erkennst du sofort, dass diese Meldung Satire ist?",
+      "o": [
+       "Niemand muss während des Spiels alle 15 Minuten die App wechseln oder für die Nachspielzeit einzeln bezahlen.",
+       "Es gibt in der Bundesliga gar keine Halbzeitpause mehr.",
+       "Pizzalieferdienste dürfen im Fernsehen keine Werbung machen."
+      ],
+      "a": 0
+     },
+     {
+      "q": "Was ändert sich für Fußballfans ab 2027 in der Realität?",
+      "o": [
+       "Alle Spiele laufen kostenlos im Radio.",
+       "Man braucht bis zu vier verschiedene Abos, um alle Spiele live zu sehen.",
+       "Die Bundesliga wird nur noch auf Spiele ohne Zuschauer gesetzt."
+      ],
+      "a": 1
+     }
+    ]
+   }
+  ]
+ }
+}
