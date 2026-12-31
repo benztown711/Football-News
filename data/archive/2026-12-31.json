@@ -1,0 +1,1889 @@
+{
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T11:42:37.345Z",
+ "name": "Matchday",
+ "glossary": {
+  "Chancenverwertung": {
+   "en": "clinical finishing",
+   "ex": [
+    "...great clinical finishing by the striker...",
+    "...they need better clinical finishing today..."
+   ]
+  },
+  "Abwehrkette": {
+   "en": "defensive line",
+   "ex": [
+    "...the defensive line holds its position...",
+    "...pushing up the defensive line higher..."
+   ]
+  },
+  "Restverteidigung": {
+   "en": "defensive cover",
+   "ex": [
+    "...strong defensive cover on the counter...",
+    "...maintaining defensive cover is crucial..."
+   ]
+  },
+  "Umschaltspiel": {
+   "en": "transition play",
+   "ex": [
+    "...fast transition play from defence to attack...",
+    "...masterclass in transition play on the break..."
+   ]
+  },
+  "Pressing": {
+   "en": "pressing",
+   "ex": [
+    "...intense high pressing from the forward line...",
+    "...they trigger the pressing trap right now..."
+   ]
+  },
+  "Flügelspiel": {
+   "en": "wing play",
+   "ex": [
+    "...excellent wing play down the left flank...",
+    "...dynamic wing play creates the opening..."
+   ]
+  },
+  "Gegenpressing": {
+   "en": "counter-pressing",
+   "ex": [
+    "...immediate counter-pressing wins back the ball...",
+    "...relentless counter-pressing high up the pitch..."
+   ]
+  },
+  "Steilpass": {
+   "en": "through ball",
+   "ex": [
+    "...a brilliant through ball into space...",
+    "...looking for the decisive through ball..."
+   ]
+  },
+  "Jahrestabelle": {
+   "en": "calendar year table",
+   "ex": [
+    "...climbing up the calendar year table...",
+    "...their dominance in the calendar year table..."
+   ]
+  },
+  "Flügelzange": {
+   "en": "winger duo",
+   "ex": [
+    "...the dynamic winger duo causing problems...",
+    "...service from that lethal winger duo..."
+   ]
+  },
+  "Expected Goals": {
+   "en": "expected goals",
+   "ex": [
+    "...outperforming their expected goals tonight...",
+    "...a very high expected goals tally..."
+   ]
+  },
+  "Bundestrainer": {
+   "en": "national team head coach",
+   "ex": [
+    "...the national team head coach watching closely...",
+    "...instructions from the national team head coach..."
+   ]
+  },
+  "Viertelfinale": {
+   "en": "quarter-final",
+   "ex": [
+    "...punching their ticket to the quarter-final...",
+    "...high tension in this quarter-final clash..."
+   ]
+  },
+  "Doppelsechs": {
+   "en": "double pivot",
+   "ex": [
+    "...controlling the tempo with a double pivot...",
+    "...anchoring the midfield in a double pivot..."
+   ]
+  },
+  "Umschaltmoment": {
+   "en": "moment of transition",
+   "ex": [
+    "...lightning quick in that moment of transition...",
+    "...exploiting the opponent's moment of transition..."
+   ]
+  },
+  "Tiefenlauf": {
+   "en": "run in behind",
+   "ex": [
+    "...timed that run in behind to perfection...",
+    "...a dangerous run in behind the defense..."
+   ]
+  },
+  "Standardsituation": {
+   "en": "set piece",
+   "ex": [
+    "...dangerous delivery from the set piece...",
+    "...defending the set piece at all costs..."
+   ]
+  },
+  "Kompaktheit": {
+   "en": "tactical compactness",
+   "ex": [
+    "...impressive tactical compactness across all lines...",
+    "...breaking down their tactical compactness..."
+   ]
+  },
+  "Platzverweis": {
+   "en": "sending-off",
+   "ex": [
+    "...a crucial sending-off changes the match...",
+    "...complaining after that costly sending-off..."
+   ]
+  },
+  "Linien": {
+   "en": "lines of defense",
+   "ex": [
+    "...breaking cleanly through the lines of defense...",
+    "...compact between their lines of defense..."
+   ]
+  },
+  "Zehner": {
+   "en": "number ten",
+   "ex": [
+    "...operating as an inventive number ten...",
+    "...a classic number ten dictating the tempo..."
+   ]
+  },
+  "Halbraum": {
+   "en": "half-space",
+   "ex": [
+    "...finding dangerous pockets in the half-space...",
+    "...drifting into the right half-space..."
+   ]
+  },
+  "Flankenwechsel": {
+   "en": "switch of play",
+   "ex": [
+    "...a magnificent cross-field switch of play...",
+    "...stretching them with a switch of play..."
+   ]
+  },
+  "Box": {
+   "en": "penalty area",
+   "ex": [
+    "...flooding bodies into the penalty area...",
+    "...chaos inside the penalty area..."
+   ]
+  },
+  "Spitzenreiter": {
+   "en": "league leader",
+   "ex": [
+    "...the league leaders are in total control...",
+    "...a vital win for the league leaders tonight..."
+   ]
+  },
+  "Nationalspieler": {
+   "en": "international player",
+   "ex": [
+    "...the German international creates space...",
+    "...class shown by the international player..."
+   ]
+  },
+  "Vorlage": {
+   "en": "assist",
+   "ex": [
+    "...what a brilliant assist from Havertz...",
+    "...he picks up his seventh assist of the year..."
+   ]
+  },
+  "Mittelstürmer": {
+   "en": "center forward",
+   "ex": [
+    "...the center forward drops deep into midfield...",
+    "...a tough battle for the opposing center forward..."
+   ]
+  },
+  "Führung": {
+   "en": "lead",
+   "ex": [
+    "...Arsenal protect their one-goal lead...",
+    "...they double the lead just before the break..."
+   ]
+  },
+  "Strafraum": {
+   "en": "penalty box",
+   "ex": [
+    "...danger cleared out of the penalty box...",
+    "...loitering right inside the penalty box..."
+   ]
+  },
+  "La Liga": {
+   "en": "La Liga",
+   "ex": [
+    "...another dominant showing in La Liga...",
+    "...the pace at the top of La Liga is fierce..."
+   ]
+  },
+  "Passschärfe": {
+   "en": "passing pace",
+   "ex": [
+    "...great passing pace across the turf...",
+    "...increasing the passing pace to beat the press..."
+   ]
+  },
+  "Hinterlaufen": {
+   "en": "overlapping run",
+   "ex": [
+    "...an overlapping run down the left flank...",
+    "...timed the overlapping run to perfection..."
+   ]
+  },
+  "Viererkette": {
+   "en": "back four",
+   "ex": [
+    "...stretching the opponent's back four wide...",
+    "...a compact back four absorbs the pressure..."
+   ]
+  },
+  "Vorwärtsverteidigen": {
+   "en": "front-foot defending",
+   "ex": [
+    "...aggressive front-foot defending in midfield...",
+    "...front-foot defending stops the attack early..."
+   ]
+  },
+  "Gegentor": {
+   "en": "conceded goal",
+   "ex": [
+    "...they finish the game without a conceded goal...",
+    "...a rare conceded goal for the defense..."
+   ]
+  },
+  "UEFA Champions League": {
+   "en": "UEFA Champions League",
+   "ex": [
+    "...preparing for the UEFA Champions League knockout stages...",
+    "...a massive UEFA Champions League night awaits..."
+   ]
+  },
+  "Linksverteidiger": {
+   "en": "left back",
+   "ex": [
+    "...the left back pushes high up the pitch...",
+    "...a sliding challenge by the left back..."
+   ]
+  },
+  "Schienenspieler": {
+   "en": "wing back",
+   "ex": [
+    "...the wing back covers the entire sideline...",
+    "...an energetic run from the wing back..."
+   ]
+  },
+  "Zweikampfverhalten": {
+   "en": "tackling ability",
+   "ex": [
+    "...impressive tackling ability on display...",
+    "...strong tackling ability stops the counter..."
+   ]
+  },
+  "Ballannahme": {
+   "en": "first touch",
+   "ex": [
+    "...a sublime first touch under immense pressure...",
+    "...poor first touch surrenders possession..."
+   ]
+  },
+  "Automatisment": {
+   "en": "automatisms",
+   "ex": [
+    "...drilling team automatisms in training...",
+    "...smooth automatisms create the opening..."
+   ]
+  },
+  "Hattrick": {
+   "en": "hat-trick",
+   "ex": [
+    "...he completes the hat-trick in style...",
+    "...what a clinical hat-trick tonight..."
+   ]
+  },
+  "Artenschutz": {
+   "en": "wildlife conservation",
+   "ex": [
+    "...a massive victory for wildlife conservation...",
+    "...local groups fund wildlife conservation..."
+   ]
+  },
+  "Lebensraum": {
+   "en": "natural habitat",
+   "ex": [
+    "...protecting their natural habitat is key...",
+    "...loss of natural habitat threatens survival..."
+   ]
+  },
+  "Ökosystem": {
+   "en": "ecosystem",
+   "ex": [
+    "...a vital piece of the forest ecosystem...",
+    "...disrupting the delicate ecosystem..."
+   ]
+  },
+  "Achterbahn": {
+   "en": "roller coaster",
+   "ex": [
+    "...riding the ultimate roller coaster thrill...",
+    "...screams from the giant roller coaster..."
+   ]
+  },
+  "Panoramablick": {
+   "en": "panoramic view",
+   "ex": [
+    "...a breathtaking panoramic view from the summit...",
+    "...enjoy that stunning panoramic view..."
+   ]
+  },
+  "Fahrgeschäft": {
+   "en": "amusement ride",
+   "ex": [
+    "...the most popular amusement ride in town...",
+    "...stepping onto the classic amusement ride..."
+   ]
+  },
+  "Community": {
+   "en": "gaming community",
+   "ex": [
+    "...the community is buzzing right now...",
+    "...huge reaction from the community..."
+   ]
+  },
+  "Leak": {
+   "en": "leak",
+   "ex": [
+    "...early footage from a massive leak...",
+    "...reacting to that surprising leak..."
+   ]
+  },
+  "Kampfsystem": {
+   "en": "battle system",
+   "ex": [
+    "...mastering this deep battle system...",
+    "...big changes to the battle system..."
+   ]
+  },
+  "Gameplay": {
+   "en": "gameplay",
+   "ex": [
+    "...smooth gameplay on the big screen...",
+    "...adjusting to the fast-paced gameplay..."
+   ]
+  },
+  "Match": {
+   "en": "match",
+   "ex": [
+    "...what a thrilling match this is...",
+    "...heading into the final match..."
+   ]
+  },
+  "Release": {
+   "en": "release date",
+   "ex": [
+    "...counting down the days to release...",
+    "...delayed ahead of the scheduled release..."
+   ]
+  },
+  "Crafting": {
+   "en": "crafting",
+   "ex": [
+    "...quick crafting under pressure...",
+    "...opening up the crafting grid..."
+   ]
+  },
+  "Item": {
+   "en": "item",
+   "ex": [
+    "...dropping a crucial item...",
+    "...swapping out that rare item..."
+   ]
+  },
+  "Inventar": {
+   "en": "inventory",
+   "ex": [
+    "...checking his full inventory...",
+    "...managing inventory on the fly..."
+   ]
+  },
+  "Sneaken": {
+   "en": "sneaking",
+   "ex": [
+    "...sneaking along the ledge...",
+    "...caught while slowly sneaking..."
+   ]
+  },
+  "Redstone": {
+   "en": "redstone",
+   "ex": [
+    "...powered by a redstone pulse...",
+    "...triggering the redstone circuit..."
+   ]
+  },
+  "Hitbox": {
+   "en": "hitbox",
+   "ex": [
+    "...just outside the hitbox...",
+    "...hitting the edge of the hitbox..."
+   ]
+  },
+  "Modus": {
+   "en": "game mode",
+   "ex": [
+    "...switching to the new game mode...",
+    "...dominating in this game mode..."
+   ]
+  },
+  "Meta": {
+   "en": "meta",
+   "ex": [
+    "...adapting to the current meta...",
+    "...defining this season's meta..."
+   ]
+  },
+  "Clean Sheet": {
+   "en": "clean sheet",
+   "ex": [
+    "...securing another clean sheet...",
+    "...preserving the clean sheet late..."
+   ]
+  },
+  "Gamepad": {
+   "en": "controller",
+   "ex": [
+    "...magic hands on the controller...",
+    "...clutch moves with the controller..."
+   ]
+  },
+  "Skill-Move": {
+   "en": "skill move",
+   "ex": [
+    "...pulling off a filthy skill move...",
+    "...beating the defender with a skill move..."
+   ]
+  },
+  "Konter": {
+   "en": "counterattack",
+   "ex": [
+    "...springing forward on the counterattack...",
+    "...punished by a clinical counterattack..."
+   ]
+  },
+  "E-Sportler": {
+   "en": "esports athlete",
+   "ex": [
+    "...the young esports athlete delivers...",
+    "...poise from the esports athlete..."
+   ]
+  },
+  "Welle": {
+   "en": "wave",
+   "ex": [
+    "A sound wave travels through the air.",
+    "The shock wave was measured by instruments."
+   ]
+  },
+  "Schall": {
+   "en": "sound",
+   "ex": [
+    "Sound cannot travel through a vacuum.",
+    "The speed of sound depends on temperature."
+   ]
+  },
+  "Hörschall": {
+   "en": "audible sound",
+   "ex": [
+    "Audible sound ranges up to twenty kilohertz.",
+    "The human ear detects audible sound easily."
+   ]
+  },
+  "Ultraschall": {
+   "en": "ultrasound",
+   "ex": [
+    "Bats use ultrasound to navigate in the dark.",
+    "Ultrasound frequencies are above human hearing."
+   ]
+  },
+  "Regenbogen": {
+   "en": "rainbow",
+   "ex": [
+    "A bright rainbow appeared after the heavy storm.",
+    "The colors of the rainbow are visible in the sky."
+   ]
+  },
+  "Lichtbrechung": {
+   "en": "refraction",
+   "ex": [
+    "Refraction bends light when entering water.",
+    "The lens uses refraction to focus the image."
+   ]
+  },
+  "Reflexion": {
+   "en": "reflection",
+   "ex": [
+    "Internal reflection sends the rays back out.",
+    "The mirror showed a sharp reflection of the room."
+   ]
+  },
+  "Nebenregenbogen": {
+   "en": "secondary rainbow",
+   "ex": [
+    "A secondary rainbow has inverted colors.",
+    "The faint secondary rainbow was visible above the main arc."
+   ]
+  },
+  "Nationalmannschaft": {
+   "en": "national team",
+   "ex": [
+    "He earned his first cap for the national team.",
+    "The national team won the championship final."
+   ]
+  },
+  "Ligadebüt": {
+   "en": "league debut",
+   "ex": [
+    "His league debut came as a late substitution.",
+    "The young prodigy impressed during his league debut."
+   ]
+  },
+  "Halbfinale": {
+   "en": "semifinal",
+   "ex": [
+    "Spain advanced after winning the semifinal.",
+    "He scored a stunning equalizer in the tournament semifinal."
+   ]
+  },
+  "Fußballstadion": {
+   "en": "soccer stadium",
+   "ex": [
+    "The modern soccer stadium features covered stands.",
+    "Fans gathered early outside the soccer stadium."
+   ]
+  },
+  "Parkhaus": {
+   "en": "parking garage",
+   "ex": [
+    "Cars filled the massive parking garage before kickoff.",
+    "The multilevel parking garage cleared out rapidly after the game."
+   ]
+  },
+  "Stehplatz": {
+   "en": "standing spot",
+   "ex": [
+    "Supporters in the standing spot chanted all night.",
+    "The terraced section offers affordable standing spots."
+   ]
+  }
+ },
+ "sections": {
+  "top": {
+   "kicker": "VfB Stuttgart",
+   "title": "Rückendeckung am Neckar: Warum der VfB Stuttgart trotz Krise an Sebastian Hoeneß festhält",
+   "teaser": "Zum Jahreswechsel belegt der VfB Stuttgart mit 17 Punkten aus 14 Spielen nur den 13. Tabellenplatz. Dennoch setzt Vorstandschef Alexander Wehrle ein klares Zeichen und kündigt Vertragsgespräche mit Trainer Sebastian Hoeneß an.",
+   "body": [
+    {
+     "h": "Zwischenbilanz im Tabellenkeller: Die Analyse der Hinrunde"
+    },
+    {
+     "p": "Der Jahreswechsel 2026/2027 bringt beim VfB Stuttgart reichlich Diskussionsstoff mit sich. Nach 14 absolvierten Spieltagen in der Bundesliga stehen für die Schwaben lediglich 17 Punkte auf dem Konto. Diese Ausbeute bedeutet zur Winterpause einen enttäuschenden 13. Tabellenplatz. Für ein Team, das mit hohen Ansprüchen in die Spielzeit gestartet war, ist diese Platzierung deutlich zu wenig. In den vergangenen Wochen offenbarte das Spiel der Stuttgarter immer wieder wiederkehrende Schwachstellen im taktischen Ablauf. Vor allem die mangelhafte [[Chancenverwertung]] verhinderte bessere Ergebnisse, wenn aussichtsreiche Möglichkeiten im gegnerischen Strafraum ungenutzt blieben. Zudem fehlte in vielen Phasen die notwendige Abstimmung innerhalb der eigenen [[Abwehrkette]], was zu vermeidbaren Gegentoren führte. Auch die Absicherung bei eigenen Ballverlusten – die sogenannte [[Restverteidigung]] – funktionierte nicht immer wunschgemäß, sodass Kontermöglichkeiten der Gegner zu oft brandgefährlich wurden. Hinzu kam ein spürbarer Leistungsabfall einzelner Leistungsträger, der das Kollektiv schwächte."
+    },
+    {
+     "h": "Klare Worte aus der Führungsetage: Wehrles Vertrauensbeweis"
+    },
+    {
+     "p": "Trotz der ernüchternden Punktausbeute herrscht in den Führungszirkeln des Stuttgarter Klubs keineswegs Hektik. Vorstandsvorsitzender Alexander Wehrle hat sich kurz vor den Feiertagen eindeutig hinter seinen Cheftrainer Sebastian Hoeneß gestellt. Wehrle bezeichnete Hoeneß öffentlich als „einen der besten Trainer der Bundesliga“ und schob damit allen Spekulationen über eine vorzeitige Trennung einen Riegel vor. Mehr noch: Der VfB-Boss kündigte sogar an, zeitnah konkrete Vertragsgespräche mit dem Übungsleiter führen zu wollen. Diese Entscheidung unterstreicht das enorme Vertrauen in die fachliche Arbeitsweise des Trainers, der die Mannschaft wieder in die Erfolgsspur führen soll. Während andere Bundesligisten bei sportlichen Krisen rasch die Reißleine ziehen, setzt die Stuttgarter Vereinsführung ganz bewusst auf Ruhe und Kontinuität. Auch abseits des Platzes stellt der Klub die Weichen für die Zukunft: Die langjährige Zusammenarbeit mit dem Vermarktungspartner Sportfive wurde vor kurzem langfristig verlängert, um finanzielle Stabilität zu garantieren."
+    },
+    {
+     "h": "Europäische Festtage voraus: Von San Siro bis Istanbul"
+    },
+    {
+     "p": "Während in der heimischen Liga der harte Kampf um Punkte im Vordergrund steht, warten im neuen Jahr auf internationaler Bühne echte Kracher im Europapokal. Der VfB Stuttgart tritt in der UEFA Champions League gegen hochkarätige Gegner an. Ein absolutes Highlight ist das Auswärtsspiel beim italienischen Spitzenklub Inter Mailand – für den VfB ist es das allererste Gastspiel überhaupt im traditionsreichen San Siro. Taktisch wird diese Begegnung eine gewaltige Herausforderung, da die Mailänder für ihr kompaktes Zentrum und ihr blitzschnelles [[Umschaltspiel]] gefürchtet sind. Nicht weniger dramatisch dürfte die Aufgabe im stimmungsvollen Hexenkessel von Galatasaray Istanbul werden. Bei den Türken gibt es zudem eine hochinteressante Personalie: Alfred Schreuder übernimmt dort als neuer Cheftrainer die Regie und wird seine Elf auf das Duell gegen die Schwaben vorbereiten. Um auf diesem Top-Niveau zu bestehen, muss der VfB Stuttgart von Beginn an im aggressiven [[Pressing]] überzeugen und über ein dynamisches [[Flügelspiel]] die gegnerischen Außenverteidiger unter Druck setzen."
+    },
+    {
+     "h": "Der Matchplan für 2027: Wie die Wende gelingen soll"
+    },
+    {
+     "p": "Damit das Sportjahr 2027 für den VfB Stuttgart eine positive Wende nimmt, müssen Sebastian Hoeneß und seine Spieler gezielt an ihren spielerischen Abläufen feilen. Ein wichtiger Baustein im Trainingsalltag wird das kollektive Verhalten direkt nach Ballverlusten sein. Ein konsequent ausgeführtes [[Gegenpressing]] soll verhindern, dass der Gegner ungehindert sein eigenes Aufbauspiel aufzieht. Gleichzeitig ruhen die Hoffnungen in der Offensive auf Stürmer Deniz Undav, der auf ein turbulentes Jahr mit Einsätzen unter Bundestrainer Julian Nagelsmann zurückblickt. Wenn es der Stuttgarter Offensive gelingt, durch zielgerichtete Laufwege und einen präzisen [[Steilpass]] in die Schnittstellen der gegnerischen Abwehr vorzudringen, werden sich zwangsläufig wieder mehr Tore einstellen. Mit klaren taktischen Vorstellungen und dem vollen Rückhalt der Vereinsführung strebt der VfB danach, sich im engen Tabellenmittelfeld rasch nach oben zu arbeiten."
+    }
+   ],
+   "sources": [
+    "kicker",
+    "SWR",
+    "Stuttgarter Nachrichten",
+    "BILD"
+   ],
+   "team": "VfB Stuttgart",
+   "ask": "Glaubst du, dass Sebastian Hoeneß der richtige Trainer ist, um den VfB Stuttgart 2027 wieder nach oben zu führen?",
+   "quiz": [
+    {
+     "q": "Auf welchem Tabellenplatz überwintert der VfB Stuttgart in der Bundesliga?",
+     "o": [
+      "10. Platz",
+      "13. Platz",
+      "16. Platz"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Welcher Trainer übernahm das Amt beim Stuttgarter Champions-League-Gegner Galatasaray Istanbul?",
+     "o": [
+      "Alfred Schreuder",
+      "Thomas Tuchel",
+      "Heiko Herrlich"
+     ],
+     "a": 0
+    },
+    {
+     "q": "How do you say 'Sieg' in English?",
+     "o": [
+      "loss",
+      "win",
+      "draw"
+     ],
+     "a": 1,
+     "tag": "English"
+    },
+    {
+     "q": "Aus 14 Spielen holte der VfB 17 Punkte. Bei 14 Siegen wären maximal 42 Punkte möglich gewesen (14 x 3). Wie viele Punkte fehlen auf diese Maximalausbeute?",
+     "o": [
+      "25 Punkte",
+      "22 Punkte",
+      "27 Punkte"
+     ],
+     "a": 0,
+     "tag": "Rechnen"
+    }
+   ],
+   "kind": "football",
+   "id": "ruckendeckung-am-neckar-warum-der-vfb-stuttgart-trotz-krise-",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sebastian_hoeness.jpg",
+    "author": "Jeollo von VfB-exklusiv.de",
+    "license": "CC BY 4.0",
+    "file": "Sebastian_hoeness.jpg",
+    "descUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_hoeness.jpg",
+    "portrait": true,
+    "subject": "Sebastian Hoeneß"
+   }
+  },
+  "news": [
+   {
+    "kicker": "FC Bayern München",
+    "title": "Dreistellig ins neue Jahr: Bayern dominiert die Bundesliga-Jahrestabelle 2026",
+    "teaser": "Das Kalenderjahr 2026 geht zu Ende – und der FC Bayern thront in der Jahrestabelle der Bundesliga einsam an der Spitze. Bemerkenswert: Die Münchner knackten erneut die magische Marke von 100 Jahrestoren.",
+    "body": [
+     {
+      "h": "Offensivpower ohne Gleichen"
+     },
+     {
+      "p": "Wenn an Silvester die Bilanzen gezogen werden, blickt Fußball-Deutschland traditionell auf die Jahrestabelle. Zwar werden die Meisterpokale erst im Mai überreicht, doch die Statistik über die gesamten zwölf Monate zeigt unbestechlich, wer über das ganze Jahr die meiste Konstanz an den Tag gelegt hat. Im Kalenderjahr 2026 war der FC Bayern München erneut das Maß aller Dinge. Als einzige Mannschaft der Liga schafften es die Münchner, die Marke von 100 Toren zu durchbrechen und ihr Trefferkonto dreistellig zu gestalten."
+     },
+     {
+      "p": "Die taktische Ausrichtung unter Cheftrainer Vincent Kompany zahlte sich im Angriff voll aus: Extrem hohes [[Pressing]], frühe Ballgewinne im letzten Drittel und ein blitzschnelles [[Umschaltspiel]] über die offensive [[Flügelzange]] brachten gegnerische Abwehrreihen reihenweise ins Wanken. Überraschend bleibt dabei jedoch ein Detail: Obwohl der deutsche Rekordmeister die ligaweite Trefferliste nach Belieben anführte, stellte der Klub am Ende nicht den erfolgreichsten Einzelschützen des Jahres. Die Torgefahr verteilte sich stattdessen auf viele verschiedene Schultern, was die Münchner für gegnerische Abwehrreihen umso schwerer ausrechenbar machte."
+     },
+     {
+      "h": "21 Klubs im Jahres-Klassement"
+     },
+     {
+      "p": "Insgesamt 21 verschiedene Teams standen im Verlauf des Jahres 2026 in der Bundesliga auf dem Platz – bedingt durch Auf- und Abstieg im Sommer. Während die Bayern an der Spitze einsam ihre Kreise zogen, lieferten die Verfolger spannende Positionskämpfe ab. So landete der SC Freiburg in der Jahresabrechnung hauchdünn vor dem VfB Stuttgart, der nach einer zähen Hinrunde an Boden verlor. Für Erstaunen sorgte auch die SV Elversberg, die trotz deutlich weniger absolvierter Partien im Oberhaus einige etablierte Konkurrenten hinter sich lassen konnte."
+     },
+     {
+      "p": "Auch die moderne Datenanalyse bestätigt die Dominanz der Münchner. Beim Blick auf die [[Expected Goals]], die die Qualität von Torchancen statistisch beziffern, erarbeiteten sich die Bayern Woche für Woche die besten Gelegenheiten der Liga. Ein aggressives [[Gegenpressing]] verhinderte gegnerische Entlastungsangriffe schon im Keim, wodurch die eigene Defensive stabilisiert wurde. Wenn die Münchner diese [[Chancenverwertung]] auch im neuen Jahr aufrechterhalten, führt der Weg zur Meisterschaftsschale im kommenden Mai nur über sie."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Ist eine Mannschaft schwerer zu verteidigen, wenn ein einzelner Top-Stürmer fast alle Tore schießt, oder wenn viele Spieler treffen?",
+    "quiz": [
+     {
+      "q": "Wie viele Tore erzielte der FC Bayern im Kalenderjahr 2026 in der Bundesliga mindestens?",
+      "o": [
+       "Mindestens 100 Tore",
+       "Genau 50 Tore",
+       "Mindestens 150 Tore"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wie viele verschiedene Mannschaften spielten im Jahr 2026 insgesamt in der Bundesliga?",
+      "o": [
+       "18 Mannschaften",
+       "21 Mannschaften",
+       "24 Mannschaften"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English term for a player who scores many goals?",
+      "o": [
+       "Goalkeeper",
+       "Referee",
+       "Goalscorer"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "In der Bundesliga spielen regulär 18 Teams. Durch Auf- und Abstieg waren es im Kalenderjahr 2026 insgesamt 21 Teams. Wie viele Klubs sind das mehr als die reguläre Ligagröße?",
+      "o": [
+       "3 Teams",
+       "4 Teams",
+       "2 Teams"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "dreistellig-ins-neue-jahr-bayern-dominiert-die-bundesliga-ja",
+    "image": null
+   },
+   {
+    "kicker": "DFB-Team",
+    "title": "Klopps erstes Zwischenzeugnis: 'Kein Traumlos mehr' auf dem Weg nach 2027",
+    "teaser": "Sechs Länderspiele hat Jürgen Klopp als Bundestrainer absolviert. Vor dem richtungsweisenden Nations-League-Viertelfinale gegen Belgien zieht der DFB-Coach eine erste Bilanz und blickt auf die EM-Qualifikation.",
+    "body": [
+     {
+      "h": "Der DFB-Fahrplan nimmt Formen an"
+     },
+     {
+      "p": "Das Fußballjahr 2026 geht für die deutsche Nationalmannschaft mit Klarheit und Zuversicht zu Ende. Nach den ersten sechs Begegnungen unter der Leitung des neuen [[Bundestrainer|Bundestrainers]] Jürgen Klopp ist der Neustart nach der schwierigen Weltmeisterschaft geglückt. Kurz vor den Feiertagen zog der 59-jährige Fußballlehrer ein erstes Resümee seiner Amtszeit und schickte eine selbstbewusste Botschaft an die europäische Konkurrenz: Deutschland sei auf internationaler Bühne für niemanden mehr ein angenehmer Gegner."
+     },
+     {
+      "p": "Die sportlichen Wegmarken für das Jahr 2027 sind bereits fest abgesteckt. Der erste echte Härtetest wartet im März im [[Viertelfinale]] der UEFA Nations League gegen Belgien. Besonders emotional dürfte dabei die zweite Partie werden: Der DFB bestätigte, dass das entscheidende Viertelfinal-Rückspiel am 28. März in Dortmund ausgetragen wird. Für Klopp bedeutet dies eine prestigeträchtige Rückkehr an seine frühere Wirkungsstätte im Signal Iduna Park, wo die Fans für stimmungsvolle Unterstützung sorgen sollen."
+     },
+     {
+      "h": "Taktische Feinjustierung im Zentrum"
+     },
+     {
+      "p": "Auf dem Platz setzt Klopp vermehrt auf strukturierte Abläufe gegen den Ball. Seine taktische Philosophie verlangt eine kompakte [[Restverteidigung]], um gegnerische Konter bei eigenem Ballbesitz im Keim zu ersticken. Im Mittelfeld sorgt meist eine fluide [[Doppelsechs]] für defensive Stabilität und verteilt die Bälle präzise auf die kreativen Stationen, allen voran Jamal Musiala. Blitzschnelle [[Umschaltmoment|Umschaltmomente]] und vertikale [[Tiefenlauf|Tiefenläufe]] der Stürmer bilden das Prunkstück des neuen deutschen Angriffsspiels."
+     },
+     {
+      "p": "Der Ausgang des Duells gegen Belgien entscheidet auch über den weiteren Weg in Richtung Europameisterschaft 2028. Ein Einzug in das Final Four der Nations League im Sommer würde den Spielplan nachhaltig beeinflussen. Fest steht bereits: Die eigentliche Qualifikation für die Europameisterschaft startet für die DFB-Auswahl entweder in Georgien oder Aserbaidschan. Bei gefährlichen [[Standardsituation|Standardsituationen]] und defensiver [[Kompaktheit]] hat die Mannschaft spürbar zugelegt. Klopps Handschrift ist nach einem halben Jahr unverkennbar."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "Deutschland",
+    "ask": "Glaubst du, dass Deutschland unter Jürgen Klopp wieder zur absoluten Weltspitze gehört?",
+    "quiz": [
+     {
+      "q": "Wie viele Länderspiele hat Jürgen Klopp als Bundestrainer bis Ende 2026 absolviert?",
+      "o": [
+       "Vier Spiele",
+       "Acht Spiele",
+       "Sechs Spiele"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Wo trägt die deutsche Nationalmannschaft das Nations-League-Rückspiel gegen Belgien am 28. März aus?",
+      "o": [
+       "In Dortmund",
+       "In München",
+       "In Berlin"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for a coach of a national team?",
+      "o": [
+       "Spectator",
+       "National team manager",
+       "Goalie"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Bundestrainer Jürgen Klopp ist 59 Jahre alt. Wie alt war er vor genau 9 Jahren?",
+      "o": [
+       "50 Jahre",
+       "48 Jahre",
+       "52 Jahre"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "klopps-erstes-zwischenzeugnis-kein-traumlos-mehr-auf-dem-weg",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/J%C3%BCrgen_Klopp%2C_Liverpool_vs._Chelsea%2C_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "author": "Mehdi Bolourian",
+     "license": "CC BY 4.0",
+     "file": "Jürgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "portrait": true,
+     "subject": "Jürgen Klopp"
+    }
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Wirtz zaubert beim Comeback: Liverpool dreht Top-Spiel bei Aston Villa",
+    "teaser": "Der FC Liverpool hat am 18. Spieltag der Premier League Moral bewiesen: Angeführt von Nationalspieler Florian Wirtz wendeten die Reds einen Rückstand bei Aston Villa in Unterzahl der Gastgeber spektakulär.",
+    "body": [
+     {
+      "h": "Rot bricht den Bann im Villa Park"
+     },
+     {
+      "p": "Die Fans im traditionsreichen Villa Park bekamen am 18. Spieltag der englischen Premier League ein echtes Spektakel geboten. Der FC Liverpool reiste mit personellen Sorgen nach Birmingham, um gegen die heimstarke Mannschaft von Aston Villa wichtige Punkte im Titelrennen einzufahren. Zunächst sah es jedoch nach einem bitteren Nachmittag für die Gäste von der Anfield Road aus, denn die Hausherren gingen couragiert in Führung und verteidigten ihren Vorsprung mit großer Leidenschaft."
+     },
+     {
+      "p": "Der Wendepunkt der Spitzenpartie ereignete sich Mitte des zweiten Durchgangs: Ein folgenschwerer [[Platzverweis]] für Aston Villa riss die Partie komplett aus den Fugen. In Überzahl ergriffen die Reds die Initiative und verlagerten das Geschehen fast vollständig in das gegnerische Angriffsdrittel. Durch gezieltes Passspiel über die [[Linien]] hinweg schnürte das Team die Gastgeber ein und suchte geduldig nach Lücken im gegnerischen Abwehrriegel."
+     },
+     {
+      "h": "Wirtz als genialer Regisseur"
+     },
+     {
+      "p": "Zum überragenden Hauptdarsteller des Liverpooler Comebacks schwang sich der deutsche Nationalspieler Florian Wirtz auf. Der feinfühlige Techniker agierte als klassischer [[Zehner]] und tauchte immer wieder in den gefährlichen Zwischenräumen auf. Indem er geschickt in die [[Halbraum|Halbräume]] vorstieß, entzog er sich der Manndeckung seiner Gegenspieler. Erst erzielte Wirtz mit einem platzierten Abschluss selbst den Ausgleich, ehe er wenig später mit einer maßgeschneiderten Vorlage die Partie endgültig zugunsten der Reds drehte."
+     },
+     {
+      "p": "Liverpools Angriffsspiel profitierte dabei enorm von schnellen Verlagerungen: Präzise [[Flankenwechsel]] rissen die Defensive von Villa weit auseinander. Wiederholt hebelten scharfe [[Steilpass|Steilpässe]] die letzte Kette aus, während Liverpools Stürmer die gegnerische [[Box]] mit mehreren Spielern konsequent besetzten. Durch den Auswärtssieg hält Liverpool den Druck auf Tabellenführer FC Arsenal aufrecht, der sich zuvor mit einem souveränen Erfolg beim FC Fulham keine Blöße gegeben hatte."
+     }
+    ],
+    "sources": [
+     "sportschau.de",
+     "T-Online",
+     "kicker"
+    ],
+    "team": "FC Liverpool",
+    "ask": "Ist eine Rote Karte im modernen Spitzenfußball immer die Vorentscheidung eines Spiels?",
+    "quiz": [
+     {
+      "q": "An welchem Spieltag der Premier League trafen Aston Villa und der FC Liverpool aufeinander?",
+      "o": [
+       "18. Spieltag",
+       "10. Spieltag",
+       "25. Spieltag"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Welche persönliche Bilanz verbuchte Florian Wirtz beim Sieg gegen Aston Villa?",
+      "o": [
+       "Er flog mit Rot vom Platz",
+       "Er traf selbst und legte ein Tor vor",
+       "Er schoss zwei Eigentore"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What color is the card shown to send a player off the pitch?",
+      "o": [
+       "Yellow",
+       "Blue",
+       "Red"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Eine reguläre Premier-League-Saison hat 38 Spieltage. 18 Spieltage sind absolviert. Wie viele Spieltage verbleiben noch?",
+      "o": [
+       "20 Spieltage",
+       "19 Spieltage",
+       "22 Spieltage"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "wirtz-zaubert-beim-comeback-liverpool-dreht-top-spiel-bei-as",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_%28cropped%29.jpg/960px-Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_%28cropped%29.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_(cropped).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_(cropped).jpg",
+     "portrait": true,
+     "subject": "Florian Wirtz"
+    }
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Havertz glänzt als Vorbereiter: Tabellenführer Arsenal enteilt der Konkurrenz",
+    "teaser": "Der FC Arsenal baut seinen Vorsprung an der Spitze der Premier League am 18. Spieltag weiter aus. Beim Gastspiel in Fulham nutzten die Gunners die Patzer der Rivalen eiskalt aus.",
+    "body": [
+     {
+      "h": "Souveräner Auftritt im Londoner Derby"
+     },
+     {
+      "p": "Der [[Spitzenreiter]] der englischen Premier League lässt zum Jahresende nichts anbrennen. Am 18. Spieltag trat der FC Arsenal beim Stadtrivalen Fulham an und unterstrich eindrucksvoll seine Titelambitionen. Während direkte Verfolger im Titelrennen zuvor unerwartet Punkte liegen ließen, nutzte das Team von Trainer Mikel Arteta die Gunst der Stunde. Mit einer taktisch extrem disziplinierten Leistung sicherten sich die Gunners einen verdienten Auswärtssieg und bauten ihren Vorsprung an der Tabellenspitze weiter aus."
+     },
+     {
+      "h": "Havertz als Schlüssel im Angriffsspiel"
+     },
+     {
+      "p": "Eine zentrale Rolle in Artetas Matchplan spielte erneut Kai Havertz. Der deutsche [[Nationalspieler]] glänzte als vielseitiger Offensivakteur, der sich immer wieder geschickt zwischen die gegnerischen Ketten fallen ließ. Mit seiner Übersicht und seiner Passgenauigkeit hebelte Havertz die Defensive der Hausherren aus: Eine mustergültige [[Vorlage]] des 27-Jährigen brachte Arsenal auf die Siegerstraße. Havertz agierte dabei nicht als klassischer [[Mittelstürmer]], sondern als bewegliche Anspielstation, die gegnerische Innenverteidiger aus ihren Positionen zog und Räume für nachrückende Außenspieler schuf."
+     },
+     {
+      "h": "Druckvolles Pressing erzwingt die Entscheidung"
+     },
+     {
+      "p": "Gegen das giftige Anlaufen der Gunners fand Fulham über 90 Minuten kaum spielerische Lösungen. Arsenals [[Gegenpressing]] griff bereits tief in der gegnerischen Hälfte, wodurch Ballgewinne in gefährlichen Zonen entstanden. Durch die Niederlage geriet Fulhams Trainerteam massiv unter Druck, während die Gunners die Tabellenführung fest in den Händen halten. Mit 18 absolvierten Spieltagen hat Arsenal die Hinrunde fast abgeschlossen und befindet sich in einer glänzenden Ausgangsposition für die zweite Saisonhälfte."
+     },
+     {
+      "p": "Die Reife der Mannschaft zeigt sich vor allem in ihrer Abgeklärtheit nach einer [[Führung]]. Statt unnötige Risiken einzugehen, kontrollierte Arsenal das Spieltempo mit langen Ballbesitzphasen und hielt die gegnerischen Stürmer weit weg vom eigenen [[Strafraum]]. Mit diesem souveränen Auswärtserfolg verabschieden sich die Nord-Londoner als unangefochtener Spitzenreiter in das neue Fußballjahr."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "sportschau.de",
+     "SPORT1",
+     "FAZ"
+    ],
+    "team": "FC Arsenal",
+    "ask": "Glaubst du, dass der FC Arsenal in dieser Saison stark genug ist, um bis zum 38. Spieltag ganz oben zu bleiben?",
+    "quiz": [
+     {
+      "q": "An welchem Spieltag der Premier League feierte der FC Arsenal den Sieg in Fulham?",
+      "o": [
+       "16. Spieltag",
+       "18. Spieltag",
+       "20. Spieltag"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Welche entscheidende Aktion zeigte Kai Havertz im Spiel?",
+      "o": [
+       "Er wehrte einen Elfmeter ab",
+       "Er traf per Kopf nach einer Ecke",
+       "Er lieferte eine perfekte Torvorlage"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English word for 'Spitzenreiter'?",
+      "o": [
+       "league leader",
+       "goalkeeper",
+       "referee"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Eine Premier-League-Saison umfasst 38 Spieltage. Wie viele Spieltage verbleiben nach Spieltag 18 noch?",
+      "o": [
+       "20 Spieltage",
+       "18 Spieltage",
+       "22 Spieltage"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "havertz-glanzt-als-vorbereiter-tabellenfuhrer-arsenal-enteil",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/London_Emirates_Stadium_arsenal.jpg/960px-London_Emirates_Stadium_arsenal.jpg",
+     "author": "Arne Müseler",
+     "license": "CC BY-SA 3.0 de",
+     "file": "London_Emirates_Stadium_arsenal.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:London_Emirates_Stadium_arsenal.jpg",
+     "portrait": false,
+     "subject": "Emirates Stadium"
+    }
+   },
+   {
+    "kicker": "La Liga",
+    "title": "5:0-Gala gegen Osasuna: Real Madrid zündet Offensiv-Feuerwerk zum Jahreswechsel",
+    "teaser": "Mit einem furiosen Kantersieg verabschiedet sich Real Madrid aus dem Jahr 2026. Beim 5:0 gegen CA Osasuna feierten die Königlichen ihren bisher höchsten Saisonsieg in La Liga.",
+    "body": [
+     {
+      "h": "Höchster Saisonsieg für das weiße Ballett"
+     },
+     {
+      "p": "Kurz vor dem Jahreswechsel zeigte sich Real Madrid in bestechender Torlaune. Im heimischen Estadio Santiago Bernabéu ließen die Königlichen gegen CA Osasuna von der ersten Minute an keinen Zweifel am Sieger aufkommen. Mit einem deutlichen 5:0-Erfolg feierte die Mannschaft ihren bis dato höchsten Sieg in der gesamten laufenden Spielzeit von [[La Liga]]. Gegen die tief stehende Abwehr der Gäste agierte Madrid mit enormer Spielverlagerung und hoher [[Passschärfe]]."
+     },
+     {
+      "h": "Variables Positionsspiel knackt die gegnerische Abwehrkette"
+     },
+     {
+      "p": "Taktisch präsentierte sich das Team von Trainer Carlo Ancelotti extrem flexibel. Statt stur durch das überfüllte Zentrum anzugreifen, überluden die Madrilenen gezielt die Flügelzonen. Durch dynamisches [[Hinterlaufen]] der Außenverteidiger rissen sie die gegnerische [[Viererkette]] immer wieder auseinander. Osasuna fand defensiv keinen Zugriff und schaffte es kaum, geordnete Entlastungsangriffe zu starten. Real nutzte die Überlegenheit zu fünf Treffern und demonstrierte eine beeindruckende Effizienz vor dem gegnerischen Gehäuse."
+     },
+     {
+      "h": "Defensive Stabilität sichert die weiße Weste"
+     },
+     {
+      "p": "Bemerkenswert war neben der offensiven Durchschlagskraft auch das Verhalten bei gegnerischen Umschaltmomenten. Madrids [[Restverteidigung]] stand über die gesamte Spielzeit extrem aufmerksam. Mit aggressivem [[Vorwärtsverteidigen]] erstickten die Innenverteidiger jeden Konterversuch der Gäste im Keim, sodass der eigene Schlussmann einen weitgehend beschäftigungslosen Abend verlebte. Ein Spiel ohne [[Gegentor]] rundete den gelungenen Jahresabschluss für die Königlichen perfekt ab."
+     },
+     {
+      "p": "Dieser Kantersieg dient Madrid als echtes Ausrufezeichen für die anstehenden Aufgaben im neuen Jahr. Neben dem Titelkampf in Spanien warten im Januar auch wieder anspruchsvolle K.-o.-Spiele in der Copa del Rey sowie der [[UEFA Champions League]]. Mit der Offensive in dieser Gala-Form geht Real Madrid mit maximalem Selbstvertrauen in das Pflichtspieljahr 2027."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "sportschau.de",
+     "BILD"
+    ],
+    "team": "Real Madrid",
+    "ask": "Glaubst du, dass Real Madrid mit solchen Kantersiegen der Top-Favorit auf den Champions-League-Titel ist?",
+    "quiz": [
+     {
+      "q": "Wie endete das Ligaspiel von Real Madrid gegen CA Osasuna?",
+      "o": [
+       "5:0",
+       "3:1",
+       "4:0"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Welche Besonderheit hatte dieser Erfolg für Real Madrid in der bisherigen Saison?",
+      "o": [
+       "Es war der erste Heimsieg",
+       "Es war der höchste Saisonsieg",
+       "Es war das einzige Spiel ohne Gelbe Karte"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English term for 'Gegentor'?",
+      "o": [
+       "throw-in",
+       "conceded goal",
+       "corner kick"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Real erzielte 5 Tore und kassierte 0. Wie groß ist die Tordifferenz aus diesem Spiel?",
+      "o": [
+       "+3 Tore",
+       "+4 Tore",
+       "+5 Tore"
+      ],
+      "a": 2,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "5-0-gala-gegen-osasuna-real-madrid-zundet-offensiv-feuerwerk",
+    "image": null
+   },
+   {
+    "kicker": "FC Bayern",
+    "title": "50-Millionen-Allrounder: Wie Nathaniel Brown die Bayern-Defensive prägt",
+    "teaser": "Im Sommer kam Nathaniel Brown für rund 50 Millionen Euro von Eintracht Frankfurt nach München. Trotz ungewohnter Rollen hat sich der 23-Jährige zur festen Größe beim Rekordmeister entwickelt.",
+    "body": [
+     {
+      "h": "Teurer Neuzugang mit hoher Flexibilität"
+     },
+     {
+      "p": "Als der FC Bayern München im Sommer rund 50 Millionen Euro an Eintracht Frankfurt überwies, rieben sich viele Beobachter verwundert die Augen. Doch ein halbes Jahr später hat Nathaniel Brown bewiesen, warum die Münchner Verantwortlichen so tief in die Vereinskasse griffen. Trotz eines zwischenzeitlichen Leistungstiefs hat sich der Abwehrspieler beim Tabellenführer der Bundesliga zu einer tragenden Säule entwickelt, auch wenn er sportlich völlig neue Pfade beschreiten musste."
+     },
+     {
+      "h": "Stütze fernab der angestammten Wohlfühlzone"
+     },
+     {
+      "p": "Die größte Überraschung der Hinrunde liegt in Browns taktischer Verwendung. Ursprünglich als dynamischer [[Linksverteidiger]] verpflichtet, kam der Defensivallrounder in der Mannschaft von Trainer Vincent Kompany extrem häufig auf anderen Positionen zum Einsatz. Ob als [[Schienenspieler]] auf der Außenbahn, auf der rechten Abwehrseite oder sogar im defensiven Mittelfeld: Brown stellte sich stets in den Dienst des Kollektivs. Durch sein starkes [[Zweikampfverhalten]] und seine taktische Disziplin half er den Bayern mehrfach, personelle Engpässe aufzufangen."
+     },
+     {
+      "h": "Offensiver Ertrag und defensiver Makel"
+     },
+     {
+      "p": "Auch in der Vorwärtsbewegung hinterließ Brown Spuren. Mehrfach schaltete er sich überfallartig in das [[Umschaltspiel]] ein und krönte seine Auftritte mit eigenen Toren. Dank seiner sauberen [[Ballannahme]] unter Druck löst er knifflige Situationen oft spielerisch auf. Dennoch bleibt zum Ende des Kalenderjahres 2026 eine kritische Frage offen: Browns Mut im Spiel nach vorne führte gelegentlich zu riskanten Ballverlusten, die gegnerische Konter einleiteten. Dieser kleine Makel verhinderte bisher das Prädikat der absoluten Weltklasse."
+     },
+     {
+      "p": "In der anstehenden Rückrunde wird es für Brown darum gehen, seine defensive Konstanz weiter zu stabilisieren. Sollte ihm das gelingen, besitzt der 50-Millionen-Mann alle Anlagen, um sich beim Rekordmeister nicht nur als vielseitiger Lückenbüßer, sondern als unverzichtbarer Stammspieler festzusetzen. Die Winterpause bietet nun die Gelegenheit, an den Automatismen für die entscheidende Phase im Titelkampf zu feilen."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "SPORT1"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Findest du es für einen jungen Profi besser, Spezialist auf einer einzigen Position zu sein oder flexibel überall auszuhelfen?",
+    "quiz": [
+     {
+      "q": "Für welche Ablösesumme wechselte Nathaniel Brown im Sommer zum FC Bayern?",
+      "o": [
+       "Rund 25 Millionen Euro",
+       "Rund 50 Millionen Euro",
+       "Rund 75 Millionen Euro"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Von welchem Bundesliga-Verein verpflichtete der FC Bayern den Defensivspieler?",
+      "o": [
+       "VfB Stuttgart",
+       "Borussia Dortmund",
+       "Eintracht Frankfurt"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the English term for 'Linksverteidiger'?",
+      "o": [
+       "left back",
+       "striker",
+       "central referee"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn ein Transfer 50 Millionen Euro kostet und der Spieler einen 5-Jahres-Vertrag unterschreibt: Wie viel Euro beträgt die Ablöse rechnerisch pro Vertragsjahr?",
+      "o": [
+       "10 Millionen Euro",
+       "5 Millionen Euro",
+       "15 Millionen Euro"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "50-millionen-allrounder-wie-nathaniel-brown-die-bayern-defen",
+    "image": null
+   }
+  ],
+  "transfers": [
+   {
+    "status": "FIX",
+    "title": "Neuer Trainer: Ramsey übernimmt Bristol City",
+    "text": "Der frühere Arsenal-Profi Aaron Ramsey wechselt von Oxford United zu Bristol City und übernimmt dort ab sofort das Traineramt. Die Verpflichtung des ehemaligen Mittelfeldspielers ist offiziell bestätigt.",
+    "source": "Transfermarkt"
+   },
+   {
+    "status": "FIX",
+    "title": "Stiller wechselt Berater-Agentur",
+    "text": "VfB-Mittelfeldstratege Angelo Stiller hat sich nach der Trennung von seinem bisherigen Berater der Agentur von Nationalspieler Malick Thiaw angeschlossen. Der Schritt sorgt kurz vor dem Transferfenster für Aufsehen.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "FIX",
+    "title": "Brugts bindet sich an den FC Barcelona",
+    "text": "Esmee Brugts hat ihren Vertrag beim FC Barcelona langfristig verlängert. Die Katalaninnen binden damit eine wichtige Leistungsträgerin für die Zukunft an sich.",
+    "source": "Kicker"
+   },
+   {
+    "status": "HEISS",
+    "title": "Liverpool plant Blitz-Transfer von N’Guessan",
+    "text": "Wegen personeller Engpässe in der Offensive bereitet der FC Liverpool einen vorgezogenen Transfer von Talent N’Guessan vor. Die Reds suchen nach raschen Optionen für ihren Angriff.",
+    "source": "Transfermarkt"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Arsenal baggert an Leipzigs Nusa",
+    "text": "Der FC Arsenal zeigt starkes Interesse an Antonio Nusa von RB Leipzig. Die Sachsen könnten damit vor dem nächsten finanziellen Mega-Deal stehen.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Premier-League-Trio jagt Kevin Schade",
+    "text": "Gleich drei Spitzenklubs aus der englischen Premier League beobachten die Entwicklung von DFB-Offensivspieler Kevin Schade. Ein Transfer könnte im Winter oder Sommer konkret werden.",
+    "source": "n-tv.de"
+   }
+  ],
+  "rekorde": [
+   {
+    "big": "16 Jahre, 57 Tage",
+    "title": "Spaniens jüngster Torschütze aller Zeiten knackt Pelé-Rekord",
+    "teaser": "Ausnahmetalent Lamine Yamal schrieb im Rekordtempo Fußballgeschichte – vom Teenager-Debüt bis zu Welt- und Europameistertiteln.",
+    "body": [
+     {
+      "p": "Schon mit fünf Jahren trat Lamine Yamal der berühmten Jugendakademie des FC Barcelona bei – und sein Weg führte geradewegs in die Geschichtsbücher. Am 29. April 2023 feierte der Offensivkünstler sein Ligadebüt für die Katalanen im Alter von 15 Jahren, neun Monaten und 16 Tagen. Kurze Zeit später durfte er sich bereits als jüngster La-Liga-Champion der Geschichte feiern lassen."
+     },
+     {
+      "p": "Im September 2023 folgte der nächste Meilenstein: Beim deutlichen 7:1-Erfolg gegen Georgien debütierte Yamal für die spanische [[Nationalmannschaft]] und traf prompt zum Endstand. Mit 16 Jahren und 57 Tagen wurde er auf einen Schlag zum jüngsten Spieler und Torschützen der Iberer. Bei der Europameisterschaft 2024 setzte er den Siegeszug fort, schnappte sich mit 16 Jahren und 338 Tagen den EM-Einsatzrekord und traf im Halbfinale gegen Frankreich als jüngster Torschütze der EM-Historie."
+     },
+     {
+      "p": "Mit diesem Turniertreffer löste er sogar Legende Pelé ab, der seit der WM 1958 als jüngster Schütze bei einem großen Turnier gegolten hatte. Gekrönt wurde die Rekordjagd bei der Weltmeisterschaft 2026: Nach einem dramatischen 1:0-Finalsieg nach Verlängerung gegen Argentinien kürte sich Yamal im Alter von 19 Jahren und sechs Tagen zum jüngsten spanischen Weltmeister."
+     }
+    ],
+    "ask": "Glaubst du, dass Lamine Yamals Altersrekorde bei großen Turnieren jemals wieder gebrochen werden?",
+    "quiz": [
+     {
+      "q": "Gegen welches Land erzielte Lamine Yamal im September 2023 sein erstes Länderspieltor?",
+      "o": [
+       "Frankreich",
+       "Georgien",
+       "Argentinien"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which soccer club does Lamine Yamal play for?",
+      "o": [
+       "FC Barcelona",
+       "Real Madrid",
+       "Newcastle United"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Rekord",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "rekord",
+    "id": "spaniens-jungster-torschutze-aller-zeiten-knackt-pele-rekord",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Lamine_Yamal_France_v_Spain_7.24.26-162.jpg/960px-Lamine_Yamal_France_v_Spain_7.24.26-162.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Lamine_Yamal_France_v_Spain_7.24.26-162.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_France_v_Spain_7.24.26-162.jpg",
+     "portrait": true,
+     "subject": "Lamine Yamal"
+    }
+   },
+   {
+    "big": "75.024 Plätze",
+    "title": "Münchens Festung an der neuen Beckenbauer-Adresse",
+    "teaser": "Mit über 75.000 Plätzen und einem gigantischen Parkhaus setzt die Heimspielstätte des FC Bayern München internationale Maßstäbe.",
+    "body": [
+     {
+      "p": "Im Norden der bayerischen Landeshauptstadt München ragt ein echtes Monument des modernen Fußballs empor: die Allianz Arena. Das reine [[Fußballstadion]] bietet bei nationalen Partien exakt 75.024 Zuschauern Platz. Diese gewaltige Kulisse setzt sich unter anderem aus 61.682 Sitzplätzen, 13.342 Stehplätzen sowie exklusiven Logen- und Business-Bereichen zusammen."
+     },
+     {
+      "p": "Seit der Saison 2005/06 trägt die Männermannschaft des FC Bayern München dort ihre Pflichtspiele aus. Für die Fans wurde eine gewaltige Infrastruktur geschaffen: Das direkt an der Arena gelegene [[Parkhaus]] fasst rund 11.000 Pkw und gilt als gigantischer Knotenpunkt am Autobahnkreuz München-Nord. Über die weite Esplanade spazieren die Anhänger zudem in etwa 15 Gehminuten von der U-Bahn-Station Fröttmaning zu ihren Drehkreuzen."
+     },
+     {
+      "p": "Sportlich blickt die Schüssel auf große Highlights zurück – darunter Spiele der Weltmeisterschaft 2006, der Europameisterschaften 2021 und 2024 sowie die Champions-League-Endspiele 2012 und 2025. Seit dem 1. Mai 2025 besitzt der Fußballtempel zudem eine symbolträchtige Anschrift: Franz-Beckenbauer-Platz 5, benannt nach der legendären Rückennummer der Münchner Vereinsikone."
+     }
+    ],
+    "ask": "Findest du es gut, Stadionadressen nach großen Vereinslegenden wie Franz Beckenbauer zu benennen?",
+    "quiz": [
+     {
+      "q": "Wie viele Pkw fasst das Parkhaus direkt an der Münchner Arena?",
+      "o": [
+       "Rund 5.000 Pkw",
+       "Rund 11.000 Pkw",
+       "Über 25.000 Pkw"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In which German city is the stadium located?",
+      "o": [
+       "Munich",
+       "Berlin",
+       "Hamburg"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Rekord",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "rekord",
+    "id": "munchens-festung-an-der-neuen-beckenbauer-adresse",
+    "image": null
+   }
+  ],
+  "wissen": [
+   {
+    "big": "1.484 m/s",
+    "title": "Warum Schall unter Wasser viermal schneller rast als in der Luft",
+    "teaser": "Schallwellen brauchen immer ein elastisches Medium – und sausen durch Flüssigkeiten viel rasanter als durch unsere Atemluft.",
+    "body": [
+     {
+      "p": "Ob lauter Torjubel oder der Pfiff des Schiedsrichters: Was wir hören, ist physikalisch betrachtet eine mechanische [[Welle]], die sich als Deformation durch ein elastisches Medium schiebt. In Gasen wie Luft oder in Flüssigkeiten breitet sich dieser [[Schall]] stets als sogenannte Longitudinalwelle aus. Die winzigen Teilchen schwingen dabei hin und her und erzeugen Druck- und Dichteschwankungen."
+     },
+     {
+      "p": "Wie rasant dieser Vorgang abläuft, hängt stark vom Trägermedium ab. Bei einer Temperatur von 20 °C wandert der Schall durch die Luft mit einer Geschwindigkeit von 343 Metern pro Sekunde. Im Wasser hingegen sind die Moleküle dichter gepackt: Dort rast dieselbe Welle mit satten 1.484 Metern pro Sekunde vorwärts – also mehr als viermal so schnell!"
+     },
+     {
+      "p": "Im perfekten Vakuum herrscht dagegen absolute Stille, weil schlichtweg keine Teilchen vorhanden sind, um die mechanischen Schwingungen weiterzugeben. Für unsere Ohren ist übrigens nur ein Frequenzbereich von 16 Hertz bis 20 Kilohertz als [[Hörschall]] wahrnehmbar. Liegt der Ton über dieser Grenze, spricht man von [[Ultraschall]], den beispielsweise Fledermäuse und Hunde problemlos orten können."
+     }
+    ],
+    "ask": "Glaubst du, man könnte sich beim Tauchen unter Wasser besser zurufen als an Land?",
+    "quiz": [
+     {
+      "q": "Wie schnell breitet sich Schall bei 20 °C in Wasser aus?",
+      "o": [
+       "343 m/s",
+       "1484 m/s",
+       "20.000 m/s"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Can humans hear ultrasound?",
+      "o": [
+       "No, it is too high for humans.",
+       "Yes, every human can hear it.",
+       "Yes, but only under water."
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "warum-schall-unter-wasser-viermal-schneller-rast-als-in-der-",
+    "image": null
+   },
+   {
+    "big": "42°",
+    "title": "Das Geheimnis des Winkels am bunten Himmel",
+    "teaser": "Ein Regenbogen entsteht nur dann, wenn Sonnenstrahlen in genau berechenbaren Winkeln in Wassertropfen gebrochen und reflektiert werden.",
+    "body": [
+     {
+      "p": "Wenn die Sonne im Rücken steht und vor einem ein Regenschauer niedergeht, zaubert die Natur ein faszinierendes optisches Phänomen an den Himmel: den [[Regenbogen]]. Weißes Sonnenlicht besteht aus verschiedenen Spektralfarben, die beim Eintritt in eine Kugel aus Wasser unterschiedlich stark abgelenkt werden. Dieser Vorgang heißt [[Lichtbrechung]]."
+     },
+     {
+      "p": "Das kurzwellige blaue Licht wird an der Grenzfläche stärker gebrochen als das langwellige rote Licht. An der inneren Rückwand des Regentropfens wird der Strahl dann gespiegelt – Physiker sprechen von innerer [[Reflexion]] –, bevor er beim Austritt erneut gebrochen wird. So verlassen unzählige Strahlen jeden einzelnen Tropfen fächerförmig in alle Richtungen."
+     },
+     {
+      "p": "Für unsere Augen entsteht das gebogene Lichtband aber nur unter ganz bestimmten Sichtwinkeln zum Sonnengegenpunkt: Rotes Licht erreicht den Beobachter unter einem Winkelabstand von rund 42 Grad, während das stärker abgelenkte blaue Licht auf einem spitzeren Kegelmantel von etwa 40 Grad ins Auge fällt. Gibt es im Inneren des Tropfens sogar eine doppelte Spiegelung, entsteht über dem Hauptbogen ein lichtschwächerer [[Nebenregenbogen]] mit umgekehrter Farbfolge."
+     }
+    ],
+    "ask": "Hast du am Himmel schon einmal einen schwächeren Nebenregenbogen mit umgekehrten Farben entdeckt?",
+    "quiz": [
+     {
+      "q": "Unter welchem Winkelabstand zum Sonnengegenpunkt nimmt ein Beobachter das rote Licht wahr?",
+      "o": [
+       "Rund 30 Grad",
+       "Rund 42 Grad",
+       "Genau 90 Grad"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the shape of a rainbow in the sky?",
+      "o": [
+       "A circular arc",
+       "A straight line",
+       "A perfect triangle"
+      ],
+      "a": 0,
+      "tag": "English"
+     }
+    ],
+    "kicker": "Wusstest du?",
+    "sources": [
+     "Wikipedia"
+    ],
+    "kind": "wissen",
+    "id": "das-geheimnis-des-winkels-am-bunten-himmel",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Double-alaskan-rainbow.jpg/960px-Double-alaskan-rainbow.jpg",
+     "author": "Eric Rolph at English Wikipedia",
+     "license": "CC BY-SA 2.5",
+     "file": "Double-alaskan-rainbow.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Double-alaskan-rainbow.jpg",
+     "portrait": false,
+     "subject": "Regenbogen"
+    }
+   }
+  ],
+  "stuttgart": [
+   {
+    "kicker": "Bundesliga",
+    "title": "Asllani-Gala im Europapokal: Hoffenheim fegt Anderlecht vom Rasen",
+    "teaser": "Mit einem furiosen Dreierpack von Fisnik Asllani überrollt die TSG Hoffenheim den belgischen Traditionsklub RSC Anderlecht. Trainer Christian Ilzer fordert dennoch volle Konzentration.",
+    "body": [
+     {
+      "h": "Offensivfeuerwerk auf internationalem Parkett"
+     },
+     {
+      "p": "Die TSG Hoffenheim hat auf der europäischen Bühne ein dickes Ausrufezeichen gesetzt. Gegen den belgischen Rekordmeister RSC Anderlecht dominierten die Kraichgauer von der ersten Minute an das Geschehen. Überragender Akteur auf dem Platz war Stürmer Fisnik Asllani, der mit einem lupenreinen [[Hattrick]] für klare Verhältnisse sorgte. Durch konsequentes [[Gegenpressing]] eroberte Hoffenheim im Mittelfeld immer wieder früh die Kugel und hebelte die gegnerische Abwehrkette mit schnellem [[Umschaltspiel]] aus."
+     },
+     {
+      "h": "Ilzer mahnt zur Wachsamkeit"
+     },
+     {
+      "p": "Trotz des berauschenden Kantersiegs tritt TSG-Cheftrainer Christian Ilzer auf die Euphoriebremse. Für den Coach gibt es keinen Grund zur Nachlässigkeit: Er betonte deutlich, dass seine Mannschaft 'auf keinen Fall einen Millimeter nachlassen' dürfe. Die Hoffenheimer wollen ihren spielerischen Rhythmus mitnehmen, müssen aber auch im Defensivverbund stabil bleiben, um in den kommenden Duellen gegen internationale Topteams nicht ins offene Messer zu laufen."
+     },
+     {
+      "h": "Umbruch und neue Herausforderungen"
+     },
+     {
+      "p": "Rund um den Klub tut sich derzeit auch abseits des Rasens einiges: Langzeit-Mäzen Dietmar Hopp hat seine Anteile an der TSG Hoffenheim zurückgegeben und zieht sich nach vielen Jahren zurück. Für die Mannschaft geht es nun darum, sportlich auf den Punkt fit zu sein. Ilzer warnte bereits vor kommenden Aufgaben, etwa dem anstehenden Vergleich mit Olympique Lyon, damit sein Team die starke Ausgangsposition im internationalen Wettbewerb behauptet."
+     }
+    ],
+    "sources": [
+     "SWR"
+    ],
+    "team": "TSG 1899 Hoffenheim",
+    "ask": "Glaubst du, Hoffenheim kann ohne die Unterstützung von Dietmar Hopp dauerhaft in der Bundesliga-Spitze mitspielen?",
+    "quiz": [
+     {
+      "q": "Welcher TSG-Profi erzielte beim Sieg gegen Anderlecht drei Tore?",
+      "o": [
+       "Christian Eichner",
+       "Fisnik Asllani",
+       "Kevin Schade"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Vor welchem kommenden Gegner warnte TSG-Trainer Ilzer als Party-Crasher?",
+      "o": [
+       "Olympique Lyon",
+       "FC Arsenal",
+       "RSC Anderlecht"
+      ],
+      "a": 0
+     },
+     {
+      "q": "How many goals did Fisnik Asllani score against RSC Anderlecht?",
+      "o": [
+       "Two",
+       "Four",
+       "Three"
+      ],
+      "a": 2,
+      "tag": "English"
+     },
+     {
+      "q": "Beim Abschied von Dietmar Hopp geht es um ein Volumen von 70 Millionen Euro. Ein Abstieg in Brasilien könnte zudem 6 Millionen Euro kosten. Wie hoch ist die Summe beider Beträge?",
+      "o": [
+       "76 Millionen Euro",
+       "64 Millionen Euro",
+       "82 Millionen Euro"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "asllani-gala-im-europapokal-hoffenheim-fegt-anderlecht-vom-r",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/PreZero_Arena_wiki.jpg/960px-PreZero_Arena_wiki.jpg",
+     "author": "PreZero",
+     "license": "CC BY-SA 4.0",
+     "file": "PreZero_Arena_wiki.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:PreZero_Arena_wiki.jpg",
+     "portrait": false,
+     "subject": "SNP Arena"
+    }
+   },
+   {
+    "kicker": "Natur & Umwelt",
+    "title": "Rückkehr der Pinselohren: Vier Jungtiere machen den Schwarzwald zum Luchswald",
+    "teaser": "Großer Erfolg für den Artenschutz in Baden-Württemberg: Vier junge Luchse wurden im Schwarzwald entdeckt und beweisen, dass sich die faszinierenden Raubkatzen wieder heimisch fühlen.",
+    "body": [
+     {
+      "h": "Sensationeller Nachwuchs im Dickicht"
+     },
+     {
+      "p": "Lange Zeit waren sie aus den süddeutschen Wäldern fast völlig verschwunden, nun feiern sie ein bemerkenswertes Comeback: Im Schwarzwald wurden gleich vier junge Luchse nachgewiesen. Für Förster, Biologen und Naturschützer ist diese Entdeckung ein Grund zum Jubeln. Sie bezeichnen die Beobachtung der Jungtiere als 'sensationellen Erfolg' für den regionalen Artenschutz. Der Schwarzwald entwickelt sich damit Schritt für Schritt wieder zu einem echten Luchswald."
+     },
+     {
+      "h": "Heimliche Jäger mit Pinselohren"
+     },
+     {
+      "p": "Der Europäische Luchs ist die größte Wildkatze unseres Kontinents. Zu erkennen ist das Tier an seinen markanten Haarpinseln an den Ohren, dem Stummelschwanz und dem dichten, gefleckten Fell. Luchse sind extrem scheu und meiden den Menschen konsequent. Als Anschleich- und Lauerjäger benötigen sie riesige, zusammenhängende Waldgebiete mit reichlich Deckung, um erfolgreich auf Beutefang zu gehen. Dass nun gleich vier Jungtiere herangewachsen sind, belegt, dass der Lebensraum im Schwarzwald intakt genug ist und genügend Nahrung bietet."
+     },
+     {
+      "h": "Warum der Luchs so wichtig ist"
+     },
+     {
+      "p": "Als sogenanntes Spitzenraubtier spielt der Luchs eine zentrale Rolle im Ökosystem. Er jagt vor allem Rehe und hält deren Bestände auf natürliche Weise im Gleichgewicht. Das schützt junge Baumpflänzchen vor Verbiss und hilft dem Wald, sich natürlich zu verjüngen. Die vier Jungkatzen machen Hoffnung, dass sich die Population in Baden-Württemberg dauerhaft stabilisieren kann."
+     }
+    ],
+    "sources": [
+     "SWR"
+    ],
+    "team": "Schwarzwald",
+    "ask": "Findest du es gut, dass sich wilde Raubtiere wie der Luchs wieder in unseren heimischen Wäldern ausbreiten?",
+    "quiz": [
+     {
+      "q": "Wie viele Luchs-Jungtiere wurden im Schwarzwald bestätigt?",
+      "o": [
+       "Zwei",
+       "Vier",
+       "Sechs"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Was bezeichneten Naturschützer als 'sensationellen Erfolg'?",
+      "o": [
+       "Die Sichtung von vier jungen Luchsen",
+       "Den Bau eines neuen Geheges",
+       "Die Fütterung von Wildschweinen"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What kind of animal is the lynx?",
+      "o": [
+       "A bird",
+       "A wild cat",
+       "A bear"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Ein erwachsener Luchs benötigt ein Revier von etwa 100 Quadratkilometern. Wie viel Fläche bräuchten rein rechnerisch 4 Luchse, wenn jeder ein gleich großes eigenes Revier beansprucht?",
+      "o": [
+       "400 Quadratkilometer",
+       "250 Quadratkilometer",
+       "500 Quadratkilometer"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "ruckkehr-der-pinselohren-vier-jungtiere-machen-den-schwarzwa",
+    "image": null
+   },
+   {
+    "kicker": "Freizeit & Kultur",
+    "title": "Abschied von einer Legende: Europa-Park reißt Kult-Achterbahn Euro-Mir ab",
+    "teaser": "Nach 30 Jahren voller Nervenkitzel und Weltraum-Feeling verabschiedet sich der Europa-Park von der Euro-Mir. Fans erinnern sich an unzählige rasante Drehungen.",
+    "body": [
+     {
+      "h": "Das Ende der verspiegelten Türme"
+     },
+     {
+      "p": "Generationen von Achterbahn-Fans kennen ihren unverkennbaren Techno-Soundtrack und die fünf blau verspiegelten Türme schon aus der Ferne: Nach genau 30 Betriebsjahren schließt der Europa-Park in Rust die Kult-Achterbahn 'Euro-Mir'. Das traditionsreiche Fahrgeschäft wird abgerissen, um Platz für neue Attraktionen zu schaffen. Für Freizeitpark-Begeisterte aus ganz Baden-Württemberg und darüber hinaus geht damit ein Stück Kindheitserinnerung zu Ende."
+     },
+     {
+      "h": "Eine Fahrt ins Ungewisse"
+     },
+     {
+      "p": "Die Euro-Mir war bei ihrer Eröffnung eine echte Pionierleistung. Als sogenannte drehende Achterbahn schickte sie die Züge zunächst im Inneren eines dunklen Turms schneckenförmig nach oben, während dröhnende Bässe für Vorfreude sorgten. Oben angekommen bot sich den Fahrgästen ein spektakulärer Panoramablick über den gesamten Park. Der Clou der Strecke: Die Wagen drehten sich während der Fahrt um die eigene Achse, sodass man weite Teile der steilen Abfahrten und engen Kurven rückwärts bewältigen musste."
+     },
+     {
+      "h": "Blick in die Zukunft des Parks"
+     },
+     {
+      "p": "Auch wenn viele Besucher der Euro-Mir nachtrauern, blickt Deutschlands größter Freizeitpark nach vorne. Nach drei Jahrzehnten intensiver Nutzung war die Technik der Bahn in die Jahre gekommen. Mit dem Rückbau stellt der Park die Weichen für moderne Fahrgeschäfte, die den heutigen Standards bei Komfort und Fahrgefühl entsprechen. Der Abschied zeigt aber auch: Gute Freizeitpark-Klassiker behalten ihren Kultstatus weit über ihre Betriebszeit hinaus."
+     }
+    ],
+    "sources": [
+     "BILD",
+     "n-tv.de"
+    ],
+    "team": "Europa-Park",
+    "ask": "Fährst du Achterbahnen lieber vorwärts oder rückwärts – und warum?",
+    "quiz": [
+     {
+      "q": "Wie viele Jahre lang war die Euro-Mir im Europa-Park in Betrieb?",
+      "o": [
+       "20 Jahre",
+       "25 Jahre",
+       "30 Jahre"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Was passiert laut Bericht mit der Euro-Mir?",
+      "o": [
+       "Sie wird komplett abgerissen",
+       "Sie zieht in einen anderen Freizeitpark um",
+       "Sie wird nur neu lackiert"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What type of ride is Euro-Mir?",
+      "o": [
+       "A roller coaster",
+       "A water slide",
+       "A Ferris wheel"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn die Euro-Mir nach 30 Jahren im Jahr 2026 abgerissen wird, in welchem Jahr wurde sie dann eröffnet?",
+      "o": [
+       "1996",
+       "1994",
+       "1998"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "stuttgart",
+    "id": "abschied-von-einer-legende-europa-park-reisst-kult-achterbah",
+    "image": null
+   }
+  ],
+  "games": [
+   {
+    "kicker": "Games-News",
+    "title": "Blick auf 2027: Neues zu Pokémon Wind und Welle",
+    "teaser": "Entwickler Game Freak richtet den Blick bereits weit nach vorn: Ein neues Update für 2027 kündigt frische Inhalte an, während durchgesickerte Szenen erste Kampfszenen zeigen.",
+    "body": [
+     {
+      "h": "Entwickler geben Ausblick auf 2027"
+     },
+     {
+      "p": "Die Gaming-Welt blickt gespannt auf das nächste große Kapitel der Taschenmonster-Reihe. Das Entwicklerstudio Game Freak hat ein offizielles Update für das Jahr 2027 rund um das Projekt Pokémon Wind und Welle angekündigt. Während die Macher den langfristigen Entwicklungsplan abstecken, sorgt die weltweite [[Community]] bereits für intensive Diskussionen über die künftige Ausrichtung der Serie."
+     },
+     {
+      "h": "Leaks zeigen erste Duell-Szenen"
+     },
+     {
+      "p": "Parallel zu den offiziellen Ankündigungen sorgen frühe [[Leak|Leaks]] im Netz für Aufsehen. Aufgetauchte Clips gewähren einen ersten Einblick in das überarbeitete [[Kampfsystem]], in dem Positionsspiel und Timing in der Arena eine noch wichtigere Rolle einzunehmen scheinen. Zwar sind viele Details noch unbestätigt, doch das gezeigte [[Gameplay]] deutet auf dynamischere Animationen bei jedem [[Match]] hin. Bis zum offiziellen [[Release]] müssen sich Trainer zwar noch gedulden, doch der Hype um die nächste Generation ist bereits voll entfacht."
+     }
+    ],
+    "sources": [
+     "Eurogamer.de"
+    ],
+    "team": "Pokémon",
+    "ask": "Welche neuen Funktionen wünschst du dir für die nächsten Pokémon-Kämpfe?",
+    "quiz": [
+     {
+      "q": "Auf welches Jahr bezieht sich das angekündigte Update von Game Freak?",
+      "o": [
+       "2026",
+       "2027",
+       "2028"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Was zeigen die durchgesickerten Videos aus den frühen Leaks?",
+      "o": [
+       "Szenen aus Kämpfen",
+       "Den Abspann des Spiels",
+       "Ein Minispiel mit Karten"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Kämpfe'?",
+      "o": [
+       "Goals",
+       "Battles",
+       "Puzzles"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Das Update wurde Ende 2026 besprochen und zielt auf 2027. Wie viele Jahre liegen zwischen 2024 und 2027?",
+      "o": [
+       "2 Jahre",
+       "3 Jahre",
+       "5 Jahre"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "blick-auf-2027-neues-zu-pokemon-wind-und-welle",
+    "image": null
+   },
+   {
+    "kicker": "Profi-Tipp",
+    "title": "Rüstungsständer meistern: Bauplan, Posen und Deko-Tricks",
+    "teaser": "Ein Rüstungsständer schützt wertvolle Rüstungen und schmückt jede Basis. Mit den richtigen Handgriffen bringst du die Holzfigur in perfekte Pose.",
+    "body": [
+     {
+      "h": "Die richtige Rezeptur am Werkzeugtisch"
+     },
+     {
+      "p": "Im beliebten Klötzchenspiel gehört der Rüstungsständer zur Grundausstattung jeder gut sortierten Basis. Für das [[Crafting]] an der Werkbank benötigst du genau sechs Holzstöcke sowie eine einzige glatte Steinstufe. Ordne die [[Item|Items]] so an, dass die Stufe unten in der Mitte platziert wird, während die Stöcke den Körper und die Beine formen. Sobald die Figur fertiggestellt ist, kannst du sie aus dem [[Inventar]] auf jedem soliden Block platzieren."
+     },
+     {
+      "h": "Posen verändern und Arme nutzen"
+     },
+     {
+      "p": "In vielen Spielversionen besitzt der Ständer von Natur aus Arme, an denen du Schwerter oder Schilde anbringen kannst. Indem du dich an die Figur heranschleichst – also die Taste zum [[Sneaken]] gedrückt hältst – und die Interaktionstaste betätigst, wechselt der Ständer durch ein Dutzend unterschiedlicher Posen. Wer eine clevere Schaltung mit [[Redstone]] baut, kann die Haltungen sogar per Knopfdruck oder Signal automatisch durchschalten lassen. Achte stets auf die [[Hitbox]], damit du die Ausrüstung nicht versehentlich im falschen [[Modus]] wieder abbaust."
+     }
+    ],
+    "sources": [
+     "games.gg"
+    ],
+    "team": "Minecraft",
+    "ask": "Nutzt du Rüstungsständer in deiner Basis eher als Rüstungslager oder für kreative Deko?",
+    "quiz": [
+     {
+      "q": "Welcher Stein-Gegenstand wird neben sechs Stöcken für das Rezept benötigt?",
+      "o": [
+       "Ein Pflasterstein",
+       "Eine glatte Steinstufe",
+       "Ein Ziegelstein"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Wie kann man die Pose des Rüstungsständers manuell umschalten?",
+      "o": [
+       "Im Flug-Modus",
+       "Beim Sneaken per Interaktion",
+       "Nur mit einem Pfeilschuss"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English word for 'Schwert'?",
+      "o": [
+       "Shield",
+       "Sword",
+       "Stick"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Ein Rüstungsständer benötigt 6 Stöcke. Wie viele Stöcke brauchst du für 4 Rüstungsständer?",
+      "o": [
+       "24 Stöcke",
+       "18 Stöcke",
+       "20 Stöcke"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "rustungsstander-meistern-bauplan-posen-und-deko-tricks",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Minecraft_Beta_1.8.1_Gameplay_Screenshot.png/960px-Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "author": "Xbox México",
+     "license": "CC BY 3.0",
+     "file": "Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Minecraft_Beta_1.8.1_Gameplay_Screenshot.png",
+     "portrait": false,
+     "subject": "Minecraft"
+    }
+   },
+   {
+    "kicker": "Rekord",
+    "title": "Dortmunds Dreamteam dominiert die virtuelle Bundesliga in FC 27",
+    "teaser": "Auf dem virtuellen Rasen von FC 27 ist Borussia Dortmund kaum zu stoppen: Dank enormer Konstanz steuert das eSport-Team des BVB unaufhaltsam auf die Meisterschaft zu.",
+    "body": [
+     {
+      "h": "Titelgewinn wird zur reinen Formsache"
+     },
+     {
+      "p": "In der virtuellen Fußball-Eliteklasse sorgt Borussia Dortmund derzeit für eine absolute Machtdemonstration. Die Profis des BVB spielen in FC 27 eine derart dominante Spielzeit, dass der Gewinn der Trophäe laut Branchenbeobachtern nur noch eine reine Formsache darstellt. Mit einer beeindruckenden Serie an Siegen hat sich die Mannschaft an der Tabellenspitze abgesetzt und lässt der Konkurrenz kaum Raum zur Entfaltung."
+     },
+     {
+      "h": "Taktische Disziplin und blitzschnelles Umschalten"
+     },
+     {
+      "p": "Der Schlüssel zum Erfolg liegt im perfekten Beherrschen der aktuellen [[Meta]]: Die Schwarz-Gelben kombinieren aggressive [[Pressing|Pressing-Phasen]] mit einer extrem kompakten Absicherung der Defensive, was regelmäßig zu einem gegentorlosen [[Clean Sheet]] führt. Am [[Gamepad]] glänzen die BVB-Profis nicht nur mit chirurgischer Passgenauigkeit, sondern setzen auch anspruchsvolle [[Skill-Move|Skill-Moves]] im richtigen Moment ein, um die gegnerische Kette auszuhebeln. Fängt Dortmund den Ball ab, schaltet das Team per [[Konter]] blitzschnell um – diese gnadenlose Effizienz macht jeden einzelnen [[E-Sportler]] der Dortmunder aktuell zum Maßstab der Liga."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "Borussia Dortmund",
+    "ask": "Glaubst du, dass starke Abwehrarbeit oder spektakuläre Tricks in Fußball-Videospielen wichtiger für den Sieg sind?",
+    "quiz": [
+     {
+      "q": "Welcher Verein dominiert das Geschehen in FC 27 und steht vor dem Titel?",
+      "o": [
+       "FC Bayern München",
+       "Borussia Dortmund",
+       "RB Leipzig"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Was zeichnet das Dortmunder Spiel in der Defensive besonders aus?",
+      "o": [
+       "Viel Foulspiel",
+       "Aggressives Pressing und Clean Sheets",
+       "Nur langes Abwarten im eigenen Strafraum"
+      ],
+      "a": 1
+     },
+     {
+      "q": "What is the English term for a game without conceding any goals?",
+      "o": [
+       "Clean Sheet",
+       "Free Kick",
+       "Corner"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Ein E-Sportler holt in 10 Ligaspielen 8 Siege (je 3 Punkte) und 2 Unentschieden (je 1 Punkt). Wie viele Punkte holt er insgesamt?",
+      "o": [
+       "24 Punkte",
+       "25 Punkte",
+       "26 Punkte"
+      ],
+      "a": 2,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "dortmunds-dreamteam-dominiert-die-virtuelle-bundesliga-in-fc",
+    "image": null
+   }
+  ],
+  "satire": [
+   {
+    "id": "maximale-flexibilitat-dfb-elf-erfahrt-gegner-kunftig-erst-be",
+    "kind": "satire",
+    "kicker": "SATIRE",
+    "label": "Satire: alles erfunden",
+    "title": "Maximale Flexibilität: DFB-Elf erfährt Gegner künftig erst beim Einlaufen im Spielertunnel",
+    "teaser": "Weil der internationale Spielplan immer unübersichtlicher wird, zieht der DFB Konsequenzen und verzichtet künftig komplett auf taktische Vorbereitung.",
+    "body": [
+     {
+      "p": "Eigentlich sollte nach der Gruppenauslosung Klarheit herrschen, doch wegen verschachtelter Turnierbäume weiß die deutsche Nationalmannschaft monatelang nicht, gegen welches Land sie demnächst antreten muss. Der Deutsche Fußball-Bund (DFB) hat aus der Not nun ein neues Konzept entwickelt: das sogenannte Überraschungs-Länderspiel. Ab sofort bereitet sich die Mannschaft gar nicht mehr gezielt auf Kontrahenten vor."
+     },
+     {
+      "p": "„Der internationale Terminkalender ist so voll und die Modus-Rechnerei so kompliziert, dass selbst unsere Taschenrechner gestreikt haben“, erklärte ein Verbandssprecher mit ernster Miene. Die Nationalspieler würden künftig erst im Spielertunnel erfahren, gegen wen es geht, sobald die gegnerische Nationalhymne ertönt. Auf dem Feld gelte dann eine simple Faustregel: „Tragen die anderen gelbe Trikots, stellen wir uns hinten rein. Tragen sie blaue Trikots, spielen wir auf Konter. Das spart unzählige Stunden Videoanalyse.“"
+     },
+     {
+      "p": "Auch für das Zeugwart-Team bedeutet die Neuerung eine spürbare Arbeitserleichterung. Statt aufwendig bestickter Wimpel mit Gegnernamen und Spieldatum überreicht der deutsche Kapitän bei der Platzwahl ab sofort einen neutralen Einkaufsgutschein für den DFB-Fanshop. Ob auf der Anzeigetafel am Ende Belgien, Georgien oder Aserbaidschan stehe, sei laut Verband zweitrangig – die Hauptsache sei schließlich, dass der Anpfiff pünktlich zur besten Sendezeit ertöne."
+     },
+     {
+      "h": "Was ist wirklich dran?"
+     },
+     {
+      "p": "Weil die deutsche Nationalmannschaft im März 2027 im Viertelfinale der Nations League gegen Belgien antritt, stand nach der Auslosung der EM-Qualifikationsgruppen noch nicht fest, in welcher Gruppe Deutschland landet. Je nach Ausgang der K.-o.-Spiele spielt die DFB-Auswahl entweder in einer Vierer- oder einer Fünfergruppe gegen Georgien oder Aserbaidschan. Durch die enge Verknüpfung beider Wettbewerbe bleibt der exakte Spielplan für viele Teams monatelang offen."
+     }
+    ],
+    "minutes": 1,
+    "words": 248,
+    "sources": [
+     "kicker"
+    ],
+    "team": null,
+    "target": "Deutscher Fußball-Bund (DFB)",
+    "image": null,
+    "ask": "Woran hast du gemerkt, dass das erfunden ist?",
+    "quiz": [
+     {
+      "q": "Woran erkennt man sofort, dass diese Meldung erfunden ist?",
+      "o": [
+       "Profisportler bereiten sich wochenlang vor und erfahren Gegner niemals erst im Tunnel",
+       "Der DFB hat in Wahrheit gar keine Nationalmannschaft",
+       "Gutscheine sind beim Münzwurf als Begrüßungsgeschenk vorgeschrieben"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Warum stand der deutsche Qualifikationsgegner tatsächlich noch nicht fest?",
+      "o": [
+       "Weil das DFB-Team erst noch K.-o.-Spiele in der Nations League abwarten musste",
+       "Weil die Bälle für die Auslosung versehentlich vertauscht wurden",
+       "Weil zu viele Mannschaften ihre Teilnahme kurzfristig abgesagt hatten"
+      ],
+      "a": 0
+     }
+    ]
+   }
+  ]
+ }
+}
