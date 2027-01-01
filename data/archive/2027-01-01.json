@@ -1,0 +1,920 @@
+{
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T13:39:54.640Z",
+ "name": "Matchday",
+ "glossary": {
+  "Restverteidigung": {
+   "en": "rest defense",
+   "ex": [
+    "...caught out of position with no rest defense in place...",
+    "...a disciplined rest defense snuffs out the counterattack..."
+   ]
+  },
+  "Chancenauswertung": {
+   "en": "clinical finishing",
+   "ex": [
+    "...punished for their lack of clinical finishing today...",
+    "...pure class and clinical finishing right inside the box..."
+   ]
+  },
+  "Positionsspiel": {
+   "en": "positional play",
+   "ex": [
+    "...masterful positional play unlocks the stubborn defense...",
+    "...struggling to maintain their positional play under pressure..."
+   ]
+  },
+  "Halbraum": {
+   "en": "half-space",
+   "ex": [
+    "...drifting quietly into that dangerous right half-space...",
+    "...firing a pinpoint cross from the left half-space..."
+   ]
+  },
+  "Leihe": {
+   "en": "loan move",
+   "ex": [
+    "...arriving on a season-long loan move from Spain...",
+    "...cutting short his loan move after zero appearances..."
+   ]
+  },
+  "Gegenpressing": {
+   "en": "counter-pressing",
+   "ex": [
+    "...suffocating the opponent with intense counter-pressing...",
+    "...winning the ball back immediately through fierce counter-pressing..."
+   ]
+  },
+  "Kompaktheit": {
+   "en": "defensive compactness",
+   "ex": [
+    "...showing incredible defensive compactness in the final minutes...",
+    "...breaking down their defensive compactness won't be easy..."
+   ]
+  },
+  "Umschaltspiel": {
+   "en": "transition play",
+   "ex": [
+    "...lethal transition play catches the defense napping...",
+    "...their rapid transition play creates another huge chance..."
+   ]
+  },
+  "Jahrestabelle": {
+   "en": "calendar year table",
+   "ex": [
+    "...leads the calendar year table after a dominant run...",
+    "...checking the calendar year table to see recent progress..."
+   ]
+  },
+  "Flügelspiel": {
+   "en": "wing play",
+   "ex": [
+    "...brilliant wing play stretching the defense wide...",
+    "...relying on fast wing play down the right sideline..."
+   ]
+  },
+  "Schnittstellenpass": {
+   "en": "through ball",
+   "ex": [
+    "...slides a pinpoint through ball into the box...",
+    "...reads the through ball and cuts it out easily..."
+   ]
+  },
+  "Pressing": {
+   "en": "pressing",
+   "ex": [
+    "...relentless pressing forces a mistake at the back...",
+    "...bypassing the high pressing with a long diagonal pass..."
+   ]
+  },
+  "Doppelsechs": {
+   "en": "double pivot",
+   "ex": [
+    "...anchoring the midfield with an experienced double pivot...",
+    "...the double pivot breaks up the opposition attack..."
+   ]
+  },
+  "Konter": {
+   "en": "counterattack",
+   "ex": [
+    "...springing forward on a deadly counterattack...",
+    "...tracking back quickly to stop the counterattack..."
+   ]
+  },
+  "Standard": {
+   "en": "set piece",
+   "ex": [
+    "...heading home from a dangerous set piece...",
+    "...defending the late set piece with everyone back..."
+   ]
+  },
+  "Viererkette": {
+   "en": "back four",
+   "ex": [
+    "...stepping up together in a disciplined back four...",
+    "...breaking through the back four with pace..."
+   ]
+  },
+  "Scorerpunkt": {
+   "en": "goal contribution",
+   "ex": [
+    "...earning another goal contribution with a slick assist...",
+    "...leading the league in total goal contributions this season..."
+   ]
+  },
+  "Platzverweis": {
+   "en": "red card",
+   "ex": [
+    "...shown a straight red card after a reckless challenge...",
+    "...forced to change tactics following the early red card..."
+   ]
+  },
+  "Achter": {
+   "en": "box-to-box midfielder",
+   "ex": [
+    "...covering every blade of grass as a box-to-box midfielder...",
+    "...the box-to-box midfielder arrives late to finish the move..."
+   ]
+  },
+  "Tiefenlauf": {
+   "en": "deep run",
+   "ex": [
+    "...timing his deep run perfectly behind the defensive line...",
+    "...spotted the deep run and played a weighted pass..."
+   ]
+  },
+  "Staffelung": {
+   "en": "defensive shape",
+   "ex": [
+    "...maintaining a compact defensive shape under pressure...",
+    "...lost their defensive shape during the quick counter..."
+   ]
+  },
+  "Box": {
+   "en": "penalty area",
+   "ex": [
+    "...whipping a dangerous ball right into the penalty area...",
+    "...scrambling to clear the ball out of the penalty area..."
+   ]
+  },
+  "Flanke": {
+   "en": "cross",
+   "ex": [
+    "...curls an inviting cross toward the far post...",
+    "...heads away the searching cross with authority..."
+   ]
+  },
+  "Abwehrreihe": {
+   "en": "defensive line",
+   "ex": [
+    "...holding the defensive line against the counterattack...",
+    "...stepping up to catch the opponent offside..."
+   ]
+  },
+  "Innenverteidiger": {
+   "en": "center back",
+   "ex": [
+    "...stopping the fast break with a crucial tackle...",
+    "...winning the aerial duel in the box..."
+   ]
+  },
+  "Abseitsfalle": {
+   "en": "offside trap",
+   "ex": [
+    "...executing the offside trap to perfection...",
+    "...catching the forward in an illegal position..."
+   ]
+  },
+  "Bundesliga": {
+   "en": "German top flight",
+   "ex": [
+    "...competing at the highest level in the Bundesliga...",
+    "...battling for points every single weekend..."
+   ]
+  },
+  "Hintermannschaft": {
+   "en": "backline",
+   "ex": [
+    "...organizing the backline before the corner kick...",
+    "...clearing the danger out of the penalty area..."
+   ]
+  },
+  "Premier League": {
+   "en": "English top division",
+   "ex": [
+    "...fighting for the Premier League title...",
+    "...surviving the physical intensity of English football..."
+   ]
+  },
+  "Wunderkind": {
+   "en": "prodigy",
+   "ex": [
+    "...showing unbelievable skill for a teenager...",
+    "...handling the massive spotlight with absolute ease..."
+   ]
+  },
+  "Meisterschaftskampf": {
+   "en": "championship race",
+   "ex": [
+    "...staying focused in a tight championship race...",
+    "...collecting crucial points week in and week out..."
+   ]
+  },
+  "Angriffsspiel": {
+   "en": "attacking play",
+   "ex": [
+    "...sparking creativity in the attacking play...",
+    "...unlocking the defense with a clever through ball..."
+   ]
+  },
+  "Außenbahn": {
+   "en": "wing",
+   "ex": [
+    "...dribbling down the flank with extreme pace...",
+    "...delivering a pinpoint cross into the box..."
+   ]
+  },
+  "Spitze": {
+   "en": "striker position",
+   "ex": [
+    "...leading the line as the main target man...",
+    "...making intelligent runs behind the center backs..."
+   ]
+  },
+  "Favoritenkreis": {
+   "en": "group of favorites",
+   "ex": [
+    "...establishing ourselves firmly among the tournament favorites...",
+    "...bearing the heavy burden of high expectations..."
+   ]
+  },
+  "Kaderzusammenstellung": {
+   "en": "squad selection",
+   "ex": [
+    "...making tough decisions during the squad selection...",
+    "...evaluating players based on current form..."
+   ]
+  },
+  "Akteurin": {
+   "en": "female player",
+   "ex": [
+    "...every single player giving everything on the pitch...",
+    "...battling hard to secure a starting spot..."
+   ]
+  },
+  "Grund": {
+   "en": "reason",
+   "ex": [
+    "...what a fantastic reason to celebrate...",
+    "...giving them every reason to smile..."
+   ]
+  },
+  "Tier": {
+   "en": "animal",
+   "ex": [
+    "...what an incredible animal on the field...",
+    "...tracking the animal across the pitch..."
+   ]
+  },
+  "Erfolg": {
+   "en": "success",
+   "ex": [
+    "...securing a massive success tonight...",
+    "...building on their recent success..."
+   ]
+  },
+  "Meldung": {
+   "en": "report",
+   "ex": [
+    "...checking the latest report from the sideline...",
+    "...delivering a stunning news report..."
+   ]
+  },
+  "Natur": {
+   "en": "nature",
+   "ex": [
+    "...playing in pure nature...",
+    "...letting nature take its course..."
+   ]
+  },
+  "Projekt": {
+   "en": "project",
+   "ex": [
+    "...working hard on this tactical project...",
+    "...launching a brand new team project..."
+   ]
+  },
+  "Liga": {
+   "en": "league",
+   "ex": [
+    "...dominating the entire league table...",
+    "...fighting for the top spot in the league..."
+   ]
+  },
+  "Taktik": {
+   "en": "tactics",
+   "ex": [
+    "...changing their tactics right before halftime...",
+    "...mastering the coach's tactical plan..."
+   ]
+  },
+  "Spieler": {
+   "en": "player",
+   "ex": [
+    "...what a brilliant move by the star player...",
+    "...beating every defender on the pitch..."
+   ]
+  },
+  "Woche": {
+   "en": "week",
+   "ex": [
+    "...preparing all week for this huge derby...",
+    "...playing three games in a single week..."
+   ]
+  },
+  "Team": {
+   "en": "team",
+   "ex": [
+    "...celebrating as a united team...",
+    "...showing incredible spirit on the pitch..."
+   ]
+  },
+  "Zuschauer": {
+   "en": "spectators",
+   "ex": [
+    "...cheered on by thousands of passionate spectators...",
+    "...giving the spectators a show to remember..."
+   ]
+  },
+  "Spiel": {
+   "en": "match",
+   "ex": [
+    "...turning this match around in style...",
+    "...controlling the pace of the match..."
+   ]
+  },
+  "Kulisse": {
+   "en": "atmosphere",
+   "ex": [
+    "...playing in front of an electric atmosphere...",
+    "...soaking in the wonderful stadium atmosphere..."
+   ]
+  },
+  "Menge": {
+   "en": "crowd",
+   "ex": [
+    "...roaring along with the massive crowd...",
+    "...silencing the hostile home crowd..."
+   ]
+  },
+  "Energie": {
+   "en": "energy",
+   "ex": [
+    "...bringing incredible energy into the second half...",
+    "...running out of energy near the final whistle..."
+   ]
+  },
+  "Duell": {
+   "en": "matchup",
+   "ex": [
+    "...what a huge matchup on the pitch...",
+    "...ready for the ultimate showdown..."
+   ]
+  },
+  "Community": {
+   "en": "fan base",
+   "ex": [
+    "...the entire fan base is watching closely...",
+    "...incredible support from the supporters..."
+   ]
+  },
+  "Wettkampf": {
+   "en": "competition",
+   "ex": [
+    "...intense competition in the upper tier...",
+    "...fighting hard in every single contest..."
+   ]
+  },
+  "Aufstellung": {
+   "en": "lineup",
+   "ex": [
+    "...looking at the starting lineup today...",
+    "...making crucial changes to the formation..."
+   ]
+  },
+  "Eisenfeilspane": {
+   "en": "iron filings",
+   "ex": [
+    "The coach scattered iron filings on the tactical board.",
+    "Watch how the iron filings react to the magnet."
+   ]
+  },
+  "Kompass": {
+   "en": "compass",
+   "ex": [
+    "Always keep your internal compass pointed toward the goal.",
+    "The player used his tactical compass to navigate the pitch."
+   ]
+  },
+  "Hall-Sonde": {
+   "en": "Hall probe",
+   "ex": [
+    "Measure the magnetic force with a Hall probe.",
+    "The technician calibrated the Hall probe carefully."
+   ]
+  },
+  "Einheit": {
+   "en": "unit",
+   "ex": [
+    "Tesla is the standard unit for magnetic flux density.",
+    "Every physical unit matters in engineering."
+   ]
+  },
+  "Grundkraft": {
+   "en": "fundamental force",
+   "ex": [
+    "Gravity is a fundamental force of physics.",
+    "Every fundamental force shapes the universe."
+   ]
+  },
+  "Schuss": {
+   "en": "shot",
+   "ex": [
+    "That was an incredible shot from outside the box.",
+    "He practiced his long-range shot after training."
+   ]
+  },
+  "Entfernung": {
+   "en": "distance",
+   "ex": [
+    "Calculate the distance between the two players.",
+    "Gravitational force decreases with distance."
+   ]
+  },
+  "Wahrzeichen": {
+   "en": "landmark",
+   "ex": [
+    "The stadium is a true landmark of the city.",
+    "Every tourist visits the famous landmark."
+   ]
+  },
+  "Stahlpylon": {
+   "en": "steel pylon",
+   "ex": [
+    "The yellow steel pylons hold up the roof.",
+    "Engineers inspected the steel pylon before kickoff."
+   ]
+  },
+  "Mannschaft": {
+   "en": "team",
+   "ex": [
+    "The entire team celebrated the late victory.",
+    "A disciplined team wins championships."
+   ]
+  }
+ },
+ "sections": {
+  "top": {
+   "kicker": "VfB Stuttgart",
+   "title": "Neustart mit klarer Kante: Wie Sebastian Hoeneß den VfB 2027 wachküsst",
+   "teaser": "Mit mageren 17 Punkten aus 14 Partien steckt der VfB Stuttgart im Tabellenkeller fest. Doch zum Jahresstart herrscht keine Panik: Vorstandschef Alexander Wehrle stärkt Trainer Sebastian Hoeneß den Rücken, während Torjäger Deniz Undav eine emotionale Aufholjagd verspricht.",
+   "body": [
+    {
+     "h": "Katerstimmung an Neujahr: Platz 13 statt Spitzenfeld"
+    },
+    {
+     "p": "Der Jahreswechsel bot den Profis des VfB Stuttgart nur wenig Anlass für ausgelassene Feierlaune. Wer auf das Tableau der Bundesliga blickt, reibt sich verwundert die Augen: Nach 14 absolvierten Spieltagen stehen für die Schwaben gerade einmal 17 Zähler zu Buche. Das bedeutet Rang 13 – eine bedenkliche Zwischenbilanz für einen Klub, der sich nach spektakulären Auftritten auf internationalem Parkett längst wieder dauerhaft im oberen Tabellendrittel etablieren wollte. Die Diskrepanz zwischen spielerischem Aufwand und Ertrag war in den Wochen vor Weihnachten schlichtweg zu groß. Obwohl die Mannschaft von Trainer Sebastian Hoeneß in vielen Begegnungen ein dominantes Auftreten zeigte, spiegelten die nackten Resultate diese Überlegenheit zu selten wider."
+    },
+    {
+     "p": "Ein Hauptproblem der Hinserie lag in der defensiven Anfälligkeit nach eigenen Ballverlusten. Wenn der VfB weit aufgerückt agierte, fehlte zu oft die nötige [[Restverteidigung]], um gegnerische Konter im Keim zu ersticken. Individuelle Aussetzer und unsaubere Ballstaffetten im Spielaufbau luden die Kontrahenten regelrecht zu Toren ein. Zudem zeigte die Mannschaft erhebliche Schwächen bei der [[Chancenauswertung]]. Trotz einer hohen Anzahl an herausgespielten Torgelegenheiten fehlte im Strafraum die letzte Entschlossenheit. Die Folge war ein schleichender Absturz in Richtung der unteren Tabellenregionen, der die Verantwortlichen in der Winterpause zu einer schonungslosen Ursachenforschung zwang."
+    },
+    {
+     "h": "Rückendeckung vom Boss: Vertragsgespräche mit Hoeneß"
+    },
+    {
+     "p": "Während bei anderen Vereinen in einer solchen Schieflage schnell unruhige Zeiten anbrechen und Trainerposten wackeln, setzen die VfB-Bosse um Vorstandsvorsitzenden Alexander Wehrle, Sportvorstand Fabian Wohlgemuth und den Aufsichtsrat auf absolute Kontinuität. Wehrle stellte unmissverständlich klar, dass man an der Zusammenarbeit mit Hoeneß festhält. Mehr noch: Der Klubchef bezeichnete Hoeneß als 'einen der besten Trainer der Bundesliga' und kündigte trotz der sportlichen Delle zeitnahe Vertragsgespräche mit dem 44-jährigen Fußballlehrer an."
+    },
+    {
+     "p": "Diese Geste sendet ein starkes Signal an die Mannschaft und das gesamte Umfeld am Wasen. Die sportliche Leitung honoriert damit die taktische Handschrift des Trainers. Das von Hoeneß implementierte anspruchsvolle [[Positionsspiel]] soll nicht über Bord geworfen, sondern in puncto Effizienz geschärft werden. Das Trainerteam fordert von den Akteuren, die gegnerischen Linien noch schneller zu überspielen und freie [[Halbraum|Halbräume]] konsequenter zu besetzen. Hoeneß genießt im Verein und bei den Fans ein enormes Vertrauen, weil er bewiesen hat, dass er Spieler entwickeln und ein modernes taktisches System vermitteln kann."
+    },
+    {
+     "h": "Transfer-Korrektur und Undavs Versprechen an die Fans"
+    },
+    {
+     "p": "Dass im Kader dennoch Handlungsbedarf bestand, zeigt eine personelle Entscheidung direkt am Neujahrstag: Der VfB Stuttgart beendete die [[Leihe]] von Offensivmann Arévalo vorzeitig. Der Angreifer blieb bei den Schwaben gänzlich ohne Einsatz und soll nun andernorts Spielpraxis sammeln. Sportdirektor Wohlgemuth schafft damit Klarheit im Aufgebot, um Ressourcen zu bündeln und unzufriedenen Reservisten keine Bühne zu bieten. Zum Trainingsauftakt ins neue Jahr präsentierte sich die Personallage ohnehin zweigeteilt: Während zwei Langzeitverletzte als Rückkehrer auf den Platz drängen, muss der VfB vorerst auf zwei angeschlagene Profis verzichten."
+    },
+    {
+     "p": "Auf dem Spielfeld ruhen die Hoffnungen nun vor allem auf Deniz Undav. Der deutsche Nationalstürmer wandte sich pünktlich zum Start ins Kalenderjahr 2027 mit einer emotionalen Botschaft an die Anhänger: 'Wir wollen euch 2027 noch mehr begeistern!' Undav weiß genau, worauf es nun ankommt. Seine Präsenz im Angriffszentrum, gepaart mit seiner Fähigkeit, Bälle mit dem Rücken zum Tor festzumachen und nachrückende Mittelfeldspieler einzusetzen, wird im Kampf um die Trendwende elementar sein. Seine Treffsicherheit und Führungsqualitäten sind der Schlüssel, um den VfB aus der aktuellen Ergebniskrise zu führen."
+    },
+    {
+     "h": "Der Schlüssel für 2027: Mehr Stabilität und Tempo"
+    },
+    {
+     "p": "Um in den verbleibenden 20 Saisonspielen die geforderten Siege einzufahren, muss der VfB an zwei taktischen Stellschrauben drehen. Zum einen verlangt Hoeneß nach Ballverlust ein aggressiveres [[Gegenpressing]], um den Kontrahenten gar nicht erst zur Entfaltung kommen zu lassen. Zum anderen muss die Mannschaft lernen, in Führungsphasen mit mehr Geduld und defensiver [[Kompaktheit]] aufzutreten. Statt blindlings nach vorne zu stürmen, ist ein intelligentes Ballbesitzmanagement gefordert."
+    },
+    {
+     "p": "Gleichzeitig muss das vertikale [[Umschaltspiel]] präziser werden. Wenn der Gegner hoch attackiert, bieten sich hinter den Abwehrreihen Räume für Tiefenläufe. Hier müssen die Pässe in die Schnittstellen mit dem perfekten Timing kommen. Mit dem klaren Bekenntnis der Klubführung, einer bereinigten Kaderstruktur und dem unverrückbaren Glauben an die eigene Spielphilosophie geht der VfB Stuttgart in das neue Jahr. Die Mission Aufholjagd hat begonnen – und Platz 13 soll schon bald Vergangenheit sein."
+    }
+   ],
+   "sources": [
+    "kicker",
+    "Stuttgarter Nachrichten",
+    "SPORT1",
+    "n-tv.de"
+   ],
+   "team": "VfB Stuttgart",
+   "ask": "Glaubt ihr, dass der VfB Stuttgart mit Sebastian Hoeneß in der Rückrunde noch die europäischen Plätze angreifen kann?",
+   "quiz": [
+    {
+     "q": "Auf welchem Tabellenplatz überwintert der VfB Stuttgart nach 14 Saisonspielen?",
+     "o": [
+      "Platz 10",
+      "Platz 13",
+      "Platz 16"
+     ],
+     "a": 1
+    },
+    {
+     "q": "Welche personelle Maßnahme verkündete der VfB Stuttgart direkt zum Neujahrstag 2027?",
+     "o": [
+      "Die vorzeitige Beendigung der Leihe von Arévalo",
+      "Die Freistellung von Trainer Sebastian Hoeneß",
+      "Den sofortigen Rücktritt von Alexander Wehrle"
+     ],
+     "a": 0
+    },
+    {
+     "q": "What is the English word for 'head coach'?",
+     "o": [
+      "Referee",
+      "Manager",
+      "Spectator"
+     ],
+     "a": 1,
+     "tag": "English"
+    },
+    {
+     "q": "Der VfB hat nach 14 Spielen 17 Punkte auf dem Konto. Eine komplette Bundesliga-Saison hat 34 Spieltage. Wie viele Partien stehen dem VfB in dieser Spielzeit noch bevor?",
+     "o": [
+      "20 Spiele",
+      "18 Spiele",
+      "22 Spiele"
+     ],
+     "a": 0,
+     "tag": "Rechnen"
+    }
+   ],
+   "kind": "football",
+   "id": "neustart-mit-klarer-kante-wie-sebastian-hoeness-den-vfb-2027",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Sebastian_hoeness.jpg",
+    "author": "Jeollo von VfB-exklusiv.de",
+    "license": "CC BY 4.0",
+    "file": "Sebastian_hoeness.jpg",
+    "descUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_hoeness.jpg",
+    "portrait": true,
+    "subject": "Sebastian Hoeneß"
+   }
+  },
+  "news": [
+   {
+    "kicker": "FC Bayern",
+    "title": "Dreistellig ins neue Jahr: Wie die Bayern 2026 dominierten",
+    "teaser": "Der FC Bayern schließt das Kalenderjahr 2026 an der Spitze der Bundesliga-Jahrestabelle ab. Mehr als 100 Treffer und Spitzenplätze in den UEFA-Rankings belegen die offensive Wucht.",
+    "body": [
+     {
+      "h": "Offensiv-Feuerwerk ohne den alleinigen Torschützenkönig"
+     },
+     {
+      "p": "Im abgelaufenen Kalenderjahr 2026 standen insgesamt 21 verschiedene Vereine auf den Plätzen der Bundesliga. Die Spitzenposition in der gesonderten [[Jahrestabelle]] sicherte sich jedoch einmal mehr der FC Bayern München. Besonders beeindruckend präsentierte sich die Tormaschine des Rekordmeisters: Wie schon in früheren Glanzzeiten knackten die Münchner über das Jahr verteilt die magische Marke von 100 Toren. Bemerkenswert ist dabei die Verteilung der Offensivlast. Obwohl kein Münchner Star am Ende die Torjägerkanone für das Kalenderjahr holte, war das Team im gegnerischen Sechzehner kaum zu stoppen. Die Mannschaft glänzte durch variables [[Flügelspiel]] und eine enorm hohe [[Chancenauswertung]], wodurch die Treffer auf viele verschiedene Schultern verteilt wurden."
+     },
+     {
+      "h": "Europäische Spitzenklasse und kicker-Noten"
+     },
+     {
+      "p": "Auch auf internationaler Bühne untermauerten die Münchner ihre Ausnahmestellung. Zum Jahreswechsel steht der FC Bayern an der Spitze von gleich zwei offiziellen UEFA-Rankings. Selbst als andere Schwergewichte des Kontinents schwächelten, hielten die Bayern ihre internationale Punktzahl stabil. Diese Dominanz spiegelte sich auch in den Einzelbewertungen wider: In einer kicker-Auswertung erhielten im gesamten Jahr 2026 lediglich 19 Spiele die absolute Traum-Spielnote 1. Gleich sieben dieser Spektakel fanden unter Beteiligung des FC Bayern statt. Das beweist, wie oft die Münchner Offensive ein packendes [[Umschaltspiel]] auf den Rasen zauberte."
+     },
+     {
+      "h": "Heimtraining statt Winterurlaub im Süden"
+     },
+     {
+      "p": "Für lange Feierlichkeiten bleibt den Profis zum Start in das Jahr 2027 allerdings keine Zeit. In dieser kurzen Winterpause verzichtet die Vereinsführung auf eine weite Flugreise in ein warmes Trainingslager. Stattdessen bereitet sich das Team an der heimischen Säbener Straße auf die restlichen Saisonspiele vor. Trainer und Analysten feilen im Training vor allem am präzisen [[Schnittstellenpass]] gegen tiefstehende Abwehrreihen und am aggressiven [[Gegenpressing]]. Denn sobald der Ball verloren geht, verlangt das taktische Konzept eine kompromisslose [[Restverteidigung]], um gefährliche Konter im Keim zu ersticken."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "n-tv.de"
+    ],
+    "team": "FC Bayern München",
+    "ask": "Sollte ein Verein im Winter lieber in die Sonne reisen oder daheim im Schnee trainieren?",
+    "quiz": [
+     {
+      "q": "Wie viele Tore erzielte der FC Bayern im Kalenderjahr 2026 in der Bundesliga?",
+      "o": [
+       "Weniger als 50 Tore",
+       "Genau 85 Tore",
+       "Dreistellig, also über 100 Tore"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Wie viele Partien mit der kicker-Note 1 absolvierte der FC Bayern im Jahr 2026?",
+      "o": [
+       "7 Partien",
+       "19 Partien",
+       "21 Partien"
+      ],
+      "a": 0
+     },
+     {
+      "q": "What is the English word for 'Tor' in soccer?",
+      "o": [
+       "Goal",
+       "Ball",
+       "Whistle"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Im Jahr 2026 erhielten 19 Partien die kicker-Note 1. Bayern war an 7 beteiligt. Wie viele Partien mit Note 1 fanden ohne Bayern statt?",
+      "o": [
+       "10",
+       "12",
+       "14"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "dreistellig-ins-neue-jahr-wie-die-bayern-2026-dominierten",
+    "image": null
+   },
+   {
+    "kicker": "DFB-Team",
+    "title": "Klopps Fahrplan für 2027: Mit Vollgas ins neue Länderspieljahr",
+    "teaser": "Bundestrainer Jürgen Klopp blickt nach seinen ersten sechs Länderspielen nach vorn. Im März 2027 wartet auf die DFB-Elf das Viertelfinale der Nations League gegen Belgien.",
+    "body": [
+     {
+      "h": "Erstes Resümee des Bundestrainers"
+     },
+     {
+      "p": "Sechs Länderspiele hat Jürgen Klopp als neuer Bundestrainer mittlerweile hinter sich. Zum Jahreswechsel zog der Coach ein klares erstes Zwischenfazit und betonte selbstbewusst: Die deutsche Mannschaft sei auf der internationalen Bühne schon jetzt kein Traumlos mehr für andere Nationen. Klopp setzt im DFB-Kader auf ein dynamisches [[Pressing]], bei dem die gegnerischen Abwehrspieler schon tief in der eigenen Hälfte unter Druck gesetzt werden. Durch schnelle Ballgewinne und ein sauberes [[Positionsspiel]] soll die Mannschaft zu alter Stärke zurückfinden und taktisch unberechenbar bleiben."
+     },
+     {
+      "h": "Viertelfinal-Kracher in Dortmund terminiert"
+     },
+     {
+      "p": "Der Pflichtspielkalender für das Jahr 2027 hat es direkt in sich. In der Nations League steht das brisante Viertelfinale gegen Belgien auf dem Programm. Das entscheidende Rückspiel wird am 28. März im Dortmunder Stadion angepfiffen – für Jürgen Klopp eine emotionale Rückkehr an seine alte Wirkungsstätte. Ein Weiterkommen und der damit verbundene Einzug in das Halbfinale der Nations League hätte großen Einfluss auf den weiteren Jahresverlauf. Im Mittelfeldzentrum vertraut der Trainer auf eine disziplinierte [[Doppelsechs]], die gegnerische Konter absichert und nach Ballgewinn schnell in die Spitze verlagert."
+     },
+     {
+      "h": "Geduldsspiel bei der EM-Qualifikation"
+     },
+     {
+      "p": "Parallel wirft die Qualifikation zur Europameisterschaft 2028 ihre Schatten voraus. Die Gruppen wurden zwar im nordirischen Belfast bereits ausgelost, doch die exakten Kontrahenten der deutschen Mannschaft stehen erst nach den März-Duellen verbindlich fest. Möglich ist zum Auftakt eine Reise nach Georgien oder Aserbaidschan. Klopp muss seine Viererkette gegen tief stehende Gegner formieren, um gefährliche Gegenstöße über einen schnellen [[Konter]] zu unterbinden. Zudem will der Trainerstab die Gefahr nach einem eigenen ruhenden Ball erhöhen, da jeder präzise getretene [[Standard]] in engen K.-o.-Spielen den Unterschied ausmachen kann."
+     }
+    ],
+    "sources": [
+     "kicker"
+    ],
+    "team": "Deutschland",
+    "ask": "Glaubst du, dass Deutschland unter Jürgen Klopp wieder um internationale Titel mitspielt?",
+    "quiz": [
+     {
+      "q": "Gegen welches Land bestreitet das DFB-Team im März das Nations-League-Viertelfinale?",
+      "o": [
+       "Frankreich",
+       "Belgien",
+       "Spanien"
+      ],
+      "a": 1
+     },
+     {
+      "q": "An welchem Datum findet das Viertelfinal-Rückspiel in Dortmund statt?",
+      "o": [
+       "11. Dezember",
+       "1. Januar",
+       "28. März"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What does the word 'coach' mean in German football?",
+      "o": [
+       "Schiedsrichter",
+       "Trainer",
+       "Torwart"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Klopp hat bisher 6 Länderspiele absolviert. Wie viele Spiele sind es nach den 2 Duellen gegen Belgien?",
+      "o": [
+       "8 Länderspiele",
+       "9 Länderspiele",
+       "10 Länderspiele"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "klopps-fahrplan-fur-2027-mit-vollgas-ins-neue-landerspieljah",
+    "image": {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/J%C3%BCrgen_Klopp%2C_Liverpool_vs._Chelsea%2C_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "author": "Mehdi Bolourian",
+     "license": "CC BY 4.0",
+     "file": "Jürgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:J%C3%BCrgen_Klopp,_Liverpool_vs._Chelsea,_UEFA_Super_Cup_2019-08-14_04.jpg",
+     "portrait": true,
+     "subject": "Jürgen Klopp"
+    }
+   },
+   {
+    "kicker": "Premier League",
+    "title": "Drei Scorerpunkte nach Rot: Florian Wirtz dreht das Duell im Villa Park",
+    "teaser": "Trotz personeller Engpässe feiert der FC Liverpool einen furiosen Comeback-Sieg bei Aston Villa. Spielmacher Florian Wirtz überragt mit drei Torbeteiligungen.",
+    "body": [
+     {
+      "h": "Personalnot an der Anfield Road"
+     },
+     {
+      "p": "Vor dem Auswärtsspiel im traditionsreichen Villa Park war die Stimmung im Lager des FC Liverpool angespannt. Trainer Arne Slot musste auf mehrere Stammkräfte verzichten, Medien sprachen vor dem Anpfiff bereits von akuten Personalsorgen bei den Reds. Doch das verbliebene Aufgebot zeigte große Widerstandskraft. Die Mannschaft formierte sich taktisch klug, ließ den Ball geduldig zirkulieren und wartete auf Fehler im Aufbau der Hausherren. Im Mittelfeld übernahm der deutsche Nationalspieler Florian Wirtz als kreativer [[Achter]] früh das Kommando und steuerte die Angriffe."
+     },
+     {
+      "h": "Der Platzverweis als emotionaler Wendepunkt"
+     },
+     {
+      "p": "Die Schlüsselszene der umkämpften Partie ereignete sich, als Aston Villa durch einen folgenschweren [[Platzverweis]] dezimiert wurde. Die Hinausstellung brachte Villa-Trainer Unai Emery an der Seitenlinie völlig auf die Palme. In Überzahl nutzte Liverpool die freien Räume gnadenlos aus. Wirtz fand immer wieder die Lücken im gegnerischen [[Halbraum]] und glänzte mit herausragender Handlungsschnelligkeit. Mit drei Scorerpunkten – einem eigenen Treffer und zwei Torvorlagen – avancierte der Deutsche zum Matchwinner der Partie. Egal ob er durch einen gezielten [[Tiefenlauf]] den gegnerischen Sechzehner attackierte oder den letzten Pass servierte: Aston Villa fand kein Gegenmittel."
+     },
+     {
+      "h": "Druck auf Tabellenführer Arsenal bleibt hoch"
+     },
+     {
+      "p": "Durch den Auswärtserfolg hält Liverpool den Anschluss an Spitzenreiter FC Arsenal. Die Gunners hatten zuvor durch einen souveränen Erfolg beim FC Fulham ihre Tabellenführung verteidigt. Für Liverpool war der Auftritt in Birmingham dennoch ein deutliches Zeichen der Reife: Eine gegnerische [[Staffelung]] in Unterzahl zu knacken, erfordert hohe Konzentration. Liverpool fütterte die gegnerische [[Box]] mit präzisen Pässen und suchte immer wieder die scharfe [[Flanke]], bis das Comeback perfekt war."
+     }
+    ],
+    "sources": [
+     "kicker",
+     "SPORT1",
+     "sportschau.de",
+     "Sport Bild"
+    ],
+    "team": "FC Liverpool",
+    "ask": "Ist Florian Wirtz aktuell der beste deutsche Mittelfeldspieler in Europa?",
+    "quiz": [
+     {
+      "q": "Wie viele Scorerpunkte sammelte Florian Wirtz beim Sieg gegen Aston Villa?",
+      "o": [
+       "3 Scorerpunkte",
+       "1 Scorerpunkt",
+       "5 Scorerpunkte"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Welches Ereignis brachte Villa-Trainer Unai Emery an der Seitenlinie auf die Palme?",
+      "o": [
+       "Ein Abseitstor",
+       "Ein vergebener Elfmeter",
+       "Ein Platzverweis gegen sein Team"
+      ],
+      "a": 2
+     },
+     {
+      "q": "What is the opposite of 'to win' a football match?",
+      "o": [
+       "To lose",
+       "To kick",
+       "To pass"
+      ],
+      "a": 0,
+      "tag": "English"
+     },
+     {
+      "q": "Florian Wirtz erzielte 3 Scorerpunkte. Zuvor hatte er 9 Punkte auf dem Konto. Wie viele Scorerpunkte hat er nun?",
+      "o": [
+       "11 Scorerpunkte",
+       "12 Scorerpunkte",
+       "13 Scorerpunkte"
+      ],
+      "a": 1,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "football",
+    "id": "drei-scorerpunkte-nach-rot-florian-wirtz-dreht-das-duell-im-",
+    "image": {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_%28cropped%29.jpg/960px-Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_%28cropped%29.jpg",
+     "author": "Bryan Berlin",
+     "license": "CC BY-SA 4.0",
+     "file": "Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_(cropped).jpg",
+     "descUrl": "https://commons.wikimedia.org/wiki/File:Florian_Wirtz_Ecuador_v_Germany_25_June_2026-181_(cropped).jpg",
+     "portrait": true,
+     "subject": "Florian Wirtz"
+    }
+   }
+  ],
+  "transfers": [
+   {
+    "status": "HEISS",
+    "title": "Bayern macht Ernst bei Liverpool-Juwel",
+    "text": "Der FC Bayern führt offizielle Gespräche mit dem FC Liverpool und zeigt starkes Interesse an Offensiv-Talent Ngumoha.",
+    "source": "Sky.de"
+   },
+   {
+    "status": "FIX",
+    "title": "Spektakulärer Wechsel zu Real Madrid",
+    "text": "Der Transfer von Top-Talent JJ Gabriel von Manchester United zu Real Madrid ist perfekt und wurde an Silvester offiziell verkündet.",
+    "source": "Sport Bild"
+   },
+   {
+    "status": "GERÜCHT",
+    "title": "Drei Riesen jagen DFB-Star Schade",
+    "text": "Englische Spitzenklubs aus der Premier League sollen den Nationalspieler in den Fokus genommen haben.",
+    "source": "n-tv.de"
+   },
+   {
+    "status": "FIX",
+    "title": "Geburtstags-Überraschung bei Arsenal",
+    "text": "Der FC Arsenal hat sich die Dienste von Nachwuchswunderkind Dowman durch eine offizielle Vertragsverlängerung zum Geburtstag gesichert.",
+    "source": "Kicker"
+   }
+  ],
+  "rekorde": [],
+  "wissen": [],
+  "stuttgart": [],
+  "games": [
+   {
+    "kicker": "Games-News",
+    "title": "Pokémon Wind und Welle: Game Freak kündigt Update für 2027 an",
+    "teaser": "Hochbetrieb bei Pokémon: Game Freak liefert ein Update für 2027, während frühe Leaks bereits spannende Kämpfe zeigen.",
+    "body": [
+     {
+      "h": "Volles Haus bei den Taschenmonstern"
+     },
+     {
+      "p": "In der Welt der virtuellen Trainer herrscht derzeit absoluter Hochbetrieb. Die Entwickler von Game Freak haben offiziell ein neues Update für das Jahr 2027 angekündigt, das frischen Wind in die Spielmechaniken bringen soll. Gleichzeitig sorgen frühe Leaks im Netz für Aufsehen, die bereits erste Einblicke in kommende [[Duell|Duelle]] gewähren und die [[Community|Communitys]] weltweit beschäftigen."
+     },
+     {
+      "h": "Wichtige Termine für Taktiker"
+     },
+     {
+      "p": "Neben den Aussichten auf das kommende Jahr läuft aktuell auch die Countdown-Phase für treue Anhänger der Reihe. Bis zum 27. Februar sind alle Fans aufgerufen, sich aktiv an den anstehenden Aktionen zu beteiligen. Wer im [[Wettkampf|Wettkampf]] die Nase vorn haben will, muss jetzt seine [[Aufstellung|Aufstellung]] optimieren und bereit sein für kommende Herausforderungen auf dem virtuellen Rasen oder in der Arena."
+     }
+    ],
+    "sources": [
+     "Eurogamer.de",
+     "Giga"
+    ],
+    "team": "Deutschland",
+    "ask": "Glaubst du, dass frühe Leaks die Vorfreude auf ein neues Spiel zerstören oder eher steigern?",
+    "quiz": [
+     {
+      "q": "Welches Entwicklerstudio gibt laut den Meldungen ein 2027-Update für Pokémon Wind und Welle heraus?",
+      "o": [
+       "Game Freak",
+       "EA Sports",
+       "Epic Games"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Bis zu welchem Datum im Jahr 2027 müssen Pokémon-Fans laut Giga aktiv werden?",
+      "o": [
+       "15. Januar",
+       "27. Februar",
+       "31. März"
+      ],
+      "a": 1
+     },
+     {
+      "q": "How do you call a battle between trainers in English?",
+      "o": [
+       "A friendly match",
+       "A Pokémon battle",
+       "A training session"
+      ],
+      "a": 1,
+      "tag": "English"
+     },
+     {
+      "q": "Wenn im Jahr 2027 ein Update erscheint und der Stichtag im Februar (Monat 2) liegt: Wie viele volle Monate vor dem Stichtag startet das Jahr?",
+      "o": [
+       "1 Monat",
+       "2 Monate",
+       "3 Monate"
+      ],
+      "a": 0,
+      "tag": "Rechnen"
+     }
+    ],
+    "kind": "games",
+    "id": "pokemon-wind-und-welle-game-freak-kundigt-update-fur-2027-an",
+    "image": null
+   }
+  ]
+ }
+}
